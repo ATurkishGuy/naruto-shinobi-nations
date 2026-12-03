@@ -1,0 +1,1180 @@
+{
+  "format": 2,
+  "asset": "sand_genin_sand_bullet",
+  "npc": "sand_genin",
+  "technique": "Sand Bullet",
+  "kind": "PROJECTILE",
+  "theme": "SAND",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.78,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sand_genin.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "sand_genin_sand_bullet_core",
+      "from": [
+        -0.52,
+        -0.52,
+        -0.52
+      ],
+      "size": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0138,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1485
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_0",
+      "from": [
+        0.61,
+        -0.04,
+        -0.1797
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0168,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.0819
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_1",
+      "from": [
+        0.4859,
+        -0.04,
+        0.2024
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0159,
+      "death": 1.0,
+      "fade_in": 0.0963,
+      "fade_out": 0.1168
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_2",
+      "from": [
+        0.1609,
+        -0.04,
+        0.4385
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_3",
+      "from": [
+        -0.2409,
+        -0.04,
+        0.4385
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0294,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_4",
+      "from": [
+        -0.5659,
+        -0.04,
+        0.2024
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0362,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.1567
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_5",
+      "from": [
+        -0.69,
+        -0.04,
+        -0.1797
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0254,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_6",
+      "from": [
+        -0.5659,
+        -0.04,
+        -0.5618
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0403,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_7",
+      "from": [
+        -0.2409,
+        -0.04,
+        -0.7979
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_8",
+      "from": [
+        0.1609,
+        -0.04,
+        -0.7979
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0278,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.1478
+    },
+    {
+      "name": "sand_genin_sand_bullet_equator_9",
+      "from": [
+        0.4859,
+        -0.04,
+        -0.5618
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0426,
+      "death": 1.0,
+      "fade_in": 0.0647,
+      "fade_out": 0.1521
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_0",
+      "from": [
+        0.444,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0561,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_1",
+      "from": [
+        0.3268,
+        0.3257,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0597,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1561
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_2",
+      "from": [
+        0.02,
+        0.5486,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0628,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1303
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_3",
+      "from": [
+        -0.3592,
+        0.5486,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0601,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_4",
+      "from": [
+        -0.666,
+        0.3257,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0523,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_5",
+      "from": [
+        -0.7832,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0543,
+      "death": 1.0,
+      "fade_in": 0.0913,
+      "fade_out": 0.1371
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_6",
+      "from": [
+        -0.666,
+        -0.3957,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0503,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.1025
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_7",
+      "from": [
+        -0.3592,
+        -0.6186,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0758,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_8",
+      "from": [
+        0.02,
+        -0.6186,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0566,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.0817
+    },
+    {
+      "name": "sand_genin_sand_bullet_meridian_9",
+      "from": [
+        0.3268,
+        -0.3957,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0777,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.146
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_0",
+      "from": [
+        -0.03,
+        0.4139,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0863,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.118
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_1",
+      "from": [
+        -0.03,
+        0.3046,
+        0.3062
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0716,
+      "death": 1.0,
+      "fade_in": 0.0816,
+      "fade_out": 0.1257
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_2",
+      "from": [
+        -0.03,
+        0.0186,
+        0.514
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0802,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.0983
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3349,
+        0.514
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0708,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_4",
+      "from": [
+        -0.03,
+        -0.6209,
+        0.3062
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0886,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_5",
+      "from": [
+        -0.03,
+        -0.7301,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0805,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.0988
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_6",
+      "from": [
+        -0.03,
+        -0.6209,
+        -0.3662
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0797,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3349,
+        -0.574
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0985,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_8",
+      "from": [
+        -0.03,
+        0.0186,
+        -0.574
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0869,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1105
+    },
+    {
+      "name": "sand_genin_sand_bullet_crossflow_9",
+      "from": [
+        -0.03,
+        0.3046,
+        -0.3662
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1064,
+      "death": 1.0,
+      "fade_in": 0.0577,
+      "fade_out": 0.12
+    },
+    {
+      "name": "sand_genin_sand_bullet_signature_0",
+      "from": [
+        0.7982,
+        1.0132,
+        -0.0681
+      ],
+      "size": [
+        0.1713,
+        0.243,
+        0.1713
+      ],
+      "pivot": [
+        0.0,
+        1.0132,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        103.0,
+        -14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.295,
+      "amplitude": 0.0,
+      "phase": 0.02,
+      "emissive_only": true,
+      "birth": 0.1984,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.1547
+    },
+    {
+      "name": "sand_genin_sand_bullet_signature_1",
+      "from": [
+        -0.4373,
+        0.5116,
+        0.7406
+      ],
+      "size": [
+        0.1156,
+        0.1678,
+        0.1156
+      ],
+      "pivot": [
+        0.0,
+        0.5116,
+        0.0
+      ],
+      "rotation": [
+        33.0,
+        87.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.196,
+      "amplitude": 0.0,
+      "phase": 2.015,
+      "emissive_only": true,
+      "birth": 0.1953,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.1235
+    },
+    {
+      "name": "sand_genin_sand_bullet_signature_2",
+      "from": [
+        -0.503,
+        -0.1749,
+        -0.8728
+      ],
+      "size": [
+        0.1816,
+        0.2173,
+        0.1816
+      ],
+      "pivot": [
+        0.0,
+        -0.1749,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        142.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.085,
+      "amplitude": 0.0,
+      "phase": 4.227,
+      "emissive_only": true,
+      "birth": 0.2272,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1275
+    }
+  ]
+}

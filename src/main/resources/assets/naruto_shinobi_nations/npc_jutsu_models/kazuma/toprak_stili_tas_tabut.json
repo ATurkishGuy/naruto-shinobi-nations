@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "kazuma_toprak_stili_tas_tabut",
+  "npc": "kazuma",
+  "technique": "Toprak Stili: Tas Tabut",
+  "kind": "STATUS",
+  "theme": "EARTH",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.916,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kazuma.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_0",
+      "from": [
+        -0.5168,
+        -0.53,
+        -0.4881
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        13.643,
+        -256.0,
+        -2.563
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0076,
+      "death": 1.0,
+      "fade_in": 0.061,
+      "fade_out": 0.1496
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_1",
+      "from": [
+        0.0664,
+        -0.31,
+        0.2159
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -12.669,
+        -33.0,
+        -21.07
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0132,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_2",
+      "from": [
+        -1.1685,
+        -0.09,
+        0.032
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -11.451,
+        -170.0,
+        -8.867
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0168,
+      "death": 1.0,
+      "fade_in": 0.1075,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_3",
+      "from": [
+        0.1457,
+        0.13,
+        -0.8507
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        4.406,
+        -307.0,
+        -19.9
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1324
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_4",
+      "from": [
+        -0.3029,
+        0.35,
+        1.0139
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -0.744,
+        -84.0,
+        -11.813
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0189,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_5",
+      "from": [
+        -1.4011,
+        0.57,
+        -0.9529
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        6.674,
+        -221.0,
+        7.565
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0445,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.1449
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_6",
+      "from": [
+        1.0591,
+        0.79,
+        -0.1517
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        7.253,
+        -358.0,
+        -12.133
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.05,
+      "death": 1.0,
+      "fade_in": 0.1008,
+      "fade_out": 0.1136
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_impact_trail_7",
+      "from": [
+        -1.5938,
+        1.01,
+        1.0738
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        8.241,
+        -135.0,
+        1.128
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0492,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0029,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1307,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1517,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1445,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.1591
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1717,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1633,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.118
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1682,
+      "death": 1.0,
+      "fade_in": 0.0719,
+      "fade_out": 0.1192
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.167,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1889,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.0975
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1894,
+      "death": 1.0,
+      "fade_in": 0.0964,
+      "fade_out": 0.108
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.189,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.0977
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2034,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2045,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.108
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_signature_0",
+      "from": [
+        0.9396,
+        -0.0841,
+        -0.129
+      ],
+      "size": [
+        0.1158,
+        0.2627,
+        0.1158
+      ],
+      "pivot": [
+        0.0,
+        -0.0841,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        106.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.036,
+      "amplitude": 0.0,
+      "phase": -0.071,
+      "emissive_only": true,
+      "birth": 0.1937,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_signature_1",
+      "from": [
+        -0.5233,
+        -0.2526,
+        0.8311
+      ],
+      "size": [
+        0.0991,
+        0.1979,
+        0.0991
+      ],
+      "pivot": [
+        0.0,
+        -0.2526,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        179.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.116,
+      "amplitude": 0.0,
+      "phase": 2.064,
+      "emissive_only": true,
+      "birth": 0.2088,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1142
+    },
+    {
+      "name": "kazuma_toprak_stili_tas_tabut_signature_2",
+      "from": [
+        -0.6512,
+        -0.3388,
+        -0.8713
+      ],
+      "size": [
+        0.1255,
+        0.217,
+        0.1255
+      ],
+      "pivot": [
+        0.0,
+        -0.3388,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        17.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.326,
+      "amplitude": 0.0,
+      "phase": 4.083,
+      "emissive_only": true,
+      "birth": 0.2026,
+      "death": 1.0,
+      "fade_in": 0.0681,
+      "fade_out": 0.128
+    }
+  ]
+}

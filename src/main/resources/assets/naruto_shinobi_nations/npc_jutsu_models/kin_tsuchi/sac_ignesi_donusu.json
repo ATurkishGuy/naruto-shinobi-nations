@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "kin_tsuchi_sac_ignesi_donusu",
+  "npc": "kin_tsuchi",
+  "technique": "Sac Ignesi Donusu",
+  "kind": "COMBO",
+  "theme": "POISON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.8,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kin_tsuchi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_0",
+      "from": [
+        -0.5303,
+        -0.53,
+        0.2845
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -6.077,
+        -106.0,
+        -12.232
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.0687,
+      "fade_out": 0.0886
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_1",
+      "from": [
+        -0.6833,
+        -0.31,
+        -0.6168
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        2.208,
+        -243.0,
+        -8.372
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.007,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_2",
+      "from": [
+        0.2942,
+        -0.09,
+        0.1599
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -6.132,
+        -20.0,
+        -23.175
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.0767,
+      "fade_out": 0.1554
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_3",
+      "from": [
+        -1.2853,
+        0.13,
+        0.2673
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -9.511,
+        -157.0,
+        0.654
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0207,
+      "death": 1.0,
+      "fade_in": 0.0731,
+      "fade_out": 0.1213
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_4",
+      "from": [
+        0.0355,
+        0.35,
+        -1.1232
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -12.02,
+        -294.0,
+        -21.841
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0268,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_5",
+      "from": [
+        0.0032,
+        0.57,
+        1.1292
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        7.824,
+        -71.0,
+        2.359
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0324,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_6",
+      "from": [
+        -1.7268,
+        0.79,
+        -0.7948
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -9.14,
+        -208.0,
+        -21.606
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1557
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_impact_trail_7",
+      "from": [
+        1.1834,
+        1.01,
+        -0.5296
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        6.257,
+        -345.0,
+        -3.074
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0506,
+      "death": 1.0,
+      "fade_in": 0.0918,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.004,
+      "death": 1.0,
+      "fade_in": 0.1043,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1488,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1205
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1425,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.1253
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1611,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.0965
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1742,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.149
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.156,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1156
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.154,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1046
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1654,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1878,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.0829
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1857,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2099,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.1022
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2147,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1299
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1999,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.0943
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_signature_0",
+      "from": [
+        0.9528,
+        0.9971,
+        -0.0331
+      ],
+      "size": [
+        0.0942,
+        0.1083,
+        0.0942
+      ],
+      "pivot": [
+        0.0,
+        0.9971,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        177.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.897,
+      "amplitude": 0.0,
+      "phase": 0.014,
+      "emissive_only": true,
+      "birth": 0.1996,
+      "death": 1.0,
+      "fade_in": 0.09,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_signature_1",
+      "from": [
+        -0.5385,
+        0.4127,
+        0.8174
+      ],
+      "size": [
+        0.1231,
+        0.2009,
+        0.1231
+      ],
+      "pivot": [
+        0.0,
+        0.4127,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        68.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.874,
+      "amplitude": 0.0,
+      "phase": 2.068,
+      "emissive_only": true,
+      "birth": 0.2286,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "kin_tsuchi_sac_ignesi_donusu_signature_2",
+      "from": [
+        -0.7294,
+        0.7248,
+        -0.8501
+      ],
+      "size": [
+        0.1704,
+        0.3439,
+        0.1704
+      ],
+      "pivot": [
+        0.0,
+        0.7248,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        92.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.7,
+      "amplitude": 0.0,
+      "phase": 4.012,
+      "emissive_only": true,
+      "birth": 0.2074,
+      "death": 1.0,
+      "fade_in": 0.0694,
+      "fade_out": 0.1369
+    }
+  ]
+}

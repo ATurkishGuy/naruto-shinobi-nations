@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "anko_mitarashi_gizli_golge_yilan_elleri",
+  "npc": "anko_mitarashi",
+  "technique": "Gizli Golge Yilan Elleri",
+  "kind": "STATUS",
+  "theme": "SHADOW",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.937,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/anko_mitarashi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_0",
+      "from": [
+        -0.6824,
+        -0.53,
+        0.2019
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        10.542,
+        -131.0,
+        -9.626
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0076,
+      "death": 1.0,
+      "fade_in": 0.0773,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_1",
+      "from": [
+        -0.4402,
+        -0.31,
+        -0.6796
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        12.056,
+        -268.0,
+        -24.66
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0123,
+      "death": 1.0,
+      "fade_in": 0.0981,
+      "fade_out": 0.1285
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_2",
+      "from": [
+        0.1174,
+        -0.09,
+        0.4374
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        1.791,
+        -45.0,
+        12.622
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0226,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1299
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_3",
+      "from": [
+        -1.3594,
+        0.13,
+        -0.1328
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        14.531,
+        -182.0,
+        11.858
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0322,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_4",
+      "from": [
+        0.4253,
+        0.35,
+        -0.8348
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.712,
+        -319.0,
+        -8.052
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0333,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1516
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_5",
+      "from": [
+        -0.5559,
+        0.57,
+        1.1929
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -10.545,
+        -96.0,
+        11.508
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0412,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_6",
+      "from": [
+        -1.3107,
+        0.79,
+        -1.282
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -8.527,
+        -233.0,
+        23.273
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.03,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1426
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_impact_trail_7",
+      "from": [
+        1.2148,
+        1.01,
+        0.1883
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -13.729,
+        -10.0,
+        11.884
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.1139
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0027,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.148
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1616,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1486
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1648,
+      "death": 1.0,
+      "fade_in": 0.0783,
+      "fade_out": 0.1148
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1692,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1793,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1494,
+      "death": 1.0,
+      "fade_in": 0.0663,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1574,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1616,
+      "death": 1.0,
+      "fade_in": 0.0991,
+      "fade_out": 0.1509
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1957,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1866,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.0946
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.179,
+      "death": 1.0,
+      "fade_in": 0.0757,
+      "fade_out": 0.1322
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1872,
+      "death": 1.0,
+      "fade_in": 0.0606,
+      "fade_out": 0.1485
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2098,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.0965
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_signature_0",
+      "from": [
+        0.9251,
+        -0.1021,
+        0.0511
+      ],
+      "size": [
+        0.1355,
+        0.2088,
+        0.1355
+      ],
+      "pivot": [
+        0.0,
+        -0.1021,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        157.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.164,
+      "amplitude": 0.0,
+      "phase": 0.119,
+      "emissive_only": true,
+      "birth": 0.207,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.094
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_signature_1",
+      "from": [
+        -0.6934,
+        0.714,
+        0.7093
+      ],
+      "size": [
+        0.1635,
+        0.2171,
+        0.1635
+      ],
+      "pivot": [
+        0.0,
+        0.714,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        21.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.766,
+      "amplitude": 0.0,
+      "phase": 2.229,
+      "emissive_only": true,
+      "birth": 0.2024,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1297
+    },
+    {
+      "name": "anko_mitarashi_gizli_golge_yilan_elleri_signature_2",
+      "from": [
+        -0.5846,
+        0.3467,
+        -0.9556
+      ],
+      "size": [
+        0.1755,
+        0.3356,
+        0.1755
+      ],
+      "pivot": [
+        0.0,
+        0.3467,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        173.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.821,
+      "amplitude": 0.0,
+      "phase": 4.192,
+      "emissive_only": true,
+      "birth": 0.2295,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.0827
+    }
+  ]
+}

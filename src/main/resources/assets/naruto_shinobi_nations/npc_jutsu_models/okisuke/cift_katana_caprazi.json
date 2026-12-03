@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "okisuke_cift_katana_caprazi",
+  "npc": "okisuke",
+  "technique": "Cift Katana Caprazi",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.943,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/okisuke.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_0",
+      "from": [
+        -0.8045,
+        -0.53,
+        -0.2103
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        13.972,
+        -196.0,
+        -2.33
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0147,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.1151
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_1",
+      "from": [
+        0.0968,
+        -0.31,
+        -0.3633
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -3.93,
+        -333.0,
+        0.113
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0197,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1145
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_2",
+      "from": [
+        -0.6799,
+        -0.09,
+        0.6142
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -9.508,
+        -110.0,
+        7.868
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0319,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.0855
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_3",
+      "from": [
+        -0.7873,
+        0.13,
+        -0.9653
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -1.116,
+        -247.0,
+        23.456
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0352,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1408
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_4",
+      "from": [
+        0.6032,
+        0.35,
+        0.3555
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        2.018,
+        -24.0,
+        23.06
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0297,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.134
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_5",
+      "from": [
+        -1.6492,
+        0.57,
+        0.3232
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -13.31,
+        -161.0,
+        -20.022
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.035,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.0984
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_6",
+      "from": [
+        0.2748,
+        0.79,
+        -1.4068
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -7.188,
+        -298.0,
+        8.524
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.157
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_impact_trail_7",
+      "from": [
+        0.0096,
+        1.01,
+        1.5034
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -3.227,
+        -75.0,
+        -20.569
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.0991,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0243,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.1502
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1598,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1694,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.118
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1459,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.116
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1779,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.1446
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1812,
+      "death": 1.0,
+      "fade_in": 0.0848,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.175,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.0834
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1777,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.1074
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1695,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1833,
+      "death": 1.0,
+      "fade_in": 0.0853,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1935,
+      "death": 1.0,
+      "fade_in": 0.1085,
+      "fade_out": 0.0968
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1814,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.1223
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1829,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.089
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_signature_0",
+      "from": [
+        0.9251,
+        0.5296,
+        -0.1728
+      ],
+      "size": [
+        0.1391,
+        0.311,
+        0.1391
+      ],
+      "pivot": [
+        0.0,
+        0.5296,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        180.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.39,
+      "amplitude": 0.0,
+      "phase": -0.103,
+      "emissive_only": true,
+      "birth": 0.2233,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_signature_1",
+      "from": [
+        -0.6777,
+        0.8928,
+        0.7245
+      ],
+      "size": [
+        0.1371,
+        0.2488,
+        0.1371
+      ],
+      "pivot": [
+        0.0,
+        0.8928,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        111.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.258,
+      "amplitude": 0.0,
+      "phase": 2.226,
+      "emissive_only": true,
+      "birth": 0.2217,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1067
+    },
+    {
+      "name": "okisuke_cift_katana_caprazi_signature_2",
+      "from": [
+        -0.5984,
+        0.9777,
+        -0.9506
+      ],
+      "size": [
+        0.1794,
+        0.2801,
+        0.1794
+      ],
+      "pivot": [
+        0.0,
+        0.9777,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        70.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.397,
+      "amplitude": 0.0,
+      "phase": 4.179,
+      "emissive_only": true,
+      "birth": 0.198,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.0826
+    }
+  ]
+}

@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "shisui_body_flicker_assault",
+  "npc": "shisui",
+  "technique": "Body Flicker Assault",
+  "kind": "TELEPORT",
+  "theme": "LIGHTNING",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.35,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shisui.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0036,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0238,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1047
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0005,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0005,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1325
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0014,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0187,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.103
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0234,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0044,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0067,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0016,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0179,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0201,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.1514
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0883
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0104,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.156
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0045,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.0984
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0249,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1242
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0241,
+      "death": 1.0,
+      "fade_in": 0.1043,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.009,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.0968
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0012,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.119
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0185,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.1333
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.011,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "shisui_body_flicker_assault_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.016,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.154
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0177,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0085,
+      "death": 1.0,
+      "fade_in": 0.0767,
+      "fade_out": 0.1091
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0246,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0197,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0077,
+      "death": 1.0,
+      "fade_in": 0.0966,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0056,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1351
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0049,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.128
+    },
+    {
+      "name": "shisui_body_flicker_assault_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0199,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "shisui_body_flicker_assault_signature_0",
+      "from": [
+        1.2431,
+        -0.145,
+        -0.322
+      ],
+      "size": [
+        0.1723,
+        0.2015,
+        0.1723
+      ],
+      "pivot": [
+        0.0,
+        -0.145,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        163.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.501,
+      "amplitude": 0.0,
+      "phase": -0.176,
+      "emissive_only": true,
+      "birth": 0.0241,
+      "death": 1.0,
+      "fade_in": 0.0694,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "shisui_body_flicker_assault_signature_1",
+      "from": [
+        0.0842,
+        0.3435,
+        1.2642
+      ],
+      "size": [
+        0.1524,
+        0.2548,
+        0.1524
+      ],
+      "pivot": [
+        0.0,
+        0.3435,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        25.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.179,
+      "amplitude": 0.0,
+      "phase": 1.452,
+      "emissive_only": true,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "shisui_body_flicker_assault_signature_2",
+      "from": [
+        -1.3997,
+        -0.2579,
+        -0.0163
+      ],
+      "size": [
+        0.1001,
+        0.1284,
+        0.1001
+      ],
+      "pivot": [
+        0.0,
+        -0.2579,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        23.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.638,
+      "amplitude": 0.0,
+      "phase": 3.117,
+      "emissive_only": true,
+      "birth": 0.0099,
+      "death": 1.0,
+      "fade_in": 0.0808,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "shisui_body_flicker_assault_signature_3",
+      "from": [
+        -0.2834,
+        0.1198,
+        -1.3917
+      ],
+      "size": [
+        0.1206,
+        0.1922,
+        0.1206
+      ],
+      "pivot": [
+        0.0,
+        0.1198,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        85.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.408,
+      "amplitude": 0.0,
+      "phase": 4.546,
+      "emissive_only": true,
+      "birth": 0.0085,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.0901
+    }
+  ]
+}

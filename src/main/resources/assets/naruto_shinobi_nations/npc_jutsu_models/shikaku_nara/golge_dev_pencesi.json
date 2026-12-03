@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "shikaku_nara_golge_dev_pencesi",
+  "npc": "shikaku_nara",
+  "technique": "Golge Dev Pencesi",
+  "kind": "STATUS",
+  "theme": "SHADOW",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.883,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shikaku_nara.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_0",
+      "from": [
+        -0.4687,
+        -0.53,
+        -0.497
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -3.951,
+        -263.0,
+        7.727
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0136,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.1572
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_1",
+      "from": [
+        0.0243,
+        -0.31,
+        0.2728
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        10.595,
+        -40.0,
+        -12.921
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.097
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_2",
+      "from": [
+        -1.179,
+        -0.09,
+        -0.0602
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        9.879,
+        -177.0,
+        -5.164
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0176,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_3",
+      "from": [
+        0.233,
+        0.13,
+        -0.7762
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -4.693,
+        -314.0,
+        -14.279
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.1082
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_4",
+      "from": [
+        -0.4395,
+        0.35,
+        1.0198
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        4.164,
+        -91.0,
+        3.376
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0257,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.15
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_5",
+      "from": [
+        -1.2899,
+        0.57,
+        -1.0661
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -11.746,
+        -228.0,
+        4.28
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0251,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_6",
+      "from": [
+        1.0544,
+        0.79,
+        0.029
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -11.381,
+        -5.0,
+        21.111
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0414,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1591
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_impact_trail_7",
+      "from": [
+        -1.7281,
+        1.01,
+        0.922
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -11.025,
+        -142.0,
+        -4.125
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0451,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.1374
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0131,
+      "death": 1.0,
+      "fade_in": 0.0967,
+      "fade_out": 0.159
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1294,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.0919
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1411,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.139,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1512
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1592,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1573,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.112
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1739,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1764,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1147
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1807,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.1598
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.178,
+      "death": 1.0,
+      "fade_in": 0.0622,
+      "fade_out": 0.1216
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1876,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2145,
+      "death": 1.0,
+      "fade_in": 0.1072,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2011,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.152
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_signature_0",
+      "from": [
+        0.9357,
+        0.5448,
+        -0.124
+      ],
+      "size": [
+        0.1248,
+        0.164,
+        0.1248
+      ],
+      "pivot": [
+        0.0,
+        0.5448,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        36.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.588,
+      "amplitude": 0.0,
+      "phase": -0.062,
+      "emissive_only": true,
+      "birth": 0.2129,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_signature_1",
+      "from": [
+        -0.488,
+        0.5715,
+        0.8429
+      ],
+      "size": [
+        0.1233,
+        0.2941,
+        0.1233
+      ],
+      "pivot": [
+        0.0,
+        0.5715,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        60.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.221,
+      "amplitude": 0.0,
+      "phase": 2.011,
+      "emissive_only": true,
+      "birth": 0.2047,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.096
+    },
+    {
+      "name": "shikaku_nara_golge_dev_pencesi_signature_2",
+      "from": [
+        -0.5816,
+        -0.2302,
+        -0.9176
+      ],
+      "size": [
+        0.1254,
+        0.1726,
+        0.1254
+      ],
+      "pivot": [
+        0.0,
+        -0.2302,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        152.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.108,
+      "amplitude": 0.0,
+      "phase": 4.167,
+      "emissive_only": true,
+      "birth": 0.2238,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1341
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "format": 2,
+  "asset": "guren_kristal_ejderha",
+  "npc": "guren",
+  "technique": "Kristal Ejderha",
+  "kind": "SUMMON",
+  "theme": "CRYSTAL",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/guren.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "guren_kristal_ejderha_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0096,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "guren_kristal_ejderha_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.1041
+    },
+    {
+      "name": "guren_kristal_ejderha_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0472,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.105
+    },
+    {
+      "name": "guren_kristal_ejderha_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0559,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "guren_kristal_ejderha_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0606,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.1119
+    },
+    {
+      "name": "guren_kristal_ejderha_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0824,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.155
+    },
+    {
+      "name": "guren_kristal_ejderha_signature_0",
+      "from": [
+        0.942,
+        0.1986,
+        0.0963
+      ],
+      "size": [
+        0.0952,
+        0.1194,
+        0.0952
+      ],
+      "pivot": [
+        0.0,
+        0.1986,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        97.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.893,
+      "amplitude": 0.0,
+      "phase": 0.144,
+      "emissive_only": true,
+      "birth": 0.1567,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.1355
+    },
+    {
+      "name": "guren_kristal_ejderha_signature_1",
+      "from": [
+        0.1413,
+        0.5651,
+        0.9026
+      ],
+      "size": [
+        0.1479,
+        0.2864,
+        0.1479
+      ],
+      "pivot": [
+        0.0,
+        0.5651,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        29.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.88,
+      "amplitude": 0.0,
+      "phase": 1.354,
+      "emissive_only": true,
+      "birth": 0.1788,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "guren_kristal_ejderha_signature_2",
+      "from": [
+        -0.8423,
+        0.1649,
+        0.5664
+      ],
+      "size": [
+        0.1515,
+        0.2057,
+        0.1515
+      ],
+      "pivot": [
+        0.0,
+        0.1649,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        17.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.133,
+      "amplitude": 0.0,
+      "phase": 2.444,
+      "emissive_only": true,
+      "birth": 0.2048,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.1434
+    },
+    {
+      "name": "guren_kristal_ejderha_signature_3",
+      "from": [
+        -0.9182,
+        1.0663,
+        -0.5598
+      ],
+      "size": [
+        0.11,
+        0.1658,
+        0.11
+      ],
+      "pivot": [
+        0.0,
+        1.0663,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        43.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.224,
+      "amplitude": 0.0,
+      "phase": 3.671,
+      "emissive_only": true,
+      "birth": 0.1799,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1313
+    },
+    {
+      "name": "guren_kristal_ejderha_signature_4",
+      "from": [
+        0.215,
+        -0.3372,
+        -1.0197
+      ],
+      "size": [
+        0.115,
+        0.1802,
+        0.115
+      ],
+      "pivot": [
+        0.0,
+        -0.3372,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        168.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.946,
+      "amplitude": 0.0,
+      "phase": 4.988,
+      "emissive_only": true,
+      "birth": 0.1973,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.1078
+    }
+  ]
+}

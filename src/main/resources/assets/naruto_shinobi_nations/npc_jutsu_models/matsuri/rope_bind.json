@@ -1,0 +1,1486 @@
+{
+  "format": 2,
+  "asset": "matsuri_rope_bind",
+  "npc": "matsuri",
+  "technique": "Rope Bind",
+  "kind": "STATUS",
+  "theme": "SAND",
+  "blueprint": "animated_binding_tendrils",
+  "scale": 0.699,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/matsuri.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "matsuri_rope_bind_strand_0_0",
+      "from": [
+        1.48,
+        0.0,
+        -0.07
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.55,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0171,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.0981
+    },
+    {
+      "name": "matsuri_rope_bind_strand_0_1",
+      "from": [
+        1.1838,
+        0.52,
+        0.1323
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.2538,
+        0.52,
+        0.2023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.22,
+      "emissive_only": false,
+      "birth": 0.027,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.123
+    },
+    {
+      "name": "matsuri_rope_bind_strand_0_2",
+      "from": [
+        0.8697,
+        1.04,
+        0.2414
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.9397,
+        1.04,
+        0.3114
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.44,
+      "emissive_only": false,
+      "birth": 0.0268,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.147
+    },
+    {
+      "name": "matsuri_rope_bind_strand_0_3",
+      "from": [
+        0.5598,
+        1.56,
+        0.2579
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.6298,
+        1.56,
+        0.3279
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1175
+    },
+    {
+      "name": "matsuri_rope_bind_strand_1_0",
+      "from": [
+        1.026,
+        0.0,
+        1.026
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.096,
+        0.0,
+        1.096
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0135,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "matsuri_rope_bind_strand_1_1",
+      "from": [
+        0.6735,
+        0.52,
+        0.9596
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.7435,
+        0.52,
+        1.0296
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.82,
+      "emissive_only": false,
+      "birth": 0.0352,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.1161
+    },
+    {
+      "name": "matsuri_rope_bind_strand_1_2",
+      "from": [
+        0.3743,
+        1.04,
+        0.8147
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.4443,
+        1.04,
+        0.8847
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.04,
+      "emissive_only": false,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.1246
+    },
+    {
+      "name": "matsuri_rope_bind_strand_1_3",
+      "from": [
+        0.1435,
+        1.56,
+        0.6071
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.2135,
+        1.56,
+        0.6771
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0193,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.1266
+    },
+    {
+      "name": "matsuri_rope_bind_strand_2_0",
+      "from": [
+        -0.07,
+        0.0,
+        1.48
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.55
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.0373,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.135
+    },
+    {
+      "name": "matsuri_rope_bind_strand_2_1",
+      "from": [
+        -0.2723,
+        0.52,
+        1.1838
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.2023,
+        0.52,
+        1.2538
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.42,
+      "emissive_only": false,
+      "birth": 0.026,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.1322
+    },
+    {
+      "name": "matsuri_rope_bind_strand_2_2",
+      "from": [
+        -0.3814,
+        1.04,
+        0.8697
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.3114,
+        1.04,
+        0.9397
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.64,
+      "emissive_only": false,
+      "birth": 0.0293,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1061
+    },
+    {
+      "name": "matsuri_rope_bind_strand_2_3",
+      "from": [
+        -0.3979,
+        1.56,
+        0.5598
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.3279,
+        1.56,
+        0.6298
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.86,
+      "emissive_only": false,
+      "birth": 0.0421,
+      "death": 1.0,
+      "fade_in": 0.0963,
+      "fade_out": 0.1586
+    },
+    {
+      "name": "matsuri_rope_bind_strand_3_0",
+      "from": [
+        -1.166,
+        0.0,
+        1.026
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.096,
+        0.0,
+        1.096
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.8,
+      "emissive_only": false,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.141
+    },
+    {
+      "name": "matsuri_rope_bind_strand_3_1",
+      "from": [
+        -1.0996,
+        0.52,
+        0.6735
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.0296,
+        0.52,
+        0.7435
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.02,
+      "emissive_only": false,
+      "birth": 0.0375,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "matsuri_rope_bind_strand_3_2",
+      "from": [
+        -0.9547,
+        1.04,
+        0.3743
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.8847,
+        1.04,
+        0.4443
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.24,
+      "emissive_only": false,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1549
+    },
+    {
+      "name": "matsuri_rope_bind_strand_3_3",
+      "from": [
+        -0.7471,
+        1.56,
+        0.1435
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.6771,
+        1.56,
+        0.2135
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.46,
+      "emissive_only": false,
+      "birth": 0.0563,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1324
+    },
+    {
+      "name": "matsuri_rope_bind_strand_4_0",
+      "from": [
+        -1.62,
+        0.0,
+        -0.07
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.55,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0375,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "matsuri_rope_bind_strand_4_1",
+      "from": [
+        -1.3238,
+        0.52,
+        -0.2723
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.2538,
+        0.52,
+        -0.2023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.62,
+      "emissive_only": false,
+      "birth": 0.0452,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "matsuri_rope_bind_strand_4_2",
+      "from": [
+        -1.0097,
+        1.04,
+        -0.3814
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.9397,
+        1.04,
+        -0.3114
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.84,
+      "emissive_only": false,
+      "birth": 0.0616,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "matsuri_rope_bind_strand_4_3",
+      "from": [
+        -0.6998,
+        1.56,
+        -0.3979
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.6298,
+        1.56,
+        -0.3279
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.06,
+      "emissive_only": false,
+      "birth": 0.0509,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1242
+    },
+    {
+      "name": "matsuri_rope_bind_strand_5_0",
+      "from": [
+        -1.166,
+        0.0,
+        -1.166
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.096,
+        0.0,
+        -1.096
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.0,
+      "emissive_only": false,
+      "birth": 0.0545,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.1496
+    },
+    {
+      "name": "matsuri_rope_bind_strand_5_1",
+      "from": [
+        -0.8135,
+        0.52,
+        -1.0996
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.7435,
+        0.52,
+        -1.0296
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.22,
+      "emissive_only": false,
+      "birth": 0.0672,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.086
+    },
+    {
+      "name": "matsuri_rope_bind_strand_5_2",
+      "from": [
+        -0.5143,
+        1.04,
+        -0.9547
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.4443,
+        1.04,
+        -0.8847
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.44,
+      "emissive_only": false,
+      "birth": 0.0603,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "matsuri_rope_bind_strand_5_3",
+      "from": [
+        -0.2835,
+        1.56,
+        -0.7471
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.2135,
+        1.56,
+        -0.6771
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.66,
+      "emissive_only": false,
+      "birth": 0.076,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1074
+    },
+    {
+      "name": "matsuri_rope_bind_strand_6_0",
+      "from": [
+        -0.07,
+        0.0,
+        -1.62
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.0,
+        0.0,
+        -1.55
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.0574,
+      "death": 1.0,
+      "fade_in": 0.1018,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "matsuri_rope_bind_strand_6_1",
+      "from": [
+        0.1323,
+        0.52,
+        -1.3238
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.2023,
+        0.52,
+        -1.2538
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.82,
+      "emissive_only": false,
+      "birth": 0.0817,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "matsuri_rope_bind_strand_6_2",
+      "from": [
+        0.2414,
+        1.04,
+        -1.0097
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.3114,
+        1.04,
+        -0.9397
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.04,
+      "emissive_only": false,
+      "birth": 0.0656,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "matsuri_rope_bind_strand_6_3",
+      "from": [
+        0.2579,
+        1.56,
+        -0.6998
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.3279,
+        1.56,
+        -0.6298
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.26,
+      "emissive_only": false,
+      "birth": 0.0699,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1285
+    },
+    {
+      "name": "matsuri_rope_bind_strand_7_0",
+      "from": [
+        1.026,
+        0.0,
+        -1.166
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.096,
+        0.0,
+        -1.096
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.0762,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.0877
+    },
+    {
+      "name": "matsuri_rope_bind_strand_7_1",
+      "from": [
+        0.9596,
+        0.52,
+        -0.8135
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.0296,
+        0.52,
+        -0.7435
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.42,
+      "emissive_only": false,
+      "birth": 0.0733,
+      "death": 1.0,
+      "fade_in": 0.0983,
+      "fade_out": 0.1069
+    },
+    {
+      "name": "matsuri_rope_bind_strand_7_2",
+      "from": [
+        0.8147,
+        1.04,
+        -0.5143
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.8847,
+        1.04,
+        -0.4443
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.64,
+      "emissive_only": false,
+      "birth": 0.0728,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.122
+    },
+    {
+      "name": "matsuri_rope_bind_strand_7_3",
+      "from": [
+        0.6071,
+        1.56,
+        -0.2835
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.6771,
+        1.56,
+        -0.2135
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.86,
+      "emissive_only": false,
+      "birth": 0.0758,
+      "death": 1.0,
+      "fade_in": 0.0853,
+      "fade_out": 0.1297
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_0",
+      "from": [
+        1.65,
+        0.0,
+        -0.5875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.092,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_1",
+      "from": [
+        1.1521,
+        0.0,
+        0.6146
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0861,
+      "death": 1.0,
+      "fade_in": 0.1087,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_2",
+      "from": [
+        -0.05,
+        0.0,
+        1.1125
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0859,
+      "death": 1.0,
+      "fade_in": 0.0864,
+      "fade_out": 0.1073
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_3",
+      "from": [
+        -1.2521,
+        0.0,
+        0.6146
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0854,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_4",
+      "from": [
+        -1.75,
+        0.0,
+        -0.5875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0928,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.0944
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_5",
+      "from": [
+        -1.2521,
+        0.0,
+        -1.7896
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.101,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_6",
+      "from": [
+        -0.05,
+        0.0,
+        -2.2875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0921,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1329
+    },
+    {
+      "name": "matsuri_rope_bind_seal_base_7",
+      "from": [
+        1.1521,
+        0.0,
+        -1.7896
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1043,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "matsuri_rope_bind_signature_0",
+      "from": [
+        1.3506,
+        -0.1506,
+        0.0314
+      ],
+      "size": [
+        0.1879,
+        0.2686,
+        0.1879
+      ],
+      "pivot": [
+        0.0,
+        -0.1506,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        23.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.421,
+      "amplitude": 0.0,
+      "phase": 0.087,
+      "emissive_only": true,
+      "birth": 0.2001,
+      "death": 1.0,
+      "fade_in": 0.0885,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "matsuri_rope_bind_signature_1",
+      "from": [
+        -0.661,
+        -0.2759,
+        1.2529
+      ],
+      "size": [
+        0.1442,
+        0.3297,
+        0.1442
+      ],
+      "pivot": [
+        0.0,
+        -0.2759,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        93.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.271,
+      "amplitude": 0.0,
+      "phase": 1.989,
+      "emissive_only": true,
+      "birth": 0.1987,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.1303
+    },
+    {
+      "name": "matsuri_rope_bind_signature_2",
+      "from": [
+        -0.9841,
+        0.87,
+        -1.2103
+      ],
+      "size": [
+        0.1563,
+        0.3675,
+        0.1563
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        58.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.66,
+      "amplitude": 0.0,
+      "phase": 4.038,
+      "emissive_only": true,
+      "birth": 0.2273,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1164
+    }
+  ]
+}

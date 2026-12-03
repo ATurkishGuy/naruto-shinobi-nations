@@ -1,0 +1,1044 @@
+{
+  "format": 2,
+  "asset": "mei_water_dragon",
+  "npc": "mei",
+  "technique": "Water Dragon",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "articulated_elemental_dragon",
+  "scale": 0.72,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mei.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "mei_water_dragon_spine_0",
+      "from": [
+        -0.2275,
+        0.0289,
+        -2.7
+      ],
+      "size": [
+        0.455,
+        0.3822,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.22,
+        -2.41
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.003,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.103
+    },
+    {
+      "name": "mei_water_dragon_spine_1",
+      "from": [
+        -0.2371,
+        0.1592,
+        -2.3154
+      ],
+      "size": [
+        0.4742,
+        0.3984,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.3583,
+        -2.0254
+      ],
+      "rotation": [
+        4.181,
+        4.078,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 0.45,
+      "emissive_only": false,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1006
+    },
+    {
+      "name": "mei_water_dragon_spine_2",
+      "from": [
+        -0.2467,
+        0.2279,
+        -1.9308
+      ],
+      "size": [
+        0.4935,
+        0.4145,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4351,
+        -1.6408
+      ],
+      "rotation": [
+        7.13,
+        7.446,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 0.9,
+      "emissive_only": false,
+      "birth": 0.0103,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.0829
+    },
+    {
+      "name": "mei_water_dragon_spine_3",
+      "from": [
+        -0.2563,
+        0.2009,
+        -1.5462
+      ],
+      "size": [
+        0.5127,
+        0.4307,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4162,
+        -1.2562
+      ],
+      "rotation": [
+        7.975,
+        9.521,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 1.35,
+      "emissive_only": false,
+      "birth": 0.0189,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "mei_water_dragon_spine_4",
+      "from": [
+        -0.266,
+        0.0866,
+        -1.1615
+      ],
+      "size": [
+        0.5319,
+        0.4468,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.31,
+        -0.8715
+      ],
+      "rotation": [
+        6.468,
+        9.94,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 1.8,
+      "emissive_only": false,
+      "birth": 0.0341,
+      "death": 1.0,
+      "fade_in": 0.0878,
+      "fade_out": 0.1454
+    },
+    {
+      "name": "mei_water_dragon_spine_5",
+      "from": [
+        -0.2756,
+        -0.0677,
+        -0.7769
+      ],
+      "size": [
+        0.5512,
+        0.463,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.1638,
+        -0.4869
+      ],
+      "rotation": [
+        3.053,
+        8.632,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.018,
+      "death": 1.0,
+      "fade_in": 0.0571,
+      "fade_out": 0.0868
+    },
+    {
+      "name": "mei_water_dragon_spine_6",
+      "from": [
+        -0.2852,
+        -0.197,
+        -0.3923
+      ],
+      "size": [
+        0.5704,
+        0.4791,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0425,
+        -0.1023
+      ],
+      "rotation": [
+        -1.262,
+        5.823,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 2.7,
+      "emissive_only": false,
+      "birth": 0.0357,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "mei_water_dragon_spine_7",
+      "from": [
+        -0.2948,
+        -0.2474,
+        -0.0077
+      ],
+      "size": [
+        0.5896,
+        0.4953,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0002,
+        0.2823
+      ],
+      "rotation": [
+        -5.205,
+        2.002,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 3.15,
+      "emissive_only": false,
+      "birth": 0.0428,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "mei_water_dragon_spine_8",
+      "from": [
+        -0.3044,
+        -0.2,
+        0.3769
+      ],
+      "size": [
+        0.6088,
+        0.5114,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0557,
+        0.6669
+      ],
+      "rotation": [
+        -7.613,
+        -2.167,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.0477,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1428
+    },
+    {
+      "name": "mei_water_dragon_spine_9",
+      "from": [
+        -0.314,
+        -0.0795,
+        0.7615
+      ],
+      "size": [
+        0.6281,
+        0.5276,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.1843,
+        1.0515
+      ],
+      "rotation": [
+        -7.775,
+        -5.959,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 4.05,
+      "emissive_only": false,
+      "birth": 0.0336,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1395
+    },
+    {
+      "name": "mei_water_dragon_spine_10",
+      "from": [
+        -0.3063,
+        0.0714,
+        1.1462
+      ],
+      "size": [
+        0.6127,
+        0.5147,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.3287,
+        1.4362
+      ],
+      "rotation": [
+        -5.644,
+        -8.716,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 4.5,
+      "emissive_only": false,
+      "birth": 0.0419,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "mei_water_dragon_spine_11",
+      "from": [
+        -0.2967,
+        0.1755,
+        1.5308
+      ],
+      "size": [
+        0.5935,
+        0.4985,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4248,
+        1.8208
+      ],
+      "rotation": [
+        -1.849,
+        -9.957,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.0516,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "mei_water_dragon_spine_12",
+      "from": [
+        -0.2871,
+        0.1886,
+        1.9154
+      ],
+      "size": [
+        0.5742,
+        0.4824,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4298,
+        2.2054
+      ],
+      "rotation": [
+        2.492,
+        -9.468,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 5.4,
+      "emissive_only": false,
+      "birth": 0.0475,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "mei_water_dragon_spine_13",
+      "from": [
+        -0.2775,
+        0.1083,
+        2.3
+      ],
+      "size": [
+        0.555,
+        0.4662,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.3414,
+        2.59
+      ],
+      "rotation": [
+        6.098,
+        -7.333,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.55,
+      "amplitude": 9.0,
+      "phase": 5.85,
+      "emissive_only": false,
+      "birth": 0.0593,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.0982
+    },
+    {
+      "name": "mei_water_dragon_head",
+      "from": [
+        -0.48,
+        0.05,
+        2.55
+      ],
+      "size": [
+        0.96,
+        0.82,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        0.46,
+        2.83
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0177,
+      "death": 1.0,
+      "fade_in": 0.0641,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "mei_water_dragon_muzzle",
+      "from": [
+        -0.34,
+        0.16,
+        3.27
+      ],
+      "size": [
+        0.68,
+        0.4,
+        0.7
+      ],
+      "pivot": [
+        0.0,
+        0.36,
+        3.62
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0612,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "mei_water_dragon_horn_-1",
+      "from": [
+        -0.34,
+        0.67,
+        2.65
+      ],
+      "size": [
+        0.1,
+        0.72,
+        0.13
+      ],
+      "pivot": [
+        -0.38,
+        0.68,
+        2.73
+      ],
+      "rotation": [
+        -28.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SWAY_Z",
+      "speed": 1.0,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0552,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "mei_water_dragon_eye_-1",
+      "from": [
+        -0.32,
+        0.54,
+        3.34
+      ],
+      "size": [
+        0.09,
+        0.09,
+        0.06
+      ],
+      "pivot": [
+        -0.275,
+        0.585,
+        3.37
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0642,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1384
+    },
+    {
+      "name": "mei_water_dragon_horn_1",
+      "from": [
+        0.24,
+        0.67,
+        2.65
+      ],
+      "size": [
+        0.1,
+        0.72,
+        0.13
+      ],
+      "pivot": [
+        0.38,
+        0.68,
+        2.73
+      ],
+      "rotation": [
+        -28.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SWAY_Z",
+      "speed": 1.0,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0738,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "mei_water_dragon_eye_1",
+      "from": [
+        0.23,
+        0.54,
+        3.34
+      ],
+      "size": [
+        0.09,
+        0.09,
+        0.06
+      ],
+      "pivot": [
+        0.275,
+        0.585,
+        3.37
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0674,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.0984
+    },
+    {
+      "name": "mei_water_dragon_leg_0_-1",
+      "from": [
+        -0.34,
+        -0.45,
+        0.75
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        -0.4,
+        0.18,
+        0.83
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.0885,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "mei_water_dragon_leg_0_1",
+      "from": [
+        0.19,
+        -0.45,
+        0.75
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        0.4,
+        0.18,
+        0.83
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0849,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.1007
+    },
+    {
+      "name": "mei_water_dragon_leg_1_-1",
+      "from": [
+        -0.34,
+        -0.45,
+        -1.0
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        -0.4,
+        0.18,
+        -0.92
+      ],
+      "rotation": [
+        -25.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0817,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "mei_water_dragon_leg_1_1",
+      "from": [
+        0.19,
+        -0.45,
+        -1.0
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        0.4,
+        0.18,
+        -0.92
+      ],
+      "rotation": [
+        25.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.0783,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "mei_water_dragon_signature_0",
+      "from": [
+        1.5915,
+        0.9713,
+        0.1523
+      ],
+      "size": [
+        0.182,
+        0.3701,
+        0.182
+      ],
+      "pivot": [
+        0.0,
+        0.9713,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        111.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.195,
+      "amplitude": 0.0,
+      "phase": 0.144,
+      "emissive_only": true,
+      "birth": 0.1818,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.1553
+    },
+    {
+      "name": "mei_water_dragon_signature_1",
+      "from": [
+        0.7228,
+        1.0979,
+        1.4771
+      ],
+      "size": [
+        0.0829,
+        0.136,
+        0.0829
+      ],
+      "pivot": [
+        0.0,
+        1.0979,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        38.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.173,
+      "amplitude": 0.0,
+      "phase": 1.105,
+      "emissive_only": true,
+      "birth": 0.2199,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "mei_water_dragon_signature_2",
+      "from": [
+        -0.9191,
+        0.665,
+        1.4099
+      ],
+      "size": [
+        0.1059,
+        0.1525,
+        0.1059
+      ],
+      "pivot": [
+        0.0,
+        0.665,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        19.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.552,
+      "amplitude": 0.0,
+      "phase": 2.105,
+      "emissive_only": true,
+      "birth": 0.2089,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.126
+    },
+    {
+      "name": "mei_water_dragon_signature_3",
+      "from": [
+        -1.7785,
+        1.0505,
+        0.0729
+      ],
+      "size": [
+        0.172,
+        0.387,
+        0.172
+      ],
+      "pivot": [
+        0.0,
+        1.0505,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        124.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.712,
+      "amplitude": 0.0,
+      "phase": 3.048,
+      "emissive_only": true,
+      "birth": 0.2062,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.1335
+    },
+    {
+      "name": "mei_water_dragon_signature_4",
+      "from": [
+        -0.8837,
+        0.3662,
+        -1.5542
+      ],
+      "size": [
+        0.1291,
+        0.2171,
+        0.1291
+      ],
+      "pivot": [
+        0.0,
+        0.3662,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        54.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.152,
+      "amplitude": 0.0,
+      "phase": 4.21,
+      "emissive_only": true,
+      "birth": 0.2016,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1503
+    },
+    {
+      "name": "mei_water_dragon_signature_5",
+      "from": [
+        0.5805,
+        0.9886,
+        -1.6524
+      ],
+      "size": [
+        0.1808,
+        0.359,
+        0.1808
+      ],
+      "pivot": [
+        0.0,
+        0.9886,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        128.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.673,
+      "amplitude": 0.0,
+      "phase": 5.118,
+      "emissive_only": true,
+      "birth": 0.2242,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1247
+    }
+  ]
+}

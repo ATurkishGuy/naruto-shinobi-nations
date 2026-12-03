@@ -1,0 +1,228 @@
+{
+  "format": 2,
+  "asset": "leaf_chunin_weapon_master_finisher",
+  "npc": "leaf_chunin",
+  "technique": "Weapon Master Finisher",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.85,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/leaf_chunin.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "leaf_chunin_weapon_master_finisher_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0101,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "leaf_chunin_weapon_master_finisher_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.0656,
+      "fade_out": 0.0815
+    },
+    {
+      "name": "leaf_chunin_weapon_master_finisher_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.4
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.08
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.1361
+    },
+    {
+      "name": "leaf_chunin_weapon_master_finisher_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.304
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.092
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0707,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.0842
+    },
+    {
+      "name": "leaf_chunin_weapon_master_finisher_signature_0",
+      "from": [
+        0.8877,
+        -0.3085,
+        -0.0754
+      ],
+      "size": [
+        0.1244,
+        0.2757,
+        0.1244
+      ],
+      "pivot": [
+        0.0,
+        -0.3085,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        32.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.168,
+      "amplitude": 0.0,
+      "phase": -0.014,
+      "emissive_only": true,
+      "birth": 0.173,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1283
+    },
+    {
+      "name": "leaf_chunin_weapon_master_finisher_signature_1",
+      "from": [
+        -1.0344,
+        -0.2633,
+        -0.0018
+      ],
+      "size": [
+        0.1767,
+        0.4175,
+        0.1767
+      ],
+      "pivot": [
+        0.0,
+        -0.2633,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        163.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.071,
+      "amplitude": 0.0,
+      "phase": 3.05,
+      "emissive_only": true,
+      "birth": 0.2153,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.1357
+    }
+  ]
+}

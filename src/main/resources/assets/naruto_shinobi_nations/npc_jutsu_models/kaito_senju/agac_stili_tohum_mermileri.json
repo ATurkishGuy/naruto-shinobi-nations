@@ -1,0 +1,636 @@
+{
+  "format": 2,
+  "asset": "kaito_senju_agac_stili_tohum_mermileri",
+  "npc": "kaito_senju",
+  "technique": "Agac Stili: Tohum Mermileri",
+  "kind": "PROJECTILE",
+  "theme": "WOOD",
+  "blueprint": "fractured_earth_mass",
+  "scale": 0.494,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kaito_senju.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        1.21,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -4.335,
+        124.503,
+        -7.426
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0037,
+      "death": 1.0,
+      "fade_in": 0.1023,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_1",
+      "from": [
+        0.4398,
+        0.0,
+        0.1453
+      ],
+      "size": [
+        0.36,
+        0.85,
+        0.36
+      ],
+      "pivot": [
+        0.6198,
+        0.0,
+        0.3253
+      ],
+      "rotation": [
+        -3.558,
+        135.941,
+        -7.321
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0096,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.142
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_2",
+      "from": [
+        0.3765,
+        0.0,
+        0.6441
+      ],
+      "size": [
+        0.44,
+        2.11,
+        0.44
+      ],
+      "pivot": [
+        0.5965,
+        0.0,
+        0.8641
+      ],
+      "rotation": [
+        10.417,
+        81.046,
+        -0.906
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0179,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.1443
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_3",
+      "from": [
+        0.0288,
+        0.0,
+        1.2498
+      ],
+      "size": [
+        0.28,
+        1.75,
+        0.28
+      ],
+      "pivot": [
+        0.1688,
+        0.0,
+        1.3898
+      ],
+      "rotation": [
+        -6.36,
+        153.271,
+        9.14
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_4",
+      "from": [
+        -0.3041,
+        0.0,
+        0.1473
+      ],
+      "size": [
+        0.36,
+        1.39,
+        0.36
+      ],
+      "pivot": [
+        -0.1241,
+        0.0,
+        0.3273
+      ],
+      "rotation": [
+        2.495,
+        116.049,
+        8.876
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0231,
+      "death": 1.0,
+      "fade_in": 0.0567,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_5",
+      "from": [
+        -0.744,
+        0.0,
+        0.2442
+      ],
+      "size": [
+        0.44,
+        1.03,
+        0.44
+      ],
+      "pivot": [
+        -0.524,
+        0.0,
+        0.4642
+      ],
+      "rotation": [
+        -17.634,
+        67.377,
+        -12.413
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0298,
+      "death": 1.0,
+      "fade_in": 0.0773,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_6",
+      "from": [
+        -1.1595,
+        0.0,
+        0.1113
+      ],
+      "size": [
+        0.28,
+        0.67,
+        0.28
+      ],
+      "pivot": [
+        -1.0195,
+        0.0,
+        0.2513
+      ],
+      "rotation": [
+        -13.245,
+        10.465,
+        14.626
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0469,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_7",
+      "from": [
+        -1.5393,
+        0.0,
+        -0.515
+      ],
+      "size": [
+        0.36,
+        1.93,
+        0.36
+      ],
+      "pivot": [
+        -1.3593,
+        0.0,
+        -0.335
+      ],
+      "rotation": [
+        16.716,
+        74.065,
+        15.392
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0483,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_8",
+      "from": [
+        -0.482,
+        0.0,
+        -0.4521
+      ],
+      "size": [
+        0.44,
+        1.57,
+        0.44
+      ],
+      "pivot": [
+        -0.262,
+        0.0,
+        -0.2321
+      ],
+      "rotation": [
+        -2.239,
+        178.326,
+        0.025
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0494,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_9",
+      "from": [
+        -0.3882,
+        0.0,
+        -0.7945
+      ],
+      "size": [
+        0.28,
+        1.21,
+        0.28
+      ],
+      "pivot": [
+        -0.2482,
+        0.0,
+        -0.6545
+      ],
+      "rotation": [
+        8.461,
+        136.393,
+        1.253
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0535,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.0913
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_10",
+      "from": [
+        -0.0534,
+        0.0,
+        -1.2223
+      ],
+      "size": [
+        0.36,
+        0.85,
+        0.36
+      ],
+      "pivot": [
+        0.1266,
+        0.0,
+        -1.0423
+      ],
+      "rotation": [
+        4.849,
+        0.605,
+        -8.843
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0594,
+      "death": 1.0,
+      "fade_in": 0.1013,
+      "fade_out": 0.142
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_11",
+      "from": [
+        0.5753,
+        0.0,
+        -1.3722
+      ],
+      "size": [
+        0.44,
+        2.11,
+        0.44
+      ],
+      "pivot": [
+        0.7953,
+        0.0,
+        -1.1522
+      ],
+      "rotation": [
+        -1.293,
+        130.095,
+        14.118
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0776,
+      "death": 1.0,
+      "fade_in": 0.0795,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_stone_12",
+      "from": [
+        0.1699,
+        0.0,
+        -0.3027
+      ],
+      "size": [
+        0.28,
+        1.75,
+        0.28
+      ],
+      "pivot": [
+        0.3099,
+        0.0,
+        -0.1627
+      ],
+      "rotation": [
+        12.163,
+        1.821,
+        -3.011
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0896,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.1078
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0017,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.131
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_signature_0",
+      "from": [
+        1.4315,
+        0.9163,
+        0.0962
+      ],
+      "size": [
+        0.1207,
+        0.1434,
+        0.1207
+      ],
+      "pivot": [
+        0.0,
+        0.9163,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        34.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.631,
+      "amplitude": 0.0,
+      "phase": 0.105,
+      "emissive_only": true,
+      "birth": 0.1919,
+      "death": 1.0,
+      "fade_in": 0.1087,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_signature_1",
+      "from": [
+        -0.1157,
+        0.6442,
+        1.4262
+      ],
+      "size": [
+        0.1464,
+        0.2321,
+        0.1464
+      ],
+      "pivot": [
+        0.0,
+        0.6442,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        60.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.73,
+      "amplitude": 0.0,
+      "phase": 1.599,
+      "emissive_only": true,
+      "birth": 0.2043,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.0898
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_signature_2",
+      "from": [
+        -1.5866,
+        0.5764,
+        -0.0945
+      ],
+      "size": [
+        0.1732,
+        0.2781,
+        0.1732
+      ],
+      "pivot": [
+        0.0,
+        0.5764,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        158.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.193,
+      "amplitude": 0.0,
+      "phase": 3.147,
+      "emissive_only": true,
+      "birth": 0.1998,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "kaito_senju_agac_stili_tohum_mermileri_signature_3",
+      "from": [
+        -0.1356,
+        1.0235,
+        -1.5387
+      ],
+      "size": [
+        0.0833,
+        0.1453,
+        0.0833
+      ],
+      "pivot": [
+        0.0,
+        1.0235,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        116.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.246,
+      "amplitude": 0.0,
+      "phase": 4.65,
+      "emissive_only": true,
+      "birth": 0.2274,
+      "death": 1.0,
+      "fade_in": 0.105,
+      "fade_out": 0.0802
+    }
+  ]
+}

@@ -1,0 +1,2098 @@
+{
+  "format": 2,
+  "asset": "kakuzu_wind_mask",
+  "npc": "kakuzu",
+  "technique": "Wind Mask",
+  "kind": "AREA",
+  "theme": "WIND",
+  "blueprint": "stacked_world_vortex",
+  "scale": 0.929,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kakuzu.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kakuzu_wind_mask_vortex_0_0",
+      "from": [
+        0.95,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0205,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_0_1",
+      "from": [
+        0.6571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0103,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_0_2",
+      "from": [
+        -0.05,
+        -0.05,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.014,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_0_3",
+      "from": [
+        -0.7571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0285,
+      "death": 1.0,
+      "fade_in": 0.0732,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_0_4",
+      "from": [
+        -1.05,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0112,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.0867
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_0_5",
+      "from": [
+        -0.7571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_0_6",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.0615,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_0_7",
+      "from": [
+        0.6571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0382,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_0",
+      "from": [
+        1.7,
+        0.37,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.23,
+      "emissive_only": false,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_1",
+      "from": [
+        1.1874,
+        0.37,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0398,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_2",
+      "from": [
+        -0.05,
+        0.37,
+        1.1452
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.57,
+      "emissive_only": false,
+      "birth": 0.0394,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_3",
+      "from": [
+        -1.2874,
+        0.37,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.74,
+      "emissive_only": false,
+      "birth": 0.0294,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.1523
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_4",
+      "from": [
+        -1.8,
+        0.37,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": false,
+      "birth": 0.0497,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_5",
+      "from": [
+        -1.2874,
+        0.37,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.08,
+      "emissive_only": false,
+      "birth": 0.0561,
+      "death": 1.0,
+      "fade_in": 0.0622,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_6",
+      "from": [
+        -0.05,
+        0.37,
+        -2.3548
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0424,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1006
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_1_7",
+      "from": [
+        1.1874,
+        0.37,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.42,
+      "emissive_only": false,
+      "birth": 0.0587,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_0",
+      "from": [
+        2.249,
+        0.79,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.46,
+      "emissive_only": false,
+      "birth": 0.0528,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_1",
+      "from": [
+        1.5757,
+        0.79,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.63,
+      "emissive_only": false,
+      "birth": 0.0624,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.1416
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_2",
+      "from": [
+        -0.05,
+        0.79,
+        1.5045
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0478,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.131
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_3",
+      "from": [
+        -1.6757,
+        0.79,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": false,
+      "birth": 0.0616,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1574
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_4",
+      "from": [
+        -2.349,
+        0.79,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": false,
+      "birth": 0.0772,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.126
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_5",
+      "from": [
+        -1.6757,
+        0.79,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": false,
+      "birth": 0.073,
+      "death": 1.0,
+      "fade_in": 0.0656,
+      "fade_out": 0.1291
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_6",
+      "from": [
+        -0.05,
+        0.79,
+        -3.0935
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": false,
+      "birth": 0.07,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0897
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_2_7",
+      "from": [
+        1.5757,
+        0.79,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0604,
+      "death": 1.0,
+      "fade_in": 0.0702,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_0",
+      "from": [
+        2.45,
+        1.21,
+        -0.8639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.69,
+      "emissive_only": true,
+      "birth": 0.0838,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_1",
+      "from": [
+        1.7178,
+        1.21,
+        0.9038
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.86,
+      "emissive_only": true,
+      "birth": 0.089,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1285
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_2",
+      "from": [
+        -0.05,
+        1.21,
+        1.6361
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.03,
+      "emissive_only": true,
+      "birth": 0.0797,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_3",
+      "from": [
+        -1.8178,
+        1.21,
+        0.9038
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.2,
+      "emissive_only": true,
+      "birth": 0.082,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.1419
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_4",
+      "from": [
+        -2.55,
+        1.21,
+        -0.8639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.37,
+      "emissive_only": true,
+      "birth": 0.0892,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_5",
+      "from": [
+        -1.8178,
+        1.21,
+        -2.6317
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.54,
+      "emissive_only": true,
+      "birth": 0.0899,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.1497
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_6",
+      "from": [
+        -0.05,
+        1.21,
+        -3.3639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.71,
+      "emissive_only": true,
+      "birth": 0.0795,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1549
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_3_7",
+      "from": [
+        1.7178,
+        1.21,
+        -2.6317
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.88,
+      "emissive_only": true,
+      "birth": 0.083,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.0962
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_0",
+      "from": [
+        2.249,
+        1.63,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 0.92,
+      "emissive_only": false,
+      "birth": 0.0986,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1329
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_1",
+      "from": [
+        1.5757,
+        1.63,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.09,
+      "emissive_only": false,
+      "birth": 0.0878,
+      "death": 1.0,
+      "fade_in": 0.1018,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_2",
+      "from": [
+        -0.05,
+        1.63,
+        1.5045
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.1005,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_3",
+      "from": [
+        -1.6757,
+        1.63,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.43,
+      "emissive_only": false,
+      "birth": 0.1009,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_4",
+      "from": [
+        -2.349,
+        1.63,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.1086,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1123
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_5",
+      "from": [
+        -1.6757,
+        1.63,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.77,
+      "emissive_only": false,
+      "birth": 0.1027,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_6",
+      "from": [
+        -0.05,
+        1.63,
+        -3.0935
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.94,
+      "emissive_only": false,
+      "birth": 0.1151,
+      "death": 1.0,
+      "fade_in": 0.1021,
+      "fade_out": 0.0869
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_4_7",
+      "from": [
+        1.5757,
+        1.63,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 2.11,
+      "emissive_only": false,
+      "birth": 0.1227,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1045
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_0",
+      "from": [
+        1.7,
+        2.05,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.15,
+      "emissive_only": false,
+      "birth": 0.1266,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_1",
+      "from": [
+        1.1874,
+        2.05,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.1148,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.155
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_2",
+      "from": [
+        -0.05,
+        2.05,
+        1.1452
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.49,
+      "emissive_only": false,
+      "birth": 0.1107,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.1326
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_3",
+      "from": [
+        -1.2874,
+        2.05,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.66,
+      "emissive_only": false,
+      "birth": 0.1299,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.1435
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_4",
+      "from": [
+        -1.8,
+        2.05,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.83,
+      "emissive_only": false,
+      "birth": 0.1191,
+      "death": 1.0,
+      "fade_in": 0.064,
+      "fade_out": 0.1222
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_5",
+      "from": [
+        -1.2874,
+        2.05,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.1226,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_6",
+      "from": [
+        -0.05,
+        2.05,
+        -2.3548
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.17,
+      "emissive_only": false,
+      "birth": 0.1431,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_5_7",
+      "from": [
+        1.1874,
+        2.05,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.34,
+      "emissive_only": false,
+      "birth": 0.1401,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1301
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_0",
+      "from": [
+        0.95,
+        2.47,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.38,
+      "emissive_only": true,
+      "birth": 0.1298,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_1",
+      "from": [
+        0.6571,
+        2.47,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.55,
+      "emissive_only": true,
+      "birth": 0.1501,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_2",
+      "from": [
+        -0.05,
+        2.47,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.72,
+      "emissive_only": true,
+      "birth": 0.1456,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.1064
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_3",
+      "from": [
+        -0.7571,
+        2.47,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.89,
+      "emissive_only": true,
+      "birth": 0.1527,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_4",
+      "from": [
+        -1.05,
+        2.47,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.06,
+      "emissive_only": true,
+      "birth": 0.1465,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_5",
+      "from": [
+        -0.7571,
+        2.47,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.23,
+      "emissive_only": true,
+      "birth": 0.1406,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_6",
+      "from": [
+        -0.05,
+        2.47,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.1498,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "kakuzu_wind_mask_vortex_6_7",
+      "from": [
+        0.6571,
+        2.47,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.57,
+      "emissive_only": true,
+      "birth": 0.1604,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "kakuzu_wind_mask_signature_0",
+      "from": [
+        2.1297,
+        0.1462,
+        -0.3804
+      ],
+      "size": [
+        0.089,
+        0.1718,
+        0.089
+      ],
+      "pivot": [
+        0.0,
+        0.1462,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        2.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.983,
+      "amplitude": 0.0,
+      "phase": -0.153,
+      "emissive_only": true,
+      "birth": 0.2216,
+      "death": 1.0,
+      "fade_in": 0.0876,
+      "fade_out": 0.1389
+    },
+    {
+      "name": "kakuzu_wind_mask_signature_1",
+      "from": [
+        0.2183,
+        0.8423,
+        2.089
+      ],
+      "size": [
+        0.1788,
+        0.4167,
+        0.1788
+      ],
+      "pivot": [
+        0.0,
+        0.8423,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        0.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.711,
+      "amplitude": 0.0,
+      "phase": 1.43,
+      "emissive_only": true,
+      "birth": 0.204,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "kakuzu_wind_mask_signature_2",
+      "from": [
+        -1.9402,
+        0.8295,
+        1.0977
+      ],
+      "size": [
+        0.1705,
+        0.2923,
+        0.1705
+      ],
+      "pivot": [
+        0.0,
+        0.8295,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        14.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.622,
+      "amplitude": 0.0,
+      "phase": 2.574,
+      "emissive_only": true,
+      "birth": 0.2319,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "kakuzu_wind_mask_signature_3",
+      "from": [
+        -1.9081,
+        0.277,
+        -1.2551
+      ],
+      "size": [
+        0.1212,
+        0.1535,
+        0.1212
+      ],
+      "pivot": [
+        0.0,
+        0.277,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        110.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.806,
+      "amplitude": 0.0,
+      "phase": 3.716,
+      "emissive_only": true,
+      "birth": 0.2348,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.0915
+    },
+    {
+      "name": "kakuzu_wind_mask_signature_4",
+      "from": [
+        0.7225,
+        1.0672,
+        -2.1236
+      ],
+      "size": [
+        0.1441,
+        0.2966,
+        0.1441
+      ],
+      "pivot": [
+        0.0,
+        1.0672,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        57.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.779,
+      "amplitude": 0.0,
+      "phase": 5.082,
+      "emissive_only": true,
+      "birth": 0.2102,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.159
+    }
+  ]
+}

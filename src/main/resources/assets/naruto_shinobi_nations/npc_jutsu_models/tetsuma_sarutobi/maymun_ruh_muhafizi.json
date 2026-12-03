@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "tetsuma_sarutobi_maymun_ruh_muhafizi",
+  "npc": "tetsuma_sarutobi",
+  "technique": "Maymun Ruh Muhafizi",
+  "kind": "SUMMON",
+  "theme": "MIND",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tetsuma_sarutobi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0186,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.0849
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.129
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1016
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0557,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0771,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.0921
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0831,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.1013
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_signature_0",
+      "from": [
+        0.9159,
+        0.0448,
+        -0.0978
+      ],
+      "size": [
+        0.168,
+        0.2777,
+        0.168
+      ],
+      "pivot": [
+        0.0,
+        0.0448,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        18.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.47,
+      "amplitude": 0.0,
+      "phase": -0.014,
+      "emissive_only": true,
+      "birth": 0.1721,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1013
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_signature_1",
+      "from": [
+        -0.2186,
+        -0.0461,
+        0.9143
+      ],
+      "size": [
+        0.1509,
+        0.2327,
+        0.1509
+      ],
+      "pivot": [
+        0.0,
+        -0.0461,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        19.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.388,
+      "amplitude": 0.0,
+      "phase": 1.714,
+      "emissive_only": true,
+      "birth": 0.1737,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_signature_2",
+      "from": [
+        -1.0781,
+        0.4622,
+        -0.1849
+      ],
+      "size": [
+        0.1666,
+        0.3156,
+        0.1666
+      ],
+      "pivot": [
+        0.0,
+        0.4622,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        158.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.019,
+      "amplitude": 0.0,
+      "phase": 3.243,
+      "emissive_only": true,
+      "birth": 0.2033,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.1096
+    },
+    {
+      "name": "tetsuma_sarutobi_maymun_ruh_muhafizi_signature_3",
+      "from": [
+        0.0458,
+        -0.3163,
+        -1.0482
+      ],
+      "size": [
+        0.1063,
+        0.1686,
+        0.1063
+      ],
+      "pivot": [
+        0.0,
+        -0.3163,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        73.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.928,
+      "amplitude": 0.0,
+      "phase": 4.812,
+      "emissive_only": true,
+      "birth": 0.1966,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.1438
+    }
+  ]
+}

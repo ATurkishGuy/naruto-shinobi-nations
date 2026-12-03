@@ -1,0 +1,1520 @@
+{
+  "format": 2,
+  "asset": "hotaru_kabarcik_koruma_muhru",
+  "npc": "hotaru",
+  "technique": "Kabarcik Koruma Muhru",
+  "kind": "BARRIER",
+  "theme": "WEAPON",
+  "blueprint": "hollow_volumetric_dome",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hotaru.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_0",
+      "from": [
+        2.31,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0229,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_1",
+      "from": [
+        1.6158,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0166,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1358
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_2",
+      "from": [
+        -0.06,
+        -0.06,
+        1.551
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.018,
+      "death": 1.0,
+      "fade_in": 0.0743,
+      "fade_out": 0.1584
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_3",
+      "from": [
+        -1.7358,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0111,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_4",
+      "from": [
+        -2.43,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0193,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_5",
+      "from": [
+        -1.7358,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0326,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.1553
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_6",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.189
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.0823
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_0_7",
+      "from": [
+        1.6158,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0404,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1514
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_0",
+      "from": [
+        2.1296,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.032,
+      "death": 1.0,
+      "fade_in": 0.0637,
+      "fade_out": 0.0867
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_1",
+      "from": [
+        1.4883,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0517,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_2",
+      "from": [
+        -0.06,
+        0.59,
+        1.4329
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.044,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_3",
+      "from": [
+        -1.6083,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0632,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1041
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_4",
+      "from": [
+        -2.2496,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0488,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_5",
+      "from": [
+        -1.6083,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0701,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_6",
+      "from": [
+        -0.06,
+        0.59,
+        -2.9463
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0707,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_1_7",
+      "from": [
+        1.4883,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0585,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.111
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_0",
+      "from": [
+        1.6158,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0787,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_1",
+      "from": [
+        1.125,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0669,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_2",
+      "from": [
+        -0.06,
+        1.24,
+        1.0967
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0719,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1516
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_3",
+      "from": [
+        -1.245,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0915,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_4",
+      "from": [
+        -1.7358,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0906,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.132
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_5",
+      "from": [
+        -1.245,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0936,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_6",
+      "from": [
+        -0.06,
+        1.24,
+        -2.255
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0938,
+      "death": 1.0,
+      "fade_in": 0.0569,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_2_7",
+      "from": [
+        1.125,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1079,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.1169
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_0",
+      "from": [
+        0.847,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_1",
+      "from": [
+        0.5813,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1113,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1155
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_2",
+      "from": [
+        -0.06,
+        1.89,
+        0.5935
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.103,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.1219
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_3",
+      "from": [
+        -0.7013,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0991,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_4",
+      "from": [
+        -0.967,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1246,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1175
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_5",
+      "from": [
+        -0.7013,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1178,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_6",
+      "from": [
+        -0.06,
+        1.89,
+        -1.2204
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.13,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1141
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_3_7",
+      "from": [
+        0.5813,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1259,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1425
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_0",
+      "from": [
+        0.18,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1317,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.1461
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_1",
+      "from": [
+        0.1097,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1382,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_2",
+      "from": [
+        -0.06,
+        2.54,
+        0.1571
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.127,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.0956
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_3",
+      "from": [
+        -0.2297,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1438,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1025
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_4",
+      "from": [
+        -0.3,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1478,
+      "death": 1.0,
+      "fade_in": 0.0976,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_5",
+      "from": [
+        -0.2297,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1463,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_6",
+      "from": [
+        -0.06,
+        2.54,
+        -0.3229
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1453,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_dome_4_7",
+      "from": [
+        0.1097,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1521,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_signature_0",
+      "from": [
+        2.0959,
+        0.2879,
+        -0.0378
+      ],
+      "size": [
+        0.1081,
+        0.2578,
+        0.1081
+      ],
+      "pivot": [
+        0.0,
+        0.2879,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        17.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.308,
+      "amplitude": 0.0,
+      "phase": 0.008,
+      "emissive_only": true,
+      "birth": 0.192,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.0935
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_signature_1",
+      "from": [
+        -0.3266,
+        0.9945,
+        2.0902
+      ],
+      "size": [
+        0.0815,
+        0.1511,
+        0.0815
+      ],
+      "pivot": [
+        0.0,
+        0.9945,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        106.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.161,
+      "amplitude": 0.0,
+      "phase": 1.704,
+      "emissive_only": true,
+      "birth": 0.1925,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1148
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_signature_2",
+      "from": [
+        -2.1994,
+        -0.2552,
+        0.0526
+      ],
+      "size": [
+        0.1038,
+        0.2477,
+        0.1038
+      ],
+      "pivot": [
+        0.0,
+        -0.2552,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        10.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.89,
+      "amplitude": 0.0,
+      "phase": 3.093,
+      "emissive_only": true,
+      "birth": 0.2302,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "hotaru_kabarcik_koruma_muhru_signature_3",
+      "from": [
+        -0.0075,
+        0.0454,
+        -2.2405
+      ],
+      "size": [
+        0.1844,
+        0.4122,
+        0.1844
+      ],
+      "pivot": [
+        0.0,
+        0.0454,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        112.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.247,
+      "amplitude": 0.0,
+      "phase": 4.752,
+      "emissive_only": true,
+      "birth": 0.2296,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.1129
+    }
+  ]
+}

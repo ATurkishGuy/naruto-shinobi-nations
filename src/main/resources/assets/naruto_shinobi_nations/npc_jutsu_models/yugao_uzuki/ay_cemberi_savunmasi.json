@@ -1,0 +1,1520 @@
+{
+  "format": 2,
+  "asset": "yugao_uzuki_ay_cemberi_savunmasi",
+  "npc": "yugao_uzuki",
+  "technique": "Ay Cemberi Savunmasi",
+  "kind": "BARRIER",
+  "theme": "CHAKRA",
+  "blueprint": "hollow_volumetric_dome",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/yugao_uzuki.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_0",
+      "from": [
+        2.31,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0097,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.1101
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_1",
+      "from": [
+        1.6158,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0277,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.0854
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_2",
+      "from": [
+        -0.06,
+        -0.06,
+        1.551
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_3",
+      "from": [
+        -1.7358,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0267,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_4",
+      "from": [
+        -2.43,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0196,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_5",
+      "from": [
+        -1.7358,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0251,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.082
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_6",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.189
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0227,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_0_7",
+      "from": [
+        1.6158,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0381,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.117
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_0",
+      "from": [
+        2.1296,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0469,
+      "death": 1.0,
+      "fade_in": 0.0719,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_1",
+      "from": [
+        1.4883,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0439,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_2",
+      "from": [
+        -0.06,
+        0.59,
+        1.4329
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0576,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1569
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_3",
+      "from": [
+        -1.6083,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0605,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.0951
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_4",
+      "from": [
+        -2.2496,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.045,
+      "death": 1.0,
+      "fade_in": 0.0885,
+      "fade_out": 0.0847
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_5",
+      "from": [
+        -1.6083,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0496,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_6",
+      "from": [
+        -0.06,
+        0.59,
+        -2.9463
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0616,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_1_7",
+      "from": [
+        1.4883,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0637,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1166
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_0",
+      "from": [
+        1.6158,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0681,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_1",
+      "from": [
+        1.125,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0781,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.101
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_2",
+      "from": [
+        -0.06,
+        1.24,
+        1.0967
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0888,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.101
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_3",
+      "from": [
+        -1.245,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0925,
+      "death": 1.0,
+      "fade_in": 0.0783,
+      "fade_out": 0.152
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_4",
+      "from": [
+        -1.7358,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0818,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.0964
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_5",
+      "from": [
+        -1.245,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0983,
+      "death": 1.0,
+      "fade_in": 0.0674,
+      "fade_out": 0.0867
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_6",
+      "from": [
+        -0.06,
+        1.24,
+        -2.255
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1004,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.121
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_2_7",
+      "from": [
+        1.125,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0944,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1299
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_0",
+      "from": [
+        0.847,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0895,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1232
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_1",
+      "from": [
+        0.5813,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0941,
+      "death": 1.0,
+      "fade_in": 0.0896,
+      "fade_out": 0.1487
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_2",
+      "from": [
+        -0.06,
+        1.89,
+        0.5935
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1043,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_3",
+      "from": [
+        -0.7013,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1188,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.113
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_4",
+      "from": [
+        -0.967,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1037,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.0857
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_5",
+      "from": [
+        -0.7013,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1222,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.1076
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_6",
+      "from": [
+        -0.06,
+        1.89,
+        -1.2204
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1332,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1302
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_3_7",
+      "from": [
+        0.5813,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1371,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.0835
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_0",
+      "from": [
+        0.18,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1322,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1222
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_1",
+      "from": [
+        0.1097,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1303,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.0992
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_2",
+      "from": [
+        -0.06,
+        2.54,
+        0.1571
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1333,
+      "death": 1.0,
+      "fade_in": 0.1074,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_3",
+      "from": [
+        -0.2297,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1432,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_4",
+      "from": [
+        -0.3,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.142,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.0915
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_5",
+      "from": [
+        -0.2297,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1414,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.0871
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_6",
+      "from": [
+        -0.06,
+        2.54,
+        -0.3229
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1421,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_dome_4_7",
+      "from": [
+        0.1097,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1453,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_signature_0",
+      "from": [
+        2.0766,
+        -0.1744,
+        0.0529
+      ],
+      "size": [
+        0.1398,
+        0.2575,
+        0.1398
+      ],
+      "pivot": [
+        0.0,
+        -0.1744,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        44.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.795,
+      "amplitude": 0.0,
+      "phase": 0.057,
+      "emissive_only": true,
+      "birth": 0.224,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_signature_1",
+      "from": [
+        -0.4271,
+        0.0718,
+        2.0688
+      ],
+      "size": [
+        0.0948,
+        0.2035,
+        0.0948
+      ],
+      "pivot": [
+        0.0,
+        0.0718,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        136.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.163,
+      "amplitude": 0.0,
+      "phase": 1.748,
+      "emissive_only": true,
+      "birth": 0.2024,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.1471
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_signature_2",
+      "from": [
+        -2.1613,
+        0.311,
+        0.3139
+      ],
+      "size": [
+        0.0814,
+        0.153,
+        0.0814
+      ],
+      "pivot": [
+        0.0,
+        0.311,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        178.0,
+        11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.012,
+      "amplitude": 0.0,
+      "phase": 2.976,
+      "emissive_only": true,
+      "birth": 0.2036,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1336
+    },
+    {
+      "name": "yugao_uzuki_ay_cemberi_savunmasi_signature_3",
+      "from": [
+        0.1813,
+        0.1505,
+        -2.1809
+      ],
+      "size": [
+        0.0852,
+        0.1647,
+        0.0852
+      ],
+      "pivot": [
+        0.0,
+        0.1505,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        107.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.71,
+      "amplitude": 0.0,
+      "phase": 4.817,
+      "emissive_only": true,
+      "birth": 0.2017,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.1222
+    }
+  ]
+}

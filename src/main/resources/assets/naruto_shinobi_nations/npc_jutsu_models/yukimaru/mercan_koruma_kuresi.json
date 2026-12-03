@@ -1,0 +1,1520 @@
+{
+  "format": 2,
+  "asset": "yukimaru_mercan_koruma_kuresi",
+  "npc": "yukimaru",
+  "technique": "Mercan Koruma Kuresi",
+  "kind": "BARRIER",
+  "theme": "POISON",
+  "blueprint": "hollow_volumetric_dome",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/yukimaru.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_0",
+      "from": [
+        2.31,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0165,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_1",
+      "from": [
+        1.6158,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0231,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_2",
+      "from": [
+        -0.06,
+        -0.06,
+        1.551
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0317,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.091
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_3",
+      "from": [
+        -1.7358,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_4",
+      "from": [
+        -2.43,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0183,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.0994
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_5",
+      "from": [
+        -1.7358,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0289,
+      "death": 1.0,
+      "fade_in": 0.0651,
+      "fade_out": 0.158
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_6",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.189
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0224,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1232
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_0_7",
+      "from": [
+        1.6158,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0498,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_0",
+      "from": [
+        2.1296,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0527,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.0846
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_1",
+      "from": [
+        1.4883,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0365,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1437
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_2",
+      "from": [
+        -0.06,
+        0.59,
+        1.4329
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0533,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_3",
+      "from": [
+        -1.6083,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0628,
+      "death": 1.0,
+      "fade_in": 0.0976,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_4",
+      "from": [
+        -2.2496,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0647,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.0874
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_5",
+      "from": [
+        -1.6083,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0618,
+      "death": 1.0,
+      "fade_in": 0.0949,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_6",
+      "from": [
+        -0.06,
+        0.59,
+        -2.9463
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0601,
+      "death": 1.0,
+      "fade_in": 0.0637,
+      "fade_out": 0.1481
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_1_7",
+      "from": [
+        1.4883,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0642,
+      "death": 1.0,
+      "fade_in": 0.0845,
+      "fade_out": 0.1142
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_0",
+      "from": [
+        1.6158,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0706,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_1",
+      "from": [
+        1.125,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0676,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.1402
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_2",
+      "from": [
+        -0.06,
+        1.24,
+        1.0967
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0741,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_3",
+      "from": [
+        -1.245,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0831,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_4",
+      "from": [
+        -1.7358,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0845,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_5",
+      "from": [
+        -1.245,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0876,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_6",
+      "from": [
+        -0.06,
+        1.24,
+        -2.255
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0992,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_2_7",
+      "from": [
+        1.125,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1059,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.0955
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_0",
+      "from": [
+        0.847,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1077,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.14
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_1",
+      "from": [
+        0.5813,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1122,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1058
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_2",
+      "from": [
+        -0.06,
+        1.89,
+        0.5935
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1069,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1073
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_3",
+      "from": [
+        -0.7013,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1066,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_4",
+      "from": [
+        -0.967,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1155,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.0995
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_5",
+      "from": [
+        -0.7013,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1188,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_6",
+      "from": [
+        -0.06,
+        1.89,
+        -1.2204
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1326,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.1489
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_3_7",
+      "from": [
+        0.5813,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1288,
+      "death": 1.0,
+      "fade_in": 0.0558,
+      "fade_out": 0.0982
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_0",
+      "from": [
+        0.18,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1274,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1565
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_1",
+      "from": [
+        0.1097,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1366,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_2",
+      "from": [
+        -0.06,
+        2.54,
+        0.1571
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1282,
+      "death": 1.0,
+      "fade_in": 0.0744,
+      "fade_out": 0.1347
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_3",
+      "from": [
+        -0.2297,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1418,
+      "death": 1.0,
+      "fade_in": 0.0832,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_4",
+      "from": [
+        -0.3,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1345,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.157
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_5",
+      "from": [
+        -0.2297,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1497,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.0962
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_6",
+      "from": [
+        -0.06,
+        2.54,
+        -0.3229
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1411,
+      "death": 1.0,
+      "fade_in": 0.0608,
+      "fade_out": 0.1061
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_dome_4_7",
+      "from": [
+        0.1097,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.151,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_signature_0",
+      "from": [
+        2.0798,
+        0.2958,
+        0.0989
+      ],
+      "size": [
+        0.1281,
+        0.1834,
+        0.1281
+      ],
+      "pivot": [
+        0.0,
+        0.2958,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        30.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.849,
+      "amplitude": 0.0,
+      "phase": 0.076,
+      "emissive_only": true,
+      "birth": 0.225,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_signature_1",
+      "from": [
+        0.2385,
+        -0.0843,
+        2.082
+      ],
+      "size": [
+        0.0975,
+        0.1137,
+        0.0975
+      ],
+      "pivot": [
+        0.0,
+        -0.0843,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        40.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.831,
+      "amplitude": 0.0,
+      "phase": 1.437,
+      "emissive_only": true,
+      "birth": 0.2075,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_signature_2",
+      "from": [
+        -2.2233,
+        0.6615,
+        -0.3736
+      ],
+      "size": [
+        0.1837,
+        0.4274,
+        0.1837
+      ],
+      "pivot": [
+        0.0,
+        0.6615,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        49.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.886,
+      "amplitude": 0.0,
+      "phase": 3.273,
+      "emissive_only": true,
+      "birth": 0.2269,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.128
+    },
+    {
+      "name": "yukimaru_mercan_koruma_kuresi_signature_3",
+      "from": [
+        -0.0991,
+        0.3035,
+        -2.1977
+      ],
+      "size": [
+        0.0966,
+        0.1821,
+        0.0966
+      ],
+      "pivot": [
+        0.0,
+        0.3035,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        47.0,
+        -8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.178,
+      "amplitude": 0.0,
+      "phase": 4.689,
+      "emissive_only": true,
+      "birth": 0.2141,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1378
+    }
+  ]
+}

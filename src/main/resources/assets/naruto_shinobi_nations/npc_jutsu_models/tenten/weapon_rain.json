@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "tenten_weapon_rain",
+  "npc": "tenten",
+  "technique": "Weapon Rain",
+  "kind": "AREA",
+  "theme": "CHAKRA",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tenten.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "tenten_weapon_rain_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0208,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "tenten_weapon_rain_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0231,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "tenten_weapon_rain_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0512,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.1592
+    },
+    {
+      "name": "tenten_weapon_rain_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0752,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1031
+    },
+    {
+      "name": "tenten_weapon_rain_signature_0",
+      "from": [
+        0.9775,
+        0.3293,
+        -0.2422
+      ],
+      "size": [
+        0.1604,
+        0.2556,
+        0.1604
+      ],
+      "pivot": [
+        0.0,
+        0.3293,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        174.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.732,
+      "amplitude": 0.0,
+      "phase": -0.152,
+      "emissive_only": true,
+      "birth": 0.165,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "tenten_weapon_rain_signature_1",
+      "from": [
+        -0.5781,
+        0.896,
+        0.8718
+      ],
+      "size": [
+        0.1394,
+        0.1541,
+        0.1394
+      ],
+      "pivot": [
+        0.0,
+        0.896,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        174.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.761,
+      "amplitude": 0.0,
+      "phase": 2.066,
+      "emissive_only": true,
+      "birth": 0.2038,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "tenten_weapon_rain_signature_2",
+      "from": [
+        -0.5843,
+        0.012,
+        -1.0413
+      ],
+      "size": [
+        0.183,
+        0.4203,
+        0.183
+      ],
+      "pivot": [
+        0.0,
+        0.012,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        58.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.301,
+      "amplitude": 0.0,
+      "phase": 4.234,
+      "emissive_only": true,
+      "birth": 0.183,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.0933
+    }
+  ]
+}

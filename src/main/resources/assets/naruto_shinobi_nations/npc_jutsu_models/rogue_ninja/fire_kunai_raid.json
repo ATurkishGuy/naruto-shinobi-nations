@@ -1,0 +1,432 @@
+{
+  "format": 2,
+  "asset": "rogue_ninja_fire_kunai_raid",
+  "npc": "rogue_ninja",
+  "technique": "Fire Kunai Raid",
+  "kind": "PROJECTILE",
+  "theme": "FIRE",
+  "blueprint": "weighted_kunai",
+  "scale": 0.373,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/rogue_ninja.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "rogue_ninja_fire_kunai_raid_handle",
+      "from": [
+        -0.1,
+        -0.1,
+        -1.15
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.18
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0128,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.122
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_blade",
+      "from": [
+        -0.26,
+        -0.06,
+        -0.02
+      ],
+      "size": [
+        0.52,
+        0.12,
+        1.35
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.655
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0222,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.0963
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_0",
+      "from": [
+        0.1505,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0262,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_1",
+      "from": [
+        0.0832,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0309,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.1361
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_2",
+      "from": [
+        -0.0795,
+        0.195,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0358,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.102
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_3",
+      "from": [
+        -0.2421,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0535,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1403
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_4",
+      "from": [
+        -0.3095,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0714,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_5",
+      "from": [
+        -0.2421,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0805,
+      "death": 1.0,
+      "fade_in": 0.1016,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_6",
+      "from": [
+        -0.0795,
+        -0.265,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0699,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1127
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_pommel_7",
+      "from": [
+        0.0832,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.084,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_signature_0",
+      "from": [
+        0.8559,
+        0.6139,
+        -0.1182
+      ],
+      "size": [
+        0.1877,
+        0.2167,
+        0.1877
+      ],
+      "pivot": [
+        0.0,
+        0.6139,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        17.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.464,
+      "amplitude": 0.0,
+      "phase": -0.026,
+      "emissive_only": true,
+      "birth": 0.191,
+      "death": 1.0,
+      "fade_in": 0.0994,
+      "fade_out": 0.1323
+    },
+    {
+      "name": "rogue_ninja_fire_kunai_raid_signature_1",
+      "from": [
+        -0.9982,
+        -0.3053,
+        -0.0945
+      ],
+      "size": [
+        0.0986,
+        0.1585,
+        0.0986
+      ],
+      "pivot": [
+        0.0,
+        -0.3053,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        149.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.648,
+      "amplitude": 0.0,
+      "phase": 3.189,
+      "emissive_only": true,
+      "birth": 0.2047,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.0816
+    }
+  ]
+}

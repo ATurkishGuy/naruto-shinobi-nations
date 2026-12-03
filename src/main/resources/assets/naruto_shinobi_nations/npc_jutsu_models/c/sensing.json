@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "c_sensing",
+  "npc": "c",
+  "technique": "Sensing",
+  "kind": "STATUS",
+  "theme": "LIGHTNING",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.936,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/c.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "c_sensing_impact_trail_0",
+      "from": [
+        -0.6016,
+        -0.53,
+        -0.4564
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        7.489,
+        -243.0,
+        23.752
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0213,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1015
+    },
+    {
+      "name": "c_sensing_impact_trail_1",
+      "from": [
+        0.125,
+        -0.31,
+        0.0984
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        1.275,
+        -20.0,
+        -4.922
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.1486
+    },
+    {
+      "name": "c_sensing_impact_trail_2",
+      "from": [
+        -1.1196,
+        -0.09,
+        0.197
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -8.979,
+        -157.0,
+        21.603
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0208,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "c_sensing_impact_trail_3",
+      "from": [
+        -0.0377,
+        0.13,
+        -0.9587
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        8.725,
+        -294.0,
+        -21.762
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "c_sensing_impact_trail_4",
+      "from": [
+        -0.0554,
+        0.35,
+        0.959
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -9.033,
+        -71.0,
+        13.969
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0199,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "c_sensing_impact_trail_5",
+      "from": [
+        -1.5678,
+        0.57,
+        -0.7103
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        9.523,
+        -208.0,
+        -12.203
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.026,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.0919
+    },
+    {
+      "name": "c_sensing_impact_trail_6",
+      "from": [
+        1.0096,
+        0.79,
+        -0.4831
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        8.959,
+        -345.0,
+        22.596
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0268,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1226
+    },
+    {
+      "name": "c_sensing_impact_trail_7",
+      "from": [
+        -1.2997,
+        1.01,
+        1.3078
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -14.396,
+        -122.0,
+        -4.482
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0452,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.1158
+    },
+    {
+      "name": "c_sensing_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0164,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.0998
+    },
+    {
+      "name": "c_sensing_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1546,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.0947
+    },
+    {
+      "name": "c_sensing_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1446,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "c_sensing_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1422,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.1252
+    },
+    {
+      "name": "c_sensing_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1586,
+      "death": 1.0,
+      "fade_in": 0.1072,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "c_sensing_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.176,
+      "death": 1.0,
+      "fade_in": 0.0688,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "c_sensing_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1797,
+      "death": 1.0,
+      "fade_in": 0.0853,
+      "fade_out": 0.1475
+    },
+    {
+      "name": "c_sensing_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.186,
+      "death": 1.0,
+      "fade_in": 0.0991,
+      "fade_out": 0.0802
+    },
+    {
+      "name": "c_sensing_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1846,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1333
+    },
+    {
+      "name": "c_sensing_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1881,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.082
+    },
+    {
+      "name": "c_sensing_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1761,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1574
+    },
+    {
+      "name": "c_sensing_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2019,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1517
+    },
+    {
+      "name": "c_sensing_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2095,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.1131
+    },
+    {
+      "name": "c_sensing_signature_0",
+      "from": [
+        0.8969,
+        -0.1315,
+        -0.2276
+      ],
+      "size": [
+        0.1883,
+        0.3009,
+        0.1883
+      ],
+      "pivot": [
+        0.0,
+        -0.1315,
+        0.0
+      ],
+      "rotation": [
+        33.0,
+        156.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.018,
+      "amplitude": 0.0,
+      "phase": -0.134,
+      "emissive_only": true,
+      "birth": 0.2117,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1345
+    },
+    {
+      "name": "c_sensing_signature_1",
+      "from": [
+        -0.6989,
+        0.3321,
+        0.7045
+      ],
+      "size": [
+        0.169,
+        0.224,
+        0.169
+      ],
+      "pivot": [
+        0.0,
+        0.3321,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        144.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.776,
+      "amplitude": 0.0,
+      "phase": 2.232,
+      "emissive_only": true,
+      "birth": 0.1995,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "c_sensing_signature_2",
+      "from": [
+        -0.4697,
+        -0.1556,
+        -1.0204
+      ],
+      "size": [
+        0.1876,
+        0.2393,
+        0.1876
+      ],
+      "pivot": [
+        0.0,
+        -0.1556,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        88.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.765,
+      "amplitude": 0.0,
+      "phase": 4.327,
+      "emissive_only": true,
+      "birth": 0.207,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.0805
+    }
+  ]
+}

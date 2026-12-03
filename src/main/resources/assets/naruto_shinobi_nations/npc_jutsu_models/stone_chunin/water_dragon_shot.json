@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "stone_chunin_water_dragon_shot",
+  "npc": "stone_chunin",
+  "technique": "Water Dragon Shot",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "articulated_elemental_dragon",
+  "scale": 0.72,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/stone_chunin.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_0",
+      "from": [
+        -0.2025,
+        0.0499,
+        -2.7
+      ],
+      "size": [
+        0.405,
+        0.3402,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.22,
+        -2.41
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0112,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_1",
+      "from": [
+        -0.2164,
+        0.1766,
+        -2.1444
+      ],
+      "size": [
+        0.4328,
+        0.3635,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.3583,
+        -1.8544
+      ],
+      "rotation": [
+        4.181,
+        4.078,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 0.45,
+      "emissive_only": false,
+      "birth": 0.0233,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_2",
+      "from": [
+        -0.2303,
+        0.2417,
+        -1.5889
+      ],
+      "size": [
+        0.4606,
+        0.3869,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4351,
+        -1.2989
+      ],
+      "rotation": [
+        7.13,
+        7.446,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 0.9,
+      "emissive_only": false,
+      "birth": 0.0163,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.0871
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_3",
+      "from": [
+        -0.2442,
+        0.2111,
+        -1.0333
+      ],
+      "size": [
+        0.4883,
+        0.4102,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4162,
+        -0.7433
+      ],
+      "rotation": [
+        7.975,
+        9.521,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 1.35,
+      "emissive_only": false,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.0615,
+      "fade_out": 0.1409
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_4",
+      "from": [
+        -0.2581,
+        0.0933,
+        -0.4778
+      ],
+      "size": [
+        0.5161,
+        0.4335,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.31,
+        -0.1878
+      ],
+      "rotation": [
+        6.468,
+        9.94,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 1.8,
+      "emissive_only": false,
+      "birth": 0.0322,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_5",
+      "from": [
+        -0.2719,
+        -0.0647,
+        0.0778
+      ],
+      "size": [
+        0.5439,
+        0.4569,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.1638,
+        0.3678
+      ],
+      "rotation": [
+        3.053,
+        8.632,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0443,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1402
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_6",
+      "from": [
+        -0.2858,
+        -0.1976,
+        0.6333
+      ],
+      "size": [
+        0.5717,
+        0.4802,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0425,
+        0.9233
+      ],
+      "rotation": [
+        -1.262,
+        5.823,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 2.7,
+      "emissive_only": false,
+      "birth": 0.0298,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_7",
+      "from": [
+        -0.2803,
+        -0.2352,
+        1.1889
+      ],
+      "size": [
+        0.5606,
+        0.4709,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0002,
+        1.4789
+      ],
+      "rotation": [
+        -5.205,
+        2.002,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 3.15,
+      "emissive_only": false,
+      "birth": 0.0411,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_8",
+      "from": [
+        -0.2664,
+        -0.1681,
+        1.7444
+      ],
+      "size": [
+        0.5328,
+        0.4475,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0557,
+        2.0344
+      ],
+      "rotation": [
+        -7.613,
+        -2.167,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.053,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.1537
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_spine_9",
+      "from": [
+        -0.2525,
+        -0.0278,
+        2.3
+      ],
+      "size": [
+        0.505,
+        0.4242,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.1843,
+        2.59
+      ],
+      "rotation": [
+        -7.775,
+        -5.959,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.25,
+      "amplitude": 7.0,
+      "phase": 4.05,
+      "emissive_only": false,
+      "birth": 0.0476,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1565
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_head",
+      "from": [
+        -0.48,
+        0.05,
+        2.55
+      ],
+      "size": [
+        0.96,
+        0.82,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        0.46,
+        2.83
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0104,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1082
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_muzzle",
+      "from": [
+        -0.34,
+        0.16,
+        3.27
+      ],
+      "size": [
+        0.68,
+        0.4,
+        0.7
+      ],
+      "pivot": [
+        0.0,
+        0.36,
+        3.62
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0483,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.113
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_horn_-1",
+      "from": [
+        -0.34,
+        0.67,
+        2.65
+      ],
+      "size": [
+        0.1,
+        0.72,
+        0.13
+      ],
+      "pivot": [
+        -0.38,
+        0.68,
+        2.73
+      ],
+      "rotation": [
+        -28.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SWAY_Z",
+      "speed": 1.0,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0592,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.1512
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_eye_-1",
+      "from": [
+        -0.32,
+        0.54,
+        3.34
+      ],
+      "size": [
+        0.09,
+        0.09,
+        0.06
+      ],
+      "pivot": [
+        -0.275,
+        0.585,
+        3.37
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0648,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_horn_1",
+      "from": [
+        0.24,
+        0.67,
+        2.65
+      ],
+      "size": [
+        0.1,
+        0.72,
+        0.13
+      ],
+      "pivot": [
+        0.38,
+        0.68,
+        2.73
+      ],
+      "rotation": [
+        -28.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SWAY_Z",
+      "speed": 1.0,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0607,
+      "death": 1.0,
+      "fade_in": 0.0707,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_eye_1",
+      "from": [
+        0.23,
+        0.54,
+        3.34
+      ],
+      "size": [
+        0.09,
+        0.09,
+        0.06
+      ],
+      "pivot": [
+        0.275,
+        0.585,
+        3.37
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0826,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.1226
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_leg_0_-1",
+      "from": [
+        -0.34,
+        -0.45,
+        0.75
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        -0.4,
+        0.18,
+        0.83
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.0688,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_leg_0_1",
+      "from": [
+        0.19,
+        -0.45,
+        0.75
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        0.4,
+        0.18,
+        0.83
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0933,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_leg_1_-1",
+      "from": [
+        -0.34,
+        -0.45,
+        -1.0
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        -0.4,
+        0.18,
+        -0.92
+      ],
+      "rotation": [
+        -25.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0954,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.0818
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_leg_1_1",
+      "from": [
+        0.19,
+        -0.45,
+        -1.0
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        0.4,
+        0.18,
+        -0.92
+      ],
+      "rotation": [
+        25.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.0995,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_signature_0",
+      "from": [
+        1.2211,
+        0.6886,
+        -0.0053
+      ],
+      "size": [
+        0.1539,
+        0.3652,
+        0.1539
+      ],
+      "pivot": [
+        0.0,
+        0.6886,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        127.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.08,
+      "amplitude": 0.0,
+      "phase": 0.055,
+      "emissive_only": true,
+      "birth": 0.2096,
+      "death": 1.0,
+      "fade_in": 0.0845,
+      "fade_out": 0.1224
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_signature_1",
+      "from": [
+        0.1817,
+        0.7317,
+        1.2298
+      ],
+      "size": [
+        0.0989,
+        0.1857,
+        0.0989
+      ],
+      "pivot": [
+        0.0,
+        0.7317,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        179.0,
+        11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.206,
+      "amplitude": 0.0,
+      "phase": 1.392,
+      "emissive_only": true,
+      "birth": 0.2212,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_signature_2",
+      "from": [
+        -1.3387,
+        -0.3409,
+        0.0262
+      ],
+      "size": [
+        0.0807,
+        0.188,
+        0.0807
+      ],
+      "pivot": [
+        0.0,
+        -0.3409,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        98.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.845,
+      "amplitude": 0.0,
+      "phase": 3.09,
+      "emissive_only": true,
+      "birth": 0.2209,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "stone_chunin_water_dragon_shot_signature_3",
+      "from": [
+        -0.1466,
+        1.0463,
+        -1.345
+      ],
+      "size": [
+        0.0975,
+        0.2002,
+        0.0975
+      ],
+      "pivot": [
+        0.0,
+        1.0463,
+        0.0
+      ],
+      "rotation": [
+        33.0,
+        3.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.742,
+      "amplitude": 0.0,
+      "phase": 4.637,
+      "emissive_only": true,
+      "birth": 0.1997,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.1218
+    }
+  ]
+}

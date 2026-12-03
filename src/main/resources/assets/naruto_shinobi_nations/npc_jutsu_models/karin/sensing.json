@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "karin_sensing",
+  "npc": "karin",
+  "technique": "Sensing",
+  "kind": "STATUS",
+  "theme": "MIND",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.989,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/karin.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "karin_sensing_impact_trail_0",
+      "from": [
+        -0.7516,
+        -0.53,
+        -0.3237
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -7.306,
+        -214.0,
+        -22.18
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0044,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.0947
+    },
+    {
+      "name": "karin_sensing_impact_trail_1",
+      "from": [
+        0.1529,
+        -0.31,
+        -0.1907
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        9.003,
+        -351.0,
+        4.79
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0101,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "karin_sensing_impact_trail_2",
+      "from": [
+        -0.8879,
+        -0.09,
+        0.4989
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        7.236,
+        -128.0,
+        -13.531
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0105,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.1576
+    },
+    {
+      "name": "karin_sensing_impact_trail_3",
+      "from": [
+        -0.5019,
+        0.13,
+        -1.0364
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        12.856,
+        -265.0,
+        -15.09
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.1043,
+      "fade_out": 0.1191
+    },
+    {
+      "name": "karin_sensing_impact_trail_4",
+      "from": [
+        0.4123,
+        0.35,
+        0.6494
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.162,
+        -42.0,
+        -15.544
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0249,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "karin_sensing_impact_trail_5",
+      "from": [
+        -1.7198,
+        0.57,
+        -0.0773
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        5.493,
+        -179.0,
+        19.405
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "karin_sensing_impact_trail_6",
+      "from": [
+        0.6446,
+        0.79,
+        -1.1281
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        10.014,
+        -316.0,
+        -6.391
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0437,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.1372
+    },
+    {
+      "name": "karin_sensing_impact_trail_7",
+      "from": [
+        -0.5069,
+        1.01,
+        1.5577
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -3.665,
+        -93.0,
+        11.788
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0488,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.0965
+    },
+    {
+      "name": "karin_sensing_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0075,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "karin_sensing_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1339,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1428
+    },
+    {
+      "name": "karin_sensing_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1443,
+      "death": 1.0,
+      "fade_in": 0.0672,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "karin_sensing_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1593,
+      "death": 1.0,
+      "fade_in": 0.0822,
+      "fade_out": 0.102
+    },
+    {
+      "name": "karin_sensing_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1772,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.1137
+    },
+    {
+      "name": "karin_sensing_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1804,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "karin_sensing_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1791,
+      "death": 1.0,
+      "fade_in": 0.0995,
+      "fade_out": 0.114
+    },
+    {
+      "name": "karin_sensing_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.172,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "karin_sensing_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1834,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "karin_sensing_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.182,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.0811
+    },
+    {
+      "name": "karin_sensing_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2068,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.1016
+    },
+    {
+      "name": "karin_sensing_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1968,
+      "death": 1.0,
+      "fade_in": 0.0635,
+      "fade_out": 0.1215
+    },
+    {
+      "name": "karin_sensing_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1973,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1023
+    },
+    {
+      "name": "karin_sensing_signature_0",
+      "from": [
+        0.9377,
+        -0.2909,
+        -0.1962
+      ],
+      "size": [
+        0.1036,
+        0.1202,
+        0.1036
+      ],
+      "pivot": [
+        0.0,
+        -0.2909,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        14.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.119,
+      "amplitude": 0.0,
+      "phase": -0.145,
+      "emissive_only": true,
+      "birth": 0.2014,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.1463
+    },
+    {
+      "name": "karin_sensing_signature_1",
+      "from": [
+        -0.4104,
+        -0.224,
+        0.8745
+      ],
+      "size": [
+        0.1267,
+        0.1646,
+        0.1267
+      ],
+      "pivot": [
+        0.0,
+        -0.224,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        110.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.92,
+      "amplitude": 0.0,
+      "phase": 1.925,
+      "emissive_only": true,
+      "birth": 0.2271,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1224
+    },
+    {
+      "name": "karin_sensing_signature_2",
+      "from": [
+        -0.4299,
+        -0.0521,
+        -1.0291
+      ],
+      "size": [
+        0.1779,
+        0.2896,
+        0.1779
+      ],
+      "pivot": [
+        0.0,
+        -0.0521,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        104.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.072,
+      "amplitude": 0.0,
+      "phase": 4.364,
+      "emissive_only": true,
+      "birth": 0.2334,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1089
+    }
+  ]
+}

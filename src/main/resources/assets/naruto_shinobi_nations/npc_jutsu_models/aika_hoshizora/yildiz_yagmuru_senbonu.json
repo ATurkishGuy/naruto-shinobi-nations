@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "aika_hoshizora_yildiz_yagmuru_senbonu",
+  "npc": "aika_hoshizora",
+  "technique": "Yildiz Yagmuru Senbonu",
+  "kind": "PROJECTILE",
+  "theme": "WEAPON",
+  "blueprint": "directional_arrow_needle",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/aika_hoshizora.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "aika_hoshizora_yildiz_yagmuru_senbonu_shaft",
+      "from": [
+        -0.055,
+        -0.055,
+        -1.65
+      ],
+      "size": [
+        0.11,
+        0.11,
+        3.45
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.075
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.003,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "aika_hoshizora_yildiz_yagmuru_senbonu_point",
+      "from": [
+        -0.18,
+        -0.18,
+        1.73
+      ],
+      "size": [
+        0.36,
+        0.36,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.04
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.1158
+    },
+    {
+      "name": "aika_hoshizora_yildiz_yagmuru_senbonu_fletching_-1",
+      "from": [
+        -0.28,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        -0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0461,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1111
+    },
+    {
+      "name": "aika_hoshizora_yildiz_yagmuru_senbonu_fletching_1",
+      "from": [
+        0.05,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0486,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1437
+    },
+    {
+      "name": "aika_hoshizora_yildiz_yagmuru_senbonu_signature_0",
+      "from": [
+        1.0069,
+        1.0217,
+        0.1345
+      ],
+      "size": [
+        0.0949,
+        0.1485,
+        0.0949
+      ],
+      "pivot": [
+        0.0,
+        1.0217,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        98.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.075,
+      "amplitude": 0.0,
+      "phase": 0.171,
+      "emissive_only": true,
+      "birth": 0.1493,
+      "death": 1.0,
+      "fade_in": 0.0651,
+      "fade_out": 0.1314
+    },
+    {
+      "name": "aika_hoshizora_yildiz_yagmuru_senbonu_signature_1",
+      "from": [
+        -0.7379,
+        1.0013,
+        0.7652
+      ],
+      "size": [
+        0.1477,
+        0.1926,
+        0.1477
+      ],
+      "pivot": [
+        0.0,
+        1.0013,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        42.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.711,
+      "amplitude": 0.0,
+      "phase": 2.24,
+      "emissive_only": true,
+      "birth": 0.1766,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "aika_hoshizora_yildiz_yagmuru_senbonu_signature_2",
+      "from": [
+        -0.5074,
+        0.4129,
+        -1.0743
+      ],
+      "size": [
+        0.1787,
+        0.2098,
+        0.1787
+      ],
+      "pivot": [
+        0.0,
+        0.4129,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        178.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.633,
+      "amplitude": 0.0,
+      "phase": 4.311,
+      "emissive_only": true,
+      "birth": 0.1884,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.0918
+    }
+  ]
+}

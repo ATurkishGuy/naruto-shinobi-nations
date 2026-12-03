@@ -1,0 +1,330 @@
+{
+  "format": 2,
+  "asset": "hidan_triple_scythe",
+  "npc": "hidan",
+  "technique": "Triple Scythe",
+  "kind": "PROJECTILE",
+  "theme": "WEAPON",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.362,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hidan.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "hidan_triple_scythe_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0082,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "hidan_triple_scythe_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0294,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1384
+    },
+    {
+      "name": "hidan_triple_scythe_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        3.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0393,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1389
+    },
+    {
+      "name": "hidan_triple_scythe_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.88
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0417,
+      "death": 1.0,
+      "fade_in": 0.1,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "hidan_triple_scythe_scythe_arc",
+      "from": [
+        -1.35,
+        -0.08,
+        2.65
+      ],
+      "size": [
+        1.55,
+        0.16,
+        0.38
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.8
+      ],
+      "rotation": [
+        0.0,
+        -28.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.051,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.1587
+    },
+    {
+      "name": "hidan_triple_scythe_signature_0",
+      "from": [
+        1.1307,
+        0.0799,
+        -0.1106
+      ],
+      "size": [
+        0.1163,
+        0.1946,
+        0.1163
+      ],
+      "pivot": [
+        0.0,
+        0.0799,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        55.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.721,
+      "amplitude": 0.0,
+      "phase": -0.044,
+      "emissive_only": true,
+      "birth": 0.1859,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.1549
+    },
+    {
+      "name": "hidan_triple_scythe_signature_1",
+      "from": [
+        0.0692,
+        -0.3206,
+        1.0963
+      ],
+      "size": [
+        0.1676,
+        0.3808,
+        0.1676
+      ],
+      "pivot": [
+        0.0,
+        -0.3206,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        92.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.79,
+      "amplitude": 0.0,
+      "phase": 1.442,
+      "emissive_only": true,
+      "birth": 0.1828,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "hidan_triple_scythe_signature_2",
+      "from": [
+        -1.273,
+        0.2806,
+        -0.1897
+      ],
+      "size": [
+        0.1749,
+        0.3326,
+        0.1749
+      ],
+      "pivot": [
+        0.0,
+        0.2806,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        17.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.119,
+      "amplitude": 0.0,
+      "phase": 3.228,
+      "emissive_only": true,
+      "birth": 0.1786,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "hidan_triple_scythe_signature_3",
+      "from": [
+        -0.0691,
+        0.2329,
+        -1.2434
+      ],
+      "size": [
+        0.107,
+        0.1754,
+        0.107
+      ],
+      "pivot": [
+        0.0,
+        0.2329,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        168.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.914,
+      "amplitude": 0.0,
+      "phase": 4.699,
+      "emissive_only": true,
+      "birth": 0.2081,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.1356
+    }
+  ]
+}

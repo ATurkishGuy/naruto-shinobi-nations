@@ -1,0 +1,772 @@
+{
+  "format": 2,
+  "asset": "kankuro_puppet_prison",
+  "npc": "kankuro",
+  "technique": "Puppet Prison",
+  "kind": "STATUS",
+  "theme": "POISON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 0.935,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kankuro.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kankuro_puppet_prison_body_0",
+      "from": [
+        -1.13,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -0.85,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0138,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "kankuro_puppet_prison_head_0",
+      "from": [
+        -1.08,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -0.85,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0061,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1097
+    },
+    {
+      "name": "kankuro_puppet_prison_arm_0_-1",
+      "from": [
+        -1.19,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.17,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0251,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1265
+    },
+    {
+      "name": "kankuro_puppet_prison_leg_0_-1",
+      "from": [
+        -1.0,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.99,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0165,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1472
+    },
+    {
+      "name": "kankuro_puppet_prison_arm_0_1",
+      "from": [
+        -0.65,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.53,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0422,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "kankuro_puppet_prison_leg_0_1",
+      "from": [
+        -0.83,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.71,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0292,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.131
+    },
+    {
+      "name": "kankuro_puppet_prison_body_1",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "kankuro_puppet_prison_head_1",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.0977,
+      "fade_out": 0.0846
+    },
+    {
+      "name": "kankuro_puppet_prison_arm_1_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0467,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.112
+    },
+    {
+      "name": "kankuro_puppet_prison_leg_1_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0454,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.1419
+    },
+    {
+      "name": "kankuro_puppet_prison_arm_1_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0674,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "kankuro_puppet_prison_leg_1_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0573,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "kankuro_puppet_prison_body_2",
+      "from": [
+        0.57,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.85,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0244,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "kankuro_puppet_prison_head_2",
+      "from": [
+        0.62,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.85,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0165,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.093
+    },
+    {
+      "name": "kankuro_puppet_prison_arm_2_-1",
+      "from": [
+        0.51,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.53,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0793,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.0853
+    },
+    {
+      "name": "kankuro_puppet_prison_leg_2_-1",
+      "from": [
+        0.7,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.71,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.0885,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.118
+    },
+    {
+      "name": "kankuro_puppet_prison_arm_2_1",
+      "from": [
+        1.05,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.17,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.0728,
+      "death": 1.0,
+      "fade_in": 0.0772,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "kankuro_puppet_prison_leg_2_1",
+      "from": [
+        0.87,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.99,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0894,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.0962
+    },
+    {
+      "name": "kankuro_puppet_prison_signature_0",
+      "from": [
+        1.597,
+        1.0003,
+        -0.172
+      ],
+      "size": [
+        0.0968,
+        0.1178,
+        0.0968
+      ],
+      "pivot": [
+        0.0,
+        1.0003,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        163.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.069,
+      "amplitude": 0.0,
+      "phase": -0.075,
+      "emissive_only": true,
+      "birth": 0.1918,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "kankuro_puppet_prison_signature_1",
+      "from": [
+        -0.0667,
+        -0.1255,
+        1.5943
+      ],
+      "size": [
+        0.1113,
+        0.2573,
+        0.1113
+      ],
+      "pivot": [
+        0.0,
+        -0.1255,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        119.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.361,
+      "amplitude": 0.0,
+      "phase": 1.577,
+      "emissive_only": true,
+      "birth": 0.2073,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1035
+    },
+    {
+      "name": "kankuro_puppet_prison_signature_2",
+      "from": [
+        -1.728,
+        -0.3162,
+        -0.0655
+      ],
+      "size": [
+        0.156,
+        0.344,
+        0.156
+      ],
+      "pivot": [
+        0.0,
+        -0.3162,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        73.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.746,
+      "amplitude": 0.0,
+      "phase": 3.134,
+      "emissive_only": true,
+      "birth": 0.2248,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.082
+    },
+    {
+      "name": "kankuro_puppet_prison_signature_3",
+      "from": [
+        0.1557,
+        0.2641,
+        -1.7037
+      ],
+      "size": [
+        0.1381,
+        0.1746,
+        0.1381
+      ],
+      "pivot": [
+        0.0,
+        0.2641,
+        0.0
+      ],
+      "rotation": [
+        -15.0,
+        120.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.889,
+      "amplitude": 0.0,
+      "phase": 4.849,
+      "emissive_only": true,
+      "birth": 0.2178,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.0917
+    }
+  ]
+}

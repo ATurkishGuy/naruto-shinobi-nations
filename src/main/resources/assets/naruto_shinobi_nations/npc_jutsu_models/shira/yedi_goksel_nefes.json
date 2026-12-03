@@ -1,0 +1,1486 @@
+{
+  "format": 2,
+  "asset": "shira_yedi_goksel_nefes",
+  "npc": "shira",
+  "technique": "Yedi Goksel Nefes",
+  "kind": "FORM",
+  "theme": "WEAPON",
+  "blueprint": "body_bound_chakra_form",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shira.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "shira_yedi_goksel_nefes_chest",
+      "from": [
+        -0.493,
+        0.15,
+        -0.2975
+      ],
+      "size": [
+        0.986,
+        0.8075,
+        0.595
+      ],
+      "pivot": [
+        0.0,
+        0.5537,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.2,
+      "amplitude": 0.035,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0107,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_helmet",
+      "from": [
+        -0.357,
+        0.952,
+        -0.323
+      ],
+      "size": [
+        0.714,
+        0.612,
+        0.646
+      ],
+      "pivot": [
+        0.0,
+        1.258,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.1,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0277,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_shoulder_-1",
+      "from": [
+        -0.527,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        -0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0087,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_arm_-1",
+      "from": [
+        -0.663,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        -0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.0185,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_eye_-1",
+      "from": [
+        -0.187,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        -0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.0956
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_shoulder_1",
+      "from": [
+        0.272,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0191,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.1407
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_arm_1",
+      "from": [
+        0.459,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0271,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_eye_1",
+      "from": [
+        0.119,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0488,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_0_0",
+      "from": [
+        0.544,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0363,
+      "death": 1.0,
+      "fade_in": 0.0734,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_0_1",
+      "from": [
+        0.255,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0343,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1016
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_0_2",
+      "from": [
+        -0.323,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0443,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_0_3",
+      "from": [
+        -0.612,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0491,
+      "death": 1.0,
+      "fade_in": 0.0715,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_0_4",
+      "from": [
+        -0.323,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0585,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.1266
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_0_5",
+      "from": [
+        0.255,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0507,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1333
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_1_0",
+      "from": [
+        0.5227,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0674,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1166
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_1_1",
+      "from": [
+        0.2444,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0703,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_1_2",
+      "from": [
+        -0.3124,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0631,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_1_3",
+      "from": [
+        -0.5907,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0738,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.1477
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_1_4",
+      "from": [
+        -0.3124,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0836,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_1_5",
+      "from": [
+        0.2444,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0766,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_2_0",
+      "from": [
+        0.5015,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0904,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1584
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_2_1",
+      "from": [
+        0.2338,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1004,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.1085
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_2_2",
+      "from": [
+        -0.3017,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0982,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1349
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_2_3",
+      "from": [
+        -0.5695,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.108,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1074
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_2_4",
+      "from": [
+        -0.3018,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1135,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_2_5",
+      "from": [
+        0.2338,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0999,
+      "death": 1.0,
+      "fade_in": 0.0857,
+      "fade_out": 0.124
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_3_0",
+      "from": [
+        0.4802,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1141,
+      "death": 1.0,
+      "fade_in": 0.1057,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_3_1",
+      "from": [
+        0.2231,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1149,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.0874
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_3_2",
+      "from": [
+        -0.2911,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1171,
+      "death": 1.0,
+      "fade_in": 0.1044,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_3_3",
+      "from": [
+        -0.5483,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1168,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.1496
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_3_4",
+      "from": [
+        -0.2911,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1325,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_3_5",
+      "from": [
+        0.2231,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1315,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_4_0",
+      "from": [
+        0.459,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1425,
+      "death": 1.0,
+      "fade_in": 0.0835,
+      "fade_out": 0.0959
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_4_1",
+      "from": [
+        0.2125,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1271,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.113
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_4_2",
+      "from": [
+        -0.2805,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1497,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1341
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_4_3",
+      "from": [
+        -0.527,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.141,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1345
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_4_4",
+      "from": [
+        -0.2805,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1381,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.122
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_rib_4_5",
+      "from": [
+        0.2125,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1477,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1077
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_signature_0",
+      "from": [
+        0.972,
+        0.9062,
+        -0.0604
+      ],
+      "size": [
+        0.0959,
+        0.1798,
+        0.0959
+      ],
+      "pivot": [
+        0.0,
+        0.9062,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        47.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.309,
+      "amplitude": 0.0,
+      "phase": -0.012,
+      "emissive_only": true,
+      "birth": 0.2124,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1542
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_signature_1",
+      "from": [
+        0.257,
+        0.7782,
+        0.9156
+      ],
+      "size": [
+        0.1108,
+        0.1284,
+        0.1108
+      ],
+      "pivot": [
+        0.0,
+        0.7782,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        16.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.772,
+      "amplitude": 0.0,
+      "phase": 1.26,
+      "emissive_only": true,
+      "birth": 0.2222,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_signature_2",
+      "from": [
+        -0.8664,
+        0.7979,
+        0.564
+      ],
+      "size": [
+        0.1164,
+        0.1444,
+        0.1164
+      ],
+      "pivot": [
+        0.0,
+        0.7979,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        111.0,
+        21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.769,
+      "amplitude": 0.0,
+      "phase": 2.485,
+      "emissive_only": true,
+      "birth": 0.2088,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.1237
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_signature_3",
+      "from": [
+        -0.9035,
+        -0.2806,
+        -0.7103
+      ],
+      "size": [
+        0.1843,
+        0.3866,
+        0.1843
+      ],
+      "pivot": [
+        0.0,
+        -0.2806,
+        0.0
+      ],
+      "rotation": [
+        -15.0,
+        125.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.403,
+      "amplitude": 0.0,
+      "phase": 3.793,
+      "emissive_only": true,
+      "birth": 0.2177,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.1411
+    },
+    {
+      "name": "shira_yedi_goksel_nefes_signature_4",
+      "from": [
+        0.2016,
+        0.1957,
+        -1.0654
+      ],
+      "size": [
+        0.1743,
+        0.2599,
+        0.1743
+      ],
+      "pivot": [
+        0.0,
+        0.1957,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        125.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.286,
+      "amplitude": 0.0,
+      "phase": 4.999,
+      "emissive_only": true,
+      "birth": 0.2165,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1184
+    }
+  ]
+}

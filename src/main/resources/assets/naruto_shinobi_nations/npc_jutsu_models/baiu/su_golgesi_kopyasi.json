@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "baiu_su_golgesi_kopyasi",
+  "npc": "baiu",
+  "technique": "Su Golgesi Kopyasi",
+  "kind": "SUMMON",
+  "theme": "WATER",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/baiu.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "baiu_su_golgesi_kopyasi_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0143,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0037,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1418
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0521,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.049,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.1179
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0745,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1244
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0953,
+      "death": 1.0,
+      "fade_in": 0.0969,
+      "fade_out": 0.0861
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_signature_0",
+      "from": [
+        0.9329,
+        0.8753,
+        -0.0156
+      ],
+      "size": [
+        0.1317,
+        0.2608,
+        0.1317
+      ],
+      "pivot": [
+        0.0,
+        0.8753,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        47.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.596,
+      "amplitude": 0.0,
+      "phase": 0.05,
+      "emissive_only": true,
+      "birth": 0.1848,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1189
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_signature_1",
+      "from": [
+        0.1058,
+        0.7571,
+        0.9179
+      ],
+      "size": [
+        0.1341,
+        0.172,
+        0.1341
+      ],
+      "pivot": [
+        0.0,
+        0.7571,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        59.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.735,
+      "amplitude": 0.0,
+      "phase": 1.397,
+      "emissive_only": true,
+      "birth": 0.201,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_signature_2",
+      "from": [
+        -1.0526,
+        0.4116,
+        -0.2407
+      ],
+      "size": [
+        0.1354,
+        0.283,
+        0.1354
+      ],
+      "pivot": [
+        0.0,
+        0.4116,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        153.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.48,
+      "amplitude": 0.0,
+      "phase": 3.315,
+      "emissive_only": true,
+      "birth": 0.1762,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.0959
+    },
+    {
+      "name": "baiu_su_golgesi_kopyasi_signature_3",
+      "from": [
+        -0.055,
+        0.5976,
+        -1.09
+      ],
+      "size": [
+        0.1813,
+        0.3061,
+        0.1813
+      ],
+      "pivot": [
+        0.0,
+        0.5976,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        34.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.382,
+      "amplitude": 0.0,
+      "phase": 4.748,
+      "emissive_only": true,
+      "birth": 0.2205,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1115
+    }
+  ]
+}

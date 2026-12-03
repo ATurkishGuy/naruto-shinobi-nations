@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "tenten_iron_ball_swing",
+  "npc": "tenten",
+  "technique": "Iron Ball Swing",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "layered_chakra_orb",
+  "scale": 1.363,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tenten.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "tenten_iron_ball_swing_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0239,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1174
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0051,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.0948
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.0992
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0096,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0238,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.0882
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0203,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0246,
+      "death": 1.0,
+      "fade_in": 0.064,
+      "fade_out": 0.1432
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0325,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0445,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1106
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0486,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1455
+    },
+    {
+      "name": "tenten_iron_ball_swing_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0451,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.1444
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0361,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1469
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0435,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0432,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0598,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.0895
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0547,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0493,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0735,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.0964
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0792,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1041
+    },
+    {
+      "name": "tenten_iron_ball_swing_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0743,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.0973
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0849,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0848,
+      "death": 1.0,
+      "fade_in": 0.0622,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.076,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.1098
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0835,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0799,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0915,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0873,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.1035,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.141
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0938,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1421
+    },
+    {
+      "name": "tenten_iron_ball_swing_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1052,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1343
+    },
+    {
+      "name": "tenten_iron_ball_swing_signature_0",
+      "from": [
+        0.9337,
+        0.9301,
+        -0.0733
+      ],
+      "size": [
+        0.1724,
+        0.4108,
+        0.1724
+      ],
+      "pivot": [
+        0.0,
+        0.9301,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        53.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.868,
+      "amplitude": 0.0,
+      "phase": 0.013,
+      "emissive_only": true,
+      "birth": 0.1928,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1485
+    },
+    {
+      "name": "tenten_iron_ball_swing_signature_1",
+      "from": [
+        0.0555,
+        -0.1148,
+        0.9141
+      ],
+      "size": [
+        0.1895,
+        0.377,
+        0.1895
+      ],
+      "pivot": [
+        0.0,
+        -0.1148,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        125.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.103,
+      "amplitude": 0.0,
+      "phase": 1.423,
+      "emissive_only": true,
+      "birth": 0.2163,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "tenten_iron_ball_swing_signature_2",
+      "from": [
+        -1.0897,
+        0.7389,
+        -0.0808
+      ],
+      "size": [
+        0.1394,
+        0.3005,
+        0.1394
+      ],
+      "pivot": [
+        0.0,
+        0.7389,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        61.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.298,
+      "amplitude": 0.0,
+      "phase": 3.152,
+      "emissive_only": true,
+      "birth": 0.1954,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "tenten_iron_ball_swing_signature_3",
+      "from": [
+        -0.1225,
+        0.4957,
+        -1.0979
+      ],
+      "size": [
+        0.1576,
+        0.3745,
+        0.1576
+      ],
+      "pivot": [
+        0.0,
+        0.4957,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        135.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.813,
+      "amplitude": 0.0,
+      "phase": 4.67,
+      "emissive_only": true,
+      "birth": 0.2056,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.0869
+    }
+  ]
+}

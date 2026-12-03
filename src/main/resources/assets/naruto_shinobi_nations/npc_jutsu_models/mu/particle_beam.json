@@ -1,0 +1,2098 @@
+{
+  "format": 2,
+  "asset": "mu_particle_beam",
+  "npc": "mu",
+  "technique": "Particle Beam",
+  "kind": "BEAM",
+  "theme": "EARTH",
+  "blueprint": "concentric_volumetric_beam",
+  "scale": 0.642,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mu.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "mu_particle_beam_beam_core",
+      "from": [
+        -0.28,
+        -0.28,
+        0.0
+      ],
+      "size": [
+        0.56,
+        0.56,
+        6.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "EXTEND_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0077,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.0869
+    },
+    {
+      "name": "mu_particle_beam_focus_0_0",
+      "from": [
+        0.2265,
+        -0.035,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0086,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1371
+    },
+    {
+      "name": "mu_particle_beam_focus_0_1",
+      "from": [
+        0.0165,
+        0.3287,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0109,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.116
+    },
+    {
+      "name": "mu_particle_beam_focus_0_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0156,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "mu_particle_beam_focus_0_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0201,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.106
+    },
+    {
+      "name": "mu_particle_beam_focus_0_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0148,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.0814
+    },
+    {
+      "name": "mu_particle_beam_focus_0_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0315,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "mu_particle_beam_focus_1_0",
+      "from": [
+        0.2912,
+        -0.035,
+        1.0039
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0389
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.2,
+      "emissive_only": false,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1147
+    },
+    {
+      "name": "mu_particle_beam_focus_1_1",
+      "from": [
+        0.0212,
+        0.4327,
+        1.0039
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0389
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.37,
+      "emissive_only": false,
+      "birth": 0.0226,
+      "death": 1.0,
+      "fade_in": 0.0643,
+      "fade_out": 0.0997
+    },
+    {
+      "name": "mu_particle_beam_focus_1_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        1.0039
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0389
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.54,
+      "emissive_only": false,
+      "birth": 0.0219,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.0834
+    },
+    {
+      "name": "mu_particle_beam_focus_1_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        1.0039
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0389
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.71,
+      "emissive_only": false,
+      "birth": 0.0235,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1323
+    },
+    {
+      "name": "mu_particle_beam_focus_1_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        1.0039
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0389
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.88,
+      "emissive_only": false,
+      "birth": 0.0249,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "mu_particle_beam_focus_1_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        1.0039
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0389
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 1.05,
+      "emissive_only": false,
+      "birth": 0.0313,
+      "death": 1.0,
+      "fade_in": 0.1085,
+      "fade_out": 0.143
+    },
+    {
+      "name": "mu_particle_beam_focus_2_0",
+      "from": [
+        0.2265,
+        -0.035,
+        1.6928
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.7278
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": true,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "mu_particle_beam_focus_2_1",
+      "from": [
+        0.0165,
+        0.3287,
+        1.6928
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.7278
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.57,
+      "emissive_only": true,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.0858,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "mu_particle_beam_focus_2_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        1.6928
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.7278
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.74,
+      "emissive_only": true,
+      "birth": 0.034,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.127
+    },
+    {
+      "name": "mu_particle_beam_focus_2_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        1.6928
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.7278
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": true,
+      "birth": 0.0354,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.1456
+    },
+    {
+      "name": "mu_particle_beam_focus_2_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        1.6928
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.7278
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 1.08,
+      "emissive_only": true,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.108
+    },
+    {
+      "name": "mu_particle_beam_focus_2_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        1.6928
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.7278
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": true,
+      "birth": 0.0496,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1242
+    },
+    {
+      "name": "mu_particle_beam_focus_3_0",
+      "from": [
+        0.2912,
+        -0.035,
+        2.3817
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.4167
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0445,
+      "death": 1.0,
+      "fade_in": 0.074,
+      "fade_out": 0.0964
+    },
+    {
+      "name": "mu_particle_beam_focus_3_1",
+      "from": [
+        0.0212,
+        0.4327,
+        2.3817
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.4167
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.77,
+      "emissive_only": false,
+      "birth": 0.0564,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1087
+    },
+    {
+      "name": "mu_particle_beam_focus_3_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        2.3817
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.4167
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.94,
+      "emissive_only": false,
+      "birth": 0.0587,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.142
+    },
+    {
+      "name": "mu_particle_beam_focus_3_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        2.3817
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.4167
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.11,
+      "emissive_only": false,
+      "birth": 0.0533,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.0811
+    },
+    {
+      "name": "mu_particle_beam_focus_3_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        2.3817
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.4167
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.28,
+      "emissive_only": false,
+      "birth": 0.0603,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "mu_particle_beam_focus_3_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        2.3817
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.4167
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.45,
+      "emissive_only": false,
+      "birth": 0.0477,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.087
+    },
+    {
+      "name": "mu_particle_beam_focus_4_0",
+      "from": [
+        0.2265,
+        -0.035,
+        3.0706
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.1056
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0461,
+      "death": 1.0,
+      "fade_in": 0.0707,
+      "fade_out": 0.1224
+    },
+    {
+      "name": "mu_particle_beam_focus_4_1",
+      "from": [
+        0.0165,
+        0.3287,
+        3.0706
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.1056
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0577,
+      "death": 1.0,
+      "fade_in": 0.0743,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "mu_particle_beam_focus_4_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        3.0706
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.1056
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0608,
+      "death": 1.0,
+      "fade_in": 0.1023,
+      "fade_out": 0.1544
+    },
+    {
+      "name": "mu_particle_beam_focus_4_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        3.0706
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.1056
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.055,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "mu_particle_beam_focus_4_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        3.0706
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.1056
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.068,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.0981
+    },
+    {
+      "name": "mu_particle_beam_focus_4_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        3.0706
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.1056
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0606,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.1584
+    },
+    {
+      "name": "mu_particle_beam_focus_5_0",
+      "from": [
+        0.2912,
+        -0.035,
+        3.7594
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.7944
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0557,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1219
+    },
+    {
+      "name": "mu_particle_beam_focus_5_1",
+      "from": [
+        0.0212,
+        0.4327,
+        3.7594
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.7944
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.17,
+      "emissive_only": false,
+      "birth": 0.0619,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "mu_particle_beam_focus_5_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        3.7594
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.7944
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.34,
+      "emissive_only": false,
+      "birth": 0.0679,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.1547
+    },
+    {
+      "name": "mu_particle_beam_focus_5_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        3.7594
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.7944
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.51,
+      "emissive_only": false,
+      "birth": 0.0726,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "mu_particle_beam_focus_5_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        3.7594
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.7944
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.079,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.106
+    },
+    {
+      "name": "mu_particle_beam_focus_5_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        3.7594
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.7944
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.85,
+      "emissive_only": false,
+      "birth": 0.0837,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.1319
+    },
+    {
+      "name": "mu_particle_beam_focus_6_0",
+      "from": [
+        0.2265,
+        -0.035,
+        4.4483
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.4833
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.2,
+      "emissive_only": true,
+      "birth": 0.0739,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "mu_particle_beam_focus_6_1",
+      "from": [
+        0.0165,
+        0.3287,
+        4.4483
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.4833
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.37,
+      "emissive_only": true,
+      "birth": 0.0784,
+      "death": 1.0,
+      "fade_in": 0.1006,
+      "fade_out": 0.1336
+    },
+    {
+      "name": "mu_particle_beam_focus_6_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        4.4483
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.4833
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.54,
+      "emissive_only": true,
+      "birth": 0.0756,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "mu_particle_beam_focus_6_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        4.4483
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.4833
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.71,
+      "emissive_only": true,
+      "birth": 0.0808,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "mu_particle_beam_focus_6_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        4.4483
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.4833
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.88,
+      "emissive_only": true,
+      "birth": 0.0695,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "mu_particle_beam_focus_6_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        4.4483
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.4833
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 2.05,
+      "emissive_only": true,
+      "birth": 0.0837,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.1043
+    },
+    {
+      "name": "mu_particle_beam_focus_7_0",
+      "from": [
+        0.2912,
+        -0.035,
+        5.1372
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.1722
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": false,
+      "birth": 0.0733,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "mu_particle_beam_focus_7_1",
+      "from": [
+        0.0212,
+        0.4327,
+        5.1372
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.1722
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": false,
+      "birth": 0.0927,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "mu_particle_beam_focus_7_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        5.1372
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.1722
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": false,
+      "birth": 0.0817,
+      "death": 1.0,
+      "fade_in": 0.0925,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "mu_particle_beam_focus_7_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        5.1372
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.1722
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": false,
+      "birth": 0.0958,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "mu_particle_beam_focus_7_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        5.1372
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.1722
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": false,
+      "birth": 0.0929,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.1577
+    },
+    {
+      "name": "mu_particle_beam_focus_7_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        5.1372
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.1722
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0866,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.1144
+    },
+    {
+      "name": "mu_particle_beam_focus_8_0",
+      "from": [
+        0.2265,
+        -0.035,
+        5.8261
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.8611
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0963,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "mu_particle_beam_focus_8_1",
+      "from": [
+        0.0165,
+        0.3287,
+        5.8261
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.8611
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.77,
+      "emissive_only": true,
+      "birth": 0.084,
+      "death": 1.0,
+      "fade_in": 0.0994,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "mu_particle_beam_focus_8_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        5.8261
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.8611
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.94,
+      "emissive_only": true,
+      "birth": 0.0939,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.0915
+    },
+    {
+      "name": "mu_particle_beam_focus_8_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        5.8261
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.8611
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 2.11,
+      "emissive_only": true,
+      "birth": 0.0885,
+      "death": 1.0,
+      "fade_in": 0.0635,
+      "fade_out": 0.147
+    },
+    {
+      "name": "mu_particle_beam_focus_8_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        5.8261
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.8611
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 2.28,
+      "emissive_only": true,
+      "birth": 0.1056,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1478
+    },
+    {
+      "name": "mu_particle_beam_focus_8_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        5.8261
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.8611
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 2.45,
+      "emissive_only": true,
+      "birth": 0.098,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "mu_particle_beam_impact_head",
+      "from": [
+        -0.48,
+        -0.48,
+        6.12
+      ],
+      "size": [
+        0.96,
+        0.96,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        6.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 2.5,
+      "amplitude": 0.12,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "mu_particle_beam_signature_0",
+      "from": [
+        0.9921,
+        0.9015,
+        -0.1819
+      ],
+      "size": [
+        0.1887,
+        0.2957,
+        0.1887
+      ],
+      "pivot": [
+        0.0,
+        0.9015,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        166.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.704,
+      "amplitude": 0.0,
+      "phase": -0.08,
+      "emissive_only": true,
+      "birth": 0.2291,
+      "death": 1.0,
+      "fade_in": 0.058,
+      "fade_out": 0.1308
+    },
+    {
+      "name": "mu_particle_beam_signature_1",
+      "from": [
+        0.228,
+        0.9972,
+        0.9666
+      ],
+      "size": [
+        0.1584,
+        0.3288,
+        0.1584
+      ],
+      "pivot": [
+        0.0,
+        0.9972,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        160.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.999,
+      "amplitude": 0.0,
+      "phase": 1.285,
+      "emissive_only": true,
+      "birth": 0.2074,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "mu_particle_beam_signature_2",
+      "from": [
+        -1.0425,
+        -0.209,
+        0.4189
+      ],
+      "size": [
+        0.1334,
+        0.3201,
+        0.1334
+      ],
+      "pivot": [
+        0.0,
+        -0.209,
+        0.0
+      ],
+      "rotation": [
+        2.0,
+        102.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.591,
+      "amplitude": 0.0,
+      "phase": 2.68,
+      "emissive_only": true,
+      "birth": 0.232,
+      "death": 1.0,
+      "fade_in": 0.09,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "mu_particle_beam_signature_3",
+      "from": [
+        -0.9119,
+        -0.0116,
+        -0.7573
+      ],
+      "size": [
+        0.1355,
+        0.1607,
+        0.1355
+      ],
+      "pivot": [
+        0.0,
+        -0.0116,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        27.0,
+        21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.557,
+      "amplitude": 0.0,
+      "phase": 3.827,
+      "emissive_only": true,
+      "birth": 0.2033,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "mu_particle_beam_signature_4",
+      "from": [
+        0.3606,
+        0.9778,
+        -1.0824
+      ],
+      "size": [
+        0.1796,
+        0.3159,
+        0.1796
+      ],
+      "pivot": [
+        0.0,
+        0.9778,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        91.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.016,
+      "amplitude": 0.0,
+      "phase": 5.138,
+      "emissive_only": true,
+      "birth": 0.2083,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.0859
+    }
+  ]
+}

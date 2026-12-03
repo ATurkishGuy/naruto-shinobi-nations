@@ -1,0 +1,874 @@
+{
+  "format": 2,
+  "asset": "kisame_water_shark",
+  "npc": "kisame",
+  "technique": "Water Shark",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "articulated_shark",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kisame.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kisame_water_shark_torso",
+      "from": [
+        -0.745,
+        0.35,
+        -0.9
+      ],
+      "size": [
+        1.49,
+        0.86,
+        1.85
+      ],
+      "pivot": [
+        0.0,
+        0.78,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0169,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "kisame_water_shark_neck",
+      "from": [
+        -0.38,
+        0.72,
+        0.72
+      ],
+      "size": [
+        0.76,
+        0.72,
+        0.78
+      ],
+      "pivot": [
+        0.0,
+        0.82,
+        0.84
+      ],
+      "rotation": [
+        -12.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0207,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.0983
+    },
+    {
+      "name": "kisame_water_shark_head",
+      "from": [
+        -0.48,
+        0.88,
+        1.2
+      ],
+      "size": [
+        0.96,
+        0.78,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        1.27,
+        1.66
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.3,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0118,
+      "death": 1.0,
+      "fade_in": 0.0581,
+      "fade_out": 0.0943
+    },
+    {
+      "name": "kisame_water_shark_muzzle",
+      "from": [
+        -0.33,
+        0.96,
+        1.95
+      ],
+      "size": [
+        0.66,
+        0.38,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        1.15,
+        2.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0147,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "kisame_water_shark_upper_leg_0_-1",
+      "from": [
+        -0.7062,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5662,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0365,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.1015
+    },
+    {
+      "name": "kisame_water_shark_paw_0_-1",
+      "from": [
+        -0.7462,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5662,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0353,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1122
+    },
+    {
+      "name": "kisame_water_shark_upper_leg_1_-1",
+      "from": [
+        -0.7062,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5662,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0463,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "kisame_water_shark_paw_1_-1",
+      "from": [
+        -0.7462,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5662,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.0994
+    },
+    {
+      "name": "kisame_water_shark_ear_-1",
+      "from": [
+        -0.31,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        -0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0392,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "kisame_water_shark_eye_-1",
+      "from": [
+        -0.31,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        -0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.04,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "kisame_water_shark_upper_leg_0_1",
+      "from": [
+        0.4262,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5662,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0586,
+      "death": 1.0,
+      "fade_in": 0.0963,
+      "fade_out": 0.1083
+    },
+    {
+      "name": "kisame_water_shark_paw_0_1",
+      "from": [
+        0.3862,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5662,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0516,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "kisame_water_shark_upper_leg_1_1",
+      "from": [
+        0.4262,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5662,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 6.283,
+      "emissive_only": false,
+      "birth": 0.0545,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.0825
+    },
+    {
+      "name": "kisame_water_shark_paw_1_1",
+      "from": [
+        0.3862,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5662,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.075,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "kisame_water_shark_ear_1",
+      "from": [
+        0.15,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0721,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1035
+    },
+    {
+      "name": "kisame_water_shark_eye_1",
+      "from": [
+        0.23,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0834,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "kisame_water_shark_tail_0",
+      "from": [
+        -0.16,
+        0.76,
+        -1.0
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.86,
+        -1.0
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0799,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.1012
+    },
+    {
+      "name": "kisame_water_shark_tail_1",
+      "from": [
+        -0.16,
+        0.89,
+        -1.38
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.99,
+        -1.38
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0899,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1439
+    },
+    {
+      "name": "kisame_water_shark_tail_2",
+      "from": [
+        -0.16,
+        1.02,
+        -1.76
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.12,
+        -1.76
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.077,
+      "death": 1.0,
+      "fade_in": 0.0795,
+      "fade_out": 0.0971
+    },
+    {
+      "name": "kisame_water_shark_tail_3",
+      "from": [
+        -0.16,
+        1.15,
+        -2.14
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.25,
+        -2.14
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.0849,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "kisame_water_shark_signature_0",
+      "from": [
+        1.432,
+        1.0839,
+        -0.1943
+      ],
+      "size": [
+        0.1023,
+        0.1624,
+        0.1023
+      ],
+      "pivot": [
+        0.0,
+        1.0839,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        79.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.349,
+      "amplitude": 0.0,
+      "phase": -0.096,
+      "emissive_only": true,
+      "birth": 0.2115,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "kisame_water_shark_signature_1",
+      "from": [
+        0.4014,
+        0.3244,
+        1.36
+      ],
+      "size": [
+        0.1151,
+        0.1689,
+        0.1151
+      ],
+      "pivot": [
+        0.0,
+        0.3244,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        135.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.151,
+      "amplitude": 0.0,
+      "phase": 1.258,
+      "emissive_only": true,
+      "birth": 0.1904,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.0919
+    },
+    {
+      "name": "kisame_water_shark_signature_2",
+      "from": [
+        -1.3346,
+        0.0016,
+        0.7129
+      ],
+      "size": [
+        0.1241,
+        0.2703,
+        0.1241
+      ],
+      "pivot": [
+        0.0,
+        0.0016,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        151.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.86,
+      "amplitude": 0.0,
+      "phase": 2.595,
+      "emissive_only": true,
+      "birth": 0.1988,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.146
+    },
+    {
+      "name": "kisame_water_shark_signature_3",
+      "from": [
+        -1.2291,
+        0.0858,
+        -0.9868
+      ],
+      "size": [
+        0.1227,
+        0.2757,
+        0.1227
+      ],
+      "pivot": [
+        0.0,
+        0.0858,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        99.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.987,
+      "amplitude": 0.0,
+      "phase": 3.812,
+      "emissive_only": true,
+      "birth": 0.2162,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "kisame_water_shark_signature_4",
+      "from": [
+        0.3794,
+        0.8323,
+        -1.4797
+      ],
+      "size": [
+        0.1084,
+        0.2046,
+        0.1084
+      ],
+      "pivot": [
+        0.0,
+        0.8323,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        43.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.364,
+      "amplitude": 0.0,
+      "phase": 5.008,
+      "emissive_only": true,
+      "birth": 0.2288,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1164
+    }
+  ]
+}

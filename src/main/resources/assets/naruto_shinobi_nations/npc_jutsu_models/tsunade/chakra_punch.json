@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "tsunade_chakra_punch",
+  "npc": "tsunade",
+  "technique": "Chakra Punch",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.662,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tsunade.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "tsunade_chakra_punch_impact_trail_0",
+      "from": [
+        -0.88,
+        -0.53,
+        -0.1
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        4.142,
+        -180.0,
+        -2.454
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0182,
+      "death": 1.0,
+      "fade_in": 0.0994,
+      "fade_out": 0.107
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_1",
+      "from": [
+        -0.0558,
+        -0.31,
+        -0.4956
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        7.627,
+        -317.0,
+        3.049
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0052,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1387
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_2",
+      "from": [
+        -0.533,
+        -0.09,
+        0.6581
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        1.47,
+        -94.0,
+        -7.279
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0104,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_3",
+      "from": [
+        -1.0716,
+        0.13,
+        -0.8305
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -2.16,
+        -231.0,
+        -4.571
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0144,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_4",
+      "from": [
+        0.6291,
+        0.35,
+        0.0559
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        8.791,
+        -8.0,
+        1.473
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0362,
+      "death": 1.0,
+      "fade_in": 0.0913,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_5",
+      "from": [
+        -1.5449,
+        0.57,
+        0.6456
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -0.607,
+        -145.0,
+        12.165
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0203,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.086
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_6",
+      "from": [
+        -0.1723,
+        0.79,
+        -1.5477
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -9.369,
+        -282.0,
+        10.931
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0414,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_7",
+      "from": [
+        0.375,
+        1.01,
+        1.3229
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -4.201,
+        -59.0,
+        -9.901
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.026,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1326
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_8",
+      "from": [
+        -2.2487,
+        1.23,
+        -0.6072
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        13.364,
+        -196.0,
+        24.213
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0412,
+      "death": 1.0,
+      "fade_in": 0.0901,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "tsunade_chakra_punch_impact_trail_9",
+      "from": [
+        1.3198,
+        1.45,
+        -1.0171
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        10.536,
+        -333.0,
+        11.307
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.048,
+      "death": 1.0,
+      "fade_in": 0.0581,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "tsunade_chakra_punch_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0063,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1507,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1576
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1475,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1758,
+      "death": 1.0,
+      "fade_in": 0.0835,
+      "fade_out": 0.116
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.148,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1613,
+      "death": 1.0,
+      "fade_in": 0.094,
+      "fade_out": 0.0862
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.17,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.174,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1733,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1709,
+      "death": 1.0,
+      "fade_in": 0.0969,
+      "fade_out": 0.0811
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2037,
+      "death": 1.0,
+      "fade_in": 0.0779,
+      "fade_out": 0.1271
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1903,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "tsunade_chakra_punch_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1923,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "tsunade_chakra_punch_signature_0",
+      "from": [
+        0.9235,
+        0.125,
+        0.1137
+      ],
+      "size": [
+        0.1222,
+        0.2489,
+        0.1222
+      ],
+      "pivot": [
+        0.0,
+        0.125,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        50.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.166,
+      "amplitude": 0.0,
+      "phase": 0.176,
+      "emissive_only": true,
+      "birth": 0.2157,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.0944
+    },
+    {
+      "name": "tsunade_chakra_punch_signature_1",
+      "from": [
+        -0.19,
+        0.6238,
+        0.9345
+      ],
+      "size": [
+        0.1132,
+        0.1277,
+        0.1132
+      ],
+      "pivot": [
+        0.0,
+        0.6238,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        123.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.152,
+      "amplitude": 0.0,
+      "phase": 1.705,
+      "emissive_only": true,
+      "birth": 0.2131,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1151
+    },
+    {
+      "name": "tsunade_chakra_punch_signature_2",
+      "from": [
+        -1.0782,
+        0.4472,
+        -0.1479
+      ],
+      "size": [
+        0.161,
+        0.1956,
+        0.161
+      ],
+      "pivot": [
+        0.0,
+        0.4472,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        62.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.191,
+      "amplitude": 0.0,
+      "phase": 3.209,
+      "emissive_only": true,
+      "birth": 0.2142,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "tsunade_chakra_punch_signature_3",
+      "from": [
+        -0.1638,
+        0.9297,
+        -1.0906
+      ],
+      "size": [
+        0.1863,
+        0.2998,
+        0.1863
+      ],
+      "pivot": [
+        0.0,
+        0.9297,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        78.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.537,
+      "amplitude": 0.0,
+      "phase": 4.642,
+      "emissive_only": true,
+      "birth": 0.2277,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.1568
+    }
+  ]
+}

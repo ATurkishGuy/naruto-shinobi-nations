@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "seiran_ketsuryu_kan_kristali_igneleri",
+  "npc": "seiran_ketsuryu",
+  "technique": "Kan Kristali Igneleri",
+  "kind": "PROJECTILE",
+  "theme": "WEAPON",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.664,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/seiran_ketsuryu.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0092,
+      "death": 1.0,
+      "fade_in": 0.1016,
+      "fade_out": 0.0931
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0147,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0099,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.158
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0128,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.1425
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0165,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0307,
+      "death": 1.0,
+      "fade_in": 0.0681,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.037,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.1066
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0462,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1272
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0342,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.113
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0416,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0417,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.1434
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.045,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0561,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1113
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0597,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0475,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0639,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0674,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1373
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0715,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.0957
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0568,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.0997
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0653,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.1469
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.071,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1253
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0765,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.088,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.1456
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0717,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.1497
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0951,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.1,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.1256
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.085,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1055
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0995,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1128
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.086,
+      "death": 1.0,
+      "fade_in": 0.0983,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_signature_0",
+      "from": [
+        1.0669,
+        0.324,
+        0.0038
+      ],
+      "size": [
+        0.1712,
+        0.3778,
+        0.1712
+      ],
+      "pivot": [
+        0.0,
+        0.324,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        140.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.192,
+      "amplitude": 0.0,
+      "phase": 0.077,
+      "emissive_only": true,
+      "birth": 0.212,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1189
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_signature_1",
+      "from": [
+        0.1031,
+        0.9266,
+        1.0898
+      ],
+      "size": [
+        0.1106,
+        0.1928,
+        0.1106
+      ],
+      "pivot": [
+        0.0,
+        0.9266,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        180.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.187,
+      "amplitude": 0.0,
+      "phase": 1.433,
+      "emissive_only": true,
+      "birth": 0.2237,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.1235
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_signature_2",
+      "from": [
+        -0.9584,
+        -0.3049,
+        0.6718
+      ],
+      "size": [
+        0.1627,
+        0.1984,
+        0.1627
+      ],
+      "pivot": [
+        0.0,
+        -0.3049,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        75.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.026,
+      "amplitude": 0.0,
+      "phase": 2.432,
+      "emissive_only": true,
+      "birth": 0.2151,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.1116
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_signature_3",
+      "from": [
+        -0.9015,
+        0.5933,
+        -0.8583
+      ],
+      "size": [
+        0.1255,
+        0.1633,
+        0.1255
+      ],
+      "pivot": [
+        0.0,
+        0.5933,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        152.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.195,
+      "amplitude": 0.0,
+      "phase": 3.901,
+      "emissive_only": true,
+      "birth": 0.2075,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.1104
+    },
+    {
+      "name": "seiran_ketsuryu_kan_kristali_igneleri_signature_4",
+      "from": [
+        0.3891,
+        0.9548,
+        -1.1333
+      ],
+      "size": [
+        0.1485,
+        0.3254,
+        0.1485
+      ],
+      "pivot": [
+        0.0,
+        0.9548,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        148.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.285,
+      "amplitude": 0.0,
+      "phase": 5.125,
+      "emissive_only": true,
+      "birth": 0.1992,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1541
+    }
+  ]
+}

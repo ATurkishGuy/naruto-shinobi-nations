@@ -1,0 +1,1520 @@
+{
+  "format": 2,
+  "asset": "kohaku_aburame_kovan_bariyeri",
+  "npc": "kohaku_aburame",
+  "technique": "Kovan Bariyeri",
+  "kind": "BARRIER",
+  "theme": "CHAKRA",
+  "blueprint": "hollow_volumetric_dome",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kohaku_aburame.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_0",
+      "from": [
+        2.31,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0112,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_1",
+      "from": [
+        1.6158,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0185,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.0993
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_2",
+      "from": [
+        -0.06,
+        -0.06,
+        1.551
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0096,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_3",
+      "from": [
+        -1.7358,
+        -0.06,
+        0.8568
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0257,
+      "death": 1.0,
+      "fade_in": 0.0694,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_4",
+      "from": [
+        -2.43,
+        -0.06,
+        -0.819
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0167,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.1409
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_5",
+      "from": [
+        -1.7358,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0278,
+      "death": 1.0,
+      "fade_in": 0.0857,
+      "fade_out": 0.1384
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_6",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.189
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0441,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1185
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_0_7",
+      "from": [
+        1.6158,
+        -0.06,
+        -2.4949
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.638
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.147
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_0",
+      "from": [
+        2.1296,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0337,
+      "death": 1.0,
+      "fade_in": 0.1087,
+      "fade_out": 0.1335
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_1",
+      "from": [
+        1.4883,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0465,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.153
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_2",
+      "from": [
+        -0.06,
+        0.59,
+        1.4329
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0407,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.1233
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_3",
+      "from": [
+        -1.6083,
+        0.59,
+        0.7916
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0648,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1001
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_4",
+      "from": [
+        -2.2496,
+        0.59,
+        -0.7567
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0615,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_5",
+      "from": [
+        -1.6083,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.089
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_6",
+      "from": [
+        -0.06,
+        0.59,
+        -2.9463
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0685,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.1031
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_1_7",
+      "from": [
+        1.4883,
+        0.59,
+        -2.3049
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.5133
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0646,
+      "death": 1.0,
+      "fade_in": 0.0835,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_0",
+      "from": [
+        1.6158,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.063,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_1",
+      "from": [
+        1.125,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0643,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_2",
+      "from": [
+        -0.06,
+        1.24,
+        1.0967
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0755,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_3",
+      "from": [
+        -1.245,
+        1.24,
+        0.6059
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0803,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.127
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_4",
+      "from": [
+        -1.7358,
+        1.24,
+        -0.5791
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0833,
+      "death": 1.0,
+      "fade_in": 0.1075,
+      "fade_out": 0.1542
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_5",
+      "from": [
+        -1.245,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0985,
+      "death": 1.0,
+      "fade_in": 0.0672,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_6",
+      "from": [
+        -0.06,
+        1.24,
+        -2.255
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0885,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1155
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_2_7",
+      "from": [
+        1.125,
+        1.24,
+        -1.7641
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.1583
+      ],
+      "pivot": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0924,
+      "death": 1.0,
+      "fade_in": 0.0877,
+      "fade_out": 0.1387
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_0",
+      "from": [
+        0.847,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1055,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.1006
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_1",
+      "from": [
+        0.5813,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1022,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1257
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_2",
+      "from": [
+        -0.06,
+        1.89,
+        0.5935
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1062,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_3",
+      "from": [
+        -0.7013,
+        1.89,
+        0.3279
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1228,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_4",
+      "from": [
+        -0.967,
+        1.89,
+        -0.3134
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1092,
+      "death": 1.0,
+      "fade_in": 0.0673,
+      "fade_out": 0.107
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_5",
+      "from": [
+        -0.7013,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.115,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1451
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_6",
+      "from": [
+        -0.06,
+        1.89,
+        -1.2204
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1239,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.0919
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_3_7",
+      "from": [
+        0.5813,
+        1.89,
+        -0.9547
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.6268
+      ],
+      "pivot": [
+        0.0,
+        1.95,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1354,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_0",
+      "from": [
+        0.18,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1198,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1562
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_1",
+      "from": [
+        0.1097,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1247,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_2",
+      "from": [
+        -0.06,
+        2.54,
+        0.1571
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1437,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_3",
+      "from": [
+        -0.2297,
+        2.54,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1296,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.0871
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_4",
+      "from": [
+        -0.3,
+        2.54,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1459,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.1048
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_5",
+      "from": [
+        -0.2297,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1355,
+      "death": 1.0,
+      "fade_in": 0.0757,
+      "fade_out": 0.1201
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_6",
+      "from": [
+        -0.06,
+        2.54,
+        -0.3229
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1587,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_dome_4_7",
+      "from": [
+        0.1097,
+        2.54,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1597,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_signature_0",
+      "from": [
+        2.0261,
+        0.5745,
+        0.2769
+      ],
+      "size": [
+        0.184,
+        0.2161,
+        0.184
+      ],
+      "pivot": [
+        0.0,
+        0.5745,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        143.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.096,
+      "amplitude": 0.0,
+      "phase": 0.172,
+      "emissive_only": true,
+      "birth": 0.208,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_signature_1",
+      "from": [
+        0.1259,
+        1.0732,
+        2.0481
+      ],
+      "size": [
+        0.1818,
+        0.2801,
+        0.1818
+      ],
+      "pivot": [
+        0.0,
+        1.0732,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        28.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.94,
+      "amplitude": 0.0,
+      "phase": 1.47,
+      "emissive_only": true,
+      "birth": 0.2168,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_signature_2",
+      "from": [
+        -2.1918,
+        -0.1869,
+        -0.1423
+      ],
+      "size": [
+        0.0881,
+        0.2013,
+        0.0881
+      ],
+      "pivot": [
+        0.0,
+        -0.1869,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        128.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.924,
+      "amplitude": 0.0,
+      "phase": 3.187,
+      "emissive_only": true,
+      "birth": 0.2293,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "kohaku_aburame_kovan_bariyeri_signature_3",
+      "from": [
+        -0.0171,
+        0.3264,
+        -2.2126
+      ],
+      "size": [
+        0.1262,
+        0.2189,
+        0.1262
+      ],
+      "pivot": [
+        0.0,
+        0.3264,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        9.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.362,
+      "amplitude": 0.0,
+      "phase": 4.734,
+      "emissive_only": true,
+      "birth": 0.2285,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1126
+    }
+  ]
+}

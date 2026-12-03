@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "midare_yagmur_dovus_kombosu",
+  "npc": "midare",
+  "technique": "Yagmur Dovus Kombosu",
+  "kind": "COMBO",
+  "theme": "WATER",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.802,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/midare.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_0",
+      "from": [
+        -0.3921,
+        -0.53,
+        -0.499
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        14.583,
+        -274.0,
+        20.327
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0132,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_1",
+      "from": [
+        -0.055,
+        -0.31,
+        0.3507
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -4.273,
+        -51.0,
+        3.243
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_2",
+      "from": [
+        -1.1726,
+        -0.09,
+        -0.2058
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        5.506,
+        -188.0,
+        -1.289
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0306,
+      "death": 1.0,
+      "fade_in": 0.1093,
+      "fade_out": 0.1481
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_3",
+      "from": [
+        0.35,
+        0.13,
+        -0.6392
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        13.458,
+        -325.0,
+        16.997
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0286,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_4",
+      "from": [
+        -0.6529,
+        0.35,
+        0.9955
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        5.092,
+        -102.0,
+        -11.917
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0406,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_5",
+      "from": [
+        -1.0895,
+        0.57,
+        -1.2143
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -14.955,
+        -239.0,
+        15.884
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0293,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_6",
+      "from": [
+        1.0027,
+        0.79,
+        0.3079
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        3.877,
+        -16.0,
+        4.764
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0479,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.085
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_impact_trail_7",
+      "from": [
+        -1.8991,
+        1.01,
+        0.6536
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        1.153,
+        -153.0,
+        -11.461
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0358,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1478
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0216,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1354,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1414,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1205
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1644,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1018
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1762,
+      "death": 1.0,
+      "fade_in": 0.0881,
+      "fade_out": 0.1046
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1563,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1766,
+      "death": 1.0,
+      "fade_in": 0.1043,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1847,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1943,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.123
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1674,
+      "death": 1.0,
+      "fade_in": 0.0994,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1855,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.21,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2178,
+      "death": 1.0,
+      "fade_in": 0.0822,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_signature_0",
+      "from": [
+        0.9547,
+        0.0133,
+        -0.0973
+      ],
+      "size": [
+        0.0877,
+        0.2056,
+        0.0877
+      ],
+      "pivot": [
+        0.0,
+        0.0133,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        0.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.358,
+      "amplitude": 0.0,
+      "phase": -0.054,
+      "emissive_only": true,
+      "birth": 0.2199,
+      "death": 1.0,
+      "fade_in": 0.0966,
+      "fade_out": 0.1175
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_signature_1",
+      "from": [
+        -0.6443,
+        -0.1331,
+        0.7442
+      ],
+      "size": [
+        0.1682,
+        0.1993,
+        0.1682
+      ],
+      "pivot": [
+        0.0,
+        -0.1331,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        149.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.011,
+      "amplitude": 0.0,
+      "phase": 2.165,
+      "emissive_only": true,
+      "birth": 0.2056,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.1084
+    },
+    {
+      "name": "midare_yagmur_dovus_kombosu_signature_2",
+      "from": [
+        -0.6247,
+        0.8878,
+        -0.9257
+      ],
+      "size": [
+        0.1686,
+        0.2964,
+        0.1686
+      ],
+      "pivot": [
+        0.0,
+        0.8878,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        167.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.102,
+      "amplitude": 0.0,
+      "phase": 4.142,
+      "emissive_only": true,
+      "birth": 0.2125,
+      "death": 1.0,
+      "fade_in": 0.0772,
+      "fade_out": 0.1335
+    }
+  ]
+}

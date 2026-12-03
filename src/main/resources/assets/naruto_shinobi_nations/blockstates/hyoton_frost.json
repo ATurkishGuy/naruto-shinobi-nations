@@ -1,0 +1,8 @@
+{
+  "multipart": [
+    { "when": { "dark": "true" }, "apply": { "model": "minecraft:block/obsidian" } },
+    { "when": { "dark": "false", "look": "0" }, "apply": { "model": "minecraft:block/packed_ice" } },
+    { "when": { "dark": "false", "look": "1" }, "apply": { "model": "minecraft:block/snow_block" } },
+    { "when": { "dark": "false", "look": "2" }, "apply": { "model": "minecraft:block/blue_ice" } }
+  ]
+}

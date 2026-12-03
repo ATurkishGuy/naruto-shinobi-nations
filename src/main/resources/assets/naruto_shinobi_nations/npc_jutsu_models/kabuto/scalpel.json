@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "kabuto_scalpel",
+  "npc": "kabuto",
+  "technique": "Scalpel",
+  "kind": "COMBO",
+  "theme": "POISON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.905,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kabuto.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kabuto_scalpel_impact_trail_0",
+      "from": [
+        -0.1181,
+        -0.53,
+        0.1624
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -9.624,
+        -41.0,
+        6.398
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0038,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "kabuto_scalpel_impact_trail_1",
+      "from": [
+        -0.9996,
+        -0.31,
+        -0.0798
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        9.86,
+        -178.0,
+        15.971
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0886,
+      "fade_out": 0.1322
+    },
+    {
+      "name": "kabuto_scalpel_impact_trail_2",
+      "from": [
+        0.1174,
+        -0.09,
+        -0.6374
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -3.106,
+        -315.0,
+        10.219
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0178,
+      "death": 1.0,
+      "fade_in": 0.0981,
+      "fade_out": 0.0982
+    },
+    {
+      "name": "kabuto_scalpel_impact_trail_3",
+      "from": [
+        -0.4528,
+        0.13,
+        0.8394
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        0.223,
+        -92.0,
+        -22.052
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.0845,
+      "fade_out": 0.1102
+    },
+    {
+      "name": "kabuto_scalpel_impact_trail_4",
+      "from": [
+        -1.1548,
+        0.35,
+        -0.9453
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -9.598,
+        -229.0,
+        0.596
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0207,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.158
+    },
+    {
+      "name": "kabuto_scalpel_impact_trail_5",
+      "from": [
+        0.8729,
+        0.57,
+        0.0359
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        6.108,
+        -6.0,
+        8.747
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.027,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.1455
+    },
+    {
+      "name": "kabuto_scalpel_impact_trail_6",
+      "from": [
+        -1.602,
+        0.79,
+        0.7907
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        1.684,
+        -143.0,
+        -22.691
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0363,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1446
+    },
+    {
+      "name": "kabuto_scalpel_impact_trail_7",
+      "from": [
+        -0.1317,
+        1.01,
+        -1.7348
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        12.486,
+        -280.0,
+        4.611
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0446,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.084
+    },
+    {
+      "name": "kabuto_scalpel_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0011,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.129
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1392,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.1057
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1409,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.1314
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1679,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1537
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1455,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1615,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1877,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.0943
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1829,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.095
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1778,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.087
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.2014,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1837,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.1308
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2131,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "kabuto_scalpel_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1848,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.1149
+    },
+    {
+      "name": "kabuto_scalpel_signature_0",
+      "from": [
+        0.9226,
+        1.0294,
+        -0.0542
+      ],
+      "size": [
+        0.1542,
+        0.3519,
+        0.1542
+      ],
+      "pivot": [
+        0.0,
+        1.0294,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        83.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.744,
+      "amplitude": 0.0,
+      "phase": 0.023,
+      "emissive_only": true,
+      "birth": 0.2107,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1503
+    },
+    {
+      "name": "kabuto_scalpel_signature_1",
+      "from": [
+        -0.4189,
+        0.3254,
+        0.8819
+      ],
+      "size": [
+        0.0918,
+        0.1724,
+        0.0918
+      ],
+      "pivot": [
+        0.0,
+        0.3254,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        137.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.349,
+      "amplitude": 0.0,
+      "phase": 1.953,
+      "emissive_only": true,
+      "birth": 0.2119,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1356
+    },
+    {
+      "name": "kabuto_scalpel_signature_2",
+      "from": [
+        -0.3986,
+        0.7589,
+        -0.979
+      ],
+      "size": [
+        0.088,
+        0.1011,
+        0.088
+      ],
+      "pivot": [
+        0.0,
+        0.7589,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        2.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.114,
+      "amplitude": 0.0,
+      "phase": 4.35,
+      "emissive_only": true,
+      "birth": 0.2224,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.149
+    }
+  ]
+}

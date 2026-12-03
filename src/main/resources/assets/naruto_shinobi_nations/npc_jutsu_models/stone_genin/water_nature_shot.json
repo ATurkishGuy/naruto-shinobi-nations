@@ -1,0 +1,1180 @@
+{
+  "format": 2,
+  "asset": "stone_genin_water_nature_shot",
+  "npc": "stone_genin",
+  "technique": "Water Nature Shot",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.892,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/stone_genin.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "stone_genin_water_nature_shot_core",
+      "from": [
+        -0.52,
+        -0.52,
+        -0.52
+      ],
+      "size": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0163,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_0",
+      "from": [
+        0.61,
+        -0.04,
+        -0.1797
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0194,
+      "death": 1.0,
+      "fade_in": 0.0976,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_1",
+      "from": [
+        0.4859,
+        -0.04,
+        0.2024
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0264,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_2",
+      "from": [
+        0.1609,
+        -0.04,
+        0.4385
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0256,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.1202
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_3",
+      "from": [
+        -0.2409,
+        -0.04,
+        0.4385
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0302,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_4",
+      "from": [
+        -0.5659,
+        -0.04,
+        0.2024
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0354,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.1521
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_5",
+      "from": [
+        -0.69,
+        -0.04,
+        -0.1797
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0186,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_6",
+      "from": [
+        -0.5659,
+        -0.04,
+        -0.5618
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0433,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_7",
+      "from": [
+        -0.2409,
+        -0.04,
+        -0.7979
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0471,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.1159
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_8",
+      "from": [
+        0.1609,
+        -0.04,
+        -0.7979
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0346,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.1434
+    },
+    {
+      "name": "stone_genin_water_nature_shot_equator_9",
+      "from": [
+        0.4859,
+        -0.04,
+        -0.5618
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0366,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_0",
+      "from": [
+        0.444,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0524,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_1",
+      "from": [
+        0.3268,
+        0.3257,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0602,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.1349
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_2",
+      "from": [
+        0.02,
+        0.5486,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0602,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_3",
+      "from": [
+        -0.3592,
+        0.5486,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0455,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_4",
+      "from": [
+        -0.666,
+        0.3257,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0611,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_5",
+      "from": [
+        -0.7832,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0645,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_6",
+      "from": [
+        -0.666,
+        -0.3957,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0644,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.0839
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_7",
+      "from": [
+        -0.3592,
+        -0.6186,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0669,
+      "death": 1.0,
+      "fade_in": 0.0995,
+      "fade_out": 0.1374
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_8",
+      "from": [
+        0.02,
+        -0.6186,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0643,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "stone_genin_water_nature_shot_meridian_9",
+      "from": [
+        0.3268,
+        -0.3957,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0806,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.0948
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_0",
+      "from": [
+        -0.03,
+        0.4139,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0676,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_1",
+      "from": [
+        -0.03,
+        0.3046,
+        0.3062
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0763,
+      "death": 1.0,
+      "fade_in": 0.1013,
+      "fade_out": 0.138
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_2",
+      "from": [
+        -0.03,
+        0.0186,
+        0.514
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0764,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.085
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3349,
+        0.514
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0866,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1065
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_4",
+      "from": [
+        -0.03,
+        -0.6209,
+        0.3062
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0873,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.086
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_5",
+      "from": [
+        -0.03,
+        -0.7301,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.093,
+      "death": 1.0,
+      "fade_in": 0.1087,
+      "fade_out": 0.1562
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_6",
+      "from": [
+        -0.03,
+        -0.6209,
+        -0.3662
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0794,
+      "death": 1.0,
+      "fade_in": 0.0783,
+      "fade_out": 0.1372
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3349,
+        -0.574
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0876,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.1227
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_8",
+      "from": [
+        -0.03,
+        0.0186,
+        -0.574
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0969,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.0849
+    },
+    {
+      "name": "stone_genin_water_nature_shot_crossflow_9",
+      "from": [
+        -0.03,
+        0.3046,
+        -0.3662
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0944,
+      "death": 1.0,
+      "fade_in": 0.1044,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "stone_genin_water_nature_shot_signature_0",
+      "from": [
+        0.8019,
+        -0.2914,
+        0.0236
+      ],
+      "size": [
+        0.1529,
+        0.2951,
+        0.1529
+      ],
+      "pivot": [
+        0.0,
+        -0.2914,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        0.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.974,
+      "amplitude": 0.0,
+      "phase": 0.113,
+      "emissive_only": true,
+      "birth": 0.191,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "stone_genin_water_nature_shot_signature_1",
+      "from": [
+        -0.5757,
+        0.0718,
+        0.6589
+      ],
+      "size": [
+        0.1136,
+        0.2029,
+        0.1136
+      ],
+      "pivot": [
+        0.0,
+        0.0718,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        36.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.815,
+      "amplitude": 0.0,
+      "phase": 2.198,
+      "emissive_only": true,
+      "birth": 0.2046,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.1438
+    },
+    {
+      "name": "stone_genin_water_nature_shot_signature_2",
+      "from": [
+        -0.4708,
+        0.1635,
+        -0.8603
+      ],
+      "size": [
+        0.1431,
+        0.2974,
+        0.1431
+      ],
+      "pivot": [
+        0.0,
+        0.1635,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        139.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.324,
+      "amplitude": 0.0,
+      "phase": 4.244,
+      "emissive_only": true,
+      "birth": 0.218,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1338
+    }
+  ]
+}

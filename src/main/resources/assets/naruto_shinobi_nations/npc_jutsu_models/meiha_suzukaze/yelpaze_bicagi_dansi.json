@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "meiha_suzukaze_yelpaze_bicagi_dansi",
+  "npc": "meiha_suzukaze",
+  "technique": "Yelpaze Bicagi Dansi",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.982,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/meiha_suzukaze.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_0",
+      "from": [
+        -0.8081,
+        -0.53,
+        -0.0032
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -5.988,
+        -166.0,
+        17.987
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0229,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.112
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_1",
+      "from": [
+        -0.1041,
+        -0.31,
+        -0.5864
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -14.869,
+        -303.0,
+        2.802
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0178,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_2",
+      "from": [
+        -0.288,
+        -0.09,
+        0.6485
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -1.892,
+        -80.0,
+        -10.362
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0105,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.1326
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_3",
+      "from": [
+        -1.1707,
+        0.13,
+        -0.6657
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        11.302,
+        -217.0,
+        4.205
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1541
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_4",
+      "from": [
+        0.6939,
+        0.35,
+        -0.2171
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -14.847,
+        -354.0,
+        -3.898
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0357,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.1011
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_5",
+      "from": [
+        -1.2729,
+        0.57,
+        0.8811
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        13.838,
+        -131.0,
+        11.415
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0416,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.1541
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_6",
+      "from": [
+        -0.4717,
+        0.79,
+        -1.5791
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -11.256,
+        -268.0,
+        -1.032
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0476,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_impact_trail_7",
+      "from": [
+        0.7538,
+        1.01,
+        1.0738
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        5.573,
+        -45.0,
+        7.263
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0516,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.1376
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1323,
+      "death": 1.0,
+      "fade_in": 0.0657,
+      "fade_out": 0.1285
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1661,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1318
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1414,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1138
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1592,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.0908
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1743,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1112
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1573,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.0859
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1642,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1227
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1748,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1832,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1993,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.0822
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.199,
+      "death": 1.0,
+      "fade_in": 0.0956,
+      "fade_out": 0.092
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1812,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_signature_0",
+      "from": [
+        0.9052,
+        0.5331,
+        -0.2286
+      ],
+      "size": [
+        0.1687,
+        0.3707,
+        0.1687
+      ],
+      "pivot": [
+        0.0,
+        0.5331,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        64.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.759,
+      "amplitude": 0.0,
+      "phase": -0.145,
+      "emissive_only": true,
+      "birth": 0.1981,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1034
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_signature_1",
+      "from": [
+        -0.4122,
+        -0.205,
+        0.883
+      ],
+      "size": [
+        0.097,
+        0.1093,
+        0.097
+      ],
+      "pivot": [
+        0.0,
+        -0.205,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        124.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.717,
+      "amplitude": 0.0,
+      "phase": 1.943,
+      "emissive_only": true,
+      "birth": 0.2011,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.1437
+    },
+    {
+      "name": "meiha_suzukaze_yelpaze_bicagi_dansi_signature_2",
+      "from": [
+        -0.4969,
+        -0.0413,
+        -1.0086
+      ],
+      "size": [
+        0.1871,
+        0.3847,
+        0.1871
+      ],
+      "pivot": [
+        0.0,
+        -0.0413,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        178.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.146,
+      "amplitude": 0.0,
+      "phase": 4.297,
+      "emissive_only": true,
+      "birth": 0.2255,
+      "death": 1.0,
+      "fade_in": 0.0946,
+      "fade_out": 0.082
+    }
+  ]
+}

@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "aoi_rokusho_raijin_bariyeri",
+  "npc": "aoi_rokusho",
+  "technique": "Raijin Bariyeri",
+  "kind": "BARRIER",
+  "theme": "LIGHTNING",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/aoi_rokusho.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.009,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.092
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0227,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.105
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0182,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.092
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0215,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.158
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1353
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0424,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.081
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0422,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0451,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.0899
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0505,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.1086
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0407,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.0885
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0571,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.105
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0659,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.066,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.133
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.075,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1209
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0825,
+      "death": 1.0,
+      "fade_in": 0.0775,
+      "fade_out": 0.1435
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0888,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0881,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0964,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1585
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0848,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0862,
+      "death": 1.0,
+      "fade_in": 0.0681,
+      "fade_out": 0.088
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1009,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.112,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.101
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1135,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1102,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.082
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.0992
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0191,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0107,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0136,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1359
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0195,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.1049
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0076,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0095,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0172,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.0984
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_signature_0",
+      "from": [
+        1.2526,
+        0.7064,
+        0.1003
+      ],
+      "size": [
+        0.1693,
+        0.2205,
+        0.1693
+      ],
+      "pivot": [
+        0.0,
+        0.7064,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        83.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.156,
+      "amplitude": 0.0,
+      "phase": 0.137,
+      "emissive_only": true,
+      "birth": 0.1899,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_signature_1",
+      "from": [
+        -0.2021,
+        0.4424,
+        1.255
+      ],
+      "size": [
+        0.1808,
+        0.2602,
+        0.1808
+      ],
+      "pivot": [
+        0.0,
+        0.4424,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        140.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.47,
+      "amplitude": 0.0,
+      "phase": 1.654,
+      "emissive_only": true,
+      "birth": 0.2091,
+      "death": 1.0,
+      "fade_in": 0.0878,
+      "fade_out": 0.1091
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_signature_2",
+      "from": [
+        -1.4027,
+        0.4488,
+        0.0023
+      ],
+      "size": [
+        0.1078,
+        0.1517,
+        0.1078
+      ],
+      "pivot": [
+        0.0,
+        0.4488,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        117.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.11,
+      "amplitude": 0.0,
+      "phase": 3.1,
+      "emissive_only": true,
+      "birth": 0.2241,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1315
+    },
+    {
+      "name": "aoi_rokusho_raijin_bariyeri_signature_3",
+      "from": [
+        0.1109,
+        0.8796,
+        -1.424
+      ],
+      "size": [
+        0.1777,
+        0.3237,
+        0.1777
+      ],
+      "pivot": [
+        0.0,
+        0.8796,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        107.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.117,
+      "amplitude": 0.0,
+      "phase": 4.861,
+      "emissive_only": true,
+      "birth": 0.2296,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.1027
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "kiba_double_fang",
+  "npc": "kiba",
+  "technique": "Double Fang",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.927,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kiba.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kiba_double_fang_impact_trail_0",
+      "from": [
+        -0.0845,
+        -0.53,
+        0.1179
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -13.618,
+        -33.0,
+        -21.038
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0238,
+      "death": 1.0,
+      "fade_in": 0.0558,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "kiba_double_fang_impact_trail_1",
+      "from": [
+        -0.9912,
+        -0.31,
+        0.0007
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -12.003,
+        -170.0,
+        16.966
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0179,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "kiba_double_fang_impact_trail_2",
+      "from": [
+        0.0374,
+        -0.09,
+        -0.707
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        10.208,
+        -307.0,
+        -22.212
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0278,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "kiba_double_fang_impact_trail_3",
+      "from": [
+        -0.3217,
+        0.13,
+        0.8349
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        5.816,
+        -84.0,
+        -9.628
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0308,
+      "death": 1.0,
+      "fade_in": 0.1008,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "kiba_double_fang_impact_trail_4",
+      "from": [
+        -1.2653,
+        0.35,
+        -0.8348
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.191,
+        -221.0,
+        -6.216
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0392,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "kiba_double_fang_impact_trail_5",
+      "from": [
+        0.8792,
+        0.57,
+        -0.1454
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -5.19,
+        -358.0,
+        4.677
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0438,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1326
+    },
+    {
+      "name": "kiba_double_fang_impact_trail_6",
+      "from": [
+        -1.4665,
+        0.79,
+        0.9465
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -14.164,
+        -135.0,
+        -14.385
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.031,
+      "death": 1.0,
+      "fade_in": 0.0979,
+      "fade_out": 0.142
+    },
+    {
+      "name": "kiba_double_fang_impact_trail_7",
+      "from": [
+        -0.3621,
+        1.01,
+        -1.759
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -4.012,
+        -272.0,
+        -11.18
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1541
+    },
+    {
+      "name": "kiba_double_fang_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1525,
+      "death": 1.0,
+      "fade_in": 0.1016,
+      "fade_out": 0.0991
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1595,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.083
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1375,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1427,
+      "death": 1.0,
+      "fade_in": 0.0808,
+      "fade_out": 0.0863
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1835,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.1406
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1548,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1536
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1769,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1805,
+      "death": 1.0,
+      "fade_in": 0.0791,
+      "fade_out": 0.0975
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1771,
+      "death": 1.0,
+      "fade_in": 0.1028,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.185,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1938,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1105
+    },
+    {
+      "name": "kiba_double_fang_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2153,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "kiba_double_fang_signature_0",
+      "from": [
+        0.9379,
+        0.4477,
+        -0.0814
+      ],
+      "size": [
+        0.1238,
+        0.2091,
+        0.1238
+      ],
+      "pivot": [
+        0.0,
+        0.4477,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        99.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.739,
+      "amplitude": 0.0,
+      "phase": -0.019,
+      "emissive_only": true,
+      "birth": 0.1922,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.0872
+    },
+    {
+      "name": "kiba_double_fang_signature_1",
+      "from": [
+        -0.4428,
+        0.7156,
+        0.8427
+      ],
+      "size": [
+        0.1897,
+        0.2648,
+        0.1897
+      ],
+      "pivot": [
+        0.0,
+        0.7156,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        22.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.158,
+      "amplitude": 0.0,
+      "phase": 1.926,
+      "emissive_only": true,
+      "birth": 0.1925,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.155
+    },
+    {
+      "name": "kiba_double_fang_signature_2",
+      "from": [
+        -0.6084,
+        0.7438,
+        -0.9468
+      ],
+      "size": [
+        0.1821,
+        0.3073,
+        0.1821
+      ],
+      "pivot": [
+        0.0,
+        0.7438,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        19.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.515,
+      "amplitude": 0.0,
+      "phase": 4.169,
+      "emissive_only": true,
+      "birth": 0.2336,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.1538
+    }
+  ]
+}

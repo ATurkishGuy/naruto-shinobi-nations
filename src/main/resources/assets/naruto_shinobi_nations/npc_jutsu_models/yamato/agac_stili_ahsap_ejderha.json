@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "yamato_agac_stili_ahsap_ejderha",
+  "npc": "yamato",
+  "technique": "Agac Stili: Ahsap Ejderha",
+  "kind": "SUMMON",
+  "theme": "WOOD",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/yamato.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0062,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.129
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0032,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1313
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0408,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1188
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0666,
+      "death": 1.0,
+      "fade_in": 0.0975,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0859,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.1355
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1036,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_signature_0",
+      "from": [
+        0.9398,
+        -0.3195,
+        0.0638
+      ],
+      "size": [
+        0.1066,
+        0.1476,
+        0.1066
+      ],
+      "pivot": [
+        0.0,
+        -0.3195,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        25.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.174,
+      "amplitude": 0.0,
+      "phase": 0.117,
+      "emissive_only": true,
+      "birth": 0.1776,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_signature_1",
+      "from": [
+        -0.0378,
+        -0.123,
+        0.919
+      ],
+      "size": [
+        0.1603,
+        0.2857,
+        0.1603
+      ],
+      "pivot": [
+        0.0,
+        -0.123,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        101.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.884,
+      "amplitude": 0.0,
+      "phase": 1.528,
+      "emissive_only": true,
+      "birth": 0.2007,
+      "death": 1.0,
+      "fade_in": 0.0615,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_signature_2",
+      "from": [
+        -1.0666,
+        0.7626,
+        -0.0173
+      ],
+      "size": [
+        0.1357,
+        0.2883,
+        0.1357
+      ],
+      "pivot": [
+        0.0,
+        0.7626,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        89.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.951,
+      "amplitude": 0.0,
+      "phase": 3.091,
+      "emissive_only": true,
+      "birth": 0.1914,
+      "death": 1.0,
+      "fade_in": 0.0854,
+      "fade_out": 0.1046
+    },
+    {
+      "name": "yamato_agac_stili_ahsap_ejderha_signature_3",
+      "from": [
+        -0.0696,
+        -0.2418,
+        -1.0465
+      ],
+      "size": [
+        0.0935,
+        0.2151,
+        0.0935
+      ],
+      "pivot": [
+        0.0,
+        -0.2418,
+        0.0
+      ],
+      "rotation": [
+        -22.0,
+        122.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.136,
+      "amplitude": 0.0,
+      "phase": 4.69,
+      "emissive_only": true,
+      "birth": 0.2021,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.1515
+    }
+  ]
+}

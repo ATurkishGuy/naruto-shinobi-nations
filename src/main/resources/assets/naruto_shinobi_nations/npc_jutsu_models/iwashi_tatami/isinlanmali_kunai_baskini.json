@@ -1,0 +1,466 @@
+{
+  "format": 2,
+  "asset": "iwashi_tatami_isinlanmali_kunai_baskini",
+  "npc": "iwashi_tatami",
+  "technique": "Isinlanmali Kunai Baskini",
+  "kind": "TELEPORT",
+  "theme": "WEAPON",
+  "blueprint": "weighted_kunai",
+  "scale": 0.353,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/iwashi_tatami.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_handle",
+      "from": [
+        -0.1,
+        -0.1,
+        -1.15
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.18
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0108,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.0913
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_blade",
+      "from": [
+        -0.26,
+        -0.06,
+        -0.02
+      ],
+      "size": [
+        0.52,
+        0.12,
+        1.5
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.73
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0141,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_0",
+      "from": [
+        0.1505,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.135
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_1",
+      "from": [
+        0.0832,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.037,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_2",
+      "from": [
+        -0.0795,
+        0.195,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0409,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.0965
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_3",
+      "from": [
+        -0.2421,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0493,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1586
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_4",
+      "from": [
+        -0.3095,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0567,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_5",
+      "from": [
+        -0.2421,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0579,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_6",
+      "from": [
+        -0.0795,
+        -0.265,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0814,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_pommel_7",
+      "from": [
+        0.0832,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0928,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_signature_0",
+      "from": [
+        1.0262,
+        -0.2864,
+        -0.0338
+      ],
+      "size": [
+        0.0876,
+        0.1188,
+        0.0876
+      ],
+      "pivot": [
+        0.0,
+        -0.2864,
+        0.0
+      ],
+      "rotation": [
+        2.0,
+        109.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.744,
+      "amplitude": 0.0,
+      "phase": 0.009,
+      "emissive_only": true,
+      "birth": 0.2054,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_signature_1",
+      "from": [
+        -0.6445,
+        0.0914,
+        0.8299
+      ],
+      "size": [
+        0.1553,
+        0.3475,
+        0.1553
+      ],
+      "pivot": [
+        0.0,
+        0.0914,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        117.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.059,
+      "amplitude": 0.0,
+      "phase": 2.129,
+      "emissive_only": true,
+      "birth": 0.22,
+      "death": 1.0,
+      "fade_in": 0.0853,
+      "fade_out": 0.1275
+    },
+    {
+      "name": "iwashi_tatami_isinlanmali_kunai_baskini_signature_2",
+      "from": [
+        -0.5785,
+        0.113,
+        -1.0427
+      ],
+      "size": [
+        0.181,
+        0.2322,
+        0.181
+      ],
+      "pivot": [
+        0.0,
+        0.113,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        171.0,
+        -7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.838,
+      "amplitude": 0.0,
+      "phase": 4.239,
+      "emissive_only": true,
+      "birth": 0.2193,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1546
+    }
+  ]
+}

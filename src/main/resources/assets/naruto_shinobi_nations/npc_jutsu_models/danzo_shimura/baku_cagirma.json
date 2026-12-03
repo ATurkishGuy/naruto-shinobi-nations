@@ -1,0 +1,398 @@
+{
+  "format": 2,
+  "asset": "danzo_shimura_baku_cagirma",
+  "npc": "danzo_shimura",
+  "technique": "Baku Cagirma",
+  "kind": "SUMMON",
+  "theme": "CHAKRA",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/danzo_shimura.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "danzo_shimura_baku_cagirma_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0106,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0161,
+      "death": 1.0,
+      "fade_in": 0.1023,
+      "fade_out": 0.1023
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0838
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0549,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1076
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0773,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.0885
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0967,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.0959
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_signature_0",
+      "from": [
+        0.9194,
+        0.132,
+        -0.1728
+      ],
+      "size": [
+        0.1517,
+        0.3025,
+        0.1517
+      ],
+      "pivot": [
+        0.0,
+        0.132,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        69.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.723,
+      "amplitude": 0.0,
+      "phase": -0.097,
+      "emissive_only": true,
+      "birth": 0.1713,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_signature_1",
+      "from": [
+        0.0684,
+        0.1709,
+        0.9149
+      ],
+      "size": [
+        0.1496,
+        0.3472,
+        0.1496
+      ],
+      "pivot": [
+        0.0,
+        0.1709,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        13.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.144,
+      "amplitude": 0.0,
+      "phase": 1.427,
+      "emissive_only": true,
+      "birth": 0.1599,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1215
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_signature_2",
+      "from": [
+        -0.8461,
+        0.6661,
+        0.5648
+      ],
+      "size": [
+        0.1834,
+        0.3649,
+        0.1834
+      ],
+      "pivot": [
+        0.0,
+        0.6661,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        48.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.463,
+      "amplitude": 0.0,
+      "phase": 2.426,
+      "emissive_only": true,
+      "birth": 0.2007,
+      "death": 1.0,
+      "fade_in": 0.064,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_signature_3",
+      "from": [
+        -0.7592,
+        0.1723,
+        -0.7875
+      ],
+      "size": [
+        0.1327,
+        0.1673,
+        0.1327
+      ],
+      "pivot": [
+        0.0,
+        0.1723,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        152.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.177,
+      "amplitude": 0.0,
+      "phase": 3.947,
+      "emissive_only": true,
+      "birth": 0.1864,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1319
+    },
+    {
+      "name": "danzo_shimura_baku_cagirma_signature_4",
+      "from": [
+        0.3112,
+        0.5325,
+        -1.0048
+      ],
+      "size": [
+        0.1758,
+        0.2547,
+        0.1758
+      ],
+      "pivot": [
+        0.0,
+        0.5325,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        14.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.768,
+      "amplitude": 0.0,
+      "phase": 5.123,
+      "emissive_only": true,
+      "birth": 0.1971,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.0855
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "leaf_chunin_shuriken_crossfire",
+  "npc": "leaf_chunin",
+  "technique": "Shuriken Crossfire",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "volumetric_shuriken",
+  "scale": 0.466,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/leaf_chunin.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "leaf_chunin_shuriken_crossfire_hub",
+      "from": [
+        -0.28,
+        -0.28,
+        -0.1
+      ],
+      "size": [
+        0.56,
+        0.56,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0099,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.091
+    },
+    {
+      "name": "leaf_chunin_shuriken_crossfire_blade_0",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.05,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0256,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.1048
+    },
+    {
+      "name": "leaf_chunin_shuriken_crossfire_blade_1",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.05,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.041,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.0982
+    },
+    {
+      "name": "leaf_chunin_shuriken_crossfire_blade_2",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.05,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0576,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "leaf_chunin_shuriken_crossfire_blade_3",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.05,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0622,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1188
+    },
+    {
+      "name": "leaf_chunin_shuriken_crossfire_signature_0",
+      "from": [
+        0.8613,
+        0.8927,
+        -0.1838
+      ],
+      "size": [
+        0.1668,
+        0.1975,
+        0.1668
+      ],
+      "pivot": [
+        0.0,
+        0.8927,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        50.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.208,
+      "amplitude": 0.0,
+      "phase": -0.106,
+      "emissive_only": true,
+      "birth": 0.1665,
+      "death": 1.0,
+      "fade_in": 0.0884,
+      "fade_out": 0.0853
+    },
+    {
+      "name": "leaf_chunin_shuriken_crossfire_signature_1",
+      "from": [
+        -1.0086,
+        0.9224,
+        -0.1586
+      ],
+      "size": [
+        0.1268,
+        0.218,
+        0.1268
+      ],
+      "pivot": [
+        0.0,
+        0.9224,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        160.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.824,
+      "amplitude": 0.0,
+      "phase": 3.242,
+      "emissive_only": true,
+      "birth": 0.2083,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.1329
+    }
+  ]
+}

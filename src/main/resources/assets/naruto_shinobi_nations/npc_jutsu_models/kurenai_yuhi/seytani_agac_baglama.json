@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "kurenai_yuhi_seytani_agac_baglama",
+  "npc": "kurenai_yuhi",
+  "technique": "Seytani Agac Baglama",
+  "kind": "STATUS",
+  "theme": "WOOD",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.024,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kurenai_yuhi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_0",
+      "from": [
+        -0.8139,
+        -0.53,
+        -0.1695
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -14.133,
+        -190.0,
+        -19.871
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0003,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.1351
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_1",
+      "from": [
+        0.0664,
+        -0.31,
+        -0.4159
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -2.541,
+        -327.0,
+        -19.264
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0095,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_2",
+      "from": [
+        -0.6039,
+        -0.09,
+        0.6374
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -1.023,
+        -104.0,
+        15.505
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0157,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_3",
+      "from": [
+        -0.8757,
+        0.13,
+        -0.9221
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        5.805,
+        -241.0,
+        -10.191
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0145,
+      "death": 1.0,
+      "fade_in": 0.105,
+      "fade_out": 0.1547
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_4",
+      "from": [
+        0.6452,
+        0.35,
+        0.2461
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        14.106,
+        -18.0,
+        -7.096
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.024,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.0969
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_5",
+      "from": [
+        -1.5982,
+        0.57,
+        0.4494
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        8.359,
+        -155.0,
+        9.74
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0435,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_6",
+      "from": [
+        0.1344,
+        0.79,
+        -1.4722
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        12.146,
+        -292.0,
+        16.29
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.041,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.122
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_impact_trail_7",
+      "from": [
+        0.1749,
+        1.01,
+        1.4497
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -1.392,
+        -69.0,
+        -11.142
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.05,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1493
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0234,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.0804
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1649,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.1242
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1406,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1416,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1617,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.103
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1699,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1889,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1545
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1598,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1935,
+      "death": 1.0,
+      "fade_in": 0.0913,
+      "fade_out": 0.1439
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1705,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1987,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2092,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.0945
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1861,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1277
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_signature_0",
+      "from": [
+        0.9486,
+        0.6178,
+        -0.0082
+      ],
+      "size": [
+        0.101,
+        0.2186,
+        0.101
+      ],
+      "pivot": [
+        0.0,
+        0.6178,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        10.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.348,
+      "amplitude": 0.0,
+      "phase": 0.042,
+      "emissive_only": true,
+      "birth": 0.1996,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.0836
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_signature_1",
+      "from": [
+        -0.6091,
+        -0.1943,
+        0.7801
+      ],
+      "size": [
+        0.0938,
+        0.1461,
+        0.0938
+      ],
+      "pivot": [
+        0.0,
+        -0.1943,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        82.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.724,
+      "amplitude": 0.0,
+      "phase": 2.168,
+      "emissive_only": true,
+      "birth": 0.2179,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.1324
+    },
+    {
+      "name": "kurenai_yuhi_seytani_agac_baglama_signature_2",
+      "from": [
+        -0.6296,
+        0.0889,
+        -0.8668
+      ],
+      "size": [
+        0.1022,
+        0.2451,
+        0.1022
+      ],
+      "pivot": [
+        0.0,
+        0.0889,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        15.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.201,
+      "amplitude": 0.0,
+      "phase": 4.095,
+      "emissive_only": true,
+      "birth": 0.2179,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1
+    }
+  ]
+}

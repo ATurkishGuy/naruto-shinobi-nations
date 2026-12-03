@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "ayame_kaguya_fildisi_kafes",
+  "npc": "ayame_kaguya",
+  "technique": "Fildisi Kafes",
+  "kind": "STATUS",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.945,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ayame_kaguya.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_0",
+      "from": [
+        -0.2702,
+        -0.53,
+        0.2709
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -2.578,
+        -68.0,
+        -24.256
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0043,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_1",
+      "from": [
+        -0.9457,
+        -0.31,
+        -0.3451
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -7.234,
+        -205.0,
+        20.739
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0133,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_2",
+      "from": [
+        0.3028,
+        -0.09,
+        -0.3349
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -8.155,
+        -342.0,
+        1.463
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1345
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_3",
+      "from": [
+        -0.8757,
+        0.13,
+        0.7221
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        11.631,
+        -119.0,
+        -14.26
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0268,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_4",
+      "from": [
+        -0.691,
+        0.35,
+        -1.1867
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        7.195,
+        -256.0,
+        23.89
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.0822,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_5",
+      "from": [
+        0.6703,
+        0.57,
+        0.608
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        0.315,
+        -33.0,
+        -7.943
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0257,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.0821
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_6",
+      "from": [
+        -1.8775,
+        0.79,
+        0.157
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        5.904,
+        -170.0,
+        19.739
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0384,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_impact_trail_7",
+      "from": [
+        0.579,
+        1.01,
+        -1.4257
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -11.445,
+        -307.0,
+        -8.207
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0391,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0025,
+      "death": 1.0,
+      "fade_in": 0.0953,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1547,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1462,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1561
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.145,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.0849
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1575,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1775,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.169,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1896,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1723,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.0839
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1805,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2093,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.1359
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2129,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1148
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2137,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1029
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_signature_0",
+      "from": [
+        0.9304,
+        -0.2053,
+        -0.2161
+      ],
+      "size": [
+        0.1137,
+        0.2115,
+        0.1137
+      ],
+      "pivot": [
+        0.0,
+        -0.2053,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        18.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.039,
+      "amplitude": 0.0,
+      "phase": -0.16,
+      "emissive_only": true,
+      "birth": 0.2016,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_signature_1",
+      "from": [
+        -0.6176,
+        0.9714,
+        0.7619
+      ],
+      "size": [
+        0.1674,
+        0.3686,
+        0.1674
+      ],
+      "pivot": [
+        0.0,
+        0.9714,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        176.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 2.134,
+      "emissive_only": true,
+      "birth": 0.2294,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "ayame_kaguya_fildisi_kafes_signature_2",
+      "from": [
+        -0.4452,
+        -0.1901,
+        -1.0155
+      ],
+      "size": [
+        0.1666,
+        0.3438,
+        0.1666
+      ],
+      "pivot": [
+        0.0,
+        -0.1901,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        140.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.036,
+      "amplitude": 0.0,
+      "phase": 4.342,
+      "emissive_only": true,
+      "birth": 0.195,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1435
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "minato_flying_raijin_slash",
+  "npc": "minato",
+  "technique": "Flying Raijin Slash",
+  "kind": "TELEPORT",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.915,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/minato.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "minato_flying_raijin_slash_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0174,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "minato_flying_raijin_slash_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0368,
+      "death": 1.0,
+      "fade_in": 0.0956,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "minato_flying_raijin_slash_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        3.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0456,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "minato_flying_raijin_slash_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.88
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0601,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.0998
+    },
+    {
+      "name": "minato_flying_raijin_slash_signature_0",
+      "from": [
+        1.1026,
+        0.4065,
+        -0.0254
+      ],
+      "size": [
+        0.1718,
+        0.2366,
+        0.1718
+      ],
+      "pivot": [
+        0.0,
+        0.4065,
+        0.0
+      ],
+      "rotation": [
+        -15.0,
+        75.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.798,
+      "amplitude": 0.0,
+      "phase": 0.051,
+      "emissive_only": true,
+      "birth": 0.1691,
+      "death": 1.0,
+      "fade_in": 0.0567,
+      "fade_out": 0.0935
+    },
+    {
+      "name": "minato_flying_raijin_slash_signature_1",
+      "from": [
+        0.1314,
+        0.3955,
+        1.1226
+      ],
+      "size": [
+        0.1059,
+        0.1729,
+        0.1059
+      ],
+      "pivot": [
+        0.0,
+        0.3955,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        147.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.607,
+      "amplitude": 0.0,
+      "phase": 1.415,
+      "emissive_only": true,
+      "birth": 0.1586,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "minato_flying_raijin_slash_signature_2",
+      "from": [
+        -1.2681,
+        0.3283,
+        -0.215
+      ],
+      "size": [
+        0.1705,
+        0.2338,
+        0.1705
+      ],
+      "pivot": [
+        0.0,
+        0.3283,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        81.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.472,
+      "amplitude": 0.0,
+      "phase": 3.251,
+      "emissive_only": true,
+      "birth": 0.1969,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.0977
+    },
+    {
+      "name": "minato_flying_raijin_slash_signature_3",
+      "from": [
+        -0.1755,
+        0.4814,
+        -1.2741
+      ],
+      "size": [
+        0.1748,
+        0.2856,
+        0.1748
+      ],
+      "pivot": [
+        0.0,
+        0.4814,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.286,
+      "amplitude": 0.0,
+      "phase": 4.638,
+      "emissive_only": true,
+      "birth": 0.2004,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.0921
+    }
+  ]
+}

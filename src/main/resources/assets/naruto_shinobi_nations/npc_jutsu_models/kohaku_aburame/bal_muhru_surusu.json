@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "kohaku_aburame_bal_muhru_surusu",
+  "npc": "kohaku_aburame",
+  "technique": "Bal Muhru Surusu",
+  "kind": "STATUS",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.989,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kohaku_aburame.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_0",
+      "from": [
+        -0.7516,
+        -0.53,
+        -0.3237
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -2.781,
+        -214.0,
+        0.132
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0158,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1242
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_1",
+      "from": [
+        0.1529,
+        -0.31,
+        -0.1907
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -5.761,
+        -351.0,
+        20.213
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0202,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.0913
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_2",
+      "from": [
+        -0.8879,
+        -0.09,
+        0.4989
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        14.373,
+        -128.0,
+        0.525
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0114,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1109
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_3",
+      "from": [
+        -0.5019,
+        0.13,
+        -1.0364
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        2.974,
+        -265.0,
+        10.985
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0201,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.1241
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_4",
+      "from": [
+        0.4123,
+        0.35,
+        0.6494
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        5.069,
+        -42.0,
+        -7.469
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.017,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.1022
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_5",
+      "from": [
+        -1.7198,
+        0.57,
+        -0.0773
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        10.257,
+        -179.0,
+        1.57
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_6",
+      "from": [
+        0.6446,
+        0.79,
+        -1.1281
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        14.653,
+        -316.0,
+        7.453
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0367,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.1011
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_impact_trail_7",
+      "from": [
+        -0.5069,
+        1.01,
+        1.5577
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        14.868,
+        -93.0,
+        -10.735
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0309,
+      "death": 1.0,
+      "fade_in": 0.0994,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0137,
+      "death": 1.0,
+      "fade_in": 0.0674,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1465,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1564
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1626,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1193
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1568,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.1227
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1612,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.0818
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1655,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1108
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1568,
+      "death": 1.0,
+      "fade_in": 0.0969,
+      "fade_out": 0.1552
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1804,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.088
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1681,
+      "death": 1.0,
+      "fade_in": 0.0925,
+      "fade_out": 0.1089
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1932,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.1194
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2067,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2031,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1324
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1834,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.1383
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_signature_0",
+      "from": [
+        0.8993,
+        -0.0693,
+        0.0398
+      ],
+      "size": [
+        0.1839,
+        0.2464,
+        0.1839
+      ],
+      "pivot": [
+        0.0,
+        -0.0693,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        161.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.783,
+      "amplitude": 0.0,
+      "phase": 0.132,
+      "emissive_only": true,
+      "birth": 0.1948,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_signature_1",
+      "from": [
+        -0.433,
+        -0.1477,
+        0.8524
+      ],
+      "size": [
+        0.1703,
+        0.2458,
+        0.1703
+      ],
+      "pivot": [
+        0.0,
+        -0.1477,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        109.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.093,
+      "amplitude": 0.0,
+      "phase": 1.926,
+      "emissive_only": true,
+      "birth": 0.2132,
+      "death": 1.0,
+      "fade_in": 0.0673,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "kohaku_aburame_bal_muhru_surusu_signature_2",
+      "from": [
+        -0.6847,
+        0.0463,
+        -0.8496
+      ],
+      "size": [
+        0.1298,
+        0.2839,
+        0.1298
+      ],
+      "pivot": [
+        0.0,
+        0.0463,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        165.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.409,
+      "amplitude": 0.0,
+      "phase": 4.044,
+      "emissive_only": true,
+      "birth": 0.1966,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1094
+    }
+  ]
+}

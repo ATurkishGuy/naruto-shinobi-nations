@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "baiu_sis_icinde_kilic",
+  "npc": "baiu",
+  "technique": "Sis Icinde Kilic",
+  "kind": "TELEPORT",
+  "theme": "WATER",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.353,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/baiu.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0104,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.006,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1254
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0235,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.091
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0094,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0163,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.0927
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.0805
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0311,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.124
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0232,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0236,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.1471
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0483,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0376,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0369,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.0978
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0409,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.1254
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0534,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0408,
+      "death": 1.0,
+      "fade_in": 0.0989,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.065,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0575,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.1137
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0603,
+      "death": 1.0,
+      "fade_in": 0.0731,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0506,
+      "death": 1.0,
+      "fade_in": 0.1026,
+      "fade_out": 0.1323
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0706,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1487
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0752,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.135
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0745,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.0883
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0705,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.1173
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0862,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.0899
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0128,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1259
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0143,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1321
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0097,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.0894
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0041,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.0917
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0119,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1216
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0694,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0145,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.081
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0232,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.1443
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_signature_0",
+      "from": [
+        1.3005,
+        0.9757,
+        -0.1043
+      ],
+      "size": [
+        0.0966,
+        0.1662,
+        0.0966
+      ],
+      "pivot": [
+        0.0,
+        0.9757,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        102.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.958,
+      "amplitude": 0.0,
+      "phase": -0.041,
+      "emissive_only": true,
+      "birth": 0.1957,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.131
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_signature_1",
+      "from": [
+        0.0977,
+        -0.0649,
+        1.2838
+      ],
+      "size": [
+        0.1145,
+        0.1339,
+        0.1145
+      ],
+      "pivot": [
+        0.0,
+        -0.0649,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        33.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.242,
+      "amplitude": 0.0,
+      "phase": 1.456,
+      "emissive_only": true,
+      "birth": 0.2049,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.0875
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_signature_2",
+      "from": [
+        -1.4114,
+        0.6563,
+        -0.1552
+      ],
+      "size": [
+        0.1289,
+        0.1882,
+        0.1289
+      ],
+      "pivot": [
+        0.0,
+        0.6563,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        146.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.951,
+      "amplitude": 0.0,
+      "phase": 3.209,
+      "emissive_only": true,
+      "birth": 0.2137,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.108
+    },
+    {
+      "name": "baiu_sis_icinde_kilic_signature_3",
+      "from": [
+        0.069,
+        -0.0838,
+        -1.4016
+      ],
+      "size": [
+        0.115,
+        0.2265,
+        0.115
+      ],
+      "pivot": [
+        0.0,
+        -0.0838,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        120.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.888,
+      "amplitude": 0.0,
+      "phase": 4.806,
+      "emissive_only": true,
+      "birth": 0.2227,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1055
+    }
+  ]
+}

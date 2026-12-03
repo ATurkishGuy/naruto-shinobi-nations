@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "ginkaku_benihisago_muhurleme",
+  "npc": "ginkaku",
+  "technique": "Benihisago Muhurleme",
+  "kind": "STATUS",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.833,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ginkaku.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_0",
+      "from": [
+        -0.6427,
+        -0.53,
+        0.2654
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        11.23,
+        -114.0,
+        -2.545
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0156,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_1",
+      "from": [
+        -0.6688,
+        -0.31,
+        -0.6484
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -14.589,
+        -251.0,
+        -14.844
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_2",
+      "from": [
+        0.191,
+        -0.09,
+        0.2568
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        14.492,
+        -28.0,
+        8.545
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.024,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_3",
+      "from": [
+        -1.388,
+        0.13,
+        0.1433
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -13.445,
+        -165.0,
+        11.022
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.0823
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_4",
+      "from": [
+        0.1135,
+        0.35,
+        -1.0498
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        14.997,
+        -302.0,
+        -18.54
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.0814
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_5",
+      "from": [
+        -0.2319,
+        0.57,
+        1.1761
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -12.579,
+        -79.0,
+        -21.928
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.036,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_6",
+      "from": [
+        -1.6773,
+        0.79,
+        -0.9699
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -10.421,
+        -216.0,
+        -0.423
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1177
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_7",
+      "from": [
+        1.1676,
+        1.01,
+        -0.3023
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -9.937,
+        -353.0,
+        17.742
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0492,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_8",
+      "from": [
+        -1.6627,
+        1.23,
+        1.3095
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        -10.196,
+        -130.0,
+        20.55
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.0732,
+      "fade_out": 0.0916
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_impact_trail_9",
+      "from": [
+        -0.5857,
+        1.45,
+        -2.1172
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        7.244,
+        -267.0,
+        13.198
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0429,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.0978
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0195,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1342,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1492,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1427,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1494
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1583,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1827,
+      "death": 1.0,
+      "fade_in": 0.0719,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.188,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1821,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1745,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1791,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.0601,
+      "fade_out": 0.1319
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1759,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.1469
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1876,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_signature_0",
+      "from": [
+        0.9438,
+        0.712,
+        -0.0534
+      ],
+      "size": [
+        0.1123,
+        0.2536,
+        0.1123
+      ],
+      "pivot": [
+        0.0,
+        0.712,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        139.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.977,
+      "amplitude": 0.0,
+      "phase": 0.003,
+      "emissive_only": true,
+      "birth": 0.2095,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.1219
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_signature_1",
+      "from": [
+        0.0458,
+        0.5434,
+        0.9301
+      ],
+      "size": [
+        0.1277,
+        0.1778,
+        0.1277
+      ],
+      "pivot": [
+        0.0,
+        0.5434,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        121.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.901,
+      "amplitude": 0.0,
+      "phase": 1.461,
+      "emissive_only": true,
+      "birth": 0.1965,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.1015
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_signature_2",
+      "from": [
+        -1.0461,
+        0.7424,
+        -0.0428
+      ],
+      "size": [
+        0.0922,
+        0.1932,
+        0.0922
+      ],
+      "pivot": [
+        0.0,
+        0.7424,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        77.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.182,
+      "amplitude": 0.0,
+      "phase": 3.138,
+      "emissive_only": true,
+      "birth": 0.2161,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.113
+    },
+    {
+      "name": "ginkaku_benihisago_muhurleme_signature_3",
+      "from": [
+        0.0044,
+        -0.2284,
+        -1.0771
+      ],
+      "size": [
+        0.1615,
+        0.3492,
+        0.1615
+      ],
+      "pivot": [
+        0.0,
+        -0.2284,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        9.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.821,
+      "amplitude": 0.0,
+      "phase": 4.798,
+      "emissive_only": true,
+      "birth": 0.2158,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.1048
+    }
+  ]
+}

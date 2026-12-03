@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "meiha_suzukaze_can_ruzgari_genjutsusu",
+  "npc": "meiha_suzukaze",
+  "technique": "Can Ruzgari Genjutsusu",
+  "kind": "STATUS",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.056,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/meiha_suzukaze.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_0",
+      "from": [
+        -0.7882,
+        -0.53,
+        0.0563
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        5.296,
+        -157.0,
+        4.668
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0071,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.1222
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_1",
+      "from": [
+        -0.1841,
+        -0.31,
+        -0.6299
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -10.215,
+        -294.0,
+        13.853
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0165,
+      "death": 1.0,
+      "fade_in": 0.0817,
+      "fade_out": 0.1493
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_2",
+      "from": [
+        -0.1726,
+        -0.09,
+        0.6186
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        10.555,
+        -71.0,
+        -21.185
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0177,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_3",
+      "from": [
+        -1.25,
+        0.13,
+        -0.5413
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -10.13,
+        -208.0,
+        21.002
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.0963
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_4",
+      "from": [
+        0.6618,
+        0.35,
+        -0.3899
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.705,
+        -345.0,
+        22.808
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0379,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.1537
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_5",
+      "from": [
+        -1.1089,
+        0.57,
+        1.0025
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -2.033,
+        -122.0,
+        24.235
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0317,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.1349
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_6",
+      "from": [
+        -0.7024,
+        0.79,
+        -1.5528
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -9.535,
+        -259.0,
+        -24.96
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0419,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_impact_trail_7",
+      "from": [
+        0.923,
+        1.01,
+        0.8757
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        8.89,
+        -36.0,
+        -9.97
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0478,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0151,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.161,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1407,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1127
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1574,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.1242
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1441,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.1224
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1497,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1359
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1873,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1318
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1677,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1609,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1929,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.1542
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1778,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1768,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.095
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1975,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_signature_0",
+      "from": [
+        0.9374,
+        0.4713,
+        0.0886
+      ],
+      "size": [
+        0.1052,
+        0.2117,
+        0.1052
+      ],
+      "pivot": [
+        0.0,
+        0.4713,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        97.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.172,
+      "amplitude": 0.0,
+      "phase": 0.142,
+      "emissive_only": true,
+      "birth": 0.1947,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1586
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_signature_1",
+      "from": [
+        -0.42,
+        0.9276,
+        0.8788
+      ],
+      "size": [
+        0.1009,
+        0.2093,
+        0.1009
+      ],
+      "pivot": [
+        0.0,
+        0.9276,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        61.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.06,
+      "amplitude": 0.0,
+      "phase": 1.949,
+      "emissive_only": true,
+      "birth": 0.1941,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "meiha_suzukaze_can_ruzgari_genjutsusu_signature_2",
+      "from": [
+        -0.6572,
+        -0.0487,
+        -0.8365
+      ],
+      "size": [
+        0.0909,
+        0.1581,
+        0.0909
+      ],
+      "pivot": [
+        0.0,
+        -0.0487,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        163.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.777,
+      "amplitude": 0.0,
+      "phase": 4.054,
+      "emissive_only": true,
+      "birth": 0.2148,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1228
+    }
+  ]
+}

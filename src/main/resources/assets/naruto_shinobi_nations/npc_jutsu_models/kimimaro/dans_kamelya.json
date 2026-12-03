@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "kimimaro_dans_kamelya",
+  "npc": "kimimaro",
+  "technique": "Dans: Kamelya",
+  "kind": "COMBO",
+  "theme": "POISON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.729,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kimimaro.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_0",
+      "from": [
+        -0.2123,
+        -0.53,
+        0.1973
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -0.553,
+        -48.0,
+        15.913
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0078,
+      "death": 1.0,
+      "fade_in": 0.0773,
+      "fade_out": 0.0821
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_1",
+      "from": [
+        -1.0578,
+        -0.31,
+        -0.1506
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        4.032,
+        -185.0,
+        -7.103
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1399
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_2",
+      "from": [
+        0.1189,
+        -0.09,
+        -0.5679
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -0.066,
+        -322.0,
+        -23.881
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0297,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.1013
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_3",
+      "from": [
+        -0.627,
+        0.13,
+        0.8284
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -5.318,
+        -99.0,
+        -4.648
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0155,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.0803
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_4",
+      "from": [
+        -1.1063,
+        0.35,
+        -1.0285
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        5.469,
+        -236.0,
+        23.549
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0167,
+      "death": 1.0,
+      "fade_in": 0.1072,
+      "fade_out": 0.1156
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_5",
+      "from": [
+        0.7867,
+        0.57,
+        0.1924
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -2.36,
+        -13.0,
+        -0.871
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0415,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1584
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_6",
+      "from": [
+        -1.7617,
+        0.79,
+        0.64
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -1.006,
+        -150.0,
+        13.07
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0369,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.0897
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_7",
+      "from": [
+        0.0053,
+        1.01,
+        -1.6875
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        0.883,
+        -287.0,
+        -17.851
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0288,
+      "death": 1.0,
+      "fade_in": 0.096,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_8",
+      "from": [
+        0.3266,
+        1.23,
+        1.5538
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        9.658,
+        -64.0,
+        -10.05
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0517,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.1069
+    },
+    {
+      "name": "kimimaro_dans_kamelya_impact_trail_9",
+      "from": [
+        -2.3658,
+        1.45,
+        -0.8239
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        9.589,
+        -201.0,
+        20.116
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1233
+    },
+    {
+      "name": "kimimaro_dans_kamelya_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0012,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1568,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1542,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.1004
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1401,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.1389
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1432,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1433
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.157,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.1077
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1527,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1772,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.099
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1901,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.0834
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1958,
+      "death": 1.0,
+      "fade_in": 0.0966,
+      "fade_out": 0.1292
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2042,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.0971
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2023,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.0868
+    },
+    {
+      "name": "kimimaro_dans_kamelya_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.199,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1318
+    },
+    {
+      "name": "kimimaro_dans_kamelya_signature_0",
+      "from": [
+        0.9304,
+        0.239,
+        -0.1146
+      ],
+      "size": [
+        0.137,
+        0.1815,
+        0.137
+      ],
+      "pivot": [
+        0.0,
+        0.239,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        1.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.827,
+      "amplitude": 0.0,
+      "phase": -0.046,
+      "emissive_only": true,
+      "birth": 0.2033,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.1116
+    },
+    {
+      "name": "kimimaro_dans_kamelya_signature_1",
+      "from": [
+        -0.1456,
+        0.6495,
+        0.9092
+      ],
+      "size": [
+        0.1785,
+        0.3554,
+        0.1785
+      ],
+      "pivot": [
+        0.0,
+        0.6495,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        19.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.288,
+      "amplitude": 0.0,
+      "phase": 1.627,
+      "emissive_only": true,
+      "birth": 0.2176,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.1194
+    },
+    {
+      "name": "kimimaro_dans_kamelya_signature_2",
+      "from": [
+        -1.0762,
+        0.9888,
+        -0.2366
+      ],
+      "size": [
+        0.1749,
+        0.2412,
+        0.1749
+      ],
+      "pivot": [
+        0.0,
+        0.9888,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        173.0,
+        -7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.743,
+      "amplitude": 0.0,
+      "phase": 3.291,
+      "emissive_only": true,
+      "birth": 0.2094,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1545
+    },
+    {
+      "name": "kimimaro_dans_kamelya_signature_3",
+      "from": [
+        -0.2121,
+        0.4871,
+        -1.0605
+      ],
+      "size": [
+        0.1412,
+        0.2953,
+        0.1412
+      ],
+      "pivot": [
+        0.0,
+        0.4871,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        91.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.192,
+      "amplitude": 0.0,
+      "phase": 4.57,
+      "emissive_only": true,
+      "birth": 0.2348,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.0886
+    }
+  ]
+}

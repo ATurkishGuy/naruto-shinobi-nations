@@ -1,0 +1,21 @@
+{
+ "loader": "forge:separate_transforms",
+ "gui_light": "front",
+ "base": {
+  "parent": "naruto_shinobi_nations:item/kiba_blades_3d"
+ },
+ "perspectives": {
+  "gui": {
+   "parent": "minecraft:item/handheld",
+   "textures": {
+    "layer0": "naruto_shinobi_nations:item/kiba_blades"
+   }
+  },
+  "fixed": {
+   "parent": "minecraft:item/handheld",
+   "textures": {
+    "layer0": "naruto_shinobi_nations:item/kiba_blades"
+   }
+  }
+ }
+}

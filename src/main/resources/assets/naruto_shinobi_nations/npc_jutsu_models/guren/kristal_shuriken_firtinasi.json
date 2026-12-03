@@ -1,0 +1,330 @@
+{
+  "format": 2,
+  "asset": "guren_kristal_shuriken_firtinasi",
+  "npc": "guren",
+  "technique": "Kristal Shuriken Firtinasi",
+  "kind": "PROJECTILE",
+  "theme": "CRYSTAL",
+  "blueprint": "volumetric_shuriken",
+  "scale": 0.374,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/guren.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "guren_kristal_shuriken_firtinasi_hub",
+      "from": [
+        -0.28,
+        -0.28,
+        -0.1
+      ],
+      "size": [
+        0.56,
+        0.56,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0124,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.13
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_blade_0",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0332,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.098
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_blade_1",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0387,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.104
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_blade_2",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0532,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_blade_3",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0574,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.1275
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_signature_0",
+      "from": [
+        1.1161,
+        0.7751,
+        0.1302
+      ],
+      "size": [
+        0.1176,
+        0.2381,
+        0.1176
+      ],
+      "pivot": [
+        0.0,
+        0.7751,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        99.0,
+        21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.046,
+      "amplitude": 0.0,
+      "phase": 0.16,
+      "emissive_only": true,
+      "birth": 0.1863,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.092
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_signature_1",
+      "from": [
+        -0.2103,
+        1.0977,
+        1.1026
+      ],
+      "size": [
+        0.1605,
+        0.318,
+        0.1605
+      ],
+      "pivot": [
+        0.0,
+        1.0977,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        64.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.472,
+      "amplitude": 0.0,
+      "phase": 1.68,
+      "emissive_only": true,
+      "birth": 0.1768,
+      "death": 1.0,
+      "fade_in": 0.1006,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_signature_2",
+      "from": [
+        -1.2733,
+        0.4613,
+        -0.2187
+      ],
+      "size": [
+        0.1805,
+        0.4186,
+        0.1805
+      ],
+      "pivot": [
+        0.0,
+        0.4613,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        55.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.997,
+      "amplitude": 0.0,
+      "phase": 3.25,
+      "emissive_only": true,
+      "birth": 0.2054,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1213
+    },
+    {
+      "name": "guren_kristal_shuriken_firtinasi_signature_3",
+      "from": [
+        -0.123,
+        0.4044,
+        -1.2773
+      ],
+      "size": [
+        0.1756,
+        0.2754,
+        0.1756
+      ],
+      "pivot": [
+        0.0,
+        0.4044,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        23.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.129,
+      "amplitude": 0.0,
+      "phase": 4.683,
+      "emissive_only": true,
+      "birth": 0.193,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1304
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "natsuhi_yildiz_chakra_ejderhasi",
+  "npc": "natsuhi",
+  "technique": "Yildiz Chakra Ejderhasi",
+  "kind": "SUMMON",
+  "theme": "WEAPON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/natsuhi.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0076,
+      "death": 1.0,
+      "fade_in": 0.0707,
+      "fade_out": 0.0945
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0015,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0414,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1561
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0583,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0816,
+      "death": 1.0,
+      "fade_in": 0.0969,
+      "fade_out": 0.1096
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1002,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.0856
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_signature_0",
+      "from": [
+        0.9179,
+        0.5315,
+        -0.1746
+      ],
+      "size": [
+        0.1547,
+        0.1739,
+        0.1547
+      ],
+      "pivot": [
+        0.0,
+        0.5315,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        170.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.608,
+      "amplitude": 0.0,
+      "phase": -0.097,
+      "emissive_only": true,
+      "birth": 0.1814,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_signature_1",
+      "from": [
+        -0.1348,
+        0.963,
+        0.9258
+      ],
+      "size": [
+        0.1445,
+        0.1712,
+        0.1445
+      ],
+      "pivot": [
+        0.0,
+        0.963,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        74.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.352,
+      "amplitude": 0.0,
+      "phase": 1.633,
+      "emissive_only": true,
+      "birth": 0.1726,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_signature_2",
+      "from": [
+        -1.0839,
+        1.0112,
+        -0.21
+      ],
+      "size": [
+        0.1821,
+        0.2417,
+        0.1821
+      ],
+      "pivot": [
+        0.0,
+        1.0112,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        50.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.499,
+      "amplitude": 0.0,
+      "phase": 3.261,
+      "emissive_only": true,
+      "birth": 0.1986,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "natsuhi_yildiz_chakra_ejderhasi_signature_3",
+      "from": [
+        -0.0772,
+        -0.3493,
+        -1.0547
+      ],
+      "size": [
+        0.1099,
+        0.1969,
+        0.1099
+      ],
+      "pivot": [
+        0.0,
+        -0.3493,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        59.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.432,
+      "amplitude": 0.0,
+      "phase": 4.69,
+      "emissive_only": true,
+      "birth": 0.2203,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.1079
+    }
+  ]
+}

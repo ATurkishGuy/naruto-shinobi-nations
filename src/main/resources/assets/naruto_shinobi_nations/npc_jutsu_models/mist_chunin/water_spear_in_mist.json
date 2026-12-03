@@ -1,0 +1,228 @@
+{
+  "format": 2,
+  "asset": "mist_chunin_water_spear_in_mist",
+  "npc": "mist_chunin",
+  "technique": "Water Spear in Mist",
+  "kind": "AREA",
+  "theme": "WATER",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mist_chunin.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "mist_chunin_water_spear_in_mist_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0019,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.085
+    },
+    {
+      "name": "mist_chunin_water_spear_in_mist_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0352,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.1265
+    },
+    {
+      "name": "mist_chunin_water_spear_in_mist_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.4
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.08
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0597,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "mist_chunin_water_spear_in_mist_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.304
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.092
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0894,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.1325
+    },
+    {
+      "name": "mist_chunin_water_spear_in_mist_signature_0",
+      "from": [
+        0.8834,
+        0.0012,
+        -0.1734
+      ],
+      "size": [
+        0.1195,
+        0.2677,
+        0.1195
+      ],
+      "pivot": [
+        0.0,
+        0.0012,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        98.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.968,
+      "amplitude": 0.0,
+      "phase": -0.12,
+      "emissive_only": true,
+      "birth": 0.1633,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.0922
+    },
+    {
+      "name": "mist_chunin_water_spear_in_mist_signature_1",
+      "from": [
+        -0.992,
+        0.0837,
+        0.0533
+      ],
+      "size": [
+        0.0947,
+        0.1552,
+        0.0947
+      ],
+      "pivot": [
+        0.0,
+        0.0837,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        95.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.041,
+      "amplitude": 0.0,
+      "phase": 3.035,
+      "emissive_only": true,
+      "birth": 0.195,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.1119
+    }
+  ]
+}

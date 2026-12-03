@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "stone_jonin_great_water_shot",
+  "npc": "stone_jonin",
+  "technique": "Great Water Shot",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.705,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/stone_jonin.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "stone_jonin_great_water_shot_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0056,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0068,
+      "death": 1.0,
+      "fade_in": 0.0918,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0194,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0167,
+      "death": 1.0,
+      "fade_in": 0.0765,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0252,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.1033
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0196,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.081
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0347,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.0826
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0308,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0367,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0258,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.081
+    },
+    {
+      "name": "stone_jonin_great_water_shot_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0485,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0451,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.1178
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0573,
+      "death": 1.0,
+      "fade_in": 0.0657,
+      "fade_out": 0.1096
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0428,
+      "death": 1.0,
+      "fade_in": 0.0832,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0413,
+      "death": 1.0,
+      "fade_in": 0.1028,
+      "fade_out": 0.1293
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0447,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.1538
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0497,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1437
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0646,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.1419
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0703,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1493
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0755,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "stone_jonin_great_water_shot_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0813,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1506
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0821,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.1116
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0645,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.1541
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0782,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.0837
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.087,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0795,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0751,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1241
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0992,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1362
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0933,
+      "death": 1.0,
+      "fade_in": 0.0687,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0837,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.086
+    },
+    {
+      "name": "stone_jonin_great_water_shot_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0952,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "stone_jonin_great_water_shot_signature_0",
+      "from": [
+        0.957,
+        -0.2436,
+        0.0046
+      ],
+      "size": [
+        0.1217,
+        0.1644,
+        0.1217
+      ],
+      "pivot": [
+        0.0,
+        -0.2436,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        33.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.945,
+      "amplitude": 0.0,
+      "phase": 0.064,
+      "emissive_only": true,
+      "birth": 0.2237,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "stone_jonin_great_water_shot_signature_1",
+      "from": [
+        -0.1775,
+        0.9835,
+        0.9241
+      ],
+      "size": [
+        0.1848,
+        0.32,
+        0.1848
+      ],
+      "pivot": [
+        0.0,
+        0.9835,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        177.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.854,
+      "amplitude": 0.0,
+      "phase": 1.654,
+      "emissive_only": true,
+      "birth": 0.2271,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "stone_jonin_great_water_shot_signature_2",
+      "from": [
+        -1.0883,
+        1.0389,
+        -0.1693
+      ],
+      "size": [
+        0.1457,
+        0.1797,
+        0.1457
+      ],
+      "pivot": [
+        0.0,
+        1.0389,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        121.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.81,
+      "amplitude": 0.0,
+      "phase": 3.236,
+      "emissive_only": true,
+      "birth": 0.2105,
+      "death": 1.0,
+      "fade_in": 0.1006,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "stone_jonin_great_water_shot_signature_3",
+      "from": [
+        -0.0301,
+        -0.0463,
+        -1.0902
+      ],
+      "size": [
+        0.142,
+        0.1937,
+        0.142
+      ],
+      "pivot": [
+        0.0,
+        -0.0463,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        134.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.748,
+      "amplitude": 0.0,
+      "phase": 4.753,
+      "emissive_only": true,
+      "birth": 0.2113,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1031
+    }
+  ]
+}

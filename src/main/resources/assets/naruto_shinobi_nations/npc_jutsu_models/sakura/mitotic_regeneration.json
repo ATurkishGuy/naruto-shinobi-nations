@@ -1,0 +1,1486 @@
+{
+  "format": 2,
+  "asset": "sakura_mitotic_regeneration",
+  "npc": "sakura",
+  "technique": "Mitotic Regeneration",
+  "kind": "FORM",
+  "theme": "CHAKRA",
+  "blueprint": "body_bound_chakra_form",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sakura.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "sakura_mitotic_regeneration_chest",
+      "from": [
+        -0.493,
+        0.15,
+        -0.2975
+      ],
+      "size": [
+        0.986,
+        0.8075,
+        0.595
+      ],
+      "pivot": [
+        0.0,
+        0.5537,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.2,
+      "amplitude": 0.035,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0165,
+      "death": 1.0,
+      "fade_in": 0.0791,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "sakura_mitotic_regeneration_helmet",
+      "from": [
+        -0.357,
+        0.952,
+        -0.323
+      ],
+      "size": [
+        0.714,
+        0.612,
+        0.646
+      ],
+      "pivot": [
+        0.0,
+        1.258,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.1,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1048
+    },
+    {
+      "name": "sakura_mitotic_regeneration_shoulder_-1",
+      "from": [
+        -0.527,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        -0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0273,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "sakura_mitotic_regeneration_arm_-1",
+      "from": [
+        -0.663,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        -0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.0178,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.1378
+    },
+    {
+      "name": "sakura_mitotic_regeneration_eye_-1",
+      "from": [
+        -0.187,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        -0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0354,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.0937
+    },
+    {
+      "name": "sakura_mitotic_regeneration_shoulder_1",
+      "from": [
+        0.272,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0414,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "sakura_mitotic_regeneration_arm_1",
+      "from": [
+        0.459,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0265,
+      "death": 1.0,
+      "fade_in": 0.0913,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "sakura_mitotic_regeneration_eye_1",
+      "from": [
+        0.119,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0437,
+      "death": 1.0,
+      "fade_in": 0.0969,
+      "fade_out": 0.1542
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_0_0",
+      "from": [
+        0.544,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0536,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1386
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_0_1",
+      "from": [
+        0.255,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0575,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.13
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_0_2",
+      "from": [
+        -0.323,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0384,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_0_3",
+      "from": [
+        -0.612,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0646,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1029
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_0_4",
+      "from": [
+        -0.323,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0534,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_0_5",
+      "from": [
+        0.255,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0632,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_1_0",
+      "from": [
+        0.5227,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0684,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.1389
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_1_1",
+      "from": [
+        0.2444,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0658,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.157
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_1_2",
+      "from": [
+        -0.3124,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0827,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.102
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_1_3",
+      "from": [
+        -0.5907,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0639,
+      "death": 1.0,
+      "fade_in": 0.077,
+      "fade_out": 0.0802
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_1_4",
+      "from": [
+        -0.3124,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0887,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.1335
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_1_5",
+      "from": [
+        0.2444,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.082,
+      "death": 1.0,
+      "fade_in": 0.055,
+      "fade_out": 0.1039
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_2_0",
+      "from": [
+        0.5015,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0967,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1505
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_2_1",
+      "from": [
+        0.2338,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.084,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_2_2",
+      "from": [
+        -0.3017,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0938,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.1599
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_2_3",
+      "from": [
+        -0.5695,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0877,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_2_4",
+      "from": [
+        -0.3018,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.101,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1587
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_2_5",
+      "from": [
+        0.2338,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1038,
+      "death": 1.0,
+      "fade_in": 0.0832,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_3_0",
+      "from": [
+        0.4802,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0999,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_3_1",
+      "from": [
+        0.2231,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1062,
+      "death": 1.0,
+      "fade_in": 0.0581,
+      "fade_out": 0.1499
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_3_2",
+      "from": [
+        -0.2911,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1107,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_3_3",
+      "from": [
+        -0.5483,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1208,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1097
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_3_4",
+      "from": [
+        -0.2911,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1126,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_3_5",
+      "from": [
+        0.2231,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1323,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.15
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_4_0",
+      "from": [
+        0.459,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1267,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_4_1",
+      "from": [
+        0.2125,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1357,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1368
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_4_2",
+      "from": [
+        -0.2805,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1495,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.1089
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_4_3",
+      "from": [
+        -0.527,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1446,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_4_4",
+      "from": [
+        -0.2805,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1569,
+      "death": 1.0,
+      "fade_in": 0.0956,
+      "fade_out": 0.1535
+    },
+    {
+      "name": "sakura_mitotic_regeneration_rib_4_5",
+      "from": [
+        0.2125,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1395,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.0817
+    },
+    {
+      "name": "sakura_mitotic_regeneration_signature_0",
+      "from": [
+        0.9424,
+        0.0914,
+        -0.1965
+      ],
+      "size": [
+        0.1393,
+        0.1788,
+        0.1393
+      ],
+      "pivot": [
+        0.0,
+        0.0914,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        106.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.179,
+      "amplitude": 0.0,
+      "phase": -0.125,
+      "emissive_only": true,
+      "birth": 0.2061,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "sakura_mitotic_regeneration_signature_1",
+      "from": [
+        0.2871,
+        0.7442,
+        0.8716
+      ],
+      "size": [
+        0.1601,
+        0.3084,
+        0.1601
+      ],
+      "pivot": [
+        0.0,
+        0.7442,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        43.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.831,
+      "amplitude": 0.0,
+      "phase": 1.203,
+      "emissive_only": true,
+      "birth": 0.2007,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.116
+    },
+    {
+      "name": "sakura_mitotic_regeneration_signature_2",
+      "from": [
+        -0.8897,
+        0.361,
+        0.5309
+      ],
+      "size": [
+        0.1084,
+        0.1971,
+        0.1084
+      ],
+      "pivot": [
+        0.0,
+        0.361,
+        0.0
+      ],
+      "rotation": [
+        -15.0,
+        29.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.795,
+      "amplitude": 0.0,
+      "phase": 2.531,
+      "emissive_only": true,
+      "birth": 0.2212,
+      "death": 1.0,
+      "fade_in": 0.0886,
+      "fade_out": 0.1287
+    },
+    {
+      "name": "sakura_mitotic_regeneration_signature_3",
+      "from": [
+        -0.7988,
+        1.0434,
+        -0.7662
+      ],
+      "size": [
+        0.1228,
+        0.2549,
+        0.1228
+      ],
+      "pivot": [
+        0.0,
+        1.0434,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        54.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.142,
+      "amplitude": 0.0,
+      "phase": 3.904,
+      "emissive_only": true,
+      "birth": 0.2301,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "sakura_mitotic_regeneration_signature_4",
+      "from": [
+        0.2393,
+        0.6614,
+        -1.0557
+      ],
+      "size": [
+        0.181,
+        0.3705,
+        0.181
+      ],
+      "pivot": [
+        0.0,
+        0.6614,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        68.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.97,
+      "amplitude": 0.0,
+      "phase": 5.042,
+      "emissive_only": true,
+      "birth": 0.2081,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.1032
+    }
+  ]
+}

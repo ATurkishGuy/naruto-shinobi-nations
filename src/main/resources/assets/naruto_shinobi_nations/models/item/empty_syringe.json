@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "naruto_shinobi_nations:item/empty_syringe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "naruto_shinobi_nations:fill": 0.32
+      },
+      "model": "naruto_shinobi_nations:item/empty_syringe_fill_1"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:fill": 0.66
+      },
+      "model": "naruto_shinobi_nations:item/empty_syringe_fill_2"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:fill": 0.99
+      },
+      "model": "naruto_shinobi_nations:item/empty_syringe_fill_3"
+    }
+  ]
+}

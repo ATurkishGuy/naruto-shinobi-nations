@@ -1,0 +1,1724 @@
+{
+  "format": 2,
+  "asset": "tsunade_hundred_healings",
+  "npc": "tsunade",
+  "technique": "Hundred Healings",
+  "kind": "FORM",
+  "theme": "CHAKRA",
+  "blueprint": "body_bound_chakra_form",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tsunade.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "tsunade_hundred_healings_chest",
+      "from": [
+        -0.493,
+        0.15,
+        -0.2975
+      ],
+      "size": [
+        0.986,
+        0.8075,
+        0.595
+      ],
+      "pivot": [
+        0.0,
+        0.5537,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.2,
+      "amplitude": 0.035,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0021,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "tsunade_hundred_healings_helmet",
+      "from": [
+        -0.357,
+        0.952,
+        -0.323
+      ],
+      "size": [
+        0.714,
+        0.612,
+        0.646
+      ],
+      "pivot": [
+        0.0,
+        1.258,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.1,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0119,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "tsunade_hundred_healings_shoulder_-1",
+      "from": [
+        -0.527,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        -0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0285,
+      "death": 1.0,
+      "fade_in": 0.0785,
+      "fade_out": 0.1405
+    },
+    {
+      "name": "tsunade_hundred_healings_arm_-1",
+      "from": [
+        -0.663,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        -0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.0316,
+      "death": 1.0,
+      "fade_in": 0.1013,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "tsunade_hundred_healings_eye_-1",
+      "from": [
+        -0.187,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        -0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0155,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1487
+    },
+    {
+      "name": "tsunade_hundred_healings_shoulder_1",
+      "from": [
+        0.272,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0343,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.0944
+    },
+    {
+      "name": "tsunade_hundred_healings_arm_1",
+      "from": [
+        0.459,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.04,
+      "death": 1.0,
+      "fade_in": 0.0817,
+      "fade_out": 0.1585
+    },
+    {
+      "name": "tsunade_hundred_healings_eye_1",
+      "from": [
+        0.119,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0297,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.1538
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_0_0",
+      "from": [
+        0.544,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.049,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.1562
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_0_1",
+      "from": [
+        0.255,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0347,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.0842
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_0_2",
+      "from": [
+        -0.323,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0478,
+      "death": 1.0,
+      "fade_in": 0.064,
+      "fade_out": 0.1463
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_0_3",
+      "from": [
+        -0.612,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_0_4",
+      "from": [
+        -0.323,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0444,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.1337
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_0_5",
+      "from": [
+        0.255,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0572,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_1_0",
+      "from": [
+        0.5227,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0661,
+      "death": 1.0,
+      "fade_in": 0.0841,
+      "fade_out": 0.1101
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_1_1",
+      "from": [
+        0.2444,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0579,
+      "death": 1.0,
+      "fade_in": 0.0848,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_1_2",
+      "from": [
+        -0.3124,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0553,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1095
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_1_3",
+      "from": [
+        -0.5907,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.055,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1017
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_1_4",
+      "from": [
+        -0.3124,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.077,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_1_5",
+      "from": [
+        0.2444,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0609,
+      "death": 1.0,
+      "fade_in": 0.0881,
+      "fade_out": 0.158
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_2_0",
+      "from": [
+        0.5015,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0741,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.126
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_2_1",
+      "from": [
+        0.2338,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_2_2",
+      "from": [
+        -0.3017,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0879,
+      "death": 1.0,
+      "fade_in": 0.1018,
+      "fade_out": 0.0859
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_2_3",
+      "from": [
+        -0.5695,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0968,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.0911
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_2_4",
+      "from": [
+        -0.3018,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0833,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.157
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_2_5",
+      "from": [
+        0.2338,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0844,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.141
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_3_0",
+      "from": [
+        0.4802,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0851,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_3_1",
+      "from": [
+        0.2231,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.106,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.0891
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_3_2",
+      "from": [
+        -0.2911,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0915,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_3_3",
+      "from": [
+        -0.5483,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0998,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_3_4",
+      "from": [
+        -0.2911,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1058,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_3_5",
+      "from": [
+        0.2231,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1211,
+      "death": 1.0,
+      "fade_in": 0.0601,
+      "fade_out": 0.1334
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_4_0",
+      "from": [
+        0.459,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.126,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.1311
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_4_1",
+      "from": [
+        0.2125,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.126,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.1302
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_4_2",
+      "from": [
+        -0.2805,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1111,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.1505
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_4_3",
+      "from": [
+        -0.527,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1219,
+      "death": 1.0,
+      "fade_in": 0.0881,
+      "fade_out": 0.1513
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_4_4",
+      "from": [
+        -0.2805,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.12,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.1511
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_4_5",
+      "from": [
+        0.2125,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1433,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_5_0",
+      "from": [
+        0.4377,
+        0.666,
+        -0.2174
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1415,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_5_1",
+      "from": [
+        0.2019,
+        0.666,
+        0.1912
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1436,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.0857
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_5_2",
+      "from": [
+        -0.2699,
+        0.666,
+        0.1912
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1302,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1416
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_5_3",
+      "from": [
+        -0.5058,
+        0.666,
+        -0.2174
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1466,
+      "death": 1.0,
+      "fade_in": 0.0964,
+      "fade_out": 0.1499
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_5_4",
+      "from": [
+        -0.2699,
+        0.666,
+        -0.6259
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1459,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "tsunade_hundred_healings_rib_5_5",
+      "from": [
+        0.2019,
+        0.666,
+        -0.6259
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1561,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.143
+    },
+    {
+      "name": "tsunade_hundred_healings_signature_0",
+      "from": [
+        0.9654,
+        0.1605,
+        -0.1185
+      ],
+      "size": [
+        0.1049,
+        0.179,
+        0.1049
+      ],
+      "pivot": [
+        0.0,
+        0.1605,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        60.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.526,
+      "amplitude": 0.0,
+      "phase": -0.065,
+      "emissive_only": true,
+      "birth": 0.2021,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.1159
+    },
+    {
+      "name": "tsunade_hundred_healings_signature_1",
+      "from": [
+        0.5615,
+        0.201,
+        0.7409
+      ],
+      "size": [
+        0.1289,
+        0.2306,
+        0.1289
+      ],
+      "pivot": [
+        0.0,
+        0.201,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        72.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.517,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": true,
+      "birth": 0.2047,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1017
+    },
+    {
+      "name": "tsunade_hundred_healings_signature_2",
+      "from": [
+        -0.5404,
+        0.7317,
+        0.8403
+      ],
+      "size": [
+        0.1178,
+        0.241,
+        0.1178
+      ],
+      "pivot": [
+        0.0,
+        0.7317,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        173.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.105,
+      "amplitude": 0.0,
+      "phase": 2.062,
+      "emissive_only": true,
+      "birth": 0.2191,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "tsunade_hundred_healings_signature_3",
+      "from": [
+        -1.061,
+        -0.2026,
+        0.0812
+      ],
+      "size": [
+        0.0987,
+        0.2342,
+        0.0987
+      ],
+      "pivot": [
+        0.0,
+        -0.2026,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        159.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.673,
+      "amplitude": 0.0,
+      "phase": 3.013,
+      "emissive_only": true,
+      "birth": 0.2274,
+      "death": 1.0,
+      "fade_in": 0.0878,
+      "fade_out": 0.0942
+    },
+    {
+      "name": "tsunade_hundred_healings_signature_4",
+      "from": [
+        -0.5242,
+        0.7265,
+        -0.9475
+      ],
+      "size": [
+        0.0928,
+        0.165,
+        0.0928
+      ],
+      "pivot": [
+        0.0,
+        0.7265,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        113.0,
+        21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.335,
+      "amplitude": 0.0,
+      "phase": 4.225,
+      "emissive_only": true,
+      "birth": 0.2057,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "tsunade_hundred_healings_signature_5",
+      "from": [
+        0.4971,
+        0.9633,
+        -0.915
+      ],
+      "size": [
+        0.1235,
+        0.1441,
+        0.1235
+      ],
+      "pivot": [
+        0.0,
+        0.9633,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        2.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.712,
+      "amplitude": 0.0,
+      "phase": 5.292,
+      "emissive_only": true,
+      "birth": 0.2179,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.0817
+    }
+  ]
+}

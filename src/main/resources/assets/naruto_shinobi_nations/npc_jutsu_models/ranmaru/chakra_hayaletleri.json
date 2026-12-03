@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "ranmaru_chakra_hayaletleri",
+  "npc": "ranmaru",
+  "technique": "Chakra Hayaletleri",
+  "kind": "SUMMON",
+  "theme": "WEAPON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ranmaru.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "ranmaru_chakra_hayaletleri_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0119,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.147
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0208,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1322
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0506,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.089
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0707,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0698,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1491
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1045,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_signature_0",
+      "from": [
+        0.9274,
+        0.0095,
+        -0.2326
+      ],
+      "size": [
+        0.1143,
+        0.245,
+        0.1143
+      ],
+      "pivot": [
+        0.0,
+        0.0095,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        20.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.924,
+      "amplitude": 0.0,
+      "phase": -0.176,
+      "emissive_only": true,
+      "birth": 0.1912,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.114
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_signature_1",
+      "from": [
+        0.0794,
+        -0.1392,
+        0.9164
+      ],
+      "size": [
+        0.1442,
+        0.2562,
+        0.1442
+      ],
+      "pivot": [
+        0.0,
+        -0.1392,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        39.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.193,
+      "amplitude": 0.0,
+      "phase": 1.419,
+      "emissive_only": true,
+      "birth": 0.1781,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.0859
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_signature_2",
+      "from": [
+        -1.084,
+        -0.0897,
+        0.0413
+      ],
+      "size": [
+        0.1861,
+        0.2878,
+        0.1861
+      ],
+      "pivot": [
+        0.0,
+        -0.0897,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        10.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.793,
+      "amplitude": 0.0,
+      "phase": 3.007,
+      "emissive_only": true,
+      "birth": 0.1787,
+      "death": 1.0,
+      "fade_in": 0.0854,
+      "fade_out": 0.14
+    },
+    {
+      "name": "ranmaru_chakra_hayaletleri_signature_3",
+      "from": [
+        0.0272,
+        -0.1156,
+        -1.0846
+      ],
+      "size": [
+        0.1833,
+        0.2147,
+        0.1833
+      ],
+      "pivot": [
+        0.0,
+        -0.1156,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        111.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.119,
+      "amplitude": 0.0,
+      "phase": 4.832,
+      "emissive_only": true,
+      "birth": 0.2235,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.0993
+    }
+  ]
+}

@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "gozu_demir_omuz_hucumu",
+  "npc": "gozu",
+  "technique": "Demir Omuz Hucumu",
+  "kind": "TELEPORT",
+  "theme": "WEAPON",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.343,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/gozu.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0019,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.1001
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0073,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1291
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0284,
+      "death": 1.0,
+      "fade_in": 0.0731,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0256,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0267,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0205,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.1296
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0241,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.1254
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0252,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0299,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.1533
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0375,
+      "death": 1.0,
+      "fade_in": 0.0795,
+      "fade_out": 0.138
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0449,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.043,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0353,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.0842
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1422
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0487,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.1096
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.046,
+      "death": 1.0,
+      "fade_in": 0.0884,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.049,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0554,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1435
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0517,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.1046
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0722,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.1238
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0563,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0723,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0681,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0879,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0088,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0053,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0143,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.158
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0002,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1436
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0101,
+      "death": 1.0,
+      "fade_in": 0.0835,
+      "fade_out": 0.0819
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0245,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0083,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1126
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0108,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.1202
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_signature_0",
+      "from": [
+        1.2605,
+        -0.242,
+        0.1465
+      ],
+      "size": [
+        0.1435,
+        0.2298,
+        0.1435
+      ],
+      "pivot": [
+        0.0,
+        -0.242,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        136.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.171,
+      "amplitude": 0.0,
+      "phase": 0.162,
+      "emissive_only": true,
+      "birth": 0.1968,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.1496
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_signature_1",
+      "from": [
+        -0.0629,
+        0.26,
+        1.2759
+      ],
+      "size": [
+        0.1481,
+        0.1676,
+        0.1481
+      ],
+      "pivot": [
+        0.0,
+        0.26,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        146.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.277,
+      "amplitude": 0.0,
+      "phase": 1.563,
+      "emissive_only": true,
+      "birth": 0.2131,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1255
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_signature_2",
+      "from": [
+        -1.3986,
+        0.395,
+        -0.0033
+      ],
+      "size": [
+        0.0987,
+        0.1588,
+        0.0987
+      ],
+      "pivot": [
+        0.0,
+        0.395,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        65.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.645,
+      "amplitude": 0.0,
+      "phase": 3.107,
+      "emissive_only": true,
+      "birth": 0.2143,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1445
+    },
+    {
+      "name": "gozu_demir_omuz_hucumu_signature_3",
+      "from": [
+        -0.0678,
+        0.2175,
+        -1.4045
+      ],
+      "size": [
+        0.1092,
+        0.2286,
+        0.1092
+      ],
+      "pivot": [
+        0.0,
+        0.2175,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        156.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.829,
+      "amplitude": 0.0,
+      "phase": 4.703,
+      "emissive_only": true,
+      "birth": 0.1981,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.1368
+    }
+  ]
+}

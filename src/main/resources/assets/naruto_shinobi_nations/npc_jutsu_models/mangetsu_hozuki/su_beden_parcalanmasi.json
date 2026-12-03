@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "mangetsu_hozuki_su_beden_parcalanmasi",
+  "npc": "mangetsu_hozuki",
+  "technique": "Su Beden Parcalanmasi",
+  "kind": "TELEPORT",
+  "theme": "WATER",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.361,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mangetsu_hozuki.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0239,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1147
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1376
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0097,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1007
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0134,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.0904
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0197,
+      "death": 1.0,
+      "fade_in": 0.0983,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0258,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0319,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1378
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0252,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.1194
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0421,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0313,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1084
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0337,
+      "death": 1.0,
+      "fade_in": 0.1087,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.052,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.1486
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0479,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.0831
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0625,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.0832
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.06,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.05,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.0931
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0573,
+      "death": 1.0,
+      "fade_in": 0.068,
+      "fade_out": 0.1035
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0717,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0664,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.1171
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0663,
+      "death": 1.0,
+      "fade_in": 0.0969,
+      "fade_out": 0.0977
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.077,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.0861
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.086,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.1125
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0778,
+      "death": 1.0,
+      "fade_in": 0.0674,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0119,
+      "death": 1.0,
+      "fade_in": 0.0953,
+      "fade_out": 0.1329
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0165,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1158
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0139,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0031,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1512
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0129,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1438
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0034,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1389
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0218,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.1535
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_signature_0",
+      "from": [
+        1.2837,
+        0.651,
+        0.1792
+      ],
+      "size": [
+        0.0944,
+        0.1916,
+        0.0944
+      ],
+      "pivot": [
+        0.0,
+        0.651,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        30.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.52,
+      "amplitude": 0.0,
+      "phase": 0.168,
+      "emissive_only": true,
+      "birth": 0.2164,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_signature_1",
+      "from": [
+        -0.0466,
+        -0.222,
+        1.2848
+      ],
+      "size": [
+        0.1301,
+        0.2195,
+        0.1301
+      ],
+      "pivot": [
+        0.0,
+        -0.222,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        76.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.66,
+      "amplitude": 0.0,
+      "phase": 1.557,
+      "emissive_only": true,
+      "birth": 0.2255,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1417
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_signature_2",
+      "from": [
+        -1.4143,
+        0.8827,
+        -0.2315
+      ],
+      "size": [
+        0.1471,
+        0.2425,
+        0.1471
+      ],
+      "pivot": [
+        0.0,
+        0.8827,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        70.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.976,
+      "amplitude": 0.0,
+      "phase": 3.259,
+      "emissive_only": true,
+      "birth": 0.2206,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1598
+    },
+    {
+      "name": "mangetsu_hozuki_su_beden_parcalanmasi_signature_3",
+      "from": [
+        -0.2662,
+        0.5816,
+        -1.3731
+      ],
+      "size": [
+        0.0837,
+        0.1534,
+        0.0837
+      ],
+      "pivot": [
+        0.0,
+        0.5816,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        144.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.206,
+      "amplitude": 0.0,
+      "phase": 4.545,
+      "emissive_only": true,
+      "birth": 0.2324,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.089
+    }
+  ]
+}

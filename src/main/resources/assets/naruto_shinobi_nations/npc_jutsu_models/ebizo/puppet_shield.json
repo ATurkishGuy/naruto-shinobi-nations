@@ -1,0 +1,772 @@
+{
+  "format": 2,
+  "asset": "ebizo_puppet_shield",
+  "npc": "ebizo",
+  "technique": "Puppet Shield",
+  "kind": "BARRIER",
+  "theme": "POISON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ebizo.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "ebizo_puppet_shield_body_0",
+      "from": [
+        -1.13,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -0.85,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0039,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "ebizo_puppet_shield_head_0",
+      "from": [
+        -1.08,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -0.85,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0238,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.0819
+    },
+    {
+      "name": "ebizo_puppet_shield_arm_0_-1",
+      "from": [
+        -1.19,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.17,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0368,
+      "death": 1.0,
+      "fade_in": 0.0896,
+      "fade_out": 0.1161
+    },
+    {
+      "name": "ebizo_puppet_shield_leg_0_-1",
+      "from": [
+        -1.0,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.99,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0369,
+      "death": 1.0,
+      "fade_in": 0.0878,
+      "fade_out": 0.111
+    },
+    {
+      "name": "ebizo_puppet_shield_arm_0_1",
+      "from": [
+        -0.65,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.53,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0511,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.117
+    },
+    {
+      "name": "ebizo_puppet_shield_leg_0_1",
+      "from": [
+        -0.83,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.71,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0419,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1154
+    },
+    {
+      "name": "ebizo_puppet_shield_body_1",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0132,
+      "death": 1.0,
+      "fade_in": 0.055,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "ebizo_puppet_shield_head_1",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0005,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.1428
+    },
+    {
+      "name": "ebizo_puppet_shield_arm_1_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0732,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.1265
+    },
+    {
+      "name": "ebizo_puppet_shield_leg_1_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0765,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1145
+    },
+    {
+      "name": "ebizo_puppet_shield_arm_1_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0913,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "ebizo_puppet_shield_leg_1_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0809,
+      "death": 1.0,
+      "fade_in": 0.0551,
+      "fade_out": 0.0923
+    },
+    {
+      "name": "ebizo_puppet_shield_body_2",
+      "from": [
+        0.57,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.85,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0182,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.1389
+    },
+    {
+      "name": "ebizo_puppet_shield_head_2",
+      "from": [
+        0.62,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.85,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0013,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.1265
+    },
+    {
+      "name": "ebizo_puppet_shield_arm_2_-1",
+      "from": [
+        0.51,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.53,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.1037,
+      "death": 1.0,
+      "fade_in": 0.1006,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "ebizo_puppet_shield_leg_2_-1",
+      "from": [
+        0.7,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.71,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.1275,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.0838
+    },
+    {
+      "name": "ebizo_puppet_shield_arm_2_1",
+      "from": [
+        1.05,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.17,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.1207,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "ebizo_puppet_shield_leg_2_1",
+      "from": [
+        0.87,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.99,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.1368,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "ebizo_puppet_shield_signature_0",
+      "from": [
+        1.5908,
+        0.8786,
+        -0.0871
+      ],
+      "size": [
+        0.118,
+        0.1858,
+        0.118
+      ],
+      "pivot": [
+        0.0,
+        0.8786,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        15.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.198,
+      "amplitude": 0.0,
+      "phase": -0.017,
+      "emissive_only": true,
+      "birth": 0.1888,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "ebizo_puppet_shield_signature_1",
+      "from": [
+        0.198,
+        0.4024,
+        1.5872
+      ],
+      "size": [
+        0.0896,
+        0.1602,
+        0.0896
+      ],
+      "pivot": [
+        0.0,
+        0.4024,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        119.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.143,
+      "amplitude": 0.0,
+      "phase": 1.423,
+      "emissive_only": true,
+      "birth": 0.1986,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.0817
+    },
+    {
+      "name": "ebizo_puppet_shield_signature_2",
+      "from": [
+        -1.6817,
+        0.1455,
+        -0.267
+      ],
+      "size": [
+        0.093,
+        0.2075,
+        0.093
+      ],
+      "pivot": [
+        0.0,
+        0.1455,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        8.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.163,
+      "amplitude": 0.0,
+      "phase": 3.276,
+      "emissive_only": true,
+      "birth": 0.2262,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1224
+    },
+    {
+      "name": "ebizo_puppet_shield_signature_3",
+      "from": [
+        0.2397,
+        0.4556,
+        -1.6728
+      ],
+      "size": [
+        0.0963,
+        0.1336,
+        0.0963
+      ],
+      "pivot": [
+        0.0,
+        0.4556,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        100.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.959,
+      "amplitude": 0.0,
+      "phase": 4.888,
+      "emissive_only": true,
+      "birth": 0.1958,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1314
+    }
+  ]
+}

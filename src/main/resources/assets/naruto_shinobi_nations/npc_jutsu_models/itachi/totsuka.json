@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "itachi_totsuka",
+  "npc": "itachi",
+  "technique": "Totsuka",
+  "kind": "COMBO",
+  "theme": "SHADOW",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.66,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/itachi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "itachi_totsuka_impact_trail_0",
+      "from": [
+        -0.0861,
+        -0.53,
+        -0.0305
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        5.784,
+        -10.0,
+        17.8
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0188,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_1",
+      "from": [
+        -0.9664,
+        -0.31,
+        0.2159
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -3.262,
+        -147.0,
+        19.721
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0076,
+      "death": 1.0,
+      "fade_in": 0.0977,
+      "fade_out": 0.1435
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_2",
+      "from": [
+        -0.2961,
+        -0.09,
+        -0.8374
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -4.707,
+        -284.0,
+        -12.163
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0208,
+      "death": 1.0,
+      "fade_in": 0.0676,
+      "fade_out": 0.1564
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_3",
+      "from": [
+        -0.0243,
+        0.13,
+        0.7221
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -13.99,
+        -61.0,
+        24.632
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0331,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_4",
+      "from": [
+        -1.5452,
+        0.35,
+        -0.4461
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        11.54,
+        -198.0,
+        24.853
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.035,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1429
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_5",
+      "from": [
+        0.6982,
+        0.57,
+        -0.6494
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        14.287,
+        -335.0,
+        3.455
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_6",
+      "from": [
+        -1.0344,
+        0.79,
+        1.2722
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        8.344,
+        -112.0,
+        0.594
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0252,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_7",
+      "from": [
+        -1.0749,
+        1.01,
+        -1.6497
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -0.62,
+        -249.0,
+        -20.842
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0353,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_8",
+      "from": [
+        1.1738,
+        1.23,
+        0.7066
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        -1.689,
+        -26.0,
+        14.973
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0431,
+      "death": 1.0,
+      "fade_in": 0.1072,
+      "fade_out": 0.091
+    },
+    {
+      "name": "itachi_totsuka_impact_trail_9",
+      "from": [
+        -2.4117,
+        1.45,
+        0.4906
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        -13.058,
+        -163.0,
+        -20.979
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0362,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "itachi_totsuka_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0207,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1567,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.1454
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.163,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1155
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1539,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.12
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1576,
+      "death": 1.0,
+      "fade_in": 0.1087,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1471,
+      "death": 1.0,
+      "fade_in": 0.0857,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1542,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.15
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1582,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1777,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1727,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.1164
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.205,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1981,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "itachi_totsuka_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.195,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "itachi_totsuka_signature_0",
+      "from": [
+        0.9385,
+        -0.1986,
+        -0.0792
+      ],
+      "size": [
+        0.1226,
+        0.1576,
+        0.1226
+      ],
+      "pivot": [
+        0.0,
+        -0.1986,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        119.0,
+        -14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.999,
+      "amplitude": 0.0,
+      "phase": -0.018,
+      "emissive_only": true,
+      "birth": 0.203,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "itachi_totsuka_signature_1",
+      "from": [
+        -0.1718,
+        0.8855,
+        0.903
+      ],
+      "size": [
+        0.188,
+        0.3159,
+        0.188
+      ],
+      "pivot": [
+        0.0,
+        0.8855,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        131.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.682,
+      "amplitude": 0.0,
+      "phase": 1.649,
+      "emissive_only": true,
+      "birth": 0.2174,
+      "death": 1.0,
+      "fade_in": 0.0676,
+      "fade_out": 0.1336
+    },
+    {
+      "name": "itachi_totsuka_signature_2",
+      "from": [
+        -1.0412,
+        0.9211,
+        0.0325
+      ],
+      "size": [
+        0.0884,
+        0.1182,
+        0.0884
+      ],
+      "pivot": [
+        0.0,
+        0.9211,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        82.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.735,
+      "amplitude": 0.0,
+      "phase": 3.065,
+      "emissive_only": true,
+      "birth": 0.2287,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "itachi_totsuka_signature_3",
+      "from": [
+        -0.0982,
+        0.7598,
+        -1.0651
+      ],
+      "size": [
+        0.1312,
+        0.1673,
+        0.1312
+      ],
+      "pivot": [
+        0.0,
+        0.7598,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        64.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.375,
+      "amplitude": 0.0,
+      "phase": 4.68,
+      "emissive_only": true,
+      "birth": 0.2169,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.1154
+    }
+  ]
+}

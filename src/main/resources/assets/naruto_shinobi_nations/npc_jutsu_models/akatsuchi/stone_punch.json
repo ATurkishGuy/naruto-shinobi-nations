@@ -1,0 +1,636 @@
+{
+  "format": 2,
+  "asset": "akatsuchi_stone_punch",
+  "npc": "akatsuchi",
+  "technique": "Stone Punch",
+  "kind": "COMBO",
+  "theme": "EARTH",
+  "blueprint": "fractured_earth_mass",
+  "scale": 0.95,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/akatsuchi.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "akatsuchi_stone_punch_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        0.85,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.131,
+        145.354,
+        11.569
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0061,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.0807
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_1",
+      "from": [
+        0.4398,
+        0.0,
+        0.1453
+      ],
+      "size": [
+        0.36,
+        2.11,
+        0.36
+      ],
+      "pivot": [
+        0.6198,
+        0.0,
+        0.3253
+      ],
+      "rotation": [
+        -16.163,
+        123.022,
+        6.046
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.137
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_2",
+      "from": [
+        0.3765,
+        0.0,
+        0.6441
+      ],
+      "size": [
+        0.44,
+        1.75,
+        0.44
+      ],
+      "pivot": [
+        0.5965,
+        0.0,
+        0.8641
+      ],
+      "rotation": [
+        17.007,
+        118.567,
+        -13.85
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.1058
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_3",
+      "from": [
+        0.0288,
+        0.0,
+        1.2498
+      ],
+      "size": [
+        0.28,
+        1.39,
+        0.28
+      ],
+      "pivot": [
+        0.1688,
+        0.0,
+        1.3898
+      ],
+      "rotation": [
+        -5.258,
+        28.153,
+        17.102
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0341,
+      "death": 1.0,
+      "fade_in": 0.0783,
+      "fade_out": 0.1187
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_4",
+      "from": [
+        -0.3041,
+        0.0,
+        0.1473
+      ],
+      "size": [
+        0.36,
+        1.03,
+        0.36
+      ],
+      "pivot": [
+        -0.1241,
+        0.0,
+        0.3273
+      ],
+      "rotation": [
+        9.829,
+        16.855,
+        10.009
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.044,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1209
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_5",
+      "from": [
+        -0.744,
+        0.0,
+        0.2442
+      ],
+      "size": [
+        0.44,
+        0.67,
+        0.44
+      ],
+      "pivot": [
+        -0.524,
+        0.0,
+        0.4642
+      ],
+      "rotation": [
+        6.186,
+        29.141,
+        -0.051
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0289,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_6",
+      "from": [
+        -1.1595,
+        0.0,
+        0.1113
+      ],
+      "size": [
+        0.28,
+        1.93,
+        0.28
+      ],
+      "pivot": [
+        -1.0195,
+        0.0,
+        0.2513
+      ],
+      "rotation": [
+        -0.954,
+        117.261,
+        -5.859
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0374,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_7",
+      "from": [
+        -1.5393,
+        0.0,
+        -0.515
+      ],
+      "size": [
+        0.36,
+        1.57,
+        0.36
+      ],
+      "pivot": [
+        -1.3593,
+        0.0,
+        -0.335
+      ],
+      "rotation": [
+        -14.421,
+        145.4,
+        2.03
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0471,
+      "death": 1.0,
+      "fade_in": 0.0552,
+      "fade_out": 0.1118
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_8",
+      "from": [
+        -0.482,
+        0.0,
+        -0.4521
+      ],
+      "size": [
+        0.44,
+        1.21,
+        0.44
+      ],
+      "pivot": [
+        -0.262,
+        0.0,
+        -0.2321
+      ],
+      "rotation": [
+        -9.289,
+        42.668,
+        15.944
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0664,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_9",
+      "from": [
+        -0.3882,
+        0.0,
+        -0.7945
+      ],
+      "size": [
+        0.28,
+        0.85,
+        0.28
+      ],
+      "pivot": [
+        -0.2482,
+        0.0,
+        -0.6545
+      ],
+      "rotation": [
+        -11.451,
+        21.716,
+        -9.114
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0668,
+      "death": 1.0,
+      "fade_in": 0.0816,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_10",
+      "from": [
+        -0.0534,
+        0.0,
+        -1.2223
+      ],
+      "size": [
+        0.36,
+        2.11,
+        0.36
+      ],
+      "pivot": [
+        0.1266,
+        0.0,
+        -1.0423
+      ],
+      "rotation": [
+        -1.155,
+        169.54,
+        12.696
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0697,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.152
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_11",
+      "from": [
+        0.5753,
+        0.0,
+        -1.3722
+      ],
+      "size": [
+        0.44,
+        1.75,
+        0.44
+      ],
+      "pivot": [
+        0.7953,
+        0.0,
+        -1.1522
+      ],
+      "rotation": [
+        8.618,
+        117.846,
+        0.534
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0659,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.111
+    },
+    {
+      "name": "akatsuchi_stone_punch_stone_12",
+      "from": [
+        0.1699,
+        0.0,
+        -0.3027
+      ],
+      "size": [
+        0.28,
+        1.39,
+        0.28
+      ],
+      "pivot": [
+        0.3099,
+        0.0,
+        -0.1627
+      ],
+      "rotation": [
+        -11.45,
+        16.473,
+        6.699
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.089,
+      "death": 1.0,
+      "fade_in": 0.0775,
+      "fade_out": 0.123
+    },
+    {
+      "name": "akatsuchi_stone_punch_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0151,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.109
+    },
+    {
+      "name": "akatsuchi_stone_punch_signature_0",
+      "from": [
+        1.4071,
+        0.7453,
+        0.0799
+      ],
+      "size": [
+        0.1679,
+        0.2125,
+        0.1679
+      ],
+      "pivot": [
+        0.0,
+        0.7453,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        85.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.671,
+      "amplitude": 0.0,
+      "phase": 0.109,
+      "emissive_only": true,
+      "birth": 0.1927,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "akatsuchi_stone_punch_signature_1",
+      "from": [
+        -0.1429,
+        0.0101,
+        1.4499
+      ],
+      "size": [
+        0.0941,
+        0.2014,
+        0.0941
+      ],
+      "pivot": [
+        0.0,
+        0.0101,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        169.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 1.635,
+      "emissive_only": true,
+      "birth": 0.2042,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "akatsuchi_stone_punch_signature_2",
+      "from": [
+        -1.5831,
+        0.9359,
+        0.0469
+      ],
+      "size": [
+        0.1786,
+        0.2973,
+        0.1786
+      ],
+      "pivot": [
+        0.0,
+        0.9359,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        125.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.012,
+      "amplitude": 0.0,
+      "phase": 3.051,
+      "emissive_only": true,
+      "birth": 0.2165,
+      "death": 1.0,
+      "fade_in": 0.0913,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "akatsuchi_stone_punch_signature_3",
+      "from": [
+        -0.0273,
+        0.4028,
+        -1.567
+      ],
+      "size": [
+        0.1351,
+        0.1639,
+        0.1351
+      ],
+      "pivot": [
+        0.0,
+        0.4028,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        58.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.966,
+      "amplitude": 0.0,
+      "phase": 4.739,
+      "emissive_only": true,
+      "birth": 0.2,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.0886
+    }
+  ]
+}

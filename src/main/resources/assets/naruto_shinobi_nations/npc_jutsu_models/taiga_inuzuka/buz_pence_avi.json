@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "taiga_inuzuka_buz_pence_avi",
+  "npc": "taiga_inuzuka",
+  "technique": "Buz Pence Avi",
+  "kind": "COMBO",
+  "theme": "ICE",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.932,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/taiga_inuzuka.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_0",
+      "from": [
+        -0.7882,
+        -0.53,
+        -0.2563
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        11.791,
+        -203.0,
+        21.406
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0172,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1511
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_1",
+      "from": [
+        0.125,
+        -0.31,
+        -0.2984
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -8.235,
+        -340.0,
+        11.576
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0072,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.1386
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_2",
+      "from": [
+        -0.765,
+        -0.09,
+        0.5772
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -5.941,
+        -117.0,
+        -8.495
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0123,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.1438
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_3",
+      "from": [
+        -0.6791,
+        0.13,
+        -1.0036
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        0.057,
+        -254.0,
+        -18.92
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0256,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.0826
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_4",
+      "from": [
+        0.54,
+        0.35,
+        0.4768
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -5.18,
+        -31.0,
+        12.615
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0336,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_5",
+      "from": [
+        -1.6916,
+        0.57,
+        0.1703
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        7.794,
+        -168.0,
+        -6.117
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.036,
+      "death": 1.0,
+      "fade_in": 0.0734,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_6",
+      "from": [
+        0.4289,
+        0.79,
+        -1.3123
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -9.434,
+        -305.0,
+        -8.888
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.047,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_impact_trail_7",
+      "from": [
+        -0.189,
+        1.01,
+        1.5438
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -3.309,
+        -82.0,
+        16.565
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0408,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0239,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.1561
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1412,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.155,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.1297
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1628,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1613,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1537,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1757,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1419
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1574,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1802,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1816,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1873,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.1058
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2119,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.193,
+      "death": 1.0,
+      "fade_in": 0.0885,
+      "fade_out": 0.0858
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_signature_0",
+      "from": [
+        0.9117,
+        0.8946,
+        0.0549
+      ],
+      "size": [
+        0.1585,
+        0.2672,
+        0.1585
+      ],
+      "pivot": [
+        0.0,
+        0.8946,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        120.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.706,
+      "amplitude": 0.0,
+      "phase": 0.134,
+      "emissive_only": true,
+      "birth": 0.2179,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.14
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_signature_1",
+      "from": [
+        -0.6502,
+        1.0408,
+        0.7481
+      ],
+      "size": [
+        0.1134,
+        0.2296,
+        0.1134
+      ],
+      "pivot": [
+        0.0,
+        1.0408,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        109.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.193,
+      "amplitude": 0.0,
+      "phase": 2.206,
+      "emissive_only": true,
+      "birth": 0.1934,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "taiga_inuzuka_buz_pence_avi_signature_2",
+      "from": [
+        -0.6665,
+        1.0296,
+        -0.8563
+      ],
+      "size": [
+        0.1214,
+        0.1748,
+        0.1214
+      ],
+      "pivot": [
+        0.0,
+        1.0296,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        91.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.196,
+      "amplitude": 0.0,
+      "phase": 4.062,
+      "emissive_only": true,
+      "birth": 0.2267,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.1503
+    }
+  ]
+}

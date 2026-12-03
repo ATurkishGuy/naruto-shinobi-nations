@@ -1,0 +1,636 @@
+{
+  "format": 2,
+  "asset": "kitsuchi_mountain",
+  "npc": "kitsuchi",
+  "technique": "Mountain",
+  "kind": "AREA",
+  "theme": "EARTH",
+  "blueprint": "fractured_earth_mass",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kitsuchi.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kitsuchi_mountain_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        0.85,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -5.454,
+        47.299,
+        -0.493
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.1104
+    },
+    {
+      "name": "kitsuchi_mountain_stone_1",
+      "from": [
+        0.4398,
+        0.0,
+        0.1453
+      ],
+      "size": [
+        0.36,
+        2.11,
+        0.36
+      ],
+      "pivot": [
+        0.6198,
+        0.0,
+        0.3253
+      ],
+      "rotation": [
+        -11.285,
+        174.929,
+        0.023
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0315,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "kitsuchi_mountain_stone_2",
+      "from": [
+        0.3765,
+        0.0,
+        0.6441
+      ],
+      "size": [
+        0.44,
+        1.75,
+        0.44
+      ],
+      "pivot": [
+        0.5965,
+        0.0,
+        0.8641
+      ],
+      "rotation": [
+        6.979,
+        25.186,
+        4.078
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0395,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "kitsuchi_mountain_stone_3",
+      "from": [
+        0.0288,
+        0.0,
+        1.2498
+      ],
+      "size": [
+        0.28,
+        1.39,
+        0.28
+      ],
+      "pivot": [
+        0.1688,
+        0.0,
+        1.3898
+      ],
+      "rotation": [
+        -8.056,
+        64.905,
+        -11.311
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0504,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1477
+    },
+    {
+      "name": "kitsuchi_mountain_stone_4",
+      "from": [
+        -0.3041,
+        0.0,
+        0.1473
+      ],
+      "size": [
+        0.36,
+        1.03,
+        0.36
+      ],
+      "pivot": [
+        -0.1241,
+        0.0,
+        0.3273
+      ],
+      "rotation": [
+        14.081,
+        32.69,
+        8.021
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0444,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "kitsuchi_mountain_stone_5",
+      "from": [
+        -0.744,
+        0.0,
+        0.2442
+      ],
+      "size": [
+        0.44,
+        0.67,
+        0.44
+      ],
+      "pivot": [
+        -0.524,
+        0.0,
+        0.4642
+      ],
+      "rotation": [
+        -16.513,
+        83.921,
+        -10.743
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0575,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "kitsuchi_mountain_stone_6",
+      "from": [
+        -1.1595,
+        0.0,
+        0.1113
+      ],
+      "size": [
+        0.28,
+        1.93,
+        0.28
+      ],
+      "pivot": [
+        -1.0195,
+        0.0,
+        0.2513
+      ],
+      "rotation": [
+        -1.312,
+        28.207,
+        15.017
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0724,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.12
+    },
+    {
+      "name": "kitsuchi_mountain_stone_7",
+      "from": [
+        -1.5393,
+        0.0,
+        -0.515
+      ],
+      "size": [
+        0.36,
+        1.57,
+        0.36
+      ],
+      "pivot": [
+        -1.3593,
+        0.0,
+        -0.335
+      ],
+      "rotation": [
+        3.342,
+        90.192,
+        -10.697
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.085,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1485
+    },
+    {
+      "name": "kitsuchi_mountain_stone_8",
+      "from": [
+        -0.482,
+        0.0,
+        -0.4521
+      ],
+      "size": [
+        0.44,
+        1.21,
+        0.44
+      ],
+      "pivot": [
+        -0.262,
+        0.0,
+        -0.2321
+      ],
+      "rotation": [
+        -10.366,
+        122.867,
+        -2.809
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0793,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1058
+    },
+    {
+      "name": "kitsuchi_mountain_stone_9",
+      "from": [
+        -0.3882,
+        0.0,
+        -0.7945
+      ],
+      "size": [
+        0.28,
+        0.85,
+        0.28
+      ],
+      "pivot": [
+        -0.2482,
+        0.0,
+        -0.6545
+      ],
+      "rotation": [
+        -11.193,
+        129.08,
+        -6.498
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0808,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "kitsuchi_mountain_stone_10",
+      "from": [
+        -0.0534,
+        0.0,
+        -1.2223
+      ],
+      "size": [
+        0.36,
+        2.11,
+        0.36
+      ],
+      "pivot": [
+        0.1266,
+        0.0,
+        -1.0423
+      ],
+      "rotation": [
+        -9.082,
+        160.401,
+        8.687
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0989,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "kitsuchi_mountain_stone_11",
+      "from": [
+        0.5753,
+        0.0,
+        -1.3722
+      ],
+      "size": [
+        0.44,
+        1.75,
+        0.44
+      ],
+      "pivot": [
+        0.7953,
+        0.0,
+        -1.1522
+      ],
+      "rotation": [
+        12.073,
+        106.331,
+        11.287
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1208,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.1141
+    },
+    {
+      "name": "kitsuchi_mountain_stone_12",
+      "from": [
+        0.1699,
+        0.0,
+        -0.3027
+      ],
+      "size": [
+        0.28,
+        1.39,
+        0.28
+      ],
+      "pivot": [
+        0.3099,
+        0.0,
+        -0.1627
+      ],
+      "rotation": [
+        -6.351,
+        95.76,
+        6.351
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1291,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.1316
+    },
+    {
+      "name": "kitsuchi_mountain_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0148,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.1293
+    },
+    {
+      "name": "kitsuchi_mountain_signature_0",
+      "from": [
+        1.4322,
+        0.1681,
+        -0.2223
+      ],
+      "size": [
+        0.1177,
+        0.2728,
+        0.1177
+      ],
+      "pivot": [
+        0.0,
+        0.1681,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        81.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.23,
+      "amplitude": 0.0,
+      "phase": -0.109,
+      "emissive_only": true,
+      "birth": 0.2001,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "kitsuchi_mountain_signature_1",
+      "from": [
+        0.0031,
+        0.7589,
+        1.405
+      ],
+      "size": [
+        0.184,
+        0.2285,
+        0.184
+      ],
+      "pivot": [
+        0.0,
+        0.7589,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        148.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.008,
+      "amplitude": 0.0,
+      "phase": 1.507,
+      "emissive_only": true,
+      "birth": 0.1853,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.1319
+    },
+    {
+      "name": "kitsuchi_mountain_signature_2",
+      "from": [
+        -1.5471,
+        0.7156,
+        -0.2435
+      ],
+      "size": [
+        0.1172,
+        0.146,
+        0.1172
+      ],
+      "pivot": [
+        0.0,
+        0.7156,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        4.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.734,
+      "amplitude": 0.0,
+      "phase": 3.265,
+      "emissive_only": true,
+      "birth": 0.1885,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "kitsuchi_mountain_signature_3",
+      "from": [
+        0.0212,
+        1.0032,
+        -1.5794
+      ],
+      "size": [
+        0.166,
+        0.3137,
+        0.166
+      ],
+      "pivot": [
+        0.0,
+        1.0032,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        128.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.813,
+      "amplitude": 0.0,
+      "phase": 4.782,
+      "emissive_only": true,
+      "birth": 0.1966,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.1012
+    }
+  ]
+}

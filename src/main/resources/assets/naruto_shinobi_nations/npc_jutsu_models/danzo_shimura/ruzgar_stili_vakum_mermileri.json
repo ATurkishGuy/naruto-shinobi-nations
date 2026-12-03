@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "danzo_shimura_ruzgar_stili_vakum_mermileri",
+  "npc": "danzo_shimura",
+  "technique": "Ruzgar Stili: Vakum Mermileri",
+  "kind": "PROJECTILE",
+  "theme": "WIND",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.668,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/danzo_shimura.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0109,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.0829
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0254,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0093,
+      "death": 1.0,
+      "fade_in": 0.0857,
+      "fade_out": 0.1266
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.1193
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0359,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0374,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0312,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.1112
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0341,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.1417
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.032,
+      "death": 1.0,
+      "fade_in": 0.0818,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0392,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.0859
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0494,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0412,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.134
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0576,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0559,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1064
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0599,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1569
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0584,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1033
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0618,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.0998
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0638,
+      "death": 1.0,
+      "fade_in": 0.064,
+      "fade_out": 0.1136
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0561,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0702,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.0968
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0804,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.1497
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0768,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.0992
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0794,
+      "death": 1.0,
+      "fade_in": 0.1025,
+      "fade_out": 0.0823
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0771,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0888,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1109
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.089,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.0978
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0821,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1373
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0978,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1086
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0851,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1083
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0938,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_signature_0",
+      "from": [
+        1.072,
+        0.2486,
+        0.027
+      ],
+      "size": [
+        0.1583,
+        0.2448,
+        0.1583
+      ],
+      "pivot": [
+        0.0,
+        0.2486,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        120.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.393,
+      "amplitude": 0.0,
+      "phase": 0.092,
+      "emissive_only": true,
+      "birth": 0.2202,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_signature_1",
+      "from": [
+        0.3056,
+        0.2848,
+        1.0293
+      ],
+      "size": [
+        0.131,
+        0.299,
+        0.131
+      ],
+      "pivot": [
+        0.0,
+        0.2848,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        0.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.176,
+      "amplitude": 0.0,
+      "phase": 1.244,
+      "emissive_only": true,
+      "birth": 0.1956,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.0854
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_signature_2",
+      "from": [
+        -1.0913,
+        0.078,
+        0.4827
+      ],
+      "size": [
+        0.1668,
+        0.3716,
+        0.1668
+      ],
+      "pivot": [
+        0.0,
+        0.078,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        98.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.907,
+      "amplitude": 0.0,
+      "phase": 2.63,
+      "emissive_only": true,
+      "birth": 0.2237,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.109
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_signature_3",
+      "from": [
+        -0.9867,
+        -0.265,
+        -0.8188
+      ],
+      "size": [
+        0.1792,
+        0.2165,
+        0.1792
+      ],
+      "pivot": [
+        0.0,
+        -0.265,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        162.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.111,
+      "amplitude": 0.0,
+      "phase": 3.824,
+      "emissive_only": true,
+      "birth": 0.2206,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.1586
+    },
+    {
+      "name": "danzo_shimura_ruzgar_stili_vakum_mermileri_signature_4",
+      "from": [
+        0.3432,
+        -0.335,
+        -1.1608
+      ],
+      "size": [
+        0.1768,
+        0.2985,
+        0.1768
+      ],
+      "pivot": [
+        0.0,
+        -0.335,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        120.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.336,
+      "amplitude": 0.0,
+      "phase": 5.095,
+      "emissive_only": true,
+      "birth": 0.2326,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1552
+    }
+  ]
+}

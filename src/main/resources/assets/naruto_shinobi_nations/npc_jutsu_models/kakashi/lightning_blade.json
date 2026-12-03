@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "kakashi_lightning_blade",
+  "npc": "kakashi",
+  "technique": "Lightning Blade",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.726,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kakashi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kakashi_lightning_blade_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0105,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1279
+    },
+    {
+      "name": "kakashi_lightning_blade_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0213,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.1406
+    },
+    {
+      "name": "kakashi_lightning_blade_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        3.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0265,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1212
+    },
+    {
+      "name": "kakashi_lightning_blade_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.88
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.039,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "kakashi_lightning_blade_signature_0",
+      "from": [
+        1.1113,
+        0.4791,
+        -0.2397
+      ],
+      "size": [
+        0.1319,
+        0.3078,
+        0.1319
+      ],
+      "pivot": [
+        0.0,
+        0.4791,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        55.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.88,
+      "amplitude": 0.0,
+      "phase": -0.147,
+      "emissive_only": true,
+      "birth": 0.1659,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1041
+    },
+    {
+      "name": "kakashi_lightning_blade_signature_1",
+      "from": [
+        0.121,
+        -0.0939,
+        1.1299
+      ],
+      "size": [
+        0.096,
+        0.209,
+        0.096
+      ],
+      "pivot": [
+        0.0,
+        -0.0939,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        40.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.784,
+      "amplitude": 0.0,
+      "phase": 1.428,
+      "emissive_only": true,
+      "birth": 0.1693,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "kakashi_lightning_blade_signature_2",
+      "from": [
+        -1.2345,
+        0.1428,
+        -0.1215
+      ],
+      "size": [
+        0.0936,
+        0.1645,
+        0.0936
+      ],
+      "pivot": [
+        0.0,
+        0.1428,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        175.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.745,
+      "amplitude": 0.0,
+      "phase": 3.204,
+      "emissive_only": true,
+      "birth": 0.1834,
+      "death": 1.0,
+      "fade_in": 0.0994,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "kakashi_lightning_blade_signature_3",
+      "from": [
+        -0.2342,
+        0.0175,
+        -1.2535
+      ],
+      "size": [
+        0.1485,
+        0.3532,
+        0.1485
+      ],
+      "pivot": [
+        0.0,
+        0.0175,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        29.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.705,
+      "amplitude": 0.0,
+      "phase": 4.578,
+      "emissive_only": true,
+      "birth": 0.1918,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1376
+    }
+  ]
+}

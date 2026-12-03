@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "sasori_iron_sand",
+  "npc": "sasori",
+  "technique": "Iron Sand",
+  "kind": "PROJECTILE",
+  "theme": "SAND",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.66,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sasori.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "sasori_iron_sand_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.014,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "sasori_iron_sand_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0196,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "sasori_iron_sand_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0217,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "sasori_iron_sand_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.0742,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "sasori_iron_sand_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0336,
+      "death": 1.0,
+      "fade_in": 0.068,
+      "fade_out": 0.1281
+    },
+    {
+      "name": "sasori_iron_sand_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1426
+    },
+    {
+      "name": "sasori_iron_sand_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0259,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1453
+    },
+    {
+      "name": "sasori_iron_sand_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0278,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "sasori_iron_sand_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0259,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "sasori_iron_sand_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "sasori_iron_sand_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0381,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "sasori_iron_sand_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0362,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0868
+    },
+    {
+      "name": "sasori_iron_sand_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.1066
+    },
+    {
+      "name": "sasori_iron_sand_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0371,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.1144
+    },
+    {
+      "name": "sasori_iron_sand_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0507,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.0832
+    },
+    {
+      "name": "sasori_iron_sand_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0619,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.1321
+    },
+    {
+      "name": "sasori_iron_sand_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0585,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1572
+    },
+    {
+      "name": "sasori_iron_sand_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0532,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.106
+    },
+    {
+      "name": "sasori_iron_sand_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0529,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.1215
+    },
+    {
+      "name": "sasori_iron_sand_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0695,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.0947
+    },
+    {
+      "name": "sasori_iron_sand_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0665,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.1586
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0684,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0678,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.0875
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0775,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0897,
+      "death": 1.0,
+      "fade_in": 0.1044,
+      "fade_out": 0.14
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0848,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.0989
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0915,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0967,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0809,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.1112
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0865,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1134
+    },
+    {
+      "name": "sasori_iron_sand_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.102,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.11
+    },
+    {
+      "name": "sasori_iron_sand_signature_0",
+      "from": [
+        1.0856,
+        0.7233,
+        -0.1782
+      ],
+      "size": [
+        0.1296,
+        0.2972,
+        0.1296
+      ],
+      "pivot": [
+        0.0,
+        0.7233,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        5.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.726,
+      "amplitude": 0.0,
+      "phase": -0.098,
+      "emissive_only": true,
+      "birth": 0.1961,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1174
+    },
+    {
+      "name": "sasori_iron_sand_signature_1",
+      "from": [
+        0.2989,
+        0.2017,
+        1.0301
+      ],
+      "size": [
+        0.1332,
+        0.2269,
+        0.1332
+      ],
+      "pivot": [
+        0.0,
+        0.2017,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        71.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.769,
+      "amplitude": 0.0,
+      "phase": 1.249,
+      "emissive_only": true,
+      "birth": 0.1968,
+      "death": 1.0,
+      "fade_in": 0.0858,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "sasori_iron_sand_signature_2",
+      "from": [
+        -0.921,
+        0.0727,
+        0.7137
+      ],
+      "size": [
+        0.1823,
+        0.299,
+        0.1823
+      ],
+      "pivot": [
+        0.0,
+        0.0727,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        48.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.996,
+      "amplitude": 0.0,
+      "phase": 2.371,
+      "emissive_only": true,
+      "birth": 0.1926,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "sasori_iron_sand_signature_3",
+      "from": [
+        -0.9595,
+        0.8847,
+        -0.7655
+      ],
+      "size": [
+        0.1018,
+        0.1257,
+        0.1018
+      ],
+      "pivot": [
+        0.0,
+        0.8847,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        109.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.653,
+      "amplitude": 0.0,
+      "phase": 3.808,
+      "emissive_only": true,
+      "birth": 0.2257,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.0818
+    },
+    {
+      "name": "sasori_iron_sand_signature_4",
+      "from": [
+        0.2601,
+        0.4438,
+        -1.1869
+      ],
+      "size": [
+        0.1659,
+        0.2158,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        0.4438,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        97.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.964,
+      "amplitude": 0.0,
+      "phase": 5.014,
+      "emissive_only": true,
+      "birth": 0.2053,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.1131
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "mangetsu_hozuki_yedi_kilic_hayaleti",
+  "npc": "mangetsu_hozuki",
+  "technique": "Yedi Kilic Hayaleti",
+  "kind": "COMBO",
+  "theme": "WATER",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.867,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mangetsu_hozuki.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_0",
+      "from": [
+        -0.1793,
+        -0.53,
+        -0.4195
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        14.365,
+        -307.0,
+        22.142
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0213,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.0828
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_1",
+      "from": [
+        -0.3594,
+        -0.31,
+        0.4768
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -12.516,
+        -84.0,
+        -2.878
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0106,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_2",
+      "from": [
+        -0.9936,
+        -0.09,
+        -0.5986
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -2.195,
+        -221.0,
+        -24.191
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.0976,
+      "fade_out": 0.1574
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_3",
+      "from": [
+        0.5194,
+        0.13,
+        -0.1328
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        12.897,
+        -358.0,
+        7.532
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0333,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_4",
+      "from": [
+        -1.212,
+        0.35,
+        0.692
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -0.97,
+        -135.0,
+        9.228
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0342,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_5",
+      "from": [
+        -0.3746,
+        0.57,
+        -1.3992
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -9.585,
+        -272.0,
+        -17.434
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0436,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.12
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_6",
+      "from": [
+        0.551,
+        0.79,
+        1.017
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -5.53,
+        -49.0,
+        -6.449
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1242
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_impact_trail_7",
+      "from": [
+        -2.0709,
+        1.01,
+        -0.2735
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        4.797,
+        -186.0,
+        -17.81
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0475,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0208,
+      "death": 1.0,
+      "fade_in": 0.1008,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1367,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1192
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1588,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1477,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.0978
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1708,
+      "death": 1.0,
+      "fade_in": 0.0676,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1752,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.14
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1884,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1877,
+      "death": 1.0,
+      "fade_in": 0.0882,
+      "fade_out": 0.0993
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1746,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.1335
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.2035,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1965,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1371
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1814,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.1348
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2126,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.0932
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_signature_0",
+      "from": [
+        0.9222,
+        0.7692,
+        -0.0176
+      ],
+      "size": [
+        0.1523,
+        0.2668,
+        0.1523
+      ],
+      "pivot": [
+        0.0,
+        0.7692,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        83.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.85,
+      "amplitude": 0.0,
+      "phase": 0.059,
+      "emissive_only": true,
+      "birth": 0.2225,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_signature_1",
+      "from": [
+        -0.6442,
+        -0.2755,
+        0.7512
+      ],
+      "size": [
+        0.123,
+        0.2056,
+        0.123
+      ],
+      "pivot": [
+        0.0,
+        -0.2755,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        96.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.771,
+      "amplitude": 0.0,
+      "phase": 2.193,
+      "emissive_only": true,
+      "birth": 0.2124,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.1178
+    },
+    {
+      "name": "mangetsu_hozuki_yedi_kilic_hayaleti_signature_2",
+      "from": [
+        -0.582,
+        0.9972,
+        -0.9432
+      ],
+      "size": [
+        0.158,
+        0.3084,
+        0.158
+      ],
+      "pivot": [
+        0.0,
+        0.9972,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        16.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.337,
+      "amplitude": 0.0,
+      "phase": 4.185,
+      "emissive_only": true,
+      "birth": 0.2075,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.1577
+    }
+  ]
+}

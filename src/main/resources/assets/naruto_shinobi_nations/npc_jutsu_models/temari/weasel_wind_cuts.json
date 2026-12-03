@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "temari_weasel_wind_cuts",
+  "npc": "temari",
+  "technique": "Weasel Wind Cuts",
+  "kind": "SUMMON",
+  "theme": "WIND",
+  "blueprint": "articulated_weasel",
+  "scale": 0.899,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/temari.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "temari_weasel_wind_cuts_torso",
+      "from": [
+        -0.685,
+        0.35,
+        -0.9
+      ],
+      "size": [
+        1.37,
+        0.86,
+        1.85
+      ],
+      "pivot": [
+        0.0,
+        0.78,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0248,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "temari_weasel_wind_cuts_neck",
+      "from": [
+        -0.38,
+        0.72,
+        0.72
+      ],
+      "size": [
+        0.76,
+        0.72,
+        0.78
+      ],
+      "pivot": [
+        0.0,
+        0.82,
+        0.84
+      ],
+      "rotation": [
+        -12.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0176,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1308
+    },
+    {
+      "name": "temari_weasel_wind_cuts_head",
+      "from": [
+        -0.48,
+        0.88,
+        1.2
+      ],
+      "size": [
+        0.96,
+        0.78,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        1.27,
+        1.66
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.3,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.0954,
+      "fade_out": 0.1302
+    },
+    {
+      "name": "temari_weasel_wind_cuts_muzzle",
+      "from": [
+        -0.33,
+        0.96,
+        1.95
+      ],
+      "size": [
+        0.66,
+        0.38,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        1.15,
+        2.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.032,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "temari_weasel_wind_cuts_upper_leg_0_-1",
+      "from": [
+        -0.6606,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5206,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0496,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.1089
+    },
+    {
+      "name": "temari_weasel_wind_cuts_paw_0_-1",
+      "from": [
+        -0.7006,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5206,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0428,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.1361
+    },
+    {
+      "name": "temari_weasel_wind_cuts_upper_leg_1_-1",
+      "from": [
+        -0.6606,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5206,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0591,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "temari_weasel_wind_cuts_paw_1_-1",
+      "from": [
+        -0.7006,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5206,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0482,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1475
+    },
+    {
+      "name": "temari_weasel_wind_cuts_ear_-1",
+      "from": [
+        -0.31,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        -0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0719,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.138
+    },
+    {
+      "name": "temari_weasel_wind_cuts_eye_-1",
+      "from": [
+        -0.31,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        -0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0716,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.0968
+    },
+    {
+      "name": "temari_weasel_wind_cuts_upper_leg_0_1",
+      "from": [
+        0.3806,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5206,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0906,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.0928
+    },
+    {
+      "name": "temari_weasel_wind_cuts_paw_0_1",
+      "from": [
+        0.3406,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5206,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0854,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.1244
+    },
+    {
+      "name": "temari_weasel_wind_cuts_upper_leg_1_1",
+      "from": [
+        0.3806,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5206,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 6.283,
+      "emissive_only": false,
+      "birth": 0.1011,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.1126
+    },
+    {
+      "name": "temari_weasel_wind_cuts_paw_1_1",
+      "from": [
+        0.3406,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5206,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1087,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "temari_weasel_wind_cuts_ear_1",
+      "from": [
+        0.15,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.096,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "temari_weasel_wind_cuts_eye_1",
+      "from": [
+        0.23,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1167,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.1493
+    },
+    {
+      "name": "temari_weasel_wind_cuts_tail_0",
+      "from": [
+        -0.16,
+        0.76,
+        -1.0
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.86,
+        -1.0
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1151,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "temari_weasel_wind_cuts_tail_1",
+      "from": [
+        -0.16,
+        0.89,
+        -1.38
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.99,
+        -1.38
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.132,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "temari_weasel_wind_cuts_tail_2",
+      "from": [
+        -0.16,
+        1.02,
+        -1.76
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.12,
+        -1.76
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.1295,
+      "death": 1.0,
+      "fade_in": 0.09,
+      "fade_out": 0.1001
+    },
+    {
+      "name": "temari_weasel_wind_cuts_tail_3",
+      "from": [
+        -0.16,
+        1.15,
+        -2.14
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.25,
+        -2.14
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.134,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "temari_weasel_wind_cuts_signature_0",
+      "from": [
+        1.3095,
+        0.0402,
+        0.1846
+      ],
+      "size": [
+        0.0833,
+        0.1535,
+        0.0833
+      ],
+      "pivot": [
+        0.0,
+        0.0402,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        104.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.442,
+      "amplitude": 0.0,
+      "phase": 0.166,
+      "emissive_only": true,
+      "birth": 0.2117,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.1151
+    },
+    {
+      "name": "temari_weasel_wind_cuts_signature_1",
+      "from": [
+        0.0511,
+        0.2837,
+        1.2871
+      ],
+      "size": [
+        0.1538,
+        0.2958,
+        0.1538
+      ],
+      "pivot": [
+        0.0,
+        0.2837,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        24.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.361,
+      "amplitude": 0.0,
+      "phase": 1.477,
+      "emissive_only": true,
+      "birth": 0.2176,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.1136
+    },
+    {
+      "name": "temari_weasel_wind_cuts_signature_2",
+      "from": [
+        -1.453,
+        -0.2207,
+        0.0321
+      ],
+      "size": [
+        0.1766,
+        0.3526,
+        0.1766
+      ],
+      "pivot": [
+        0.0,
+        -0.2207,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        11.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.91,
+      "amplitude": 0.0,
+      "phase": 3.054,
+      "emissive_only": true,
+      "birth": 0.2279,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.1301
+    },
+    {
+      "name": "temari_weasel_wind_cuts_signature_3",
+      "from": [
+        0.1051,
+        0.4196,
+        -1.4043
+      ],
+      "size": [
+        0.0846,
+        0.1382,
+        0.0846
+      ],
+      "pivot": [
+        0.0,
+        0.4196,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        151.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.83,
+      "amplitude": 0.0,
+      "phase": 4.82,
+      "emissive_only": true,
+      "birth": 0.205,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.154
+    }
+  ]
+}

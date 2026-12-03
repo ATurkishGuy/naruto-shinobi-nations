@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "temari_wind_scythe_volley",
+  "npc": "temari",
+  "technique": "Wind Scythe Volley",
+  "kind": "PROJECTILE",
+  "theme": "WIND",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.389,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/temari.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "temari_wind_scythe_volley_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0243,
+      "death": 1.0,
+      "fade_in": 0.0975,
+      "fade_out": 0.0885
+    },
+    {
+      "name": "temari_wind_scythe_volley_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0222,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "temari_wind_scythe_volley_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0267,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1499
+    },
+    {
+      "name": "temari_wind_scythe_volley_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.046,
+      "death": 1.0,
+      "fade_in": 0.0767,
+      "fade_out": 0.1276
+    },
+    {
+      "name": "temari_wind_scythe_volley_scythe_arc",
+      "from": [
+        -1.35,
+        -0.08,
+        2.35
+      ],
+      "size": [
+        1.55,
+        0.16,
+        0.38
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.5
+      ],
+      "rotation": [
+        0.0,
+        -28.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0509,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.1179
+    },
+    {
+      "name": "temari_wind_scythe_volley_signature_0",
+      "from": [
+        0.9985,
+        0.9012,
+        -0.165
+      ],
+      "size": [
+        0.1339,
+        0.306,
+        0.1339
+      ],
+      "pivot": [
+        0.0,
+        0.9012,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        50.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.14,
+      "amplitude": 0.0,
+      "phase": -0.092,
+      "emissive_only": true,
+      "birth": 0.1868,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "temari_wind_scythe_volley_signature_1",
+      "from": [
+        -0.4818,
+        -0.3255,
+        0.9303
+      ],
+      "size": [
+        0.0954,
+        0.1305,
+        0.0954
+      ],
+      "pivot": [
+        0.0,
+        -0.3255,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        140.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.904,
+      "amplitude": 0.0,
+      "phase": 1.989,
+      "emissive_only": true,
+      "birth": 0.2052,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "temari_wind_scythe_volley_signature_2",
+      "from": [
+        -0.6042,
+        -0.0249,
+        -1.0294
+      ],
+      "size": [
+        0.1814,
+        0.4112,
+        0.1814
+      ],
+      "pivot": [
+        0.0,
+        -0.0249,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        135.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.352,
+      "amplitude": 0.0,
+      "phase": 4.212,
+      "emissive_only": true,
+      "birth": 0.2019,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1231
+    }
+  ]
+}

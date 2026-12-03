@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "ajisai_dev_panda_cagirma",
+  "npc": "ajisai",
+  "technique": "Dev Panda Cagirma",
+  "kind": "SUMMON",
+  "theme": "WEAPON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ajisai.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "ajisai_dev_panda_cagirma_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0047,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0391,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0544,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0741,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0824,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1536
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_signature_0",
+      "from": [
+        0.9301,
+        0.6747,
+        0.0449
+      ],
+      "size": [
+        0.128,
+        0.2408,
+        0.128
+      ],
+      "pivot": [
+        0.0,
+        0.6747,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        39.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.696,
+      "amplitude": 0.0,
+      "phase": 0.109,
+      "emissive_only": true,
+      "birth": 0.1873,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1343
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_signature_1",
+      "from": [
+        -0.0798,
+        0.132,
+        0.9575
+      ],
+      "size": [
+        0.0835,
+        0.1036,
+        0.0835
+      ],
+      "pivot": [
+        0.0,
+        0.132,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        76.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.062,
+      "amplitude": 0.0,
+      "phase": 1.609,
+      "emissive_only": true,
+      "birth": 0.174,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1009
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_signature_2",
+      "from": [
+        -1.0668,
+        0.6601,
+        -0.1902
+      ],
+      "size": [
+        0.1472,
+        0.2329,
+        0.1472
+      ],
+      "pivot": [
+        0.0,
+        0.6601,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        52.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.571,
+      "amplitude": 0.0,
+      "phase": 3.258,
+      "emissive_only": true,
+      "birth": 0.2054,
+      "death": 1.0,
+      "fade_in": 0.0552,
+      "fade_out": 0.1055
+    },
+    {
+      "name": "ajisai_dev_panda_cagirma_signature_3",
+      "from": [
+        -0.1773,
+        1.0034,
+        -1.091
+      ],
+      "size": [
+        0.1889,
+        0.3096,
+        0.1889
+      ],
+      "pivot": [
+        0.0,
+        1.0034,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        169.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.924,
+      "amplitude": 0.0,
+      "phase": 4.629,
+      "emissive_only": true,
+      "birth": 0.1954,
+      "death": 1.0,
+      "fade_in": 0.0657,
+      "fade_out": 0.1029
+    }
+  ]
+}

@@ -1,0 +1,1384 @@
+{
+  "format": 2,
+  "asset": "akatsuchi_earth_wall",
+  "npc": "akatsuchi",
+  "technique": "Earth Wall",
+  "kind": "BARRIER",
+  "theme": "EARTH",
+  "blueprint": "layered_defensive_wall",
+  "scale": 1.196,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/akatsuchi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "akatsuchi_earth_wall_wall_0_0",
+      "from": [
+        -2.5088,
+        0.0,
+        0.16
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -2.24,
+        0.24,
+        0.34
+      ],
+      "rotation": [
+        2.895,
+        -3.371,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0047,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_1",
+      "from": [
+        -1.9488,
+        0.0,
+        0.1341
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.68,
+        0.24,
+        0.3141
+      ],
+      "rotation": [
+        1.292,
+        -3.209,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.1,
+      "emissive_only": false,
+      "birth": 0.0276,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.116
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_2",
+      "from": [
+        -1.3888,
+        0.0,
+        0.0604
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.12,
+        0.24,
+        0.2404
+      ],
+      "rotation": [
+        2.647,
+        -3.151,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.2,
+      "emissive_only": false,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_3",
+      "from": [
+        -0.8288,
+        0.0,
+        -0.0499
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -0.56,
+        0.24,
+        0.1301
+      ],
+      "rotation": [
+        2.135,
+        -1.101,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.3,
+      "emissive_only": false,
+      "birth": 0.0184,
+      "death": 1.0,
+      "fade_in": 0.0742,
+      "fade_out": 0.1489
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_4",
+      "from": [
+        -0.2688,
+        0.0,
+        -0.18
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.24,
+        0.0
+      ],
+      "rotation": [
+        1.007,
+        -3.832,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.0877,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_5",
+      "from": [
+        0.2912,
+        0.0,
+        -0.3101
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        0.24,
+        -0.1301
+      ],
+      "rotation": [
+        -2.231,
+        3.742,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": false,
+      "birth": 0.0318,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_6",
+      "from": [
+        0.8512,
+        0.0,
+        -0.4204
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.12,
+        0.24,
+        -0.2404
+      ],
+      "rotation": [
+        -0.035,
+        -1.815,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_7",
+      "from": [
+        1.4112,
+        0.0,
+        -0.4941
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.68,
+        0.24,
+        -0.3141
+      ],
+      "rotation": [
+        2.133,
+        0.627,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.7,
+      "emissive_only": false,
+      "birth": 0.0408,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_0_8",
+      "from": [
+        1.9712,
+        0.0,
+        -0.52
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        2.24,
+        0.24,
+        -0.34
+      ],
+      "rotation": [
+        0.58,
+        2.122,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0327,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1061
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_0",
+      "from": [
+        -2.5088,
+        0.52,
+        0.16
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -2.24,
+        0.76,
+        0.34
+      ],
+      "rotation": [
+        -1.421,
+        -4.474,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.1,
+      "emissive_only": false,
+      "birth": 0.0427,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_1",
+      "from": [
+        -1.9488,
+        0.52,
+        0.1341
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.68,
+        0.76,
+        0.3141
+      ],
+      "rotation": [
+        -2.491,
+        -0.782,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.2,
+      "emissive_only": false,
+      "birth": 0.0566,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_2",
+      "from": [
+        -1.3888,
+        0.52,
+        0.0604
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.12,
+        0.76,
+        0.2404
+      ],
+      "rotation": [
+        0.228,
+        -2.579,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.3,
+      "emissive_only": false,
+      "birth": 0.0648,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_3",
+      "from": [
+        -0.8288,
+        0.52,
+        -0.0499
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -0.56,
+        0.76,
+        0.1301
+      ],
+      "rotation": [
+        -0.288,
+        -0.922,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0581,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.1433
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_4",
+      "from": [
+        -0.2688,
+        0.52,
+        -0.18
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.76,
+        0.0
+      ],
+      "rotation": [
+        -1.29,
+        -1.067,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": false,
+      "birth": 0.0613,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1512
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_5",
+      "from": [
+        0.2912,
+        0.52,
+        -0.3101
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        0.76,
+        -0.1301
+      ],
+      "rotation": [
+        -1.579,
+        1.885,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0775,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.0839
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_6",
+      "from": [
+        0.8512,
+        0.52,
+        -0.4204
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.12,
+        0.76,
+        -0.2404
+      ],
+      "rotation": [
+        0.389,
+        2.806,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.7,
+      "emissive_only": false,
+      "birth": 0.0663,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_7",
+      "from": [
+        1.4112,
+        0.52,
+        -0.4941
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.68,
+        0.76,
+        -0.3141
+      ],
+      "rotation": [
+        2.767,
+        -1.277,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.067,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.119
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_1_8",
+      "from": [
+        1.9712,
+        0.52,
+        -0.52
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        2.24,
+        0.76,
+        -0.34
+      ],
+      "rotation": [
+        1.097,
+        2.944,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.9,
+      "emissive_only": false,
+      "birth": 0.0793,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_0",
+      "from": [
+        -2.5088,
+        1.04,
+        0.16
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -2.24,
+        1.28,
+        0.34
+      ],
+      "rotation": [
+        -0.351,
+        2.072,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.2,
+      "emissive_only": false,
+      "birth": 0.0877,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_1",
+      "from": [
+        -1.9488,
+        1.04,
+        0.1341
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.68,
+        1.28,
+        0.3141
+      ],
+      "rotation": [
+        2.548,
+        4.684,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.3,
+      "emissive_only": false,
+      "birth": 0.0911,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.1378
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_2",
+      "from": [
+        -1.3888,
+        1.04,
+        0.0604
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.12,
+        1.28,
+        0.2404
+      ],
+      "rotation": [
+        1.309,
+        2.063,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.086,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_3",
+      "from": [
+        -0.8288,
+        1.04,
+        -0.0499
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -0.56,
+        1.28,
+        0.1301
+      ],
+      "rotation": [
+        -0.729,
+        -3.303,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": false,
+      "birth": 0.1009,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.0908
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_4",
+      "from": [
+        -0.2688,
+        1.04,
+        -0.18
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.28,
+        0.0
+      ],
+      "rotation": [
+        2.06,
+        -4.277,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0966,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1017
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_5",
+      "from": [
+        0.2912,
+        1.04,
+        -0.3101
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.28,
+        -0.1301
+      ],
+      "rotation": [
+        0.075,
+        -1.183,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.7,
+      "emissive_only": false,
+      "birth": 0.104,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.1449
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_6",
+      "from": [
+        0.8512,
+        1.04,
+        -0.4204
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.12,
+        1.28,
+        -0.2404
+      ],
+      "rotation": [
+        -1.048,
+        1.625,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.1072,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.0935
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_7",
+      "from": [
+        1.4112,
+        1.04,
+        -0.4941
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.68,
+        1.28,
+        -0.3141
+      ],
+      "rotation": [
+        1.575,
+        2.412,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.9,
+      "emissive_only": false,
+      "birth": 0.1063,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_2_8",
+      "from": [
+        1.9712,
+        1.04,
+        -0.52
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        2.24,
+        1.28,
+        -0.34
+      ],
+      "rotation": [
+        0.798,
+        3.024,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.126,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_0",
+      "from": [
+        -2.5088,
+        1.56,
+        0.16
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -2.24,
+        1.8,
+        0.34
+      ],
+      "rotation": [
+        2.556,
+        0.614,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.3,
+      "emissive_only": false,
+      "birth": 0.1239,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.123
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_1",
+      "from": [
+        -1.9488,
+        1.56,
+        0.1341
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.68,
+        1.8,
+        0.3141
+      ],
+      "rotation": [
+        0.577,
+        3.056,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.136,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.0887
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_2",
+      "from": [
+        -1.3888,
+        1.56,
+        0.0604
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -1.12,
+        1.8,
+        0.2404
+      ],
+      "rotation": [
+        2.632,
+        4.797,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": false,
+      "birth": 0.1198,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.1402
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_3",
+      "from": [
+        -0.8288,
+        1.56,
+        -0.0499
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        -0.56,
+        1.8,
+        0.1301
+      ],
+      "rotation": [
+        0.758,
+        3.801,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.1388,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_4",
+      "from": [
+        -0.2688,
+        1.56,
+        -0.18
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.8,
+        0.0
+      ],
+      "rotation": [
+        -1.928,
+        4.791,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.7,
+      "emissive_only": false,
+      "birth": 0.1357,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1308
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_5",
+      "from": [
+        0.2912,
+        1.56,
+        -0.3101
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.8,
+        -0.1301
+      ],
+      "rotation": [
+        1.23,
+        -4.76,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.1402,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.081
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_6",
+      "from": [
+        0.8512,
+        1.56,
+        -0.4204
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.12,
+        1.8,
+        -0.2404
+      ],
+      "rotation": [
+        -0.697,
+        -4.806,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.9,
+      "emissive_only": false,
+      "birth": 0.1535,
+      "death": 1.0,
+      "fade_in": 0.0765,
+      "fade_out": 0.1418
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_7",
+      "from": [
+        1.4112,
+        1.56,
+        -0.4941
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        1.68,
+        1.8,
+        -0.3141
+      ],
+      "rotation": [
+        -1.609,
+        0.036,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.1572,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "akatsuchi_earth_wall_wall_3_8",
+      "from": [
+        1.9712,
+        1.56,
+        -0.52
+      ],
+      "size": [
+        0.5376,
+        0.48,
+        0.36
+      ],
+      "pivot": [
+        2.24,
+        1.8,
+        -0.34
+      ],
+      "rotation": [
+        -2.353,
+        1.312,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.1,
+      "emissive_only": false,
+      "birth": 0.1429,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.0999
+    },
+    {
+      "name": "akatsuchi_earth_wall_signature_0",
+      "from": [
+        2.0583,
+        1.0231,
+        0.3251
+      ],
+      "size": [
+        0.1148,
+        0.2596,
+        0.1148
+      ],
+      "pivot": [
+        0.0,
+        1.0231,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        85.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.25,
+      "amplitude": 0.0,
+      "phase": 0.179,
+      "emissive_only": true,
+      "birth": 0.1899,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1358
+    },
+    {
+      "name": "akatsuchi_earth_wall_signature_1",
+      "from": [
+        -0.2291,
+        0.2004,
+        2.0997
+      ],
+      "size": [
+        0.0842,
+        0.1776,
+        0.0842
+      ],
+      "pivot": [
+        0.0,
+        0.2004,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        51.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.842,
+      "amplitude": 0.0,
+      "phase": 1.658,
+      "emissive_only": true,
+      "birth": 0.1914,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1588
+    },
+    {
+      "name": "akatsuchi_earth_wall_signature_2",
+      "from": [
+        -2.1897,
+        0.8567,
+        0.0474
+      ],
+      "size": [
+        0.083,
+        0.1105,
+        0.083
+      ],
+      "pivot": [
+        0.0,
+        0.8567,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        48.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.695,
+      "amplitude": 0.0,
+      "phase": 3.1,
+      "emissive_only": true,
+      "birth": 0.2065,
+      "death": 1.0,
+      "fade_in": 0.064,
+      "fade_out": 0.126
+    },
+    {
+      "name": "akatsuchi_earth_wall_signature_3",
+      "from": [
+        -0.1484,
+        0.3239,
+        -2.2109
+      ],
+      "size": [
+        0.1251,
+        0.1731,
+        0.1251
+      ],
+      "pivot": [
+        0.0,
+        0.3239,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        28.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.777,
+      "amplitude": 0.0,
+      "phase": 4.672,
+      "emissive_only": true,
+      "birth": 0.2016,
+      "death": 1.0,
+      "fade_in": 0.1097,
+      "fade_out": 0.0947
+    }
+  ]
+}

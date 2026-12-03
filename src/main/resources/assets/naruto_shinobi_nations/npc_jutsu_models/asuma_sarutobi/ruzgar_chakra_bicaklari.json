@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "asuma_sarutobi_ruzgar_chakra_bicaklari",
+  "npc": "asuma_sarutobi",
+  "technique": "Ruzgar Chakra Bicaklari",
+  "kind": "PROJECTILE",
+  "theme": "WIND",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.711,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/asuma_sarutobi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0103,
+      "death": 1.0,
+      "fade_in": 0.0637,
+      "fade_out": 0.0854
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0276,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.132
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0269,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.151
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0155,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1018
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0363,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0363,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.022,
+      "death": 1.0,
+      "fade_in": 0.0681,
+      "fade_out": 0.1323
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0258,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1364
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0326,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.0956
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0344,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1048
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0417,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.128
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.0953
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0499,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.0898
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0435,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1336
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0521,
+      "death": 1.0,
+      "fade_in": 0.0878,
+      "fade_out": 0.0867
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0664,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0521,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1314
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0554,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0545,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0584,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1433
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0787,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.062,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0866,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1525
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0765,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0878,
+      "death": 1.0,
+      "fade_in": 0.0663,
+      "fade_out": 0.1265
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0788,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.1234
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.095,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1453
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0989,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0818,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.0811
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.1042,
+      "death": 1.0,
+      "fade_in": 0.1008,
+      "fade_out": 0.1562
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1053,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_signature_0",
+      "from": [
+        0.9385,
+        0.1544,
+        0.1093
+      ],
+      "size": [
+        0.1325,
+        0.3014,
+        0.1325
+      ],
+      "pivot": [
+        0.0,
+        0.1544,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        84.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.329,
+      "amplitude": 0.0,
+      "phase": 0.173,
+      "emissive_only": true,
+      "birth": 0.1869,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_signature_1",
+      "from": [
+        -0.2369,
+        0.4538,
+        0.9413
+      ],
+      "size": [
+        0.1277,
+        0.1782,
+        0.1277
+      ],
+      "pivot": [
+        0.0,
+        0.4538,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        3.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.037,
+      "amplitude": 0.0,
+      "phase": 1.741,
+      "emissive_only": true,
+      "birth": 0.2278,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_signature_2",
+      "from": [
+        -1.1084,
+        0.9915,
+        -0.0755
+      ],
+      "size": [
+        0.177,
+        0.3224,
+        0.177
+      ],
+      "pivot": [
+        0.0,
+        0.9915,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        11.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.027,
+      "amplitude": 0.0,
+      "phase": 3.129,
+      "emissive_only": true,
+      "birth": 0.2059,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "asuma_sarutobi_ruzgar_chakra_bicaklari_signature_3",
+      "from": [
+        0.0532,
+        0.1278,
+        -1.0818
+      ],
+      "size": [
+        0.1383,
+        0.225,
+        0.1383
+      ],
+      "pivot": [
+        0.0,
+        0.1278,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        88.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.985,
+      "amplitude": 0.0,
+      "phase": 4.833,
+      "emissive_only": true,
+      "birth": 0.2305,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.1299
+    }
+  ]
+}

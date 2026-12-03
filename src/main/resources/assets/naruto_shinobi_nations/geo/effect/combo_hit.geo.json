@@ -1,0 +1,129 @@
+{
+ "format_version": "1.12.0",
+ "minecraft:geometry": [
+  {
+   "description": {
+    "identifier": "geometry.combo_hit",
+    "texture_width": 512,
+    "texture_height": 256,
+    "visible_bounds_width": 4,
+    "visible_bounds_height": 4,
+    "visible_bounds_offset": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bones": [
+    {
+     "name": "root",
+     "pivot": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "name": "flash",
+     "parent": "root",
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -8,
+        -8,
+        0
+       ],
+       "size": [
+        16,
+        16,
+        0
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          0,
+          0
+         ],
+         "uv_size": [
+          256,
+          256
+         ]
+        },
+        "south": {
+         "uv": [
+          256,
+          0
+         ],
+         "uv_size": [
+          -256,
+          256
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "ring",
+     "parent": "root",
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "cubes": [
+      {
+       "origin": [
+        -8,
+        -8,
+        0.05
+       ],
+       "size": [
+        16,
+        16,
+        0
+       ],
+       "pivot": [
+        0,
+        0,
+        0
+       ],
+       "uv": {
+        "north": {
+         "uv": [
+          256,
+          0
+         ],
+         "uv_size": [
+          256,
+          256
+         ]
+        },
+        "south": {
+         "uv": [
+          512,
+          0
+         ],
+         "uv_size": [
+          -256,
+          256
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

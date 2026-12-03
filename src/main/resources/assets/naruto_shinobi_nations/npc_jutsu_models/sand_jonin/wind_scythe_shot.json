@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "sand_jonin_wind_scythe_shot",
+  "npc": "sand_jonin",
+  "technique": "Wind Scythe Shot",
+  "kind": "PROJECTILE",
+  "theme": "WIND",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.389,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sand_jonin.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "sand_jonin_wind_scythe_shot_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0022,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.1281
+    },
+    {
+      "name": "sand_jonin_wind_scythe_shot_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0282,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "sand_jonin_wind_scythe_shot_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0464,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "sand_jonin_wind_scythe_shot_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0397,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.153
+    },
+    {
+      "name": "sand_jonin_wind_scythe_shot_scythe_arc",
+      "from": [
+        -1.35,
+        -0.08,
+        2.35
+      ],
+      "size": [
+        1.55,
+        0.16,
+        0.38
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.5
+      ],
+      "rotation": [
+        0.0,
+        -28.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0612,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.0902
+    },
+    {
+      "name": "sand_jonin_wind_scythe_shot_signature_0",
+      "from": [
+        1.018,
+        0.4429,
+        0.0943
+      ],
+      "size": [
+        0.0863,
+        0.1001,
+        0.0863
+      ],
+      "pivot": [
+        0.0,
+        0.4429,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        86.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.904,
+      "amplitude": 0.0,
+      "phase": 0.129,
+      "emissive_only": true,
+      "birth": 0.1909,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.0837
+    },
+    {
+      "name": "sand_jonin_wind_scythe_shot_signature_1",
+      "from": [
+        -0.4807,
+        0.8322,
+        0.9261
+      ],
+      "size": [
+        0.1122,
+        0.1253,
+        0.1122
+      ],
+      "pivot": [
+        0.0,
+        0.8322,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        104.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.766,
+      "amplitude": 0.0,
+      "phase": 1.979,
+      "emissive_only": true,
+      "birth": 0.2053,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.089
+    },
+    {
+      "name": "sand_jonin_wind_scythe_shot_signature_2",
+      "from": [
+        -0.7194,
+        0.1433,
+        -0.9626
+      ],
+      "size": [
+        0.1884,
+        0.4277,
+        0.1884
+      ],
+      "pivot": [
+        0.0,
+        0.1433,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        34.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.225,
+      "amplitude": 0.0,
+      "phase": 4.088,
+      "emissive_only": true,
+      "birth": 0.2191,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.1451
+    }
+  ]
+}

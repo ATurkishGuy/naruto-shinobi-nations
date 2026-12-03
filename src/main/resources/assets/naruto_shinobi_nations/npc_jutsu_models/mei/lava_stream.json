@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "mei_lava_stream",
+  "npc": "mei",
+  "technique": "Lava Stream",
+  "kind": "PROJECTILE",
+  "theme": "FIRE",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.667,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mei.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "mei_lava_stream_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0202,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.0942
+    },
+    {
+      "name": "mei_lava_stream_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0116,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1337
+    },
+    {
+      "name": "mei_lava_stream_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.007,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "mei_lava_stream_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.094,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "mei_lava_stream_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0347,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "mei_lava_stream_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0378,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "mei_lava_stream_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.032,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.0855
+    },
+    {
+      "name": "mei_lava_stream_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "mei_lava_stream_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0256,
+      "death": 1.0,
+      "fade_in": 0.0882,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "mei_lava_stream_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "mei_lava_stream_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0367,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1489
+    },
+    {
+      "name": "mei_lava_stream_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0536,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.0947
+    },
+    {
+      "name": "mei_lava_stream_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0421,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "mei_lava_stream_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0585,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.0942
+    },
+    {
+      "name": "mei_lava_stream_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0428,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.091
+    },
+    {
+      "name": "mei_lava_stream_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.058,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.089
+    },
+    {
+      "name": "mei_lava_stream_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0685,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "mei_lava_stream_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0703,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "mei_lava_stream_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0654,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.0999
+    },
+    {
+      "name": "mei_lava_stream_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0673,
+      "death": 1.0,
+      "fade_in": 0.0949,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "mei_lava_stream_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.058,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1283
+    },
+    {
+      "name": "mei_lava_stream_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0717,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "mei_lava_stream_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.075,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1588
+    },
+    {
+      "name": "mei_lava_stream_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0764,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "mei_lava_stream_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0748,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "mei_lava_stream_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0827,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "mei_lava_stream_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0781,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "mei_lava_stream_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0949,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "mei_lava_stream_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0964,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.1108
+    },
+    {
+      "name": "mei_lava_stream_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.1005,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.1238
+    },
+    {
+      "name": "mei_lava_stream_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0977,
+      "death": 1.0,
+      "fade_in": 0.1097,
+      "fade_out": 0.0836
+    },
+    {
+      "name": "mei_lava_stream_signature_0",
+      "from": [
+        1.0558,
+        0.436,
+        -0.2672
+      ],
+      "size": [
+        0.1718,
+        0.2792,
+        0.1718
+      ],
+      "pivot": [
+        0.0,
+        0.436,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        178.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.917,
+      "amplitude": 0.0,
+      "phase": -0.157,
+      "emissive_only": true,
+      "birth": 0.1922,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.0994
+    },
+    {
+      "name": "mei_lava_stream_signature_1",
+      "from": [
+        0.3658,
+        -0.1939,
+        1.0234
+      ],
+      "size": [
+        0.1075,
+        0.1616,
+        0.1075
+      ],
+      "pivot": [
+        0.0,
+        -0.1939,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        180.0,
+        21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.34,
+      "amplitude": 0.0,
+      "phase": 1.199,
+      "emissive_only": true,
+      "birth": 0.2204,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.1311
+    },
+    {
+      "name": "mei_lava_stream_signature_2",
+      "from": [
+        -0.8709,
+        -0.074,
+        0.7637
+      ],
+      "size": [
+        0.1343,
+        0.2172,
+        0.1343
+      ],
+      "pivot": [
+        0.0,
+        -0.074,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        73.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.842,
+      "amplitude": 0.0,
+      "phase": 2.34,
+      "emissive_only": true,
+      "birth": 0.2126,
+      "death": 1.0,
+      "fade_in": 0.1057,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "mei_lava_stream_signature_3",
+      "from": [
+        -1.0321,
+        0.4887,
+        -0.6738
+      ],
+      "size": [
+        0.1108,
+        0.2123,
+        0.1108
+      ],
+      "pivot": [
+        0.0,
+        0.4887,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        48.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.211,
+      "amplitude": 0.0,
+      "phase": 3.706,
+      "emissive_only": true,
+      "birth": 0.2273,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "mei_lava_stream_signature_4",
+      "from": [
+        0.2429,
+        0.8535,
+        -1.1932
+      ],
+      "size": [
+        0.1692,
+        0.3651,
+        0.1692
+      ],
+      "pivot": [
+        0.0,
+        0.8535,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        69.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.909,
+      "amplitude": 0.0,
+      "phase": 5.0,
+      "emissive_only": true,
+      "birth": 0.2026,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.0945
+    }
+  ]
+}

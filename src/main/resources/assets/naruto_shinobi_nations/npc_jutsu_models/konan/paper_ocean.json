@@ -1,0 +1,772 @@
+{
+  "format": 2,
+  "asset": "konan_paper_ocean",
+  "npc": "konan",
+  "technique": "Paper Ocean",
+  "kind": "AREA",
+  "theme": "SHADOW",
+  "blueprint": "advancing_elemental_surge",
+  "scale": 0.789,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/konan.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "konan_paper_ocean_surge_0",
+      "from": [
+        -3.96,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.4,
+        1.05,
+        0.96
+      ],
+      "pivot": [
+        -3.76,
+        0.525,
+        0.48
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0066,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1191
+    },
+    {
+      "name": "konan_paper_ocean_surge_1",
+      "from": [
+        -3.49,
+        0.0,
+        0.1151
+      ],
+      "size": [
+        0.4,
+        1.2346,
+        0.96
+      ],
+      "pivot": [
+        -3.29,
+        0.6173,
+        0.5951
+      ],
+      "rotation": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.42,
+      "emissive_only": false,
+      "birth": 0.0211,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "konan_paper_ocean_surge_2",
+      "from": [
+        -3.02,
+        0.0,
+        0.202
+      ],
+      "size": [
+        0.4,
+        1.3276,
+        0.96
+      ],
+      "pivot": [
+        -2.82,
+        0.6638,
+        0.682
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.84,
+      "emissive_only": false,
+      "birth": 0.0354,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "konan_paper_ocean_surge_3",
+      "from": [
+        -2.55,
+        0.0,
+        0.2394
+      ],
+      "size": [
+        0.4,
+        1.2828,
+        0.96
+      ],
+      "pivot": [
+        -2.35,
+        0.6414,
+        0.7194
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0384,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "konan_paper_ocean_surge_4",
+      "from": [
+        -2.08,
+        0.0,
+        0.2182
+      ],
+      "size": [
+        0.4,
+        1.1224,
+        0.96
+      ],
+      "pivot": [
+        -1.88,
+        0.5612,
+        0.6982
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.0523,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.1069
+    },
+    {
+      "name": "konan_paper_ocean_surge_5",
+      "from": [
+        -1.61,
+        0.0,
+        0.1436
+      ],
+      "size": [
+        0.4,
+        0.9261,
+        0.96
+      ],
+      "pivot": [
+        -1.41,
+        0.4631,
+        0.6236
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.1,
+      "emissive_only": false,
+      "birth": 0.0538,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "konan_paper_ocean_surge_6",
+      "from": [
+        -1.14,
+        0.0,
+        0.0339
+      ],
+      "size": [
+        0.4,
+        0.7913,
+        0.96
+      ],
+      "pivot": [
+        -0.94,
+        0.3957,
+        0.5139
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.52,
+      "emissive_only": false,
+      "birth": 0.0612,
+      "death": 1.0,
+      "fade_in": 0.0835,
+      "fade_out": 0.0948
+    },
+    {
+      "name": "konan_paper_ocean_surge_7",
+      "from": [
+        -0.67,
+        0.0,
+        -0.0842
+      ],
+      "size": [
+        0.4,
+        0.7849,
+        0.96
+      ],
+      "pivot": [
+        -0.47,
+        0.3925,
+        0.3958
+      ],
+      "rotation": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.94,
+      "emissive_only": false,
+      "birth": 0.07,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "konan_paper_ocean_surge_8",
+      "from": [
+        -0.2,
+        0.0,
+        -0.1816
+      ],
+      "size": [
+        0.4,
+        0.9101,
+        0.96
+      ],
+      "pivot": [
+        0.0,
+        0.4551,
+        0.2984
+      ],
+      "rotation": [
+        0.0,
+        32.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.36,
+      "emissive_only": false,
+      "birth": 0.0666,
+      "death": 1.0,
+      "fade_in": 0.0785,
+      "fade_out": 0.1001
+    },
+    {
+      "name": "konan_paper_ocean_surge_9",
+      "from": [
+        0.27,
+        0.0,
+        -0.2346
+      ],
+      "size": [
+        0.4,
+        1.1048,
+        0.96
+      ],
+      "pivot": [
+        0.47,
+        0.5524,
+        0.2454
+      ],
+      "rotation": [
+        0.0,
+        36.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.78,
+      "emissive_only": false,
+      "birth": 0.0759,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "konan_paper_ocean_surge_10",
+      "from": [
+        0.74,
+        0.0,
+        -0.2301
+      ],
+      "size": [
+        0.4,
+        1.2722,
+        0.96
+      ],
+      "pivot": [
+        0.94,
+        0.6361,
+        0.2499
+      ],
+      "rotation": [
+        0.0,
+        40.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.0841,
+      "death": 1.0,
+      "fade_in": 0.0983,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "konan_paper_ocean_surge_11",
+      "from": [
+        1.21,
+        0.0,
+        -0.1693
+      ],
+      "size": [
+        0.4,
+        1.3294,
+        0.96
+      ],
+      "pivot": [
+        1.41,
+        0.6647,
+        0.3107
+      ],
+      "rotation": [
+        0.0,
+        44.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.0806,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "konan_paper_ocean_surge_12",
+      "from": [
+        1.68,
+        0.0,
+        -0.0671
+      ],
+      "size": [
+        0.4,
+        1.2479,
+        0.96
+      ],
+      "pivot": [
+        1.88,
+        0.624,
+        0.4129
+      ],
+      "rotation": [
+        0.0,
+        48.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.04,
+      "emissive_only": false,
+      "birth": 0.0981,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.111
+    },
+    {
+      "name": "konan_paper_ocean_surge_13",
+      "from": [
+        2.15,
+        0.0,
+        0.0516
+      ],
+      "size": [
+        0.4,
+        1.0681,
+        0.96
+      ],
+      "pivot": [
+        2.35,
+        0.5341,
+        0.5316
+      ],
+      "rotation": [
+        0.0,
+        52.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.46,
+      "emissive_only": false,
+      "birth": 0.1113,
+      "death": 1.0,
+      "fade_in": 0.0718,
+      "fade_out": 0.127
+    },
+    {
+      "name": "konan_paper_ocean_surge_14",
+      "from": [
+        2.62,
+        0.0,
+        0.1577
+      ],
+      "size": [
+        0.4,
+        0.8794,
+        0.96
+      ],
+      "pivot": [
+        2.82,
+        0.4397,
+        0.6377
+      ],
+      "rotation": [
+        0.0,
+        56.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.88,
+      "emissive_only": false,
+      "birth": 0.1024,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "konan_paper_ocean_surge_15",
+      "from": [
+        3.09,
+        0.0,
+        0.2251
+      ],
+      "size": [
+        0.4,
+        0.7753,
+        0.96
+      ],
+      "pivot": [
+        3.29,
+        0.3876,
+        0.7051
+      ],
+      "rotation": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.3,
+      "emissive_only": false,
+      "birth": 0.1309,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "konan_paper_ocean_surge_16",
+      "from": [
+        3.56,
+        0.0,
+        0.2374
+      ],
+      "size": [
+        0.4,
+        0.8076,
+        0.96
+      ],
+      "pivot": [
+        3.76,
+        0.4038,
+        0.7174
+      ],
+      "rotation": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.72,
+      "emissive_only": false,
+      "birth": 0.1192,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1397
+    },
+    {
+      "name": "konan_paper_ocean_signature_0",
+      "from": [
+        2.1283,
+        1.0871,
+        -0.3502
+      ],
+      "size": [
+        0.1025,
+        0.1766,
+        0.1025
+      ],
+      "pivot": [
+        0.0,
+        1.0871,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        80.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.791,
+      "amplitude": 0.0,
+      "phase": -0.136,
+      "emissive_only": true,
+      "birth": 0.2058,
+      "death": 1.0,
+      "fade_in": 0.0989,
+      "fade_out": 0.1171
+    },
+    {
+      "name": "konan_paper_ocean_signature_1",
+      "from": [
+        0.3597,
+        1.0159,
+        2.0953
+      ],
+      "size": [
+        0.1271,
+        0.2699,
+        0.1271
+      ],
+      "pivot": [
+        0.0,
+        1.0159,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        26.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.091,
+      "amplitude": 0.0,
+      "phase": 1.377,
+      "emissive_only": true,
+      "birth": 0.1945,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1062
+    },
+    {
+      "name": "konan_paper_ocean_signature_2",
+      "from": [
+        -1.9633,
+        1.083,
+        1.0329
+      ],
+      "size": [
+        0.0919,
+        0.1477,
+        0.0919
+      ],
+      "pivot": [
+        0.0,
+        1.083,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        70.0,
+        11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.483,
+      "amplitude": 0.0,
+      "phase": 2.629,
+      "emissive_only": true,
+      "birth": 0.2049,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.0962
+    },
+    {
+      "name": "konan_paper_ocean_signature_3",
+      "from": [
+        -2.0185,
+        -0.0803,
+        -1.0575
+      ],
+      "size": [
+        0.1169,
+        0.1712,
+        0.1169
+      ],
+      "pivot": [
+        0.0,
+        -0.0803,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        156.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.763,
+      "amplitude": 0.0,
+      "phase": 3.613,
+      "emissive_only": true,
+      "birth": 0.1965,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.0918
+    },
+    {
+      "name": "konan_paper_ocean_signature_4",
+      "from": [
+        0.3571,
+        0.8415,
+        -2.2064
+      ],
+      "size": [
+        0.0862,
+        0.1163,
+        0.0862
+      ],
+      "pivot": [
+        0.0,
+        0.8415,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        92.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.15,
+      "amplitude": 0.0,
+      "phase": 4.895,
+      "emissive_only": true,
+      "birth": 0.2011,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1151
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "reina_nara_golge_kelebekleri",
+  "npc": "reina_nara",
+  "technique": "Golge Kelebekleri",
+  "kind": "SUMMON",
+  "theme": "SHADOW",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/reina_nara.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "reina_nara_golge_kelebekleri_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.012,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.127
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0206,
+      "death": 1.0,
+      "fade_in": 0.0872,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0412,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.143
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0585,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.157
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0876,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0812,
+      "death": 1.0,
+      "fade_in": 0.0983,
+      "fade_out": 0.124
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_signature_0",
+      "from": [
+        0.9064,
+        0.2054,
+        -0.0627
+      ],
+      "size": [
+        0.1863,
+        0.2775,
+        0.1863
+      ],
+      "pivot": [
+        0.0,
+        0.2054,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        49.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.772,
+      "amplitude": 0.0,
+      "phase": 0.03,
+      "emissive_only": true,
+      "birth": 0.1821,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1374
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_signature_1",
+      "from": [
+        0.0857,
+        0.6636,
+        0.9399
+      ],
+      "size": [
+        0.1016,
+        0.1919,
+        0.1016
+      ],
+      "pivot": [
+        0.0,
+        0.6636,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        42.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.166,
+      "amplitude": 0.0,
+      "phase": 1.434,
+      "emissive_only": true,
+      "birth": 0.1967,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1525
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_signature_2",
+      "from": [
+        -1.0353,
+        0.6115,
+        0.0628
+      ],
+      "size": [
+        0.0814,
+        0.1068,
+        0.0814
+      ],
+      "pivot": [
+        0.0,
+        0.6115,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        23.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.053,
+      "amplitude": 0.0,
+      "phase": 3.038,
+      "emissive_only": true,
+      "birth": 0.1897,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1511
+    },
+    {
+      "name": "reina_nara_golge_kelebekleri_signature_3",
+      "from": [
+        0.0393,
+        0.1539,
+        -1.0526
+      ],
+      "size": [
+        0.1145,
+        0.2486,
+        0.1145
+      ],
+      "pivot": [
+        0.0,
+        0.1539,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        81.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.755,
+      "amplitude": 0.0,
+      "phase": 4.809,
+      "emissive_only": true,
+      "birth": 0.189,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1413
+    }
+  ]
+}

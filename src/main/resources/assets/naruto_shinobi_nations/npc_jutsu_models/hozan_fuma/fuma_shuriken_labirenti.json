@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "hozan_fuma_fuma_shuriken_labirenti",
+  "npc": "hozan_fuma",
+  "technique": "Fuma Shuriken Labirenti",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "volumetric_shuriken",
+  "scale": 0.504,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hozan_fuma.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_hub",
+      "from": [
+        -0.28,
+        -0.28,
+        -0.1
+      ],
+      "size": [
+        0.56,
+        0.56,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0065,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.0821
+    },
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_blade_0",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0264,
+      "death": 1.0,
+      "fade_in": 0.0767,
+      "fade_out": 0.1115
+    },
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_blade_1",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0324,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1584
+    },
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_blade_2",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0415,
+      "death": 1.0,
+      "fade_in": 0.0884,
+      "fade_out": 0.1549
+    },
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_blade_3",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.074,
+      "death": 1.0,
+      "fade_in": 0.0577,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_signature_0",
+      "from": [
+        0.9759,
+        0.3359,
+        -0.2253
+      ],
+      "size": [
+        0.1698,
+        0.2752,
+        0.1698
+      ],
+      "pivot": [
+        0.0,
+        0.3359,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        93.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.214,
+      "amplitude": 0.0,
+      "phase": -0.132,
+      "emissive_only": true,
+      "birth": 0.1772,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_signature_1",
+      "from": [
+        -0.735,
+        -0.3284,
+        0.7731
+      ],
+      "size": [
+        0.0871,
+        0.1097,
+        0.0871
+      ],
+      "pivot": [
+        0.0,
+        -0.3284,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        14.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.517,
+      "amplitude": 0.0,
+      "phase": 2.273,
+      "emissive_only": true,
+      "birth": 0.1853,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1128
+    },
+    {
+      "name": "hozan_fuma_fuma_shuriken_labirenti_signature_2",
+      "from": [
+        -0.5153,
+        0.1547,
+        -1.0258
+      ],
+      "size": [
+        0.1166,
+        0.252,
+        0.1166
+      ],
+      "pivot": [
+        0.0,
+        0.1547,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        152.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.758,
+      "amplitude": 0.0,
+      "phase": 4.271,
+      "emissive_only": true,
+      "birth": 0.2059,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1096
+    }
+  ]
+}

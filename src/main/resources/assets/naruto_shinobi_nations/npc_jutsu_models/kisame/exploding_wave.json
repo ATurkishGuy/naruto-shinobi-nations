@@ -1,0 +1,772 @@
+{
+  "format": 2,
+  "asset": "kisame_exploding_wave",
+  "npc": "kisame",
+  "technique": "Exploding Wave",
+  "kind": "AREA",
+  "theme": "SHADOW",
+  "blueprint": "advancing_elemental_surge",
+  "scale": 0.789,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kisame.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kisame_exploding_wave_surge_0",
+      "from": [
+        -3.96,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.4,
+        1.05,
+        0.96
+      ],
+      "pivot": [
+        -3.76,
+        0.525,
+        0.48
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0072,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.1377
+    },
+    {
+      "name": "kisame_exploding_wave_surge_1",
+      "from": [
+        -3.49,
+        0.0,
+        0.1151
+      ],
+      "size": [
+        0.4,
+        1.2346,
+        0.96
+      ],
+      "pivot": [
+        -3.29,
+        0.6173,
+        0.5951
+      ],
+      "rotation": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.42,
+      "emissive_only": false,
+      "birth": 0.0232,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.1373
+    },
+    {
+      "name": "kisame_exploding_wave_surge_2",
+      "from": [
+        -3.02,
+        0.0,
+        0.202
+      ],
+      "size": [
+        0.4,
+        1.3276,
+        0.96
+      ],
+      "pivot": [
+        -2.82,
+        0.6638,
+        0.682
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.84,
+      "emissive_only": false,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.1091
+    },
+    {
+      "name": "kisame_exploding_wave_surge_3",
+      "from": [
+        -2.55,
+        0.0,
+        0.2394
+      ],
+      "size": [
+        0.4,
+        1.2828,
+        0.96
+      ],
+      "pivot": [
+        -2.35,
+        0.6414,
+        0.7194
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0219,
+      "death": 1.0,
+      "fade_in": 0.0676,
+      "fade_out": 0.1546
+    },
+    {
+      "name": "kisame_exploding_wave_surge_4",
+      "from": [
+        -2.08,
+        0.0,
+        0.2182
+      ],
+      "size": [
+        0.4,
+        1.1224,
+        0.96
+      ],
+      "pivot": [
+        -1.88,
+        0.5612,
+        0.6982
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.0494,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "kisame_exploding_wave_surge_5",
+      "from": [
+        -1.61,
+        0.0,
+        0.1436
+      ],
+      "size": [
+        0.4,
+        0.9261,
+        0.96
+      ],
+      "pivot": [
+        -1.41,
+        0.4631,
+        0.6236
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.1,
+      "emissive_only": false,
+      "birth": 0.0537,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1123
+    },
+    {
+      "name": "kisame_exploding_wave_surge_6",
+      "from": [
+        -1.14,
+        0.0,
+        0.0339
+      ],
+      "size": [
+        0.4,
+        0.7913,
+        0.96
+      ],
+      "pivot": [
+        -0.94,
+        0.3957,
+        0.5139
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.52,
+      "emissive_only": false,
+      "birth": 0.0578,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.121
+    },
+    {
+      "name": "kisame_exploding_wave_surge_7",
+      "from": [
+        -0.67,
+        0.0,
+        -0.0842
+      ],
+      "size": [
+        0.4,
+        0.7849,
+        0.96
+      ],
+      "pivot": [
+        -0.47,
+        0.3925,
+        0.3958
+      ],
+      "rotation": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.94,
+      "emissive_only": false,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "kisame_exploding_wave_surge_8",
+      "from": [
+        -0.2,
+        0.0,
+        -0.1816
+      ],
+      "size": [
+        0.4,
+        0.9101,
+        0.96
+      ],
+      "pivot": [
+        0.0,
+        0.4551,
+        0.2984
+      ],
+      "rotation": [
+        0.0,
+        32.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.36,
+      "emissive_only": false,
+      "birth": 0.0659,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "kisame_exploding_wave_surge_9",
+      "from": [
+        0.27,
+        0.0,
+        -0.2346
+      ],
+      "size": [
+        0.4,
+        1.1048,
+        0.96
+      ],
+      "pivot": [
+        0.47,
+        0.5524,
+        0.2454
+      ],
+      "rotation": [
+        0.0,
+        36.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.78,
+      "emissive_only": false,
+      "birth": 0.0702,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.1446
+    },
+    {
+      "name": "kisame_exploding_wave_surge_10",
+      "from": [
+        0.74,
+        0.0,
+        -0.2301
+      ],
+      "size": [
+        0.4,
+        1.2722,
+        0.96
+      ],
+      "pivot": [
+        0.94,
+        0.6361,
+        0.2499
+      ],
+      "rotation": [
+        0.0,
+        40.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.0886,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.1084
+    },
+    {
+      "name": "kisame_exploding_wave_surge_11",
+      "from": [
+        1.21,
+        0.0,
+        -0.1693
+      ],
+      "size": [
+        0.4,
+        1.3294,
+        0.96
+      ],
+      "pivot": [
+        1.41,
+        0.6647,
+        0.3107
+      ],
+      "rotation": [
+        0.0,
+        44.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.0854,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.1497
+    },
+    {
+      "name": "kisame_exploding_wave_surge_12",
+      "from": [
+        1.68,
+        0.0,
+        -0.0671
+      ],
+      "size": [
+        0.4,
+        1.2479,
+        0.96
+      ],
+      "pivot": [
+        1.88,
+        0.624,
+        0.4129
+      ],
+      "rotation": [
+        0.0,
+        48.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.04,
+      "emissive_only": false,
+      "birth": 0.1102,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "kisame_exploding_wave_surge_13",
+      "from": [
+        2.15,
+        0.0,
+        0.0516
+      ],
+      "size": [
+        0.4,
+        1.0681,
+        0.96
+      ],
+      "pivot": [
+        2.35,
+        0.5341,
+        0.5316
+      ],
+      "rotation": [
+        0.0,
+        52.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.46,
+      "emissive_only": false,
+      "birth": 0.1011,
+      "death": 1.0,
+      "fade_in": 0.1,
+      "fade_out": 0.1407
+    },
+    {
+      "name": "kisame_exploding_wave_surge_14",
+      "from": [
+        2.62,
+        0.0,
+        0.1577
+      ],
+      "size": [
+        0.4,
+        0.8794,
+        0.96
+      ],
+      "pivot": [
+        2.82,
+        0.4397,
+        0.6377
+      ],
+      "rotation": [
+        0.0,
+        56.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.88,
+      "emissive_only": false,
+      "birth": 0.11,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "kisame_exploding_wave_surge_15",
+      "from": [
+        3.09,
+        0.0,
+        0.2251
+      ],
+      "size": [
+        0.4,
+        0.7753,
+        0.96
+      ],
+      "pivot": [
+        3.29,
+        0.3876,
+        0.7051
+      ],
+      "rotation": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.3,
+      "emissive_only": false,
+      "birth": 0.1149,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "kisame_exploding_wave_surge_16",
+      "from": [
+        3.56,
+        0.0,
+        0.2374
+      ],
+      "size": [
+        0.4,
+        0.8076,
+        0.96
+      ],
+      "pivot": [
+        3.76,
+        0.4038,
+        0.7174
+      ],
+      "rotation": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.72,
+      "emissive_only": false,
+      "birth": 0.1216,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "kisame_exploding_wave_signature_0",
+      "from": [
+        2.1459,
+        -0.2258,
+        -0.0986
+      ],
+      "size": [
+        0.1072,
+        0.1859,
+        0.1072
+      ],
+      "pivot": [
+        0.0,
+        -0.2258,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        169.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.672,
+      "amplitude": 0.0,
+      "phase": -0.02,
+      "emissive_only": true,
+      "birth": 0.1728,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.107
+    },
+    {
+      "name": "kisame_exploding_wave_signature_1",
+      "from": [
+        0.3445,
+        0.3821,
+        2.1247
+      ],
+      "size": [
+        0.0824,
+        0.1314,
+        0.0824
+      ],
+      "pivot": [
+        0.0,
+        0.3821,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        68.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.768,
+      "amplitude": 0.0,
+      "phase": 1.395,
+      "emissive_only": true,
+      "birth": 0.198,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "kisame_exploding_wave_signature_2",
+      "from": [
+        -1.7521,
+        0.3303,
+        1.3515
+      ],
+      "size": [
+        0.183,
+        0.3487,
+        0.183
+      ],
+      "pivot": [
+        0.0,
+        0.3303,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        116.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.197,
+      "amplitude": 0.0,
+      "phase": 2.426,
+      "emissive_only": true,
+      "birth": 0.1886,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.1391
+    },
+    {
+      "name": "kisame_exploding_wave_signature_3",
+      "from": [
+        -1.9813,
+        0.3704,
+        -1.1281
+      ],
+      "size": [
+        0.1174,
+        0.2227,
+        0.1174
+      ],
+      "pivot": [
+        0.0,
+        0.3704,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        144.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.636,
+      "amplitude": 0.0,
+      "phase": 3.649,
+      "emissive_only": true,
+      "birth": 0.2101,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.1585
+    },
+    {
+      "name": "kisame_exploding_wave_signature_4",
+      "from": [
+        0.5287,
+        0.389,
+        -2.2044
+      ],
+      "size": [
+        0.189,
+        0.2761,
+        0.189
+      ],
+      "pivot": [
+        0.0,
+        0.389,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        88.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.845,
+      "amplitude": 0.0,
+      "phase": 5.0,
+      "emissive_only": true,
+      "birth": 0.2065,
+      "death": 1.0,
+      "fade_in": 0.1,
+      "fade_out": 0.1037
+    }
+  ]
+}

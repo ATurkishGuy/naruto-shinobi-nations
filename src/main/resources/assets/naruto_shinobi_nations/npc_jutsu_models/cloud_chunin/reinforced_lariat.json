@@ -1,0 +1,738 @@
+{
+  "format": 2,
+  "asset": "cloud_chunin_reinforced_lariat",
+  "npc": "cloud_chunin",
+  "technique": "Reinforced Lariat",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.143,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/cloud_chunin.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "cloud_chunin_reinforced_lariat_impact_trail_0",
+      "from": [
+        -0.6171,
+        -0.53,
+        0.2064
+      ],
+      "size": [
+        0.72,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        14.81,
+        -130.0,
+        18.127
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0055,
+      "death": 1.0,
+      "fade_in": 0.1026,
+      "fade_out": 0.1111
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_impact_trail_1",
+      "from": [
+        -0.3904,
+        -0.31,
+        -0.6792
+      ],
+      "size": [
+        0.72,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        14.675,
+        -267.0,
+        -22.494
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0271,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1439
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_impact_trail_2",
+      "from": [
+        0.1867,
+        -0.09,
+        0.4279
+      ],
+      "size": [
+        0.72,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        1.311,
+        -44.0,
+        20.671
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0111,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1076
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_impact_trail_3",
+      "from": [
+        -1.2999,
+        0.13,
+        -0.1164
+      ],
+      "size": [
+        0.72,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -4.589,
+        -181.0,
+        -24.065
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.094,
+      "fade_out": 0.1047
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_impact_trail_4",
+      "from": [
+        0.4723,
+        0.35,
+        -0.8494
+      ],
+      "size": [
+        0.72,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        1.407,
+        -318.0,
+        -16.289
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0368,
+      "death": 1.0,
+      "fade_in": 0.0647,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_impact_trail_5",
+      "from": [
+        -0.4733,
+        0.57,
+        1.1951
+      ],
+      "size": [
+        0.72,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        7.583,
+        -95.0,
+        -24.068
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.151
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.107
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_0",
+      "from": [
+        0.95,
+        -0.05,
+        -0.2304
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1296,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.113
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_1",
+      "from": [
+        0.816,
+        -0.05,
+        0.2696
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1526,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_2",
+      "from": [
+        0.45,
+        -0.05,
+        0.6356
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1527,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.1276
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.7696
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1702,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1221
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_4",
+      "from": [
+        -0.55,
+        -0.05,
+        0.6356
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1809,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1023
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_5",
+      "from": [
+        -0.916,
+        -0.05,
+        0.2696
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1568,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_6",
+      "from": [
+        -1.05,
+        -0.05,
+        -0.2304
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1589,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1159
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_7",
+      "from": [
+        -0.916,
+        -0.05,
+        -0.7304
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1899,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_8",
+      "from": [
+        -0.55,
+        -0.05,
+        -1.0964
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.2056,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.0875
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.2304
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.201,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_10",
+      "from": [
+        0.45,
+        -0.05,
+        -1.0964
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1947,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.1199
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_shock_ring_11",
+      "from": [
+        0.816,
+        -0.05,
+        -0.7304
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.4608
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2164,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.0945
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_signature_0",
+      "from": [
+        0.9537,
+        -0.0391,
+        0.0322
+      ],
+      "size": [
+        0.0868,
+        0.1171,
+        0.0868
+      ],
+      "pivot": [
+        0.0,
+        -0.0391,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        115.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.097,
+      "amplitude": 0.0,
+      "phase": 0.076,
+      "emissive_only": true,
+      "birth": 0.2196,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1091
+    },
+    {
+      "name": "cloud_chunin_reinforced_lariat_signature_1",
+      "from": [
+        -1.0639,
+        0.6639,
+        0.0413
+      ],
+      "size": [
+        0.1402,
+        0.1692,
+        0.1402
+      ],
+      "pivot": [
+        0.0,
+        0.6639,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        28.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.148,
+      "amplitude": 0.0,
+      "phase": 3.03,
+      "emissive_only": true,
+      "birth": 0.2089,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1232
+    }
+  ]
+}

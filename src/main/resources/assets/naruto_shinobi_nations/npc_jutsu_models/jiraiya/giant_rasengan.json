@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "jiraiya_giant_rasengan",
+  "npc": "jiraiya",
+  "technique": "Giant Rasengan",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "layered_chakra_orb",
+  "scale": 1.281,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/jiraiya.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "jiraiya_giant_rasengan_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.0944
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0136,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1188
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0074,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.117
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.013,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0309,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0245,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0306,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.11
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0403,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0426,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.1022
+    },
+    {
+      "name": "jiraiya_giant_rasengan_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0329,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0512,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.1377
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0526,
+      "death": 1.0,
+      "fade_in": 0.0954,
+      "fade_out": 0.1022
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0558,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0592,
+      "death": 1.0,
+      "fade_in": 0.061,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0486,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1035
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0514,
+      "death": 1.0,
+      "fade_in": 0.0964,
+      "fade_out": 0.0854
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0711,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.0943
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0521,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.1246
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0609,
+      "death": 1.0,
+      "fade_in": 0.0791,
+      "fade_out": 0.0899
+    },
+    {
+      "name": "jiraiya_giant_rasengan_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0743,
+      "death": 1.0,
+      "fade_in": 0.0979,
+      "fade_out": 0.0857
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0613,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.1514
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.0953
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0815,
+      "death": 1.0,
+      "fade_in": 0.0804,
+      "fade_out": 0.0989
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0769,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1253
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0728,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.0944
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0759,
+      "death": 1.0,
+      "fade_in": 0.0775,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0948,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0879,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0906,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "jiraiya_giant_rasengan_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0874,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "jiraiya_giant_rasengan_signature_0",
+      "from": [
+        1.1032,
+        -0.1574,
+        0.0273
+      ],
+      "size": [
+        0.1005,
+        0.1257,
+        0.1005
+      ],
+      "pivot": [
+        0.0,
+        -0.1574,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        167.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.878,
+      "amplitude": 0.0,
+      "phase": 0.067,
+      "emissive_only": true,
+      "birth": 0.2082,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.086
+    },
+    {
+      "name": "jiraiya_giant_rasengan_signature_1",
+      "from": [
+        0.1414,
+        0.9828,
+        1.0701
+      ],
+      "size": [
+        0.134,
+        0.2688,
+        0.134
+      ],
+      "pivot": [
+        0.0,
+        0.9828,
+        0.0
+      ],
+      "rotation": [
+        -22.0,
+        95.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.257,
+      "amplitude": 0.0,
+      "phase": 1.39,
+      "emissive_only": true,
+      "birth": 0.1942,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.0986
+    },
+    {
+      "name": "jiraiya_giant_rasengan_signature_2",
+      "from": [
+        -0.9424,
+        -0.3327,
+        0.6855
+      ],
+      "size": [
+        0.1064,
+        0.2456,
+        0.1064
+      ],
+      "pivot": [
+        0.0,
+        -0.3327,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        36.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.147,
+      "amplitude": 0.0,
+      "phase": 2.448,
+      "emissive_only": true,
+      "birth": 0.2068,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "jiraiya_giant_rasengan_signature_3",
+      "from": [
+        -1.0454,
+        0.5906,
+        -0.6567
+      ],
+      "size": [
+        0.1142,
+        0.1759,
+        0.1142
+      ],
+      "pivot": [
+        0.0,
+        0.5906,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        134.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.405,
+      "amplitude": 0.0,
+      "phase": 3.687,
+      "emissive_only": true,
+      "birth": 0.2083,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1382
+    },
+    {
+      "name": "jiraiya_giant_rasengan_signature_4",
+      "from": [
+        0.3328,
+        1.0178,
+        -1.1381
+      ],
+      "size": [
+        0.0917,
+        0.2074,
+        0.0917
+      ],
+      "pivot": [
+        0.0,
+        1.0178,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        98.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.143,
+      "amplitude": 0.0,
+      "phase": 5.046,
+      "emissive_only": true,
+      "birth": 0.2118,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1379
+    }
+  ]
+}

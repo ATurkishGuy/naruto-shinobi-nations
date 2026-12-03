@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "zabuza_executioner_slash",
+  "npc": "zabuza",
+  "technique": "Executioner Slash",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.783,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/zabuza.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "zabuza_executioner_slash_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0249,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "zabuza_executioner_slash_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0257,
+      "death": 1.0,
+      "fade_in": 0.0785,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "zabuza_executioner_slash_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0365,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1025
+    },
+    {
+      "name": "zabuza_executioner_slash_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.056,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.123
+    },
+    {
+      "name": "zabuza_executioner_slash_signature_0",
+      "from": [
+        0.9835,
+        0.3686,
+        -0.0509
+      ],
+      "size": [
+        0.1719,
+        0.3674,
+        0.1719
+      ],
+      "pivot": [
+        0.0,
+        0.3686,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        177.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.335,
+      "amplitude": 0.0,
+      "phase": 0.033,
+      "emissive_only": true,
+      "birth": 0.153,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "zabuza_executioner_slash_signature_1",
+      "from": [
+        -0.4615,
+        -0.2231,
+        0.9217
+      ],
+      "size": [
+        0.1533,
+        0.319,
+        0.1533
+      ],
+      "pivot": [
+        0.0,
+        -0.2231,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        119.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.532,
+      "amplitude": 0.0,
+      "phase": 1.939,
+      "emissive_only": true,
+      "birth": 0.1691,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1433
+    },
+    {
+      "name": "zabuza_executioner_slash_signature_2",
+      "from": [
+        -0.7212,
+        0.7978,
+        -0.8947
+      ],
+      "size": [
+        0.1127,
+        0.2344,
+        0.1127
+      ],
+      "pivot": [
+        0.0,
+        0.7978,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        50.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.539,
+      "amplitude": 0.0,
+      "phase": 4.042,
+      "emissive_only": true,
+      "birth": 0.2098,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.1424
+    }
+  ]
+}

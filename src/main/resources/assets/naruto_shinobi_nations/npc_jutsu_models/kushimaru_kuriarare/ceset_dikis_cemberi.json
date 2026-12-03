@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "kushimaru_kuriarare_ceset_dikis_cemberi",
+  "npc": "kushimaru_kuriarare",
+  "technique": "Ceset Dikis Cemberi",
+  "kind": "COMBO",
+  "theme": "WATER",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.988,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kushimaru_kuriarare.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_0",
+      "from": [
+        -0.0546,
+        -0.53,
+        -0.2627
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -13.461,
+        -336.0,
+        -1.458
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0173,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_1",
+      "from": [
+        -0.6466,
+        -0.31,
+        0.4339
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        0.762,
+        -113.0,
+        -10.662
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.005,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.0891
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_2",
+      "from": [
+        -0.6799,
+        -0.09,
+        -0.8142
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -5.18,
+        -250.0,
+        7.29
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0205,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_3",
+      "from": [
+        0.4175,
+        0.13,
+        0.3268
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        13.251,
+        -27.0,
+        -12.938
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0294,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_4",
+      "from": [
+        -1.4966,
+        0.35,
+        0.2087
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        0.566,
+        -164.0,
+        -15.633
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0341,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_5",
+      "from": [
+        0.2495,
+        0.57,
+        -1.2143
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        2.637,
+        -301.0,
+        6.842
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0339,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.144
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_6",
+      "from": [
+        -0.1123,
+        0.79,
+        1.3477
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -3.532,
+        -78.0,
+        -1.004
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.034,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.1531
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_impact_trail_7",
+      "from": [
+        -1.7798,
+        1.01,
+        -1.0521
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -0.623,
+        -215.0,
+        24.122
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0447,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1212
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0163,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.0866
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.128,
+      "death": 1.0,
+      "fade_in": 0.0558,
+      "fade_out": 0.158
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1345,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1192
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.165,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.1155
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1456,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.0861
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1842,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.1226
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1768,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.0898
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1677,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.0992
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1604,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.0951
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.168,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.0991
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1806,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1174
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2073,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2086,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_signature_0",
+      "from": [
+        0.9517,
+        0.2738,
+        0.009
+      ],
+      "size": [
+        0.0935,
+        0.1048,
+        0.0935
+      ],
+      "pivot": [
+        0.0,
+        0.2738,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        16.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.773,
+      "amplitude": 0.0,
+      "phase": 0.056,
+      "emissive_only": true,
+      "birth": 0.1985,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_signature_1",
+      "from": [
+        -0.6825,
+        -0.0229,
+        0.7178
+      ],
+      "size": [
+        0.1629,
+        0.2283,
+        0.1629
+      ],
+      "pivot": [
+        0.0,
+        -0.0229,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        65.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.491,
+      "amplitude": 0.0,
+      "phase": 2.216,
+      "emissive_only": true,
+      "birth": 0.2204,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "kushimaru_kuriarare_ceset_dikis_cemberi_signature_2",
+      "from": [
+        -0.4749,
+        1.0497,
+        -1.0082
+      ],
+      "size": [
+        0.1734,
+        0.3759,
+        0.1734
+      ],
+      "pivot": [
+        0.0,
+        1.0497,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        0.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.896,
+      "amplitude": 0.0,
+      "phase": 4.314,
+      "emissive_only": true,
+      "birth": 0.1978,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.149
+    }
+  ]
+}

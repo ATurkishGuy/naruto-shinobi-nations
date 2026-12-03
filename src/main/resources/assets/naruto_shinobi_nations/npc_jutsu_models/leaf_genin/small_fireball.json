@@ -1,0 +1,1180 @@
+{
+  "format": 2,
+  "asset": "leaf_genin_small_fireball",
+  "npc": "leaf_genin",
+  "technique": "Small Fireball",
+  "kind": "PROJECTILE",
+  "theme": "FIRE",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.878,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/leaf_genin.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "leaf_genin_small_fireball_core",
+      "from": [
+        -0.52,
+        -0.52,
+        -0.52
+      ],
+      "size": [
+        1.04,
+        1.04,
+        1.04
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0037,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_0",
+      "from": [
+        0.61,
+        -0.04,
+        -0.1797
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0034,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1506
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_1",
+      "from": [
+        0.4859,
+        -0.04,
+        0.2024
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0113,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1565
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_2",
+      "from": [
+        0.1609,
+        -0.04,
+        0.4385
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0105,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_3",
+      "from": [
+        -0.2409,
+        -0.04,
+        0.4385
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0294,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.1169
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_4",
+      "from": [
+        -0.5659,
+        -0.04,
+        0.2024
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0393,
+      "death": 1.0,
+      "fade_in": 0.0781,
+      "fade_out": 0.1054
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_5",
+      "from": [
+        -0.69,
+        -0.04,
+        -0.1797
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0406,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1122
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_6",
+      "from": [
+        -0.5659,
+        -0.04,
+        -0.5618
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0218,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_7",
+      "from": [
+        -0.2409,
+        -0.04,
+        -0.7979
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0248,
+      "death": 1.0,
+      "fade_in": 0.0964,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_8",
+      "from": [
+        0.1609,
+        -0.04,
+        -0.7979
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0404,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.106
+    },
+    {
+      "name": "leaf_genin_small_fireball_equator_9",
+      "from": [
+        0.4859,
+        -0.04,
+        -0.5618
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.3594
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_0",
+      "from": [
+        0.444,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0516,
+      "death": 1.0,
+      "fade_in": 0.0716,
+      "fade_out": 0.104
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_1",
+      "from": [
+        0.3268,
+        0.3257,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0423,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.0939
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_2",
+      "from": [
+        0.02,
+        0.5486,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0463,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.0965
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_3",
+      "from": [
+        -0.3592,
+        0.5486,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0583,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_4",
+      "from": [
+        -0.666,
+        0.3257,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0542,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.1454
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_5",
+      "from": [
+        -0.7832,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0686,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.1202
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_6",
+      "from": [
+        -0.666,
+        -0.3957,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0741,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.118
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_7",
+      "from": [
+        -0.3592,
+        -0.6186,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0532,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_8",
+      "from": [
+        0.02,
+        -0.6186,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0727,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.122
+    },
+    {
+      "name": "leaf_genin_small_fireball_meridian_9",
+      "from": [
+        0.3268,
+        -0.3957,
+        -0.035
+      ],
+      "size": [
+        0.3393,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0805,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_0",
+      "from": [
+        -0.03,
+        0.4139,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0742,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.158
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_1",
+      "from": [
+        -0.03,
+        0.3046,
+        0.3062
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0669,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_2",
+      "from": [
+        -0.03,
+        0.0186,
+        0.514
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0684,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.1546
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3349,
+        0.514
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0805,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1201
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_4",
+      "from": [
+        -0.03,
+        -0.6209,
+        0.3062
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0868,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.0971
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_5",
+      "from": [
+        -0.03,
+        -0.7301,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0893,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_6",
+      "from": [
+        -0.03,
+        -0.6209,
+        -0.3662
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0942,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1391
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3349,
+        -0.574
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0858,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_8",
+      "from": [
+        -0.03,
+        0.0186,
+        -0.574
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.1062,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.1271
+    },
+    {
+      "name": "leaf_genin_small_fireball_crossflow_9",
+      "from": [
+        -0.03,
+        0.3046,
+        -0.3662
+      ],
+      "size": [
+        0.06,
+        0.3163,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0996,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "leaf_genin_small_fireball_signature_0",
+      "from": [
+        0.805,
+        0.4736,
+        -0.1554
+      ],
+      "size": [
+        0.1508,
+        0.2225,
+        0.1508
+      ],
+      "pivot": [
+        0.0,
+        0.4736,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        82.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.749,
+      "amplitude": 0.0,
+      "phase": -0.091,
+      "emissive_only": true,
+      "birth": 0.2045,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "leaf_genin_small_fireball_signature_1",
+      "from": [
+        -0.53,
+        0.7802,
+        0.689
+      ],
+      "size": [
+        0.1186,
+        0.2552,
+        0.1186
+      ],
+      "pivot": [
+        0.0,
+        0.7802,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        164.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.058,
+      "amplitude": 0.0,
+      "phase": 2.132,
+      "emissive_only": true,
+      "birth": 0.2061,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1475
+    },
+    {
+      "name": "leaf_genin_small_fireball_signature_2",
+      "from": [
+        -0.3859,
+        -0.2355,
+        -0.9118
+      ],
+      "size": [
+        0.1635,
+        0.2442,
+        0.1635
+      ],
+      "pivot": [
+        0.0,
+        -0.2355,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        47.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.157,
+      "amplitude": 0.0,
+      "phase": 4.361,
+      "emissive_only": true,
+      "birth": 0.206,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.1263
+    }
+  ]
+}

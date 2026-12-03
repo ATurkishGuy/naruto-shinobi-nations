@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "shigure_senbon_yagmuru",
+  "npc": "shigure",
+  "technique": "Senbon Yagmuru",
+  "kind": "PROJECTILE",
+  "theme": "WEAPON",
+  "blueprint": "directional_arrow_needle",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shigure.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "shigure_senbon_yagmuru_shaft",
+      "from": [
+        -0.055,
+        -0.055,
+        -1.65
+      ],
+      "size": [
+        0.11,
+        0.11,
+        3.45
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.075
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0174,
+      "death": 1.0,
+      "fade_in": 0.1008,
+      "fade_out": 0.1262
+    },
+    {
+      "name": "shigure_senbon_yagmuru_point",
+      "from": [
+        -0.18,
+        -0.18,
+        1.73
+      ],
+      "size": [
+        0.36,
+        0.36,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.04
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "shigure_senbon_yagmuru_fletching_-1",
+      "from": [
+        -0.28,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        -0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0327,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.1082
+    },
+    {
+      "name": "shigure_senbon_yagmuru_fletching_1",
+      "from": [
+        0.05,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0438,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1125
+    },
+    {
+      "name": "shigure_senbon_yagmuru_signature_0",
+      "from": [
+        1.021,
+        0.9315,
+        0.086
+      ],
+      "size": [
+        0.0829,
+        0.1964,
+        0.0829
+      ],
+      "pivot": [
+        0.0,
+        0.9315,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        135.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.079,
+      "amplitude": 0.0,
+      "phase": 0.119,
+      "emissive_only": true,
+      "birth": 0.1773,
+      "death": 1.0,
+      "fade_in": 0.0621,
+      "fade_out": 0.1303
+    },
+    {
+      "name": "shigure_senbon_yagmuru_signature_1",
+      "from": [
+        -0.4568,
+        0.0758,
+        0.944
+      ],
+      "size": [
+        0.085,
+        0.1896,
+        0.085
+      ],
+      "pivot": [
+        0.0,
+        0.0758,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        65.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.124,
+      "amplitude": 0.0,
+      "phase": 1.968,
+      "emissive_only": true,
+      "birth": 0.1795,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.0829
+    },
+    {
+      "name": "shigure_senbon_yagmuru_signature_2",
+      "from": [
+        -0.4845,
+        0.5367,
+        -1.0773
+      ],
+      "size": [
+        0.1695,
+        0.3895,
+        0.1695
+      ],
+      "pivot": [
+        0.0,
+        0.5367,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        116.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.643,
+      "amplitude": 0.0,
+      "phase": 4.33,
+      "emissive_only": true,
+      "birth": 0.2113,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.1391
+    }
+  ]
+}

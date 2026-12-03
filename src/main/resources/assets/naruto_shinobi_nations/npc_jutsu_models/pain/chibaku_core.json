@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "pain_chibaku_core",
+  "npc": "pain",
+  "technique": "Chibaku Core",
+  "kind": "AREA",
+  "theme": "SHADOW",
+  "blueprint": "layered_chakra_orb",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/pain.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "pain_chibaku_core_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.087
+    },
+    {
+      "name": "pain_chibaku_core_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0135,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "pain_chibaku_core_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0016,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "pain_chibaku_core_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1408
+    },
+    {
+      "name": "pain_chibaku_core_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0025,
+      "death": 1.0,
+      "fade_in": 0.0569,
+      "fade_out": 0.1567
+    },
+    {
+      "name": "pain_chibaku_core_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0882,
+      "fade_out": 0.1279
+    },
+    {
+      "name": "pain_chibaku_core_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0044,
+      "death": 1.0,
+      "fade_in": 0.0857,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "pain_chibaku_core_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0006,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "pain_chibaku_core_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0074,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "pain_chibaku_core_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0026,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.1178
+    },
+    {
+      "name": "pain_chibaku_core_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0091,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1098
+    },
+    {
+      "name": "pain_chibaku_core_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0067,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.12
+    },
+    {
+      "name": "pain_chibaku_core_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0121,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "pain_chibaku_core_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0195,
+      "death": 1.0,
+      "fade_in": 0.0601,
+      "fade_out": 0.0818
+    },
+    {
+      "name": "pain_chibaku_core_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0217,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.1189
+    },
+    {
+      "name": "pain_chibaku_core_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0241,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.0888
+    },
+    {
+      "name": "pain_chibaku_core_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.09
+    },
+    {
+      "name": "pain_chibaku_core_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0015,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "pain_chibaku_core_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0009,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1063
+    },
+    {
+      "name": "pain_chibaku_core_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "pain_chibaku_core_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0144,
+      "death": 1.0,
+      "fade_in": 0.0854,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0015,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.125
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0078,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1062
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.005,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0094,
+      "death": 1.0,
+      "fade_in": 0.0767,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0024,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.0821
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0118,
+      "death": 1.0,
+      "fade_in": 0.1084,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.1333
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0084,
+      "death": 1.0,
+      "fade_in": 0.0718,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0056,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.138
+    },
+    {
+      "name": "pain_chibaku_core_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "ORB",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0163,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.1163
+    },
+    {
+      "name": "pain_chibaku_core_signature_0",
+      "from": [
+        1.0825,
+        -0.108,
+        -0.0505
+      ],
+      "size": [
+        0.1466,
+        0.2513,
+        0.1466
+      ],
+      "pivot": [
+        0.0,
+        -0.108,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        5.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.24,
+      "amplitude": 0.0,
+      "phase": 0.02,
+      "emissive_only": true,
+      "birth": 0.0106,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "pain_chibaku_core_signature_1",
+      "from": [
+        0.2,
+        0.9927,
+        1.0746
+      ],
+      "size": [
+        0.1066,
+        0.142,
+        0.1066
+      ],
+      "pivot": [
+        0.0,
+        0.9927,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        149.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.56,
+      "amplitude": 0.0,
+      "phase": 1.35,
+      "emissive_only": true,
+      "birth": 0.0191,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "pain_chibaku_core_signature_2",
+      "from": [
+        -0.9887,
+        1.0414,
+        0.6207
+      ],
+      "size": [
+        0.0809,
+        0.1239,
+        0.0809
+      ],
+      "pivot": [
+        0.0,
+        1.0414,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        134.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.558,
+      "amplitude": 0.0,
+      "phase": 2.533,
+      "emissive_only": true,
+      "birth": 0.0077,
+      "death": 1.0,
+      "fade_in": 0.0663,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "pain_chibaku_core_signature_3",
+      "from": [
+        -0.8686,
+        0.6161,
+        -0.8615
+      ],
+      "size": [
+        0.0953,
+        0.2162,
+        0.0953
+      ],
+      "pivot": [
+        0.0,
+        0.6161,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        150.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.612,
+      "amplitude": 0.0,
+      "phase": 3.923,
+      "emissive_only": true,
+      "birth": 0.0247,
+      "death": 1.0,
+      "fade_in": 0.0621,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "pain_chibaku_core_signature_4",
+      "from": [
+        0.366,
+        0.3077,
+        -1.1398
+      ],
+      "size": [
+        0.1372,
+        0.1594,
+        0.1372
+      ],
+      "pivot": [
+        0.0,
+        0.3077,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        173.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.628,
+      "amplitude": 0.0,
+      "phase": 5.098,
+      "emissive_only": true,
+      "birth": 0.0012,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1082
+    }
+  ]
+}

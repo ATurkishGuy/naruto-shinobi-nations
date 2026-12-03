@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "sasuke_chidori",
+  "npc": "sasuke",
+  "technique": "Chidori",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.66,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sasuke.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "sasuke_chidori_impact_trail_0",
+      "from": [
+        -0.8795,
+        -0.53,
+        -0.1209
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        5.862,
+        -183.0,
+        -17.646
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0113,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.0976
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_1",
+      "from": [
+        -0.0357,
+        -0.31,
+        -0.4728
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -5.481,
+        -320.0,
+        -1.543
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0069,
+      "death": 1.0,
+      "fade_in": 0.0643,
+      "fade_out": 0.1277
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_2",
+      "from": [
+        -0.5726,
+        -0.09,
+        0.6543
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -13.691,
+        -97.0,
+        -13.456
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.012,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.094
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_3",
+      "from": [
+        -1.0325,
+        0.13,
+        -0.8605
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        1.547,
+        -234.0,
+        15.18
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0157,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.1593
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_4",
+      "from": [
+        0.6194,
+        0.35,
+        0.1137
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        7.516,
+        -11.0,
+        -4.52
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0312,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_5",
+      "from": [
+        -1.5825,
+        0.57,
+        0.5889
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -13.008,
+        -148.0,
+        -20.481
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0329,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_6",
+      "from": [
+        -0.0969,
+        0.79,
+        -1.5296
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        6.89,
+        -285.0,
+        -11.954
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.1164
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_7",
+      "from": [
+        0.2993,
+        1.01,
+        1.3657
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -7.546,
+        -62.0,
+        -3.305
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0282,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.0888
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_8",
+      "from": [
+        -2.2198,
+        1.23,
+        -0.699
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        -14.295,
+        -199.0,
+        -2.611
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0545,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "sasuke_chidori_impact_trail_9",
+      "from": [
+        1.3654,
+        1.45,
+        -0.9216
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        9.858,
+        -336.0,
+        -12.9
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0499,
+      "death": 1.0,
+      "fade_in": 0.068,
+      "fade_out": 0.1222
+    },
+    {
+      "name": "sasuke_chidori_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.0815
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1541,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.126
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1697,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1608,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1536,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.0891
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1582,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1147
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.163,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1944,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.1373
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1657,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.182,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.0835
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2075,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.1254
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2002,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.1268
+    },
+    {
+      "name": "sasuke_chidori_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2062,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1193
+    },
+    {
+      "name": "sasuke_chidori_signature_0",
+      "from": [
+        0.9386,
+        1.0747,
+        -0.1732
+      ],
+      "size": [
+        0.1086,
+        0.2472,
+        0.1086
+      ],
+      "pivot": [
+        0.0,
+        1.0747,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        12.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.012,
+      "amplitude": 0.0,
+      "phase": -0.119,
+      "emissive_only": true,
+      "birth": 0.2107,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.1416
+    },
+    {
+      "name": "sasuke_chidori_signature_1",
+      "from": [
+        -0.035,
+        0.4146,
+        0.9222
+      ],
+      "size": [
+        0.1538,
+        0.2971,
+        0.1538
+      ],
+      "pivot": [
+        0.0,
+        0.4146,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        51.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.555,
+      "amplitude": 0.0,
+      "phase": 1.529,
+      "emissive_only": true,
+      "birth": 0.197,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.1383
+    },
+    {
+      "name": "sasuke_chidori_signature_2",
+      "from": [
+        -1.0412,
+        0.4855,
+        -0.0852
+      ],
+      "size": [
+        0.0842,
+        0.1541,
+        0.0842
+      ],
+      "pivot": [
+        0.0,
+        0.4855,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        83.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.365,
+      "amplitude": 0.0,
+      "phase": 3.185,
+      "emissive_only": true,
+      "birth": 0.2272,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "sasuke_chidori_signature_3",
+      "from": [
+        0.0179,
+        0.2013,
+        -1.073
+      ],
+      "size": [
+        0.1552,
+        0.284,
+        0.1552
+      ],
+      "pivot": [
+        0.0,
+        0.2013,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        156.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.069,
+      "amplitude": 0.0,
+      "phase": 4.808,
+      "emissive_only": true,
+      "birth": 0.2097,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.0973
+    }
+  ]
+}

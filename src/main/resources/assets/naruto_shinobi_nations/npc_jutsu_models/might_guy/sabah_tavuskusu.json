@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "might_guy_sabah_tavuskusu",
+  "npc": "might_guy",
+  "technique": "Sabah Tavuskusu",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.756,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/might_guy.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_0",
+      "from": [
+        -0.274,
+        -0.53,
+        -0.4429
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        14.161,
+        -301.0,
+        -13.845
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0135,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_1",
+      "from": [
+        -0.3594,
+        -0.31,
+        0.4673
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        11.466,
+        -78.0,
+        11.963
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0083,
+      "death": 1.0,
+      "fade_in": 0.0743,
+      "fade_out": 0.1136
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_2",
+      "from": [
+        -1.1026,
+        -0.09,
+        -0.5359
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        4.403,
+        -215.0,
+        -12.652
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0112,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_3",
+      "from": [
+        0.4509,
+        0.13,
+        -0.2308
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        14.316,
+        -352.0,
+        20.475
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.012,
+      "death": 1.0,
+      "fade_in": 0.1025,
+      "fade_out": 0.1377
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_4",
+      "from": [
+        -1.1848,
+        0.35,
+        0.7704
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        12.381,
+        -129.0,
+        22.011
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0252,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1193
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_5",
+      "from": [
+        -0.5707,
+        0.57,
+        -1.3968
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -14.419,
+        -266.0,
+        13.496
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0291,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1079
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_6",
+      "from": [
+        0.6024,
+        0.79,
+        0.9094
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -1.01,
+        -43.0,
+        12.307
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0385,
+      "death": 1.0,
+      "fade_in": 0.1013,
+      "fade_out": 0.1076
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_7",
+      "from": [
+        -2.14,
+        1.01,
+        -0.1
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        9.858,
+        -180.0,
+        -10.15
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.1355
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_8",
+      "from": [
+        0.8657,
+        1.23,
+        -1.3549
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        9.221,
+        -317.0,
+        -11.911
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0374,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.1034
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_impact_trail_9",
+      "from": [
+        -0.6209,
+        1.45,
+        1.9151
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        -0.994,
+        -94.0,
+        -3.772
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0522,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1047
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0125,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.0814
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1494,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1364,
+      "death": 1.0,
+      "fade_in": 0.0833,
+      "fade_out": 0.1371
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.171,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1431
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1534,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.1311
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1533,
+      "death": 1.0,
+      "fade_in": 0.0592,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1626,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1805,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.1402
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1803,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.1449
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1649,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1705,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2059,
+      "death": 1.0,
+      "fade_in": 0.0949,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.197,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1461
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_signature_0",
+      "from": [
+        0.952,
+        -0.3142,
+        0.0284
+      ],
+      "size": [
+        0.0905,
+        0.1818,
+        0.0905
+      ],
+      "pivot": [
+        0.0,
+        -0.3142,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        75.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.677,
+      "amplitude": 0.0,
+      "phase": 0.074,
+      "emissive_only": true,
+      "birth": 0.2183,
+      "death": 1.0,
+      "fade_in": 0.0702,
+      "fade_out": 0.1096
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_signature_1",
+      "from": [
+        0.05,
+        0.0666,
+        0.9311
+      ],
+      "size": [
+        0.1251,
+        0.1867,
+        0.1251
+      ],
+      "pivot": [
+        0.0,
+        0.0666,
+        0.0
+      ],
+      "rotation": [
+        -22.0,
+        67.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.702,
+      "amplitude": 0.0,
+      "phase": 1.458,
+      "emissive_only": true,
+      "birth": 0.1913,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.1104
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_signature_2",
+      "from": [
+        -1.0688,
+        0.2325,
+        -0.0282
+      ],
+      "size": [
+        0.1393,
+        0.3267,
+        0.1393
+      ],
+      "pivot": [
+        0.0,
+        0.2325,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        119.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.848,
+      "amplitude": 0.0,
+      "phase": 3.1,
+      "emissive_only": true,
+      "birth": 0.2044,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "might_guy_sabah_tavuskusu_signature_3",
+      "from": [
+        -0.1358,
+        0.8352,
+        -1.0852
+      ],
+      "size": [
+        0.1729,
+        0.2629,
+        0.1729
+      ],
+      "pivot": [
+        0.0,
+        0.8352,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        96.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.606,
+      "amplitude": 0.0,
+      "phase": 4.663,
+      "emissive_only": true,
+      "birth": 0.2041,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1218
+    }
+  ]
+}

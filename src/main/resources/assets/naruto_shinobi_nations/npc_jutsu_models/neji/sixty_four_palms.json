@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "neji_sixty_four_palms",
+  "npc": "neji",
+  "technique": "Sixty-Four Palms",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.927,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/neji.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "neji_sixty_four_palms_impact_trail_0",
+      "from": [
+        -0.7629,
+        -0.53,
+        -0.306
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -1.705,
+        -211.0,
+        -8.943
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0021,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1397
+    },
+    {
+      "name": "neji_sixty_four_palms_impact_trail_1",
+      "from": [
+        0.1473,
+        -0.31,
+        -0.2206
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        8.231,
+        -348.0,
+        22.312
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0167,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "neji_sixty_four_palms_impact_trail_2",
+      "from": [
+        -0.8559,
+        -0.09,
+        0.5226
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        1.918,
+        -125.0,
+        4.141
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0208,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.1463
+    },
+    {
+      "name": "neji_sixty_four_palms_impact_trail_3",
+      "from": [
+        -0.5508,
+        0.13,
+        -1.0309
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        8.305,
+        -262.0,
+        -16.804
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0173,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "neji_sixty_four_palms_impact_trail_4",
+      "from": [
+        0.4504,
+        0.35,
+        0.6048
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        8.116,
+        -39.0,
+        20.388
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0196,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.0823
+    },
+    {
+      "name": "neji_sixty_four_palms_impact_trail_5",
+      "from": [
+        -1.7168,
+        0.57,
+        -0.0093
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        2.317,
+        -176.0,
+        -5.32
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0413,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.1177
+    },
+    {
+      "name": "neji_sixty_four_palms_impact_trail_6",
+      "from": [
+        0.5894,
+        0.79,
+        -1.1824
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        11.39,
+        -313.0,
+        24.297
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.1449
+    },
+    {
+      "name": "neji_sixty_four_palms_impact_trail_7",
+      "from": [
+        -0.42,
+        1.01,
+        1.56
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -11.247,
+        -90.0,
+        3.535
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.047,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1307
+    },
+    {
+      "name": "neji_sixty_four_palms_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0122,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1421,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.1018
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1605,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1622,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.1598
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1731,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1511,
+      "death": 1.0,
+      "fade_in": 0.1097,
+      "fade_out": 0.0853
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1675,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.1299
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1586,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.104
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1786,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.1411
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1752,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.1348
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2027,
+      "death": 1.0,
+      "fade_in": 0.0551,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1844,
+      "death": 1.0,
+      "fade_in": 0.0901,
+      "fade_out": 0.108
+    },
+    {
+      "name": "neji_sixty_four_palms_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2058,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.0869
+    },
+    {
+      "name": "neji_sixty_four_palms_signature_0",
+      "from": [
+        0.9286,
+        0.5622,
+        0.1076
+      ],
+      "size": [
+        0.1154,
+        0.1418,
+        0.1154
+      ],
+      "pivot": [
+        0.0,
+        0.5622,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        179.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.014,
+      "amplitude": 0.0,
+      "phase": 0.166,
+      "emissive_only": true,
+      "birth": 0.2159,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.0832
+    },
+    {
+      "name": "neji_sixty_four_palms_signature_1",
+      "from": [
+        -0.6587,
+        0.077,
+        0.7327
+      ],
+      "size": [
+        0.1792,
+        0.3942,
+        0.1792
+      ],
+      "pivot": [
+        0.0,
+        0.077,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        51.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.235,
+      "amplitude": 0.0,
+      "phase": 2.176,
+      "emissive_only": true,
+      "birth": 0.2159,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1433
+    },
+    {
+      "name": "neji_sixty_four_palms_signature_2",
+      "from": [
+        -0.6537,
+        0.0961,
+        -0.8512
+      ],
+      "size": [
+        0.1046,
+        0.1251,
+        0.1046
+      ],
+      "pivot": [
+        0.0,
+        0.0961,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        5.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.632,
+      "amplitude": 0.0,
+      "phase": 4.067,
+      "emissive_only": true,
+      "birth": 0.2119,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1516
+    }
+  ]
+}

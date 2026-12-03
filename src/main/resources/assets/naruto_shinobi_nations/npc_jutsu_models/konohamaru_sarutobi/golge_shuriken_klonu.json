@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "konohamaru_sarutobi_golge_shuriken_klonu",
+  "npc": "konohamaru_sarutobi",
+  "technique": "Golge Shuriken Klonu",
+  "kind": "COMBO",
+  "theme": "SHADOW",
+  "blueprint": "volumetric_shuriken",
+  "scale": 0.456,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/konohamaru_sarutobi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_hub",
+      "from": [
+        -0.28,
+        -0.28,
+        -0.1
+      ],
+      "size": [
+        0.56,
+        0.56,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0085,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.0849
+    },
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_blade_0",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0253,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.0818
+    },
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_blade_1",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0354,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.1307
+    },
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_blade_2",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0413,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1323
+    },
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_blade_3",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0648,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.0866
+    },
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_signature_0",
+      "from": [
+        1.0095,
+        0.6075,
+        0.0601
+      ],
+      "size": [
+        0.1088,
+        0.2144,
+        0.1088
+      ],
+      "pivot": [
+        0.0,
+        0.6075,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        55.0,
+        -7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.183,
+      "amplitude": 0.0,
+      "phase": 0.107,
+      "emissive_only": true,
+      "birth": 0.184,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.0869
+    },
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_signature_1",
+      "from": [
+        -0.4785,
+        -0.3167,
+        0.907
+      ],
+      "size": [
+        0.1801,
+        0.3086,
+        0.1801
+      ],
+      "pivot": [
+        0.0,
+        -0.3167,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        14.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.195,
+      "amplitude": 0.0,
+      "phase": 1.942,
+      "emissive_only": true,
+      "birth": 0.1918,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "konohamaru_sarutobi_golge_shuriken_klonu_signature_2",
+      "from": [
+        -0.6328,
+        0.6856,
+        -0.996
+      ],
+      "size": [
+        0.1599,
+        0.3615,
+        0.1599
+      ],
+      "pivot": [
+        0.0,
+        0.6856,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        148.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.921,
+      "amplitude": 0.0,
+      "phase": 4.169,
+      "emissive_only": true,
+      "birth": 0.2002,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.1399
+    }
+  ]
+}

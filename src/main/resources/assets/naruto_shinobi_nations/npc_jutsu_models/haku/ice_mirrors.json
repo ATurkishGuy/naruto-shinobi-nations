@@ -1,0 +1,398 @@
+{
+  "format": 2,
+  "asset": "haku_ice_mirrors",
+  "npc": "haku",
+  "technique": "Ice Mirrors",
+  "kind": "BARRIER",
+  "theme": "ICE",
+  "blueprint": "encircling_mirror_prison",
+  "scale": 1.123,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/haku.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "haku_ice_mirrors_mirror_0",
+      "from": [
+        1.62,
+        0.15,
+        -0.1
+      ],
+      "size": [
+        1.16,
+        2.25,
+        0.2
+      ],
+      "pivot": [
+        2.2,
+        1.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.5,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0209,
+      "death": 1.0,
+      "fade_in": 0.0833,
+      "fade_out": 0.0965
+    },
+    {
+      "name": "haku_ice_mirrors_mirror_1",
+      "from": [
+        0.7917,
+        0.15,
+        1.62
+      ],
+      "size": [
+        1.16,
+        2.25,
+        0.2
+      ],
+      "pivot": [
+        1.3717,
+        1.28,
+        1.72
+      ],
+      "rotation": [
+        0.0,
+        -51.429,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.5,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0368,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1256
+    },
+    {
+      "name": "haku_ice_mirrors_mirror_2",
+      "from": [
+        -1.0695,
+        0.15,
+        2.0448
+      ],
+      "size": [
+        1.16,
+        2.25,
+        0.2
+      ],
+      "pivot": [
+        -0.4895,
+        1.28,
+        2.1448
+      ],
+      "rotation": [
+        0.0,
+        -102.857,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.5,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0379,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.128
+    },
+    {
+      "name": "haku_ice_mirrors_mirror_3",
+      "from": [
+        -2.5621,
+        0.15,
+        0.8545
+      ],
+      "size": [
+        1.16,
+        2.25,
+        0.2
+      ],
+      "pivot": [
+        -1.9821,
+        1.28,
+        0.9545
+      ],
+      "rotation": [
+        0.0,
+        -154.286,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.5,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0453,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "haku_ice_mirrors_mirror_4",
+      "from": [
+        -2.5621,
+        0.15,
+        -1.0545
+      ],
+      "size": [
+        1.16,
+        2.25,
+        0.2
+      ],
+      "pivot": [
+        -1.9821,
+        1.28,
+        -0.9545
+      ],
+      "rotation": [
+        0.0,
+        -205.714,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.5,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0771,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.1246
+    },
+    {
+      "name": "haku_ice_mirrors_mirror_5",
+      "from": [
+        -1.0695,
+        0.15,
+        -2.2448
+      ],
+      "size": [
+        1.16,
+        2.25,
+        0.2
+      ],
+      "pivot": [
+        -0.4895,
+        1.28,
+        -2.1448
+      ],
+      "rotation": [
+        0.0,
+        -257.143,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.5,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0815,
+      "death": 1.0,
+      "fade_in": 0.0688,
+      "fade_out": 0.1382
+    },
+    {
+      "name": "haku_ice_mirrors_mirror_6",
+      "from": [
+        0.7917,
+        0.15,
+        -1.82
+      ],
+      "size": [
+        1.16,
+        2.25,
+        0.2
+      ],
+      "pivot": [
+        1.3717,
+        1.28,
+        -1.72
+      ],
+      "rotation": [
+        0.0,
+        -308.571,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.5,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1119,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1353
+    },
+    {
+      "name": "haku_ice_mirrors_signature_0",
+      "from": [
+        2.0472,
+        -0.1938,
+        0.2426
+      ],
+      "size": [
+        0.1573,
+        0.3253,
+        0.1573
+      ],
+      "pivot": [
+        0.0,
+        -0.1938,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        63.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.151,
+      "amplitude": 0.0,
+      "phase": 0.15,
+      "emissive_only": true,
+      "birth": 0.1849,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.1
+    },
+    {
+      "name": "haku_ice_mirrors_signature_1",
+      "from": [
+        -0.3222,
+        0.9227,
+        2.0772
+      ],
+      "size": [
+        0.1127,
+        0.2081,
+        0.1127
+      ],
+      "pivot": [
+        0.0,
+        0.9227,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        73.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.773,
+      "amplitude": 0.0,
+      "phase": 1.695,
+      "emissive_only": true,
+      "birth": 0.1675,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1399
+    },
+    {
+      "name": "haku_ice_mirrors_signature_2",
+      "from": [
+        -2.1891,
+        0.7748,
+        -0.2825
+      ],
+      "size": [
+        0.1031,
+        0.1192,
+        0.1031
+      ],
+      "pivot": [
+        0.0,
+        0.7748,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        173.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.102,
+      "amplitude": 0.0,
+      "phase": 3.249,
+      "emissive_only": true,
+      "birth": 0.1864,
+      "death": 1.0,
+      "fade_in": 0.1093,
+      "fade_out": 0.101
+    },
+    {
+      "name": "haku_ice_mirrors_signature_3",
+      "from": [
+        -0.0594,
+        1.0918,
+        -2.2174
+      ],
+      "size": [
+        0.1348,
+        0.2284,
+        0.1348
+      ],
+      "pivot": [
+        0.0,
+        1.0918,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        165.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.892,
+      "amplitude": 0.0,
+      "phase": 4.716,
+      "emissive_only": true,
+      "birth": 0.1895,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.1102
+    }
+  ]
+}

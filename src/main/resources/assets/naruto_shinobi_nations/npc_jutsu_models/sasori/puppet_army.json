@@ -1,0 +1,1010 @@
+{
+  "format": 2,
+  "asset": "sasori_puppet_army",
+  "npc": "sasori",
+  "technique": "Puppet Army",
+  "kind": "SUMMON",
+  "theme": "POISON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 0.976,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sasori.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "sasori_puppet_army_body_0",
+      "from": [
+        -1.555,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -1.275,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0077,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "sasori_puppet_army_head_0",
+      "from": [
+        -1.505,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -1.275,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.009,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "sasori_puppet_army_arm_0_-1",
+      "from": [
+        -1.615,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.595,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0201,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.0917
+    },
+    {
+      "name": "sasori_puppet_army_leg_0_-1",
+      "from": [
+        -1.425,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.415,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0409,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.1511
+    },
+    {
+      "name": "sasori_puppet_army_arm_0_1",
+      "from": [
+        -1.075,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.955,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0387,
+      "death": 1.0,
+      "fade_in": 0.0872,
+      "fade_out": 0.0867
+    },
+    {
+      "name": "sasori_puppet_army_leg_0_1",
+      "from": [
+        -1.255,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.135,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0314,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "sasori_puppet_army_body_1",
+      "from": [
+        -0.705,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -0.425,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0094,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "sasori_puppet_army_head_1",
+      "from": [
+        -0.655,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -0.425,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0038,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.1457
+    },
+    {
+      "name": "sasori_puppet_army_arm_1_-1",
+      "from": [
+        -0.765,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.745,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0444,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "sasori_puppet_army_leg_1_-1",
+      "from": [
+        -0.575,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.565,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0523,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "sasori_puppet_army_arm_1_1",
+      "from": [
+        -0.225,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.105,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0652,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.1465
+    },
+    {
+      "name": "sasori_puppet_army_leg_1_1",
+      "from": [
+        -0.405,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.285,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0841,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1174
+    },
+    {
+      "name": "sasori_puppet_army_body_2",
+      "from": [
+        0.145,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.425,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0064,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "sasori_puppet_army_head_2",
+      "from": [
+        0.195,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.425,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1077
+    },
+    {
+      "name": "sasori_puppet_army_arm_2_-1",
+      "from": [
+        0.085,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.105,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0785,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "sasori_puppet_army_leg_2_-1",
+      "from": [
+        0.275,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.285,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.0842,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1063
+    },
+    {
+      "name": "sasori_puppet_army_arm_2_1",
+      "from": [
+        0.625,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.745,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.1059,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.0935
+    },
+    {
+      "name": "sasori_puppet_army_leg_2_1",
+      "from": [
+        0.445,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.565,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.1182,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.0804
+    },
+    {
+      "name": "sasori_puppet_army_body_3",
+      "from": [
+        0.995,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        1.275,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0123,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "sasori_puppet_army_head_3",
+      "from": [
+        1.045,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        1.275,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0202,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1516
+    },
+    {
+      "name": "sasori_puppet_army_arm_3_-1",
+      "from": [
+        0.935,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.955,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.1264,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "sasori_puppet_army_leg_3_-1",
+      "from": [
+        1.125,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.135,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 5.542,
+      "emissive_only": false,
+      "birth": 0.1225,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.1499
+    },
+    {
+      "name": "sasori_puppet_army_arm_3_1",
+      "from": [
+        1.475,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.595,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 5.542,
+      "emissive_only": false,
+      "birth": 0.1254,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "sasori_puppet_army_leg_3_1",
+      "from": [
+        1.295,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.415,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.1412,
+      "death": 1.0,
+      "fade_in": 0.0966,
+      "fade_out": 0.1347
+    },
+    {
+      "name": "sasori_puppet_army_signature_0",
+      "from": [
+        2.1065,
+        0.7887,
+        -0.0911
+      ],
+      "size": [
+        0.1869,
+        0.3496,
+        0.1869
+      ],
+      "pivot": [
+        0.0,
+        0.7887,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        56.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.08,
+      "amplitude": 0.0,
+      "phase": 0.001,
+      "emissive_only": true,
+      "birth": 0.2056,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.1509
+    },
+    {
+      "name": "sasori_puppet_army_signature_1",
+      "from": [
+        0.3494,
+        0.4387,
+        2.0996
+      ],
+      "size": [
+        0.1233,
+        0.2793,
+        0.1233
+      ],
+      "pivot": [
+        0.0,
+        0.4387,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        48.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.914,
+      "amplitude": 0.0,
+      "phase": 1.383,
+      "emissive_only": true,
+      "birth": 0.2118,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "sasori_puppet_army_signature_2",
+      "from": [
+        -2.0101,
+        -0.2201,
+        0.9845
+      ],
+      "size": [
+        0.1814,
+        0.243,
+        0.1814
+      ],
+      "pivot": [
+        0.0,
+        -0.2201,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        145.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.797,
+      "amplitude": 0.0,
+      "phase": 2.631,
+      "emissive_only": true,
+      "birth": 0.222,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1457
+    },
+    {
+      "name": "sasori_puppet_army_signature_3",
+      "from": [
+        -1.7764,
+        0.8815,
+        -1.505
+      ],
+      "size": [
+        0.182,
+        0.2729,
+        0.182
+      ],
+      "pivot": [
+        0.0,
+        0.8815,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        170.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.054,
+      "amplitude": 0.0,
+      "phase": 3.84,
+      "emissive_only": true,
+      "birth": 0.2307,
+      "death": 1.0,
+      "fade_in": 0.0622,
+      "fade_out": 0.1323
+    },
+    {
+      "name": "sasori_puppet_army_signature_4",
+      "from": [
+        0.8732,
+        0.5871,
+        -2.0626
+      ],
+      "size": [
+        0.1592,
+        0.3768,
+        0.1592
+      ],
+      "pivot": [
+        0.0,
+        0.5871,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        146.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.917,
+      "amplitude": 0.0,
+      "phase": 5.16,
+      "emissive_only": true,
+      "birth": 0.2015,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1027
+    }
+  ]
+}

@@ -1,0 +1,1146 @@
+{
+  "format": 2,
+  "asset": "mission_broker_escape_step",
+  "npc": "mission_broker",
+  "technique": "Escape Step",
+  "kind": "TELEPORT",
+  "theme": "CHAKRA",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.441,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mission_broker.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "mission_broker_escape_step_portal_-1_0",
+      "from": [
+        0.708,
+        0.605,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.024,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.0838
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_1",
+      "from": [
+        0.5848,
+        1.065,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0235,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.1287
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_2",
+      "from": [
+        0.248,
+        1.4017,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0275,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1374
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_3",
+      "from": [
+        -0.212,
+        1.525,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0098,
+      "death": 1.0,
+      "fade_in": 0.061,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_4",
+      "from": [
+        -0.672,
+        1.4017,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0292,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.135
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_5",
+      "from": [
+        -1.0087,
+        1.065,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0389,
+      "death": 1.0,
+      "fade_in": 0.1023,
+      "fade_out": 0.1106
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_6",
+      "from": [
+        -1.132,
+        0.605,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0269,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.1247
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_7",
+      "from": [
+        -1.0087,
+        0.145,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0378,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.1287
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_8",
+      "from": [
+        -0.672,
+        -0.1917,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0336,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_9",
+      "from": [
+        -0.212,
+        -0.315,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0514,
+      "death": 1.0,
+      "fade_in": 0.0858,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_10",
+      "from": [
+        0.248,
+        -0.1917,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.055,
+      "death": 1.0,
+      "fade_in": 0.1023,
+      "fade_out": 0.1043
+    },
+    {
+      "name": "mission_broker_escape_step_portal_-1_11",
+      "from": [
+        0.5848,
+        0.145,
+        -0.495
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0499,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.159
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_0",
+      "from": [
+        0.708,
+        0.605,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1267
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_1",
+      "from": [
+        0.5848,
+        1.065,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0484,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_2",
+      "from": [
+        0.248,
+        1.4017,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0599,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.0902
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_3",
+      "from": [
+        -0.212,
+        1.525,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0689,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.1064
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_4",
+      "from": [
+        -0.672,
+        1.4017,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0498,
+      "death": 1.0,
+      "fade_in": 0.0876,
+      "fade_out": 0.1291
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_5",
+      "from": [
+        -1.0087,
+        1.065,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1159
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_6",
+      "from": [
+        -1.132,
+        0.605,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0679,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1154
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_7",
+      "from": [
+        -1.0087,
+        0.145,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0728,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_8",
+      "from": [
+        -0.672,
+        -0.1917,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0675,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1335
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_9",
+      "from": [
+        -0.212,
+        -0.315,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0801,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.1095
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_10",
+      "from": [
+        0.248,
+        -0.1917,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0737,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.0847
+    },
+    {
+      "name": "mission_broker_escape_step_portal_1_11",
+      "from": [
+        0.5848,
+        0.145,
+        0.405
+      ],
+      "size": [
+        0.4239,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0726,
+      "death": 1.0,
+      "fade_in": 0.0581,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "mission_broker_escape_step_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0189,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.102
+    },
+    {
+      "name": "mission_broker_escape_step_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0034,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "mission_broker_escape_step_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0141,
+      "death": 1.0,
+      "fade_in": 0.0569,
+      "fade_out": 0.113
+    },
+    {
+      "name": "mission_broker_escape_step_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "mission_broker_escape_step_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0083,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "mission_broker_escape_step_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0003,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.0969
+    },
+    {
+      "name": "mission_broker_escape_step_signature_0",
+      "from": [
+        1.2887,
+        -0.2545,
+        -0.0506
+      ],
+      "size": [
+        0.1225,
+        0.2104,
+        0.1225
+      ],
+      "pivot": [
+        0.0,
+        -0.2545,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        28.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.072,
+      "amplitude": 0.0,
+      "phase": 0.008,
+      "emissive_only": true,
+      "birth": 0.2188,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "mission_broker_escape_step_signature_1",
+      "from": [
+        -0.6285,
+        0.9201,
+        1.1582
+      ],
+      "size": [
+        0.1432,
+        0.3142,
+        0.1432
+      ],
+      "pivot": [
+        0.0,
+        0.9201,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        107.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.129,
+      "amplitude": 0.0,
+      "phase": 1.996,
+      "emissive_only": true,
+      "birth": 0.2097,
+      "death": 1.0,
+      "fade_in": 0.0918,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "mission_broker_escape_step_signature_2",
+      "from": [
+        -0.5616,
+        -0.0144,
+        -1.3361
+      ],
+      "size": [
+        0.1526,
+        0.2453,
+        0.1526
+      ],
+      "pivot": [
+        0.0,
+        -0.0144,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        100.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.442,
+      "amplitude": 0.0,
+      "phase": 4.345,
+      "emissive_only": true,
+      "birth": 0.2237,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.1318
+    }
+  ]
+}

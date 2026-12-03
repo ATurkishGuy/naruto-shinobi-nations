@@ -1,0 +1,27 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "naruto_shinobi_nations:block/return_seal_2",
+    "s": "naruto_shinobi_nations:block/return_seal_2"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#s"
+        }
+      }
+    }
+  ]
+}

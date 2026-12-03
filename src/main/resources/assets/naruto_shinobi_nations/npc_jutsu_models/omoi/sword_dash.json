@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "omoi_sword_dash",
+  "npc": "omoi",
+  "technique": "Sword Dash",
+  "kind": "TELEPORT",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.992,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/omoi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "omoi_sword_dash_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0141,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.1039
+    },
+    {
+      "name": "omoi_sword_dash_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0334,
+      "death": 1.0,
+      "fade_in": 0.105,
+      "fade_out": 0.1362
+    },
+    {
+      "name": "omoi_sword_dash_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1016
+    },
+    {
+      "name": "omoi_sword_dash_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.066,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "omoi_sword_dash_signature_0",
+      "from": [
+        0.9958,
+        1.0108,
+        0.0066
+      ],
+      "size": [
+        0.1427,
+        0.3345,
+        0.1427
+      ],
+      "pivot": [
+        0.0,
+        1.0108,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        66.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.494,
+      "amplitude": 0.0,
+      "phase": 0.073,
+      "emissive_only": true,
+      "birth": 0.1803,
+      "death": 1.0,
+      "fade_in": 0.0551,
+      "fade_out": 0.0919
+    },
+    {
+      "name": "omoi_sword_dash_signature_1",
+      "from": [
+        -0.4274,
+        0.624,
+        0.9459
+      ],
+      "size": [
+        0.1171,
+        0.2486,
+        0.1171
+      ],
+      "pivot": [
+        0.0,
+        0.624,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        93.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.485,
+      "amplitude": 0.0,
+      "phase": 1.923,
+      "emissive_only": true,
+      "birth": 0.193,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.0873
+    },
+    {
+      "name": "omoi_sword_dash_signature_2",
+      "from": [
+        -0.4517,
+        -0.1179,
+        -1.0985
+      ],
+      "size": [
+        0.1823,
+        0.2792,
+        0.1823
+      ],
+      "pivot": [
+        0.0,
+        -0.1179,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        106.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.731,
+      "amplitude": 0.0,
+      "phase": 4.369,
+      "emissive_only": true,
+      "birth": 0.2193,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.1437
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "format": 2,
+  "asset": "rogue_ninja_chakra_kunai_raid",
+  "npc": "rogue_ninja",
+  "technique": "Chakra Kunai Raid",
+  "kind": "PROJECTILE",
+  "theme": "WEAPON",
+  "blueprint": "weighted_kunai",
+  "scale": 0.373,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/rogue_ninja.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_handle",
+      "from": [
+        -0.1,
+        -0.1,
+        -1.15
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.18
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0075,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.1047
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_blade",
+      "from": [
+        -0.26,
+        -0.06,
+        -0.02
+      ],
+      "size": [
+        0.52,
+        0.12,
+        1.35
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.655
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0296,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1358
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_0",
+      "from": [
+        0.1505,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0341,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1449
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_1",
+      "from": [
+        0.0832,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0424,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.1373
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_2",
+      "from": [
+        -0.0795,
+        0.195,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_3",
+      "from": [
+        -0.2421,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0503,
+      "death": 1.0,
+      "fade_in": 0.0765,
+      "fade_out": 0.139
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_4",
+      "from": [
+        -0.3095,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0668,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_5",
+      "from": [
+        -0.2421,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0715,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1432
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_6",
+      "from": [
+        -0.0795,
+        -0.265,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0736,
+      "death": 1.0,
+      "fade_in": 0.0592,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_pommel_7",
+      "from": [
+        0.0832,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0769,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.1029
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_signature_0",
+      "from": [
+        0.8872,
+        0.4448,
+        0.0966
+      ],
+      "size": [
+        0.1024,
+        0.1397,
+        0.1024
+      ],
+      "pivot": [
+        0.0,
+        0.4448,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        22.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.846,
+      "amplitude": 0.0,
+      "phase": 0.156,
+      "emissive_only": true,
+      "birth": 0.202,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1126
+    },
+    {
+      "name": "rogue_ninja_chakra_kunai_raid_signature_1",
+      "from": [
+        -1.0167,
+        0.2919,
+        -0.1824
+      ],
+      "size": [
+        0.146,
+        0.164,
+        0.146
+      ],
+      "pivot": [
+        0.0,
+        0.2919,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        72.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.706,
+      "amplitude": 0.0,
+      "phase": 3.257,
+      "emissive_only": true,
+      "birth": 0.2286,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1127
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "aoi_rokusho_yildirim_kilici_dalgasi",
+  "npc": "aoi_rokusho",
+  "technique": "Yildirim Kilici Dalgasi",
+  "kind": "PROJECTILE",
+  "theme": "LIGHTNING",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.671,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/aoi_rokusho.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0066,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.0883
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0053,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.0886
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0124,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.1386
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0349,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.1123
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0271,
+      "death": 1.0,
+      "fade_in": 0.0674,
+      "fade_out": 0.1031
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.1154
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.042,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0432,
+      "death": 1.0,
+      "fade_in": 0.0953,
+      "fade_out": 0.1505
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0542,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.1177
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0518,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0497,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.121
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0641,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1303
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0614,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0655,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1111
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0491,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1284
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0547,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.094
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0756,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.1065
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0819,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0645,
+      "death": 1.0,
+      "fade_in": 0.1072,
+      "fade_out": 0.1168
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0684,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.096
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0879,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0844,
+      "death": 1.0,
+      "fade_in": 0.0742,
+      "fade_out": 0.1238
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0716,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.1031
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0974,
+      "death": 1.0,
+      "fade_in": 0.0877,
+      "fade_out": 0.1048
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0965,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0804,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0932,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.1559
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1097,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1112
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_signature_0",
+      "from": [
+        0.9633,
+        -0.0585,
+        -0.0029
+      ],
+      "size": [
+        0.1108,
+        0.2511,
+        0.1108
+      ],
+      "pivot": [
+        0.0,
+        -0.0585,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        7.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.635,
+      "amplitude": 0.0,
+      "phase": 0.051,
+      "emissive_only": true,
+      "birth": 0.2175,
+      "death": 1.0,
+      "fade_in": 0.0901,
+      "fade_out": 0.1118
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_signature_1",
+      "from": [
+        -0.2686,
+        1.0136,
+        0.9102
+      ],
+      "size": [
+        0.1899,
+        0.4537,
+        0.1899
+      ],
+      "pivot": [
+        0.0,
+        1.0136,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        57.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.086,
+      "amplitude": 0.0,
+      "phase": 1.742,
+      "emissive_only": true,
+      "birth": 0.2122,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1097
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_signature_2",
+      "from": [
+        -1.0571,
+        0.1785,
+        0.1096
+      ],
+      "size": [
+        0.0992,
+        0.1111,
+        0.0992
+      ],
+      "pivot": [
+        0.0,
+        0.1785,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        110.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.151,
+      "amplitude": 0.0,
+      "phase": 2.985,
+      "emissive_only": true,
+      "birth": 0.216,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "aoi_rokusho_yildirim_kilici_dalgasi_signature_3",
+      "from": [
+        -0.0949,
+        0.5332,
+        -1.0819
+      ],
+      "size": [
+        0.1248,
+        0.2055,
+        0.1248
+      ],
+      "pivot": [
+        0.0,
+        0.5332,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        109.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.858,
+      "amplitude": 0.0,
+      "phase": 4.68,
+      "emissive_only": true,
+      "birth": 0.2317,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.0861
+    }
+  ]
+}

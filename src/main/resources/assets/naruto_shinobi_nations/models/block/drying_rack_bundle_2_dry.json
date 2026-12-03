@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "naruto_shinobi_nations:block/herb_bundle_dry",
+    "b": "naruto_shinobi_nations:block/herb_bundle_dry"
+  },
+  "elements": [
+    {
+      "from": [
+        9,
+        5,
+        8
+      ],
+      "to": [
+        11.5,
+        14,
+        8
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "texture": "#b",
+          "uv": [
+            5,
+            0,
+            11,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#b",
+          "uv": [
+            5,
+            0,
+            11,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.25,
+        5,
+        6.75
+      ],
+      "to": [
+        10.25,
+        14,
+        9.25
+      ],
+      "shade": false,
+      "faces": {
+        "east": {
+          "texture": "#b",
+          "uv": [
+            5,
+            0,
+            11,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#b",
+          "uv": [
+            5,
+            0,
+            11,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2098 @@
+{
+  "format": 2,
+  "asset": "mei_boiling_mist",
+  "npc": "mei",
+  "technique": "Boiling Mist",
+  "kind": "AREA",
+  "theme": "WATER",
+  "blueprint": "stacked_world_vortex",
+  "scale": 0.929,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mei.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "mei_boiling_mist_vortex_0_0",
+      "from": [
+        0.95,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0059,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.1546
+    },
+    {
+      "name": "mei_boiling_mist_vortex_0_1",
+      "from": [
+        0.6571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0039,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1547
+    },
+    {
+      "name": "mei_boiling_mist_vortex_0_2",
+      "from": [
+        -0.05,
+        -0.05,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0133,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.0902
+    },
+    {
+      "name": "mei_boiling_mist_vortex_0_3",
+      "from": [
+        -0.7571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.1349
+    },
+    {
+      "name": "mei_boiling_mist_vortex_0_4",
+      "from": [
+        -1.05,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.0894
+    },
+    {
+      "name": "mei_boiling_mist_vortex_0_5",
+      "from": [
+        -0.7571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0308,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1213
+    },
+    {
+      "name": "mei_boiling_mist_vortex_0_6",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0233,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1134
+    },
+    {
+      "name": "mei_boiling_mist_vortex_0_7",
+      "from": [
+        0.6571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0412,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.1385
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_0",
+      "from": [
+        1.7,
+        0.37,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.23,
+      "emissive_only": false,
+      "birth": 0.0259,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.1299
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_1",
+      "from": [
+        1.1874,
+        0.37,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0418,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_2",
+      "from": [
+        -0.05,
+        0.37,
+        1.1452
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.57,
+      "emissive_only": false,
+      "birth": 0.0371,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.1128
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_3",
+      "from": [
+        -1.2874,
+        0.37,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.74,
+      "emissive_only": false,
+      "birth": 0.0339,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_4",
+      "from": [
+        -1.8,
+        0.37,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": false,
+      "birth": 0.0416,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_5",
+      "from": [
+        -1.2874,
+        0.37,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.08,
+      "emissive_only": false,
+      "birth": 0.0435,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_6",
+      "from": [
+        -0.05,
+        0.37,
+        -2.3548
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0564,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1346
+    },
+    {
+      "name": "mei_boiling_mist_vortex_1_7",
+      "from": [
+        1.1874,
+        0.37,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.42,
+      "emissive_only": false,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.0819
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_0",
+      "from": [
+        2.249,
+        0.79,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.46,
+      "emissive_only": false,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_1",
+      "from": [
+        1.5757,
+        0.79,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.63,
+      "emissive_only": false,
+      "birth": 0.0536,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1101
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_2",
+      "from": [
+        -0.05,
+        0.79,
+        1.5045
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0548,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1434
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_3",
+      "from": [
+        -1.6757,
+        0.79,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": false,
+      "birth": 0.0593,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1016
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_4",
+      "from": [
+        -2.349,
+        0.79,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": false,
+      "birth": 0.0687,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.0868
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_5",
+      "from": [
+        -1.6757,
+        0.79,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": false,
+      "birth": 0.0788,
+      "death": 1.0,
+      "fade_in": 0.0804,
+      "fade_out": 0.0828
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_6",
+      "from": [
+        -0.05,
+        0.79,
+        -3.0935
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": false,
+      "birth": 0.0583,
+      "death": 1.0,
+      "fade_in": 0.0567,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "mei_boiling_mist_vortex_2_7",
+      "from": [
+        1.5757,
+        0.79,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0746,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_0",
+      "from": [
+        2.45,
+        1.21,
+        -0.8639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.69,
+      "emissive_only": true,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_1",
+      "from": [
+        1.7178,
+        1.21,
+        0.9038
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.86,
+      "emissive_only": true,
+      "birth": 0.0693,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_2",
+      "from": [
+        -0.05,
+        1.21,
+        1.6361
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.03,
+      "emissive_only": true,
+      "birth": 0.0908,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_3",
+      "from": [
+        -1.8178,
+        1.21,
+        0.9038
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.2,
+      "emissive_only": true,
+      "birth": 0.0814,
+      "death": 1.0,
+      "fade_in": 0.068,
+      "fade_out": 0.1453
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_4",
+      "from": [
+        -2.55,
+        1.21,
+        -0.8639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.37,
+      "emissive_only": true,
+      "birth": 0.0795,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.1338
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_5",
+      "from": [
+        -1.8178,
+        1.21,
+        -2.6317
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.54,
+      "emissive_only": true,
+      "birth": 0.0844,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_6",
+      "from": [
+        -0.05,
+        1.21,
+        -3.3639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.71,
+      "emissive_only": true,
+      "birth": 0.0979,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "mei_boiling_mist_vortex_3_7",
+      "from": [
+        1.7178,
+        1.21,
+        -2.6317
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.88,
+      "emissive_only": true,
+      "birth": 0.0992,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.0957
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_0",
+      "from": [
+        2.249,
+        1.63,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 0.92,
+      "emissive_only": false,
+      "birth": 0.1076,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_1",
+      "from": [
+        1.5757,
+        1.63,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.09,
+      "emissive_only": false,
+      "birth": 0.102,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1115
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_2",
+      "from": [
+        -0.05,
+        1.63,
+        1.5045
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0987,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_3",
+      "from": [
+        -1.6757,
+        1.63,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.43,
+      "emissive_only": false,
+      "birth": 0.1121,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_4",
+      "from": [
+        -2.349,
+        1.63,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.1158,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.1057
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_5",
+      "from": [
+        -1.6757,
+        1.63,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.77,
+      "emissive_only": false,
+      "birth": 0.1071,
+      "death": 1.0,
+      "fade_in": 0.0656,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_6",
+      "from": [
+        -0.05,
+        1.63,
+        -3.0935
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.94,
+      "emissive_only": false,
+      "birth": 0.1179,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "mei_boiling_mist_vortex_4_7",
+      "from": [
+        1.5757,
+        1.63,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 2.11,
+      "emissive_only": false,
+      "birth": 0.1121,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_0",
+      "from": [
+        1.7,
+        2.05,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.15,
+      "emissive_only": false,
+      "birth": 0.109,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_1",
+      "from": [
+        1.1874,
+        2.05,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.1119,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.1567
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_2",
+      "from": [
+        -0.05,
+        2.05,
+        1.1452
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.49,
+      "emissive_only": false,
+      "birth": 0.1169,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_3",
+      "from": [
+        -1.2874,
+        2.05,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.66,
+      "emissive_only": false,
+      "birth": 0.128,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.1004
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_4",
+      "from": [
+        -1.8,
+        2.05,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.83,
+      "emissive_only": false,
+      "birth": 0.1262,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_5",
+      "from": [
+        -1.2874,
+        2.05,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.1203,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1285
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_6",
+      "from": [
+        -0.05,
+        2.05,
+        -2.3548
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.17,
+      "emissive_only": false,
+      "birth": 0.1448,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.1385
+    },
+    {
+      "name": "mei_boiling_mist_vortex_5_7",
+      "from": [
+        1.1874,
+        2.05,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.34,
+      "emissive_only": false,
+      "birth": 0.1267,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_0",
+      "from": [
+        0.95,
+        2.47,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.38,
+      "emissive_only": true,
+      "birth": 0.1289,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_1",
+      "from": [
+        0.6571,
+        2.47,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.55,
+      "emissive_only": true,
+      "birth": 0.1455,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_2",
+      "from": [
+        -0.05,
+        2.47,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.72,
+      "emissive_only": true,
+      "birth": 0.1336,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_3",
+      "from": [
+        -0.7571,
+        2.47,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.89,
+      "emissive_only": true,
+      "birth": 0.142,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.096
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_4",
+      "from": [
+        -1.05,
+        2.47,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.06,
+      "emissive_only": true,
+      "birth": 0.156,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1446
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_5",
+      "from": [
+        -0.7571,
+        2.47,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.23,
+      "emissive_only": true,
+      "birth": 0.1405,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.0861
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_6",
+      "from": [
+        -0.05,
+        2.47,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.1622,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "mei_boiling_mist_vortex_6_7",
+      "from": [
+        0.6571,
+        2.47,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.57,
+      "emissive_only": true,
+      "birth": 0.1454,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1257
+    },
+    {
+      "name": "mei_boiling_mist_signature_0",
+      "from": [
+        2.0774,
+        0.377,
+        0.2576
+      ],
+      "size": [
+        0.1886,
+        0.4325,
+        0.1886
+      ],
+      "pivot": [
+        0.0,
+        0.377,
+        0.0
+      ],
+      "rotation": [
+        2.0,
+        67.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.726,
+      "amplitude": 0.0,
+      "phase": 0.161,
+      "emissive_only": true,
+      "birth": 0.2153,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1408
+    },
+    {
+      "name": "mei_boiling_mist_signature_1",
+      "from": [
+        0.2681,
+        0.981,
+        2.1113
+      ],
+      "size": [
+        0.1272,
+        0.1705,
+        0.1272
+      ],
+      "pivot": [
+        0.0,
+        0.981,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        109.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.83,
+      "amplitude": 0.0,
+      "phase": 1.419,
+      "emissive_only": true,
+      "birth": 0.1953,
+      "death": 1.0,
+      "fade_in": 0.0641,
+      "fade_out": 0.118
+    },
+    {
+      "name": "mei_boiling_mist_signature_2",
+      "from": [
+        -1.8228,
+        1.0247,
+        1.2564
+      ],
+      "size": [
+        0.1211,
+        0.2221,
+        0.1211
+      ],
+      "pivot": [
+        0.0,
+        1.0247,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        21.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.823,
+      "amplitude": 0.0,
+      "phase": 2.5,
+      "emissive_only": true,
+      "birth": 0.1943,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.111
+    },
+    {
+      "name": "mei_boiling_mist_signature_3",
+      "from": [
+        -1.6428,
+        -0.2189,
+        -1.5742
+      ],
+      "size": [
+        0.1065,
+        0.1295,
+        0.1065
+      ],
+      "pivot": [
+        0.0,
+        -0.2189,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        165.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.981,
+      "amplitude": 0.0,
+      "phase": 3.905,
+      "emissive_only": true,
+      "birth": 0.223,
+      "death": 1.0,
+      "fade_in": 0.0881,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "mei_boiling_mist_signature_4",
+      "from": [
+        0.2925,
+        -0.196,
+        -2.2591
+      ],
+      "size": [
+        0.1863,
+        0.3055,
+        0.1863
+      ],
+      "pivot": [
+        0.0,
+        -0.196,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        116.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.046,
+      "amplitude": 0.0,
+      "phase": 4.889,
+      "emissive_only": true,
+      "birth": 0.2034,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1488
+    }
+  ]
+}

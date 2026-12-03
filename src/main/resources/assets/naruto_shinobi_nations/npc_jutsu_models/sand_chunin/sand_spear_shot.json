@@ -1,0 +1,228 @@
+{
+  "format": 2,
+  "asset": "sand_chunin_sand_spear_shot",
+  "npc": "sand_chunin",
+  "technique": "Sand Spear Shot",
+  "kind": "PROJECTILE",
+  "theme": "SAND",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.439,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sand_chunin.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "sand_chunin_sand_spear_shot_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0207,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "sand_chunin_sand_spear_shot_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0337,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "sand_chunin_sand_spear_shot_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.4
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.08
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0407,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.1437
+    },
+    {
+      "name": "sand_chunin_sand_spear_shot_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.304
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.092
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0646,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.0828
+    },
+    {
+      "name": "sand_chunin_sand_spear_shot_signature_0",
+      "from": [
+        0.8592,
+        0.9074,
+        -0.1308
+      ],
+      "size": [
+        0.1798,
+        0.2246,
+        0.1798
+      ],
+      "pivot": [
+        0.0,
+        0.9074,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        121.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.884,
+      "amplitude": 0.0,
+      "phase": -0.043,
+      "emissive_only": true,
+      "birth": 0.1863,
+      "death": 1.0,
+      "fade_in": 0.0571,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "sand_chunin_sand_spear_shot_signature_1",
+      "from": [
+        -1.0141,
+        0.9337,
+        -0.2386
+      ],
+      "size": [
+        0.1556,
+        0.1907,
+        0.1556
+      ],
+      "pivot": [
+        0.0,
+        0.9337,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        93.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.967,
+      "amplitude": 0.0,
+      "phase": 3.312,
+      "emissive_only": true,
+      "birth": 0.2138,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.1131
+    }
+  ]
+}

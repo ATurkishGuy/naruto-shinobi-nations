@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "killer_b_seven_swords",
+  "npc": "killer_b",
+  "technique": "Seven Swords",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.721,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/killer_b.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "killer_b_seven_swords_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0002,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.1226
+    },
+    {
+      "name": "killer_b_seven_swords_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1495
+    },
+    {
+      "name": "killer_b_seven_swords_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        3.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0322,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1138
+    },
+    {
+      "name": "killer_b_seven_swords_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.88
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.38
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0542,
+      "death": 1.0,
+      "fade_in": 0.0773,
+      "fade_out": 0.1066
+    },
+    {
+      "name": "killer_b_seven_swords_signature_0",
+      "from": [
+        1.0896,
+        0.6228,
+        -0.2397
+      ],
+      "size": [
+        0.1821,
+        0.3915,
+        0.1821
+      ],
+      "pivot": [
+        0.0,
+        0.6228,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        158.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.558,
+      "amplitude": 0.0,
+      "phase": -0.125,
+      "emissive_only": true,
+      "birth": 0.1532,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "killer_b_seven_swords_signature_1",
+      "from": [
+        -0.2491,
+        0.0287,
+        1.1258
+      ],
+      "size": [
+        0.0939,
+        0.14,
+        0.0939
+      ],
+      "pivot": [
+        0.0,
+        0.0287,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        72.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.643,
+      "amplitude": 0.0,
+      "phase": 1.741,
+      "emissive_only": true,
+      "birth": 0.1603,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.1101
+    },
+    {
+      "name": "killer_b_seven_swords_signature_2",
+      "from": [
+        -1.2565,
+        0.3352,
+        -0.0071
+      ],
+      "size": [
+        0.1361,
+        0.1899,
+        0.1361
+      ],
+      "pivot": [
+        0.0,
+        0.3352,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        136.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.23,
+      "amplitude": 0.0,
+      "phase": 3.09,
+      "emissive_only": true,
+      "birth": 0.2032,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.0928
+    },
+    {
+      "name": "killer_b_seven_swords_signature_3",
+      "from": [
+        -0.1312,
+        0.5073,
+        -1.2822
+      ],
+      "size": [
+        0.1857,
+        0.3247,
+        0.1857
+      ],
+      "pivot": [
+        0.0,
+        0.5073,
+        0.0
+      ],
+      "rotation": [
+        33.0,
+        112.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.878,
+      "amplitude": 0.0,
+      "phase": 4.68,
+      "emissive_only": true,
+      "birth": 0.2225,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.0899
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "rock_lee_front_lotus",
+  "npc": "rock_lee",
+  "technique": "Front Lotus",
+  "kind": "COMBO",
+  "theme": "FIRE",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.9,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/rock_lee.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "rock_lee_front_lotus_impact_trail_0",
+      "from": [
+        -0.7264,
+        -0.53,
+        0.1571
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        0.239,
+        -140.0,
+        11.877
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0044,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.1533
+    },
+    {
+      "name": "rock_lee_front_lotus_impact_trail_1",
+      "from": [
+        -0.3493,
+        -0.31,
+        -0.6757
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        4.058,
+        -277.0,
+        1.926
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0135,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1301
+    },
+    {
+      "name": "rock_lee_front_lotus_impact_trail_2",
+      "from": [
+        0.0267,
+        -0.09,
+        0.5149
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -10.099,
+        -54.0,
+        -9.458
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0231,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1429
+    },
+    {
+      "name": "rock_lee_front_lotus_impact_trail_3",
+      "from": [
+        -1.3427,
+        0.13,
+        -0.2794
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        11.694,
+        -191.0,
+        -1.467
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0333,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "rock_lee_front_lotus_impact_trail_4",
+      "from": [
+        0.5298,
+        0.35,
+        -0.6935
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        9.237,
+        -328.0,
+        18.437
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0409,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1469
+    },
+    {
+      "name": "rock_lee_front_lotus_impact_trail_5",
+      "from": [
+        -0.7565,
+        0.57,
+        1.1557
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        8.558,
+        -105.0,
+        -9.024
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0408,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.0803
+    },
+    {
+      "name": "rock_lee_front_lotus_impact_trail_6",
+      "from": [
+        -1.1148,
+        0.79,
+        -1.4068
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        2.655,
+        -242.0,
+        -19.73
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0417,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.1127
+    },
+    {
+      "name": "rock_lee_front_lotus_impact_trail_7",
+      "from": [
+        1.1496,
+        1.01,
+        0.4404
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -0.936,
+        -19.0,
+        -13.212
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.033,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.097
+    },
+    {
+      "name": "rock_lee_front_lotus_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0073,
+      "death": 1.0,
+      "fade_in": 0.0876,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1366,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.0932
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1319,
+      "death": 1.0,
+      "fade_in": 0.0578,
+      "fade_out": 0.111
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1554,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1504,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1477,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.1233
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.17,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1502
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1767,
+      "death": 1.0,
+      "fade_in": 0.0718,
+      "fade_out": 0.1248
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1906,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.0808
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1979,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1999,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2084,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1105
+    },
+    {
+      "name": "rock_lee_front_lotus_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2012,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1219
+    },
+    {
+      "name": "rock_lee_front_lotus_signature_0",
+      "from": [
+        0.9304,
+        0.6152,
+        0.0042
+      ],
+      "size": [
+        0.1341,
+        0.168,
+        0.1341
+      ],
+      "pivot": [
+        0.0,
+        0.6152,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        95.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.697,
+      "amplitude": 0.0,
+      "phase": 0.071,
+      "emissive_only": true,
+      "birth": 0.2212,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1038
+    },
+    {
+      "name": "rock_lee_front_lotus_signature_1",
+      "from": [
+        -0.5218,
+        0.643,
+        0.8218
+      ],
+      "size": [
+        0.1413,
+        0.2831,
+        0.1413
+      ],
+      "pivot": [
+        0.0,
+        0.643,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        71.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.919,
+      "amplitude": 0.0,
+      "phase": 2.039,
+      "emissive_only": true,
+      "birth": 0.21,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1496
+    },
+    {
+      "name": "rock_lee_front_lotus_signature_2",
+      "from": [
+        -0.5127,
+        -0.2361,
+        -0.9712
+      ],
+      "size": [
+        0.1461,
+        0.2783,
+        0.1461
+      ],
+      "pivot": [
+        0.0,
+        -0.2361,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        142.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.123,
+      "amplitude": 0.0,
+      "phase": 4.257,
+      "emissive_only": true,
+      "birth": 0.2028,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.0878
+    }
+  ]
+}

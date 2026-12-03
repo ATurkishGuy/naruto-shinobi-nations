@@ -1,0 +1,2716 @@
+{
+  "model": "Sage Art: Wood Release - True Several Thousand Hands",
+  "stage": "approved_geometry_uv_layout",
+  "minecraft_cube_uv_order": [
+    "top",
+    "bottom",
+    "left",
+    "front",
+    "right",
+    "back"
+  ],
+  "texture_dimensions": {
+    "central_statue": {
+      "width": 2048,
+      "height": 2048
+    },
+    "thousand_arms": {
+      "width": 1024,
+      "height": 1024
+    },
+    "halo_and_base": {
+      "width": 1024,
+      "height": 1024
+    },
+    "distant_lod": {
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "parts": [
+    {
+      "part": "prayer_hand_finger_block",
+      "java_constant": "BACKGROUND_PRAYER_HAND_FINGER",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 176,
+        "y": 452
+      },
+      "uv_region": {
+        "x": 176,
+        "y": 452,
+        "width": 96,
+        "height": 48
+      },
+      "faces": {
+        "top": {
+          "x": 190,
+          "y": 452,
+          "width": 34,
+          "height": 14
+        },
+        "bottom": {
+          "x": 224,
+          "y": 452,
+          "width": 34,
+          "height": 14
+        },
+        "left": {
+          "x": 176,
+          "y": 466,
+          "width": 14,
+          "height": 34
+        },
+        "front": {
+          "x": 190,
+          "y": 466,
+          "width": 34,
+          "height": 34
+        },
+        "right": {
+          "x": 224,
+          "y": 466,
+          "width": 14,
+          "height": 34
+        },
+        "back": {
+          "x": 238,
+          "y": 466,
+          "width": 34,
+          "height": 34
+        }
+      },
+      "cube_size": {
+        "width": 34,
+        "height": 34,
+        "depth": 14
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "prayer_hand_palm",
+      "java_constant": "BACKGROUND_PRAYER_HAND_PALM",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 670,
+        "y": 354
+      },
+      "uv_region": {
+        "x": 670,
+        "y": 354,
+        "width": 104,
+        "height": 56
+      },
+      "faces": {
+        "top": {
+          "x": 686,
+          "y": 354,
+          "width": 36,
+          "height": 16
+        },
+        "bottom": {
+          "x": 722,
+          "y": 354,
+          "width": 36,
+          "height": 16
+        },
+        "left": {
+          "x": 670,
+          "y": 370,
+          "width": 16,
+          "height": 40
+        },
+        "front": {
+          "x": 686,
+          "y": 370,
+          "width": 36,
+          "height": 40
+        },
+        "right": {
+          "x": 722,
+          "y": 370,
+          "width": 16,
+          "height": 40
+        },
+        "back": {
+          "x": 738,
+          "y": 370,
+          "width": 36,
+          "height": 40
+        }
+      },
+      "cube_size": {
+        "width": 36,
+        "height": 40,
+        "depth": 16
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "prayer_hand_thumb",
+      "java_constant": "BACKGROUND_PRAYER_HAND_THUMB",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 564,
+        "y": 452
+      },
+      "uv_region": {
+        "x": 564,
+        "y": 452,
+        "width": 56,
+        "height": 40
+      },
+      "faces": {
+        "top": {
+          "x": 578,
+          "y": 452,
+          "width": 14,
+          "height": 14
+        },
+        "bottom": {
+          "x": 592,
+          "y": 452,
+          "width": 14,
+          "height": 14
+        },
+        "left": {
+          "x": 564,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "front": {
+          "x": 578,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "right": {
+          "x": 592,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "back": {
+          "x": 606,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        }
+      },
+      "cube_size": {
+        "width": 14,
+        "height": 26,
+        "depth": 14
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "base_support",
+      "java_constant": "BASE_SUPPORT",
+      "texture_group": "halo_and_base",
+      "texture_file": "halo_and_base_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 38,
+        "width": 400,
+        "height": 112
+      },
+      "faces": {
+        "top": {
+          "x": 90,
+          "y": 38,
+          "width": 124,
+          "height": 76
+        },
+        "bottom": {
+          "x": 214,
+          "y": 38,
+          "width": 124,
+          "height": 76
+        },
+        "left": {
+          "x": 14,
+          "y": 114,
+          "width": 76,
+          "height": 36
+        },
+        "front": {
+          "x": 90,
+          "y": 114,
+          "width": 124,
+          "height": 36
+        },
+        "right": {
+          "x": 214,
+          "y": 114,
+          "width": 76,
+          "height": 36
+        },
+        "back": {
+          "x": 290,
+          "y": 114,
+          "width": 124,
+          "height": 36
+        }
+      },
+      "cube_size": {
+        "width": 124,
+        "height": 36,
+        "depth": 76
+      },
+      "category": "base",
+      "reuse_count": 12
+    },
+    {
+      "part": "bent_hand_finger_block",
+      "java_constant": "BENT_HAND_FINGER",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 356,
+        "y": 452
+      },
+      "uv_region": {
+        "x": 356,
+        "y": 452,
+        "width": 132,
+        "height": 46
+      },
+      "faces": {
+        "top": {
+          "x": 372,
+          "y": 452,
+          "width": 50,
+          "height": 16
+        },
+        "bottom": {
+          "x": 422,
+          "y": 452,
+          "width": 50,
+          "height": 16
+        },
+        "left": {
+          "x": 356,
+          "y": 468,
+          "width": 16,
+          "height": 30
+        },
+        "front": {
+          "x": 372,
+          "y": 468,
+          "width": 50,
+          "height": 30
+        },
+        "right": {
+          "x": 422,
+          "y": 468,
+          "width": 16,
+          "height": 30
+        },
+        "back": {
+          "x": 438,
+          "y": 468,
+          "width": 50,
+          "height": 30
+        }
+      },
+      "cube_size": {
+        "width": 50,
+        "height": 30,
+        "depth": 16
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "bent_hand_palm",
+      "java_constant": "BENT_HAND_PALM",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 366,
+        "y": 354
+      },
+      "uv_region": {
+        "x": 366,
+        "y": 354,
+        "width": 132,
+        "height": 56
+      },
+      "faces": {
+        "top": {
+          "x": 384,
+          "y": 354,
+          "width": 48,
+          "height": 18
+        },
+        "bottom": {
+          "x": 432,
+          "y": 354,
+          "width": 48,
+          "height": 18
+        },
+        "left": {
+          "x": 366,
+          "y": 372,
+          "width": 18,
+          "height": 38
+        },
+        "front": {
+          "x": 384,
+          "y": 372,
+          "width": 48,
+          "height": 38
+        },
+        "right": {
+          "x": 432,
+          "y": 372,
+          "width": 18,
+          "height": 38
+        },
+        "back": {
+          "x": 450,
+          "y": 372,
+          "width": 48,
+          "height": 38
+        }
+      },
+      "cube_size": {
+        "width": 48,
+        "height": 38,
+        "depth": 18
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "bent_hand_thumb",
+      "java_constant": "BENT_HAND_THUMB",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 706,
+        "y": 452
+      },
+      "uv_region": {
+        "x": 706,
+        "y": 452,
+        "width": 56,
+        "height": 40
+      },
+      "faces": {
+        "top": {
+          "x": 720,
+          "y": 452,
+          "width": 14,
+          "height": 14
+        },
+        "bottom": {
+          "x": 734,
+          "y": 452,
+          "width": 14,
+          "height": 14
+        },
+        "left": {
+          "x": 706,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "front": {
+          "x": 720,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "right": {
+          "x": 734,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "back": {
+          "x": 748,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        }
+      },
+      "cube_size": {
+        "width": 14,
+        "height": 26,
+        "depth": 14
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "brow_ridge",
+      "java_constant": "BROW_RIDGE",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 606
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 606,
+        "width": 252,
+        "height": 30
+      },
+      "faces": {
+        "top": {
+          "x": 30,
+          "y": 606,
+          "width": 110,
+          "height": 16
+        },
+        "bottom": {
+          "x": 140,
+          "y": 606,
+          "width": 110,
+          "height": 16
+        },
+        "left": {
+          "x": 14,
+          "y": 622,
+          "width": 16,
+          "height": 14
+        },
+        "front": {
+          "x": 30,
+          "y": 622,
+          "width": 110,
+          "height": 14
+        },
+        "right": {
+          "x": 140,
+          "y": 622,
+          "width": 16,
+          "height": 14
+        },
+        "back": {
+          "x": 156,
+          "y": 622,
+          "width": 110,
+          "height": 14
+        }
+      },
+      "cube_size": {
+        "width": 110,
+        "height": 14,
+        "depth": 16
+      },
+      "category": "head",
+      "reuse_count": 1
+    },
+    {
+      "part": "chin",
+      "java_constant": "CHIN",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 1758,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 1758,
+        "y": 468,
+        "width": 208,
+        "height": 38
+      },
+      "faces": {
+        "top": {
+          "x": 1778,
+          "y": 468,
+          "width": 84,
+          "height": 20
+        },
+        "bottom": {
+          "x": 1862,
+          "y": 468,
+          "width": 84,
+          "height": 20
+        },
+        "left": {
+          "x": 1758,
+          "y": 488,
+          "width": 20,
+          "height": 18
+        },
+        "front": {
+          "x": 1778,
+          "y": 488,
+          "width": 84,
+          "height": 18
+        },
+        "right": {
+          "x": 1862,
+          "y": 488,
+          "width": 20,
+          "height": 18
+        },
+        "back": {
+          "x": 1882,
+          "y": 488,
+          "width": 84,
+          "height": 18
+        }
+      },
+      "cube_size": {
+        "width": 84,
+        "height": 18,
+        "depth": 20
+      },
+      "category": "head",
+      "reuse_count": 1
+    },
+    {
+      "part": "crossed_leg",
+      "java_constant": "CROSSED_LEG",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 1198,
+        "y": 284
+      },
+      "uv_region": {
+        "x": 1198,
+        "y": 284,
+        "width": 432,
+        "height": 124
+      },
+      "faces": {
+        "top": {
+          "x": 1266,
+          "y": 284,
+          "width": 148,
+          "height": 68
+        },
+        "bottom": {
+          "x": 1414,
+          "y": 284,
+          "width": 148,
+          "height": 68
+        },
+        "left": {
+          "x": 1198,
+          "y": 352,
+          "width": 68,
+          "height": 56
+        },
+        "front": {
+          "x": 1266,
+          "y": 352,
+          "width": 148,
+          "height": 56
+        },
+        "right": {
+          "x": 1414,
+          "y": 352,
+          "width": 68,
+          "height": 56
+        },
+        "back": {
+          "x": 1482,
+          "y": 352,
+          "width": 148,
+          "height": 56
+        }
+      },
+      "cube_size": {
+        "width": 148,
+        "height": 56,
+        "depth": 68
+      },
+      "category": "torso",
+      "reuse_count": 2
+    },
+    {
+      "part": "crown",
+      "java_constant": "CROWN",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 284
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 284,
+        "width": 536,
+        "height": 146
+      },
+      "faces": {
+        "top": {
+          "x": 126,
+          "y": 284,
+          "width": 156,
+          "height": 112
+        },
+        "bottom": {
+          "x": 282,
+          "y": 284,
+          "width": 156,
+          "height": 112
+        },
+        "left": {
+          "x": 14,
+          "y": 396,
+          "width": 112,
+          "height": 34
+        },
+        "front": {
+          "x": 126,
+          "y": 396,
+          "width": 156,
+          "height": 34
+        },
+        "right": {
+          "x": 282,
+          "y": 396,
+          "width": 112,
+          "height": 34
+        },
+        "back": {
+          "x": 394,
+          "y": 396,
+          "width": 156,
+          "height": 34
+        }
+      },
+      "cube_size": {
+        "width": 156,
+        "height": 34,
+        "depth": 112
+      },
+      "category": "head",
+      "reuse_count": 1
+    },
+    {
+      "part": "distant_base",
+      "java_constant": "DISTANT_BASE",
+      "texture_group": "distant_lod",
+      "texture_file": "distant_lod_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 326
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 326,
+        "width": 480,
+        "height": 112
+      },
+      "faces": {
+        "top": {
+          "x": 94,
+          "y": 326,
+          "width": 160,
+          "height": 80
+        },
+        "bottom": {
+          "x": 254,
+          "y": 326,
+          "width": 160,
+          "height": 80
+        },
+        "left": {
+          "x": 14,
+          "y": 406,
+          "width": 80,
+          "height": 32
+        },
+        "front": {
+          "x": 94,
+          "y": 406,
+          "width": 160,
+          "height": 32
+        },
+        "right": {
+          "x": 254,
+          "y": 406,
+          "width": 80,
+          "height": 32
+        },
+        "back": {
+          "x": 334,
+          "y": 406,
+          "width": 160,
+          "height": 32
+        }
+      },
+      "cube_size": {
+        "width": 160,
+        "height": 32,
+        "depth": 80
+      },
+      "category": "base",
+      "reuse_count": 1
+    },
+    {
+      "part": "distant_large_head",
+      "java_constant": "DISTANT_HEAD",
+      "texture_group": "distant_lod",
+      "texture_file": "distant_lod_uv.png",
+      "uv_origin": {
+        "x": 670,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 670,
+        "y": 38,
+        "width": 320,
+        "height": 140
+      },
+      "faces": {
+        "top": {
+          "x": 730,
+          "y": 38,
+          "width": 100,
+          "height": 60
+        },
+        "bottom": {
+          "x": 830,
+          "y": 38,
+          "width": 100,
+          "height": 60
+        },
+        "left": {
+          "x": 670,
+          "y": 98,
+          "width": 60,
+          "height": 80
+        },
+        "front": {
+          "x": 730,
+          "y": 98,
+          "width": 100,
+          "height": 80
+        },
+        "right": {
+          "x": 830,
+          "y": 98,
+          "width": 60,
+          "height": 80
+        },
+        "back": {
+          "x": 890,
+          "y": 98,
+          "width": 100,
+          "height": 80
+        }
+      },
+      "cube_size": {
+        "width": 100,
+        "height": 80,
+        "depth": 60
+      },
+      "category": "head",
+      "reuse_count": 1
+    },
+    {
+      "part": "distant_semicircle_panel",
+      "java_constant": "DISTANT_PANEL",
+      "texture_group": "distant_lod",
+      "texture_file": "distant_lod_uv.png",
+      "uv_origin": {
+        "x": 448,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 448,
+        "y": 38,
+        "width": 208,
+        "height": 174
+      },
+      "faces": {
+        "top": {
+          "x": 472,
+          "y": 38,
+          "width": 80,
+          "height": 24
+        },
+        "bottom": {
+          "x": 552,
+          "y": 38,
+          "width": 80,
+          "height": 24
+        },
+        "left": {
+          "x": 448,
+          "y": 62,
+          "width": 24,
+          "height": 150
+        },
+        "front": {
+          "x": 472,
+          "y": 62,
+          "width": 80,
+          "height": 150
+        },
+        "right": {
+          "x": 552,
+          "y": 62,
+          "width": 24,
+          "height": 150
+        },
+        "back": {
+          "x": 576,
+          "y": 62,
+          "width": 80,
+          "height": 150
+        }
+      },
+      "cube_size": {
+        "width": 80,
+        "height": 150,
+        "depth": 24
+      },
+      "category": "arm",
+      "reuse_count": 18
+    },
+    {
+      "part": "distant_seated_statue",
+      "java_constant": "DISTANT_STATUE",
+      "texture_group": "distant_lod",
+      "texture_file": "distant_lod_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 38,
+        "width": 420,
+        "height": 250
+      },
+      "faces": {
+        "top": {
+          "x": 74,
+          "y": 38,
+          "width": 150,
+          "height": 60
+        },
+        "bottom": {
+          "x": 224,
+          "y": 38,
+          "width": 150,
+          "height": 60
+        },
+        "left": {
+          "x": 14,
+          "y": 98,
+          "width": 60,
+          "height": 190
+        },
+        "front": {
+          "x": 74,
+          "y": 98,
+          "width": 150,
+          "height": 190
+        },
+        "right": {
+          "x": 224,
+          "y": 98,
+          "width": 60,
+          "height": 190
+        },
+        "back": {
+          "x": 284,
+          "y": 98,
+          "width": 150,
+          "height": 190
+        }
+      },
+      "cube_size": {
+        "width": 150,
+        "height": 190,
+        "depth": 60
+      },
+      "category": "torso",
+      "reuse_count": 1
+    },
+    {
+      "part": "elbow",
+      "java_constant": "ELBOW",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 824,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 824,
+        "y": 38,
+        "width": 124,
+        "height": 62
+      },
+      "faces": {
+        "top": {
+          "x": 846,
+          "y": 38,
+          "width": 40,
+          "height": 22
+        },
+        "bottom": {
+          "x": 886,
+          "y": 38,
+          "width": 40,
+          "height": 22
+        },
+        "left": {
+          "x": 824,
+          "y": 60,
+          "width": 22,
+          "height": 40
+        },
+        "front": {
+          "x": 846,
+          "y": 60,
+          "width": 40,
+          "height": 40
+        },
+        "right": {
+          "x": 886,
+          "y": 60,
+          "width": 22,
+          "height": 40
+        },
+        "back": {
+          "x": 908,
+          "y": 60,
+          "width": 40,
+          "height": 40
+        }
+      },
+      "cube_size": {
+        "width": 40,
+        "height": 40,
+        "depth": 22
+      },
+      "category": "arm",
+      "reuse_count": 276
+    },
+    {
+      "part": "fist_hand_finger_block",
+      "java_constant": "FIST_HAND_FINGER",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 186,
+        "y": 354
+      },
+      "uv_region": {
+        "x": 186,
+        "y": 354,
+        "width": 156,
+        "height": 56
+      },
+      "faces": {
+        "top": {
+          "x": 214,
+          "y": 354,
+          "width": 50,
+          "height": 28
+        },
+        "bottom": {
+          "x": 264,
+          "y": 354,
+          "width": 50,
+          "height": 28
+        },
+        "left": {
+          "x": 186,
+          "y": 382,
+          "width": 28,
+          "height": 28
+        },
+        "front": {
+          "x": 214,
+          "y": 382,
+          "width": 50,
+          "height": 28
+        },
+        "right": {
+          "x": 264,
+          "y": 382,
+          "width": 28,
+          "height": 28
+        },
+        "back": {
+          "x": 292,
+          "y": 382,
+          "width": 50,
+          "height": 28
+        }
+      },
+      "cube_size": {
+        "width": 50,
+        "height": 28,
+        "depth": 28
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "fist_hand_palm",
+      "java_constant": "FIST_HAND_PALM",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 354
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 354,
+        "width": 148,
+        "height": 60
+      },
+      "faces": {
+        "top": {
+          "x": 38,
+          "y": 354,
+          "width": 50,
+          "height": 24
+        },
+        "bottom": {
+          "x": 88,
+          "y": 354,
+          "width": 50,
+          "height": 24
+        },
+        "left": {
+          "x": 14,
+          "y": 378,
+          "width": 24,
+          "height": 36
+        },
+        "front": {
+          "x": 38,
+          "y": 378,
+          "width": 50,
+          "height": 36
+        },
+        "right": {
+          "x": 88,
+          "y": 378,
+          "width": 24,
+          "height": 36
+        },
+        "back": {
+          "x": 112,
+          "y": 378,
+          "width": 50,
+          "height": 36
+        }
+      },
+      "cube_size": {
+        "width": 50,
+        "height": 36,
+        "depth": 24
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "fist_hand_thumb",
+      "java_constant": "FIST_HAND_THUMB",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 840,
+        "y": 452
+      },
+      "uv_region": {
+        "x": 840,
+        "y": 452,
+        "width": 56,
+        "height": 40
+      },
+      "faces": {
+        "top": {
+          "x": 854,
+          "y": 452,
+          "width": 14,
+          "height": 14
+        },
+        "bottom": {
+          "x": 868,
+          "y": 452,
+          "width": 14,
+          "height": 14
+        },
+        "left": {
+          "x": 840,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "front": {
+          "x": 854,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "right": {
+          "x": 868,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        },
+        "back": {
+          "x": 882,
+          "y": 466,
+          "width": 14,
+          "height": 26
+        }
+      },
+      "cube_size": {
+        "width": 14,
+        "height": 26,
+        "depth": 14
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "forearm_v0",
+      "java_constant": "FOREARM_0",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 240,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 240,
+        "y": 38,
+        "width": 84,
+        "height": 276
+      },
+      "faces": {
+        "top": {
+          "x": 254,
+          "y": 38,
+          "width": 28,
+          "height": 14
+        },
+        "bottom": {
+          "x": 282,
+          "y": 38,
+          "width": 28,
+          "height": 14
+        },
+        "left": {
+          "x": 240,
+          "y": 52,
+          "width": 14,
+          "height": 262
+        },
+        "front": {
+          "x": 254,
+          "y": 52,
+          "width": 28,
+          "height": 262
+        },
+        "right": {
+          "x": 282,
+          "y": 52,
+          "width": 14,
+          "height": 262
+        },
+        "back": {
+          "x": 296,
+          "y": 52,
+          "width": 28,
+          "height": 262
+        }
+      },
+      "cube_size": {
+        "width": 28,
+        "height": 262,
+        "depth": 14
+      },
+      "category": "arm",
+      "reuse_count": 92
+    },
+    {
+      "part": "forearm_v1",
+      "java_constant": "FOREARM_1",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 460,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 460,
+        "y": 38,
+        "width": 84,
+        "height": 274
+      },
+      "faces": {
+        "top": {
+          "x": 474,
+          "y": 38,
+          "width": 28,
+          "height": 14
+        },
+        "bottom": {
+          "x": 502,
+          "y": 38,
+          "width": 28,
+          "height": 14
+        },
+        "left": {
+          "x": 460,
+          "y": 52,
+          "width": 14,
+          "height": 260
+        },
+        "front": {
+          "x": 474,
+          "y": 52,
+          "width": 28,
+          "height": 260
+        },
+        "right": {
+          "x": 502,
+          "y": 52,
+          "width": 14,
+          "height": 260
+        },
+        "back": {
+          "x": 516,
+          "y": 52,
+          "width": 28,
+          "height": 260
+        }
+      },
+      "cube_size": {
+        "width": 28,
+        "height": 260,
+        "depth": 14
+      },
+      "category": "arm",
+      "reuse_count": 92
+    },
+    {
+      "part": "forearm_v2",
+      "java_constant": "FOREARM_2",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 570,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 570,
+        "y": 38,
+        "width": 84,
+        "height": 272
+      },
+      "faces": {
+        "top": {
+          "x": 584,
+          "y": 38,
+          "width": 28,
+          "height": 14
+        },
+        "bottom": {
+          "x": 612,
+          "y": 38,
+          "width": 28,
+          "height": 14
+        },
+        "left": {
+          "x": 570,
+          "y": 52,
+          "width": 14,
+          "height": 258
+        },
+        "front": {
+          "x": 584,
+          "y": 52,
+          "width": 28,
+          "height": 258
+        },
+        "right": {
+          "x": 612,
+          "y": 52,
+          "width": 14,
+          "height": 258
+        },
+        "back": {
+          "x": 626,
+          "y": 52,
+          "width": 28,
+          "height": 258
+        }
+      },
+      "cube_size": {
+        "width": 28,
+        "height": 258,
+        "depth": 14
+      },
+      "category": "arm",
+      "reuse_count": 92
+    },
+    {
+      "part": "inner_arch_inner_row",
+      "java_constant": "INNER_ARCH_INNER",
+      "texture_group": "halo_and_base",
+      "texture_file": "halo_and_base_uv.png",
+      "uv_origin": {
+        "x": 726,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 726,
+        "y": 38,
+        "width": 272,
+        "height": 96
+      },
+      "faces": {
+        "top": {
+          "x": 782,
+          "y": 38,
+          "width": 80,
+          "height": 56
+        },
+        "bottom": {
+          "x": 862,
+          "y": 38,
+          "width": 80,
+          "height": 56
+        },
+        "left": {
+          "x": 726,
+          "y": 94,
+          "width": 56,
+          "height": 40
+        },
+        "front": {
+          "x": 782,
+          "y": 94,
+          "width": 80,
+          "height": 40
+        },
+        "right": {
+          "x": 862,
+          "y": 94,
+          "width": 56,
+          "height": 40
+        },
+        "back": {
+          "x": 918,
+          "y": 94,
+          "width": 80,
+          "height": 40
+        }
+      },
+      "cube_size": {
+        "width": 80,
+        "height": 40,
+        "depth": 56
+      },
+      "category": "halo",
+      "reuse_count": 30
+    },
+    {
+      "part": "inner_arch_outer_row",
+      "java_constant": "INNER_ARCH_OUTER",
+      "texture_group": "halo_and_base",
+      "texture_file": "halo_and_base_uv.png",
+      "uv_origin": {
+        "x": 428,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 428,
+        "y": 38,
+        "width": 284,
+        "height": 96
+      },
+      "faces": {
+        "top": {
+          "x": 484,
+          "y": 38,
+          "width": 86,
+          "height": 56
+        },
+        "bottom": {
+          "x": 570,
+          "y": 38,
+          "width": 86,
+          "height": 56
+        },
+        "left": {
+          "x": 428,
+          "y": 94,
+          "width": 56,
+          "height": 40
+        },
+        "front": {
+          "x": 484,
+          "y": 94,
+          "width": 86,
+          "height": 40
+        },
+        "right": {
+          "x": 570,
+          "y": 94,
+          "width": 56,
+          "height": 40
+        },
+        "back": {
+          "x": 626,
+          "y": 94,
+          "width": 86,
+          "height": 40
+        }
+      },
+      "cube_size": {
+        "width": 86,
+        "height": 40,
+        "depth": 56
+      },
+      "category": "halo",
+      "reuse_count": 32
+    },
+    {
+      "part": "large_head",
+      "java_constant": "LARGE_HEAD",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 1502,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 1502,
+        "y": 38,
+        "width": 468,
+        "height": 192
+      },
+      "faces": {
+        "top": {
+          "x": 1606,
+          "y": 38,
+          "width": 130,
+          "height": 104
+        },
+        "bottom": {
+          "x": 1736,
+          "y": 38,
+          "width": 130,
+          "height": 104
+        },
+        "left": {
+          "x": 1502,
+          "y": 142,
+          "width": 104,
+          "height": 88
+        },
+        "front": {
+          "x": 1606,
+          "y": 142,
+          "width": 130,
+          "height": 88
+        },
+        "right": {
+          "x": 1736,
+          "y": 142,
+          "width": 104,
+          "height": 88
+        },
+        "back": {
+          "x": 1840,
+          "y": 142,
+          "width": 130,
+          "height": 88
+        }
+      },
+      "cube_size": {
+        "width": 130,
+        "height": 88,
+        "depth": 104
+      },
+      "category": "head",
+      "reuse_count": 1
+    },
+    {
+      "part": "lotus_base",
+      "java_constant": "LOTUS_BASE",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 568,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 568,
+        "y": 38,
+        "width": 920,
+        "height": 200
+      },
+      "faces": {
+        "top": {
+          "x": 728,
+          "y": 38,
+          "width": 300,
+          "height": 160
+        },
+        "bottom": {
+          "x": 1028,
+          "y": 38,
+          "width": 300,
+          "height": 160
+        },
+        "left": {
+          "x": 568,
+          "y": 198,
+          "width": 160,
+          "height": 40
+        },
+        "front": {
+          "x": 728,
+          "y": 198,
+          "width": 300,
+          "height": 40
+        },
+        "right": {
+          "x": 1028,
+          "y": 198,
+          "width": 160,
+          "height": 40
+        },
+        "back": {
+          "x": 1188,
+          "y": 198,
+          "width": 300,
+          "height": 40
+        }
+      },
+      "cube_size": {
+        "width": 300,
+        "height": 40,
+        "depth": 160
+      },
+      "category": "base",
+      "reuse_count": 1
+    },
+    {
+      "part": "lotus_petal",
+      "java_constant": "LOTUS_PETAL",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 468,
+        "width": 408,
+        "height": 100
+      },
+      "faces": {
+        "top": {
+          "x": 78,
+          "y": 468,
+          "width": 140,
+          "height": 64
+        },
+        "bottom": {
+          "x": 218,
+          "y": 468,
+          "width": 140,
+          "height": 64
+        },
+        "left": {
+          "x": 14,
+          "y": 532,
+          "width": 64,
+          "height": 36
+        },
+        "front": {
+          "x": 78,
+          "y": 532,
+          "width": 140,
+          "height": 36
+        },
+        "right": {
+          "x": 218,
+          "y": 532,
+          "width": 64,
+          "height": 36
+        },
+        "back": {
+          "x": 282,
+          "y": 532,
+          "width": 140,
+          "height": 36
+        }
+      },
+      "cube_size": {
+        "width": 140,
+        "height": 36,
+        "depth": 64
+      },
+      "category": "base",
+      "reuse_count": 10
+    },
+    {
+      "part": "meditation_sash",
+      "java_constant": "MEDITATION_SASH",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 1178,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 1178,
+        "y": 468,
+        "width": 416,
+        "height": 42
+      },
+      "faces": {
+        "top": {
+          "x": 1196,
+          "y": 468,
+          "width": 190,
+          "height": 18
+        },
+        "bottom": {
+          "x": 1386,
+          "y": 468,
+          "width": 190,
+          "height": 18
+        },
+        "left": {
+          "x": 1178,
+          "y": 486,
+          "width": 18,
+          "height": 24
+        },
+        "front": {
+          "x": 1196,
+          "y": 486,
+          "width": 190,
+          "height": 24
+        },
+        "right": {
+          "x": 1386,
+          "y": 486,
+          "width": 18,
+          "height": 24
+        },
+        "back": {
+          "x": 1404,
+          "y": 486,
+          "width": 190,
+          "height": 24
+        }
+      },
+      "cube_size": {
+        "width": 190,
+        "height": 24,
+        "depth": 18
+      },
+      "category": "torso",
+      "reuse_count": 1
+    },
+    {
+      "part": "nose",
+      "java_constant": "NOSE",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 712,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 712,
+        "y": 468,
+        "width": 104,
+        "height": 64
+      },
+      "faces": {
+        "top": {
+          "x": 740,
+          "y": 468,
+          "width": 24,
+          "height": 28
+        },
+        "bottom": {
+          "x": 764,
+          "y": 468,
+          "width": 24,
+          "height": 28
+        },
+        "left": {
+          "x": 712,
+          "y": 496,
+          "width": 28,
+          "height": 36
+        },
+        "front": {
+          "x": 740,
+          "y": 496,
+          "width": 24,
+          "height": 36
+        },
+        "right": {
+          "x": 764,
+          "y": 496,
+          "width": 28,
+          "height": 36
+        },
+        "back": {
+          "x": 792,
+          "y": 496,
+          "width": 24,
+          "height": 36
+        }
+      },
+      "cube_size": {
+        "width": 24,
+        "height": 36,
+        "depth": 28
+      },
+      "category": "head",
+      "reuse_count": 1
+    },
+    {
+      "part": "open_hand_finger_block",
+      "java_constant": "OPEN_HAND_FINGER",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 812,
+        "y": 354
+      },
+      "uv_region": {
+        "x": 812,
+        "y": 354,
+        "width": 152,
+        "height": 50
+      },
+      "faces": {
+        "top": {
+          "x": 828,
+          "y": 354,
+          "width": 60,
+          "height": 16
+        },
+        "bottom": {
+          "x": 888,
+          "y": 354,
+          "width": 60,
+          "height": 16
+        },
+        "left": {
+          "x": 812,
+          "y": 370,
+          "width": 16,
+          "height": 34
+        },
+        "front": {
+          "x": 828,
+          "y": 370,
+          "width": 60,
+          "height": 34
+        },
+        "right": {
+          "x": 888,
+          "y": 370,
+          "width": 16,
+          "height": 34
+        },
+        "back": {
+          "x": 904,
+          "y": 370,
+          "width": 60,
+          "height": 34
+        }
+      },
+      "cube_size": {
+        "width": 60,
+        "height": 34,
+        "depth": 16
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "open_hand_palm",
+      "java_constant": "OPEN_HAND_PALM",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 512,
+        "y": 354
+      },
+      "uv_region": {
+        "x": 512,
+        "y": 354,
+        "width": 132,
+        "height": 56
+      },
+      "faces": {
+        "top": {
+          "x": 530,
+          "y": 354,
+          "width": 48,
+          "height": 18
+        },
+        "bottom": {
+          "x": 578,
+          "y": 354,
+          "width": 48,
+          "height": 18
+        },
+        "left": {
+          "x": 512,
+          "y": 372,
+          "width": 18,
+          "height": 38
+        },
+        "front": {
+          "x": 530,
+          "y": 372,
+          "width": 48,
+          "height": 38
+        },
+        "right": {
+          "x": 578,
+          "y": 372,
+          "width": 18,
+          "height": 38
+        },
+        "back": {
+          "x": 596,
+          "y": 372,
+          "width": 48,
+          "height": 38
+        }
+      },
+      "cube_size": {
+        "width": 48,
+        "height": 38,
+        "depth": 18
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "open_hand_thumb",
+      "java_constant": "OPEN_HAND_THUMB",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 46,
+        "y": 540
+      },
+      "uv_region": {
+        "x": 46,
+        "y": 540,
+        "width": 56,
+        "height": 40
+      },
+      "faces": {
+        "top": {
+          "x": 60,
+          "y": 540,
+          "width": 14,
+          "height": 14
+        },
+        "bottom": {
+          "x": 74,
+          "y": 540,
+          "width": 14,
+          "height": 14
+        },
+        "left": {
+          "x": 46,
+          "y": 554,
+          "width": 14,
+          "height": 26
+        },
+        "front": {
+          "x": 60,
+          "y": 554,
+          "width": 14,
+          "height": 26
+        },
+        "right": {
+          "x": 74,
+          "y": 554,
+          "width": 14,
+          "height": 26
+        },
+        "back": {
+          "x": 88,
+          "y": 554,
+          "width": 14,
+          "height": 26
+        }
+      },
+      "cube_size": {
+        "width": 14,
+        "height": 26,
+        "depth": 14
+      },
+      "category": "hand",
+      "reuse_count": 69
+    },
+    {
+      "part": "prayer_arm",
+      "java_constant": "PRAYER_ARM",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 436,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 436,
+        "y": 468,
+        "width": 132,
+        "height": 100
+      },
+      "faces": {
+        "top": {
+          "x": 466,
+          "y": 468,
+          "width": 36,
+          "height": 30
+        },
+        "bottom": {
+          "x": 502,
+          "y": 468,
+          "width": 36,
+          "height": 30
+        },
+        "left": {
+          "x": 436,
+          "y": 498,
+          "width": 30,
+          "height": 70
+        },
+        "front": {
+          "x": 466,
+          "y": 498,
+          "width": 36,
+          "height": 70
+        },
+        "right": {
+          "x": 502,
+          "y": 498,
+          "width": 30,
+          "height": 70
+        },
+        "back": {
+          "x": 532,
+          "y": 498,
+          "width": 36,
+          "height": 70
+        }
+      },
+      "cube_size": {
+        "width": 36,
+        "height": 70,
+        "depth": 30
+      },
+      "category": "arm",
+      "reuse_count": 2
+    },
+    {
+      "part": "prayer_forearm",
+      "java_constant": "PRAYER_FOREARM",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 582,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 582,
+        "y": 468,
+        "width": 116,
+        "height": 78
+      },
+      "faces": {
+        "top": {
+          "x": 608,
+          "y": 468,
+          "width": 32,
+          "height": 26
+        },
+        "bottom": {
+          "x": 640,
+          "y": 468,
+          "width": 32,
+          "height": 26
+        },
+        "left": {
+          "x": 582,
+          "y": 494,
+          "width": 26,
+          "height": 52
+        },
+        "front": {
+          "x": 608,
+          "y": 494,
+          "width": 32,
+          "height": 52
+        },
+        "right": {
+          "x": 640,
+          "y": 494,
+          "width": 26,
+          "height": 52
+        },
+        "back": {
+          "x": 666,
+          "y": 494,
+          "width": 32,
+          "height": 52
+        }
+      },
+      "cube_size": {
+        "width": 32,
+        "height": 52,
+        "depth": 26
+      },
+      "category": "arm",
+      "reuse_count": 2
+    },
+    {
+      "part": "prayer_hand_finger_block",
+      "java_constant": "PRAYER_HAND_FINGER",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 1020,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 1020,
+        "y": 468,
+        "width": 96,
+        "height": 48
+      },
+      "faces": {
+        "top": {
+          "x": 1034,
+          "y": 468,
+          "width": 34,
+          "height": 14
+        },
+        "bottom": {
+          "x": 1068,
+          "y": 468,
+          "width": 34,
+          "height": 14
+        },
+        "left": {
+          "x": 1020,
+          "y": 482,
+          "width": 14,
+          "height": 34
+        },
+        "front": {
+          "x": 1034,
+          "y": 482,
+          "width": 34,
+          "height": 34
+        },
+        "right": {
+          "x": 1068,
+          "y": 482,
+          "width": 14,
+          "height": 34
+        },
+        "back": {
+          "x": 1082,
+          "y": 482,
+          "width": 34,
+          "height": 34
+        }
+      },
+      "cube_size": {
+        "width": 34,
+        "height": 34,
+        "depth": 14
+      },
+      "category": "hand",
+      "reuse_count": 2
+    },
+    {
+      "part": "prayer_hand_palm",
+      "java_constant": "PRAYER_HAND_PALM",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 842,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 842,
+        "y": 468,
+        "width": 104,
+        "height": 56
+      },
+      "faces": {
+        "top": {
+          "x": 858,
+          "y": 468,
+          "width": 36,
+          "height": 16
+        },
+        "bottom": {
+          "x": 894,
+          "y": 468,
+          "width": 36,
+          "height": 16
+        },
+        "left": {
+          "x": 842,
+          "y": 484,
+          "width": 16,
+          "height": 40
+        },
+        "front": {
+          "x": 858,
+          "y": 484,
+          "width": 36,
+          "height": 40
+        },
+        "right": {
+          "x": 894,
+          "y": 484,
+          "width": 16,
+          "height": 40
+        },
+        "back": {
+          "x": 910,
+          "y": 484,
+          "width": 36,
+          "height": 40
+        }
+      },
+      "cube_size": {
+        "width": 36,
+        "height": 40,
+        "depth": 16
+      },
+      "category": "hand",
+      "reuse_count": 2
+    },
+    {
+      "part": "prayer_hand_thumb",
+      "java_constant": "PRAYER_HAND_THUMB",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 1648,
+        "y": 468
+      },
+      "uv_region": {
+        "x": 1648,
+        "y": 468,
+        "width": 56,
+        "height": 40
+      },
+      "faces": {
+        "top": {
+          "x": 1662,
+          "y": 468,
+          "width": 14,
+          "height": 14
+        },
+        "bottom": {
+          "x": 1676,
+          "y": 468,
+          "width": 14,
+          "height": 14
+        },
+        "left": {
+          "x": 1648,
+          "y": 482,
+          "width": 14,
+          "height": 26
+        },
+        "front": {
+          "x": 1662,
+          "y": 482,
+          "width": 14,
+          "height": 26
+        },
+        "right": {
+          "x": 1676,
+          "y": 482,
+          "width": 14,
+          "height": 26
+        },
+        "back": {
+          "x": 1690,
+          "y": 482,
+          "width": 14,
+          "height": 26
+        }
+      },
+      "cube_size": {
+        "width": 14,
+        "height": 26,
+        "depth": 14
+      },
+      "category": "hand",
+      "reuse_count": 2
+    },
+    {
+      "part": "shoulder",
+      "java_constant": "SHOULDER",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 674,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 674,
+        "y": 38,
+        "width": 136,
+        "height": 68
+      },
+      "faces": {
+        "top": {
+          "x": 698,
+          "y": 38,
+          "width": 44,
+          "height": 24
+        },
+        "bottom": {
+          "x": 742,
+          "y": 38,
+          "width": 44,
+          "height": 24
+        },
+        "left": {
+          "x": 674,
+          "y": 62,
+          "width": 24,
+          "height": 44
+        },
+        "front": {
+          "x": 698,
+          "y": 62,
+          "width": 44,
+          "height": 44
+        },
+        "right": {
+          "x": 742,
+          "y": 62,
+          "width": 24,
+          "height": 44
+        },
+        "back": {
+          "x": 766,
+          "y": 62,
+          "width": 44,
+          "height": 44
+        }
+      },
+      "cube_size": {
+        "width": 44,
+        "height": 44,
+        "depth": 24
+      },
+      "category": "arm",
+      "reuse_count": 276
+    },
+    {
+      "part": "shoulder_mantle",
+      "java_constant": "SHOULDER_MANTLE",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 564,
+        "y": 284
+      },
+      "uv_region": {
+        "x": 564,
+        "y": 284,
+        "width": 620,
+        "height": 126
+      },
+      "faces": {
+        "top": {
+          "x": 664,
+          "y": 284,
+          "width": 210,
+          "height": 100
+        },
+        "bottom": {
+          "x": 874,
+          "y": 284,
+          "width": 210,
+          "height": 100
+        },
+        "left": {
+          "x": 564,
+          "y": 384,
+          "width": 100,
+          "height": 26
+        },
+        "front": {
+          "x": 664,
+          "y": 384,
+          "width": 210,
+          "height": 26
+        },
+        "right": {
+          "x": 874,
+          "y": 384,
+          "width": 100,
+          "height": 26
+        },
+        "back": {
+          "x": 974,
+          "y": 384,
+          "width": 210,
+          "height": 26
+        }
+      },
+      "cube_size": {
+        "width": 210,
+        "height": 26,
+        "depth": 100
+      },
+      "category": "torso",
+      "reuse_count": 1
+    },
+    {
+      "part": "upper_arm_v0",
+      "java_constant": "UPPER_ARM_0",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 344,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 344,
+        "y": 38,
+        "width": 96,
+        "height": 274
+      },
+      "faces": {
+        "top": {
+          "x": 360,
+          "y": 38,
+          "width": 32,
+          "height": 16
+        },
+        "bottom": {
+          "x": 392,
+          "y": 38,
+          "width": 32,
+          "height": 16
+        },
+        "left": {
+          "x": 344,
+          "y": 54,
+          "width": 16,
+          "height": 258
+        },
+        "front": {
+          "x": 360,
+          "y": 54,
+          "width": 32,
+          "height": 258
+        },
+        "right": {
+          "x": 392,
+          "y": 54,
+          "width": 16,
+          "height": 258
+        },
+        "back": {
+          "x": 408,
+          "y": 54,
+          "width": 32,
+          "height": 258
+        }
+      },
+      "cube_size": {
+        "width": 32,
+        "height": 258,
+        "depth": 16
+      },
+      "category": "arm",
+      "reuse_count": 92
+    },
+    {
+      "part": "upper_arm_v1",
+      "java_constant": "UPPER_ARM_1",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 124,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 124,
+        "y": 38,
+        "width": 96,
+        "height": 276
+      },
+      "faces": {
+        "top": {
+          "x": 140,
+          "y": 38,
+          "width": 32,
+          "height": 16
+        },
+        "bottom": {
+          "x": 172,
+          "y": 38,
+          "width": 32,
+          "height": 16
+        },
+        "left": {
+          "x": 124,
+          "y": 54,
+          "width": 16,
+          "height": 260
+        },
+        "front": {
+          "x": 140,
+          "y": 54,
+          "width": 32,
+          "height": 260
+        },
+        "right": {
+          "x": 172,
+          "y": 54,
+          "width": 16,
+          "height": 260
+        },
+        "back": {
+          "x": 188,
+          "y": 54,
+          "width": 32,
+          "height": 260
+        }
+      },
+      "cube_size": {
+        "width": 32,
+        "height": 260,
+        "depth": 16
+      },
+      "category": "arm",
+      "reuse_count": 92
+    },
+    {
+      "part": "upper_arm_v2",
+      "java_constant": "UPPER_ARM_2",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 38,
+        "width": 96,
+        "height": 278
+      },
+      "faces": {
+        "top": {
+          "x": 30,
+          "y": 38,
+          "width": 32,
+          "height": 16
+        },
+        "bottom": {
+          "x": 62,
+          "y": 38,
+          "width": 32,
+          "height": 16
+        },
+        "left": {
+          "x": 14,
+          "y": 54,
+          "width": 16,
+          "height": 262
+        },
+        "front": {
+          "x": 30,
+          "y": 54,
+          "width": 32,
+          "height": 262
+        },
+        "right": {
+          "x": 62,
+          "y": 54,
+          "width": 16,
+          "height": 262
+        },
+        "back": {
+          "x": 78,
+          "y": 54,
+          "width": 32,
+          "height": 262
+        }
+      },
+      "cube_size": {
+        "width": 32,
+        "height": 262,
+        "depth": 16
+      },
+      "category": "arm",
+      "reuse_count": 92
+    },
+    {
+      "part": "wide_torso",
+      "java_constant": "WIDE_TORSO",
+      "texture_group": "central_statue",
+      "texture_file": "central_statue_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 38
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 38,
+        "width": 540,
+        "height": 208
+      },
+      "faces": {
+        "top": {
+          "x": 104,
+          "y": 38,
+          "width": 180,
+          "height": 90
+        },
+        "bottom": {
+          "x": 284,
+          "y": 38,
+          "width": 180,
+          "height": 90
+        },
+        "left": {
+          "x": 14,
+          "y": 128,
+          "width": 90,
+          "height": 118
+        },
+        "front": {
+          "x": 104,
+          "y": 128,
+          "width": 180,
+          "height": 118
+        },
+        "right": {
+          "x": 284,
+          "y": 128,
+          "width": 90,
+          "height": 118
+        },
+        "back": {
+          "x": 374,
+          "y": 128,
+          "width": 180,
+          "height": 118
+        }
+      },
+      "cube_size": {
+        "width": 180,
+        "height": 118,
+        "depth": 90
+      },
+      "category": "torso",
+      "reuse_count": 1
+    },
+    {
+      "part": "wrist",
+      "java_constant": "WRIST",
+      "texture_group": "thousand_arms",
+      "texture_file": "thousand_arms_uv.png",
+      "uv_origin": {
+        "x": 14,
+        "y": 452
+      },
+      "uv_region": {
+        "x": 14,
+        "y": 452,
+        "width": 100,
+        "height": 50
+      },
+      "faces": {
+        "top": {
+          "x": 32,
+          "y": 452,
+          "width": 32,
+          "height": 18
+        },
+        "bottom": {
+          "x": 64,
+          "y": 452,
+          "width": 32,
+          "height": 18
+        },
+        "left": {
+          "x": 14,
+          "y": 470,
+          "width": 18,
+          "height": 32
+        },
+        "front": {
+          "x": 32,
+          "y": 470,
+          "width": 32,
+          "height": 32
+        },
+        "right": {
+          "x": 64,
+          "y": 470,
+          "width": 18,
+          "height": 32
+        },
+        "back": {
+          "x": 82,
+          "y": 470,
+          "width": 32,
+          "height": 32
+        }
+      },
+      "cube_size": {
+        "width": 32,
+        "height": 32,
+        "depth": 18
+      },
+      "category": "arm",
+      "reuse_count": 276
+    }
+  ]
+}

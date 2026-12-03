@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "deidara_c3_bomb",
+  "npc": "deidara",
+  "technique": "C3 Bomb",
+  "kind": "AREA",
+  "theme": "CLAY",
+  "blueprint": "layered_chakra_orb",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/deidara.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "deidara_c3_bomb_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0233,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "deidara_c3_bomb_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.011,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "deidara_c3_bomb_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0211,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1341
+    },
+    {
+      "name": "deidara_c3_bomb_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.131
+    },
+    {
+      "name": "deidara_c3_bomb_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.041,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.0891
+    },
+    {
+      "name": "deidara_c3_bomb_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0223,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.1549
+    },
+    {
+      "name": "deidara_c3_bomb_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0331,
+      "death": 1.0,
+      "fade_in": 0.0781,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "deidara_c3_bomb_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0547,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1343
+    },
+    {
+      "name": "deidara_c3_bomb_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0581,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.0835
+    },
+    {
+      "name": "deidara_c3_bomb_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "deidara_c3_bomb_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0471,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1239
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0527,
+      "death": 1.0,
+      "fade_in": 0.0841,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0745,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.0987
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0826,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.1497
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0812,
+      "death": 1.0,
+      "fade_in": 0.0818,
+      "fade_out": 0.115
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0826,
+      "death": 1.0,
+      "fade_in": 0.0966,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0883,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0869,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1225
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0982,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0959,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.0927
+    },
+    {
+      "name": "deidara_c3_bomb_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.1008,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.1006,
+      "death": 1.0,
+      "fade_in": 0.0577,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.1142,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.1246,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.1215,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.1033
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.1251,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.1201,
+      "death": 1.0,
+      "fade_in": 0.0881,
+      "fade_out": 0.157
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.1292,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1407
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.1366,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.0911
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.1517,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "deidara_c3_bomb_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1366,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.083
+    },
+    {
+      "name": "deidara_c3_bomb_signature_0",
+      "from": [
+        1.0696,
+        1.0527,
+        -0.1769
+      ],
+      "size": [
+        0.1651,
+        0.2296,
+        0.1651
+      ],
+      "pivot": [
+        0.0,
+        1.0527,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        103.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.717,
+      "amplitude": 0.0,
+      "phase": -0.082,
+      "emissive_only": true,
+      "birth": 0.188,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.11
+    },
+    {
+      "name": "deidara_c3_bomb_signature_1",
+      "from": [
+        0.4687,
+        -0.2679,
+        0.9618
+      ],
+      "size": [
+        0.1282,
+        0.2544,
+        0.1282
+      ],
+      "pivot": [
+        0.0,
+        -0.2679,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        37.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.527,
+      "amplitude": 0.0,
+      "phase": 1.092,
+      "emissive_only": true,
+      "birth": 0.2257,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1175
+    },
+    {
+      "name": "deidara_c3_bomb_signature_2",
+      "from": [
+        -0.8769,
+        0.2537,
+        0.7579
+      ],
+      "size": [
+        0.1254,
+        0.2409,
+        0.1254
+      ],
+      "pivot": [
+        0.0,
+        0.2537,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        128.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.538,
+      "amplitude": 0.0,
+      "phase": 2.352,
+      "emissive_only": true,
+      "birth": 0.2218,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "deidara_c3_bomb_signature_3",
+      "from": [
+        -0.9397,
+        0.1703,
+        -0.7821
+      ],
+      "size": [
+        0.0945,
+        0.1563,
+        0.0945
+      ],
+      "pivot": [
+        0.0,
+        0.1703,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        163.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.013,
+      "amplitude": 0.0,
+      "phase": 3.83,
+      "emissive_only": true,
+      "birth": 0.2118,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "deidara_c3_bomb_signature_4",
+      "from": [
+        0.2277,
+        -0.1078,
+        -1.1983
+      ],
+      "size": [
+        0.171,
+        0.3741,
+        0.171
+      ],
+      "pivot": [
+        0.0,
+        -0.1078,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        73.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.978,
+      "amplitude": 0.0,
+      "phase": 4.987,
+      "emissive_only": true,
+      "birth": 0.2087,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.11
+    }
+  ]
+}

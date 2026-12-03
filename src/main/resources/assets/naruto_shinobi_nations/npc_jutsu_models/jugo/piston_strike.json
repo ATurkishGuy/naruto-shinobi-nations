@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "jugo_piston_strike",
+  "npc": "jugo",
+  "technique": "Piston Strike",
+  "kind": "COMBO",
+  "theme": "POISON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.714,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/jugo.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "jugo_piston_strike_impact_trail_0",
+      "from": [
+        -0.1827,
+        -0.53,
+        0.1677
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -8.713,
+        -42.0,
+        21.139
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0872,
+      "fade_out": 0.1475
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_1",
+      "from": [
+        -1.0599,
+        -0.31,
+        -0.0899
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -3.326,
+        -179.0,
+        -0.576
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0072,
+      "death": 1.0,
+      "fade_in": 0.0804,
+      "fade_out": 0.1115
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_2",
+      "from": [
+        0.0667,
+        -0.09,
+        -0.6279
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        2.218,
+        -316.0,
+        13.34
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0153,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_3",
+      "from": [
+        -0.5292,
+        0.13,
+        0.8387
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        12.583,
+        -93.0,
+        16.071
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.0882,
+      "fade_out": 0.1537
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_4",
+      "from": [
+        -1.1999,
+        0.35,
+        -0.958
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -8.022,
+        -230.0,
+        -13.033
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0278,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.0847
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_5",
+      "from": [
+        0.8103,
+        0.57,
+        0.0584
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -7.32,
+        -7.0,
+        -11.824
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0339,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_6",
+      "from": [
+        -1.6773,
+        0.79,
+        0.7699
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -9.529,
+        -144.0,
+        -20.871
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0465,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.0899
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_7",
+      "from": [
+        -0.1633,
+        1.01,
+        -1.7295
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -0.174,
+        -281.0,
+        16.929
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0348,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_8",
+      "from": [
+        0.4951,
+        1.23,
+        1.4604
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        -0.319,
+        -58.0,
+        0.427
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0334,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.14
+    },
+    {
+      "name": "jugo_piston_strike_impact_trail_9",
+      "from": [
+        -2.4312,
+        1.45,
+        -0.6228
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        13.359,
+        -195.0,
+        -16.711
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0347,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "jugo_piston_strike_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0222,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1382,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.124
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1458,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1407,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1438,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1095
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1845,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1087
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.176,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1272
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1645,
+      "death": 1.0,
+      "fade_in": 0.0552,
+      "fade_out": 0.1359
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1626,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1314
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1826,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.1137
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1898,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1859,
+      "death": 1.0,
+      "fade_in": 0.11,
+      "fade_out": 0.1086
+    },
+    {
+      "name": "jugo_piston_strike_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1884,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "jugo_piston_strike_signature_0",
+      "from": [
+        0.9126,
+        -0.2899,
+        -0.1044
+      ],
+      "size": [
+        0.1746,
+        0.2017,
+        0.1746
+      ],
+      "pivot": [
+        0.0,
+        -0.2899,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        76.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.027,
+      "amplitude": 0.0,
+      "phase": -0.017,
+      "emissive_only": true,
+      "birth": 0.2052,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.0964
+    },
+    {
+      "name": "jugo_piston_strike_signature_1",
+      "from": [
+        0.0763,
+        0.8403,
+        0.9278
+      ],
+      "size": [
+        0.1251,
+        0.1758,
+        0.1251
+      ],
+      "pivot": [
+        0.0,
+        0.8403,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        88.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.884,
+      "amplitude": 0.0,
+      "phase": 1.432,
+      "emissive_only": true,
+      "birth": 0.2054,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1469
+    },
+    {
+      "name": "jugo_piston_strike_signature_2",
+      "from": [
+        -1.0915,
+        0.2927,
+        -0.0781
+      ],
+      "size": [
+        0.1832,
+        0.3816,
+        0.1832
+      ],
+      "pivot": [
+        0.0,
+        0.2927,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        111.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.777,
+      "amplitude": 0.0,
+      "phase": 3.128,
+      "emissive_only": true,
+      "birth": 0.2219,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "jugo_piston_strike_signature_3",
+      "from": [
+        0.0849,
+        -0.0902,
+        -1.0439
+      ],
+      "size": [
+        0.1071,
+        0.214,
+        0.1071
+      ],
+      "pivot": [
+        0.0,
+        -0.0902,
+        0.0
+      ],
+      "rotation": [
+        -22.0,
+        60.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.96,
+      "amplitude": 0.0,
+      "phase": 4.851,
+      "emissive_only": true,
+      "birth": 0.2348,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1451
+    }
+  ]
+}

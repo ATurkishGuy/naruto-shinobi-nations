@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "kabuto_white_rage",
+  "npc": "kabuto",
+  "technique": "White Rage",
+  "kind": "AREA",
+  "theme": "POISON",
+  "blueprint": "layered_world_domain",
+  "scale": 1.081,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kabuto.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kabuto_white_rage_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0099,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "kabuto_white_rage_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0108,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "kabuto_white_rage_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "kabuto_white_rage_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0301,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "kabuto_white_rage_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0357,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.0974
+    },
+    {
+      "name": "kabuto_white_rage_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0341,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1171
+    },
+    {
+      "name": "kabuto_white_rage_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0391,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.142
+    },
+    {
+      "name": "kabuto_white_rage_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0354,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.1158
+    },
+    {
+      "name": "kabuto_white_rage_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0566,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "kabuto_white_rage_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0469,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.1433
+    },
+    {
+      "name": "kabuto_white_rage_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0632,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1009
+    },
+    {
+      "name": "kabuto_white_rage_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0697,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.0852
+    },
+    {
+      "name": "kabuto_white_rage_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.67,
+        0.0
+      ],
+      "rotation": [
+        3.397,
+        36.341,
+        -3.495
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0722,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "kabuto_white_rage_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.32,
+        0.4075
+      ],
+      "rotation": [
+        0.287,
+        156.543,
+        -1.253
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0685,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "kabuto_white_rage_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.6,
+        1.0905
+      ],
+      "rotation": [
+        2.138,
+        170.184,
+        10.371
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.072,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.12
+    },
+    {
+      "name": "kabuto_white_rage_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.25,
+        1.8658
+      ],
+      "rotation": [
+        -4.597,
+        34.483,
+        10.115
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0969,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1237
+    },
+    {
+      "name": "kabuto_white_rage_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.53,
+        0.9694
+      ],
+      "rotation": [
+        9.366,
+        9.529,
+        9.404
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.089,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1349
+    },
+    {
+      "name": "kabuto_white_rage_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.18,
+        1.3366
+      ],
+      "rotation": [
+        2.888,
+        57.328,
+        -4.771
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0904,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "kabuto_white_rage_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.46,
+        1.3605
+      ],
+      "rotation": [
+        7.365,
+        163.462,
+        7.175
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.1021,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.0909
+    },
+    {
+      "name": "kabuto_white_rage_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.74,
+        0.3344
+      ],
+      "rotation": [
+        -7.188,
+        100.661,
+        -6.364
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.1168,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "kabuto_white_rage_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.39,
+        0.0
+      ],
+      "rotation": [
+        -11.961,
+        100.722,
+        -2.564
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.1175,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "kabuto_white_rage_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.67,
+        -0.6998
+      ],
+      "rotation": [
+        4.004,
+        139.47,
+        3.475
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.1218,
+      "death": 1.0,
+      "fade_in": 0.0581,
+      "fade_out": 0.1576
+    },
+    {
+      "name": "kabuto_white_rage_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.32,
+        -0.5504
+      ],
+      "rotation": [
+        -8.767,
+        149.305,
+        2.335
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.1181,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "kabuto_white_rage_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.6,
+        -1.1602
+      ],
+      "rotation": [
+        0.833,
+        16.252,
+        -4.202
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1229,
+      "death": 1.0,
+      "fade_in": 0.0896,
+      "fade_out": 0.1212
+    },
+    {
+      "name": "kabuto_white_rage_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        -1.7331
+      ],
+      "rotation": [
+        -0.208,
+        141.498,
+        -5.423
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1303,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1173
+    },
+    {
+      "name": "kabuto_white_rage_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.53,
+        -0.631
+      ],
+      "rotation": [
+        7.776,
+        122.009,
+        9.625
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.1268,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.1234
+    },
+    {
+      "name": "kabuto_white_rage_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.18,
+        -0.8205
+      ],
+      "rotation": [
+        0.718,
+        48.469,
+        10.808
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.145,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "kabuto_white_rage_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.46,
+        -0.6267
+      ],
+      "rotation": [
+        3.761,
+        106.007,
+        8.944
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1362,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "kabuto_white_rage_signature_0",
+      "from": [
+        1.8369,
+        -0.1168,
+        0.2394
+      ],
+      "size": [
+        0.0843,
+        0.1335,
+        0.0843
+      ],
+      "pivot": [
+        0.0,
+        -0.1168,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        53.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.548,
+      "amplitude": 0.0,
+      "phase": 0.149,
+      "emissive_only": true,
+      "birth": 0.1854,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "kabuto_white_rage_signature_1",
+      "from": [
+        0.2346,
+        0.9872,
+        1.8136
+      ],
+      "size": [
+        0.126,
+        0.2479,
+        0.126
+      ],
+      "pivot": [
+        0.0,
+        0.9872,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        87.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.991,
+      "amplitude": 0.0,
+      "phase": 1.414,
+      "emissive_only": true,
+      "birth": 0.2282,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.1244
+    },
+    {
+      "name": "kabuto_white_rage_signature_2",
+      "from": [
+        -1.9826,
+        0.4913,
+        -0.057
+      ],
+      "size": [
+        0.1655,
+        0.1902,
+        0.1655
+      ],
+      "pivot": [
+        0.0,
+        0.4913,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        55.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.804,
+      "amplitude": 0.0,
+      "phase": 3.128,
+      "emissive_only": true,
+      "birth": 0.2171,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.1284
+    },
+    {
+      "name": "kabuto_white_rage_signature_3",
+      "from": [
+        0.101,
+        -0.2873,
+        -1.9738
+      ],
+      "size": [
+        0.1653,
+        0.1825,
+        0.1653
+      ],
+      "pivot": [
+        0.0,
+        -0.2873,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        45.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.077,
+      "amplitude": 0.0,
+      "phase": 4.809,
+      "emissive_only": true,
+      "birth": 0.2049,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.0881
+    }
+  ]
+}

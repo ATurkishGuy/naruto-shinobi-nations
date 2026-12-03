@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "ayame_kaguya_omurga_ejderhasi",
+  "npc": "ayame_kaguya",
+  "technique": "Omurga Ejderhasi",
+  "kind": "SUMMON",
+  "theme": "WEAPON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ayame_kaguya.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0158,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.138
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0118,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.12
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0322,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1176
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0576,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1004
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0796,
+      "death": 1.0,
+      "fade_in": 0.0949,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1043,
+      "death": 1.0,
+      "fade_in": 0.0864,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_signature_0",
+      "from": [
+        0.9215,
+        0.5878,
+        -0.0118
+      ],
+      "size": [
+        0.1529,
+        0.2415,
+        0.1529
+      ],
+      "pivot": [
+        0.0,
+        0.5878,
+        0.0
+      ],
+      "rotation": [
+        33.0,
+        130.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.79,
+      "amplitude": 0.0,
+      "phase": 0.065,
+      "emissive_only": true,
+      "birth": 0.1711,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1108
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_signature_1",
+      "from": [
+        -0.061,
+        0.5426,
+        0.956
+      ],
+      "size": [
+        0.0877,
+        0.102,
+        0.0877
+      ],
+      "pivot": [
+        0.0,
+        0.5426,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        137.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.066,
+      "amplitude": 0.0,
+      "phase": 1.588,
+      "emissive_only": true,
+      "birth": 0.202,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.1592
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_signature_2",
+      "from": [
+        -1.0374,
+        0.387,
+        -0.1739
+      ],
+      "size": [
+        0.0913,
+        0.1841,
+        0.0913
+      ],
+      "pivot": [
+        0.0,
+        0.387,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        172.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.131,
+      "amplitude": 0.0,
+      "phase": 3.27,
+      "emissive_only": true,
+      "birth": 0.197,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.1348
+    },
+    {
+      "name": "ayame_kaguya_omurga_ejderhasi_signature_3",
+      "from": [
+        0.0221,
+        1.0981,
+        -1.0758
+      ],
+      "size": [
+        0.1624,
+        0.3373,
+        0.1624
+      ],
+      "pivot": [
+        0.0,
+        1.0981,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        42.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.641,
+      "amplitude": 0.0,
+      "phase": 4.816,
+      "emissive_only": true,
+      "birth": 0.2087,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1499
+    }
+  ]
+}

@@ -1,0 +1,1826 @@
+{
+  "format": 2,
+  "asset": "mifune_samuray_karsi_darbesi",
+  "npc": "mifune",
+  "technique": "Samuray Karsi Darbesi",
+  "kind": "BARRIER",
+  "theme": "WEAPON",
+  "blueprint": "hollow_volumetric_dome",
+  "scale": 0.861,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mifune.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_0",
+      "from": [
+        2.53,
+        -0.06,
+        -0.895
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0217,
+      "death": 1.0,
+      "fade_in": 0.068,
+      "fade_out": 0.125
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_1",
+      "from": [
+        1.7714,
+        -0.06,
+        0.9364
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.1166
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_2",
+      "from": [
+        -0.06,
+        -0.06,
+        1.695
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_3",
+      "from": [
+        -1.8914,
+        -0.06,
+        0.9364
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0297,
+      "death": 1.0,
+      "fade_in": 0.0775,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_4",
+      "from": [
+        -2.65,
+        -0.06,
+        -0.895
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0281,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_5",
+      "from": [
+        -1.8914,
+        -0.06,
+        -2.7264
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0234,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1067
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_6",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.485
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0267,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.0888
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_0_7",
+      "from": [
+        1.7714,
+        -0.06,
+        -2.7264
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0243,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1412
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_0",
+      "from": [
+        2.4032,
+        0.51,
+        -0.8512
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.1105
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_1",
+      "from": [
+        1.6818,
+        0.51,
+        0.8905
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.123
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_2",
+      "from": [
+        -0.06,
+        0.51,
+        1.612
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_3",
+      "from": [
+        -1.8018,
+        0.51,
+        0.8905
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.039,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.1162
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_4",
+      "from": [
+        -2.5232,
+        0.51,
+        -0.8512
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0513,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.0866
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_5",
+      "from": [
+        -1.8018,
+        0.51,
+        -2.593
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0456,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1492
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_6",
+      "from": [
+        -0.06,
+        0.51,
+        -3.3145
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0628,
+      "death": 1.0,
+      "fade_in": 0.09,
+      "fade_out": 0.1278
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_1_7",
+      "from": [
+        1.6818,
+        0.51,
+        -2.593
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0625,
+      "death": 1.0,
+      "fade_in": 0.0963,
+      "fade_out": 0.092
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_0",
+      "from": [
+        2.0354,
+        1.08,
+        -0.7241
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0578,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.0975
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_1",
+      "from": [
+        1.4216,
+        1.08,
+        0.7575
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0614,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.1275
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_2",
+      "from": [
+        -0.06,
+        1.08,
+        1.3713
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0724,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1584
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_3",
+      "from": [
+        -1.5416,
+        1.08,
+        0.7575
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0624,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.0988
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_4",
+      "from": [
+        -2.1554,
+        1.08,
+        -0.7241
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0781,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.1252
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_5",
+      "from": [
+        -1.5416,
+        1.08,
+        -2.2057
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.088,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_6",
+      "from": [
+        -0.06,
+        1.08,
+        -2.8195
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0755,
+      "death": 1.0,
+      "fade_in": 0.0571,
+      "fade_out": 0.0846
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_2_7",
+      "from": [
+        1.4216,
+        1.08,
+        -2.2057
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0923,
+      "death": 1.0,
+      "fade_in": 0.0845,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_0",
+      "from": [
+        1.4624,
+        1.65,
+        -0.5261
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0911,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_1",
+      "from": [
+        1.0165,
+        1.65,
+        0.5504
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0974,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.147
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_2",
+      "from": [
+        -0.06,
+        1.65,
+        0.9963
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0878,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.1067
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_3",
+      "from": [
+        -1.1365,
+        1.65,
+        0.5504
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1001,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.142
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_4",
+      "from": [
+        -1.5824,
+        1.65,
+        -0.5261
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1039,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_5",
+      "from": [
+        -1.1365,
+        1.65,
+        -1.6026
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1063,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.098
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_6",
+      "from": [
+        -0.06,
+        1.65,
+        -2.0485
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1009,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_3_7",
+      "from": [
+        1.0165,
+        1.65,
+        -1.6026
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1053,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.1209
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_0",
+      "from": [
+        0.7404,
+        2.22,
+        -0.2766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1157,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_1",
+      "from": [
+        0.5059,
+        2.22,
+        0.2894
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1238,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.1128
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_2",
+      "from": [
+        -0.06,
+        2.22,
+        0.5238
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1213,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.0984
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_3",
+      "from": [
+        -0.6259,
+        2.22,
+        0.2894
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1112,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0945
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_4",
+      "from": [
+        -0.8604,
+        2.22,
+        -0.2766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1102,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1198
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_5",
+      "from": [
+        -0.6259,
+        2.22,
+        -0.8425
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1193,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_6",
+      "from": [
+        -0.06,
+        2.22,
+        -1.0769
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1356,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1192
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_4_7",
+      "from": [
+        0.5059,
+        2.22,
+        -0.8425
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1312,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_0",
+      "from": [
+        0.18,
+        2.79,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1443,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_1",
+      "from": [
+        0.1097,
+        2.79,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1352,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_2",
+      "from": [
+        -0.06,
+        2.79,
+        0.1571
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1411,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.0861
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_3",
+      "from": [
+        -0.2297,
+        2.79,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1412,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.128
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_4",
+      "from": [
+        -0.3,
+        2.79,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1396,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.0992
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_5",
+      "from": [
+        -0.2297,
+        2.79,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1479,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1436
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_6",
+      "from": [
+        -0.06,
+        2.79,
+        -0.3229
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1621,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_dome_5_7",
+      "from": [
+        0.1097,
+        2.79,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1512,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.083
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_signature_0",
+      "from": [
+        2.2287,
+        -0.0555,
+        -0.3353
+      ],
+      "size": [
+        0.108,
+        0.2369,
+        0.108
+      ],
+      "pivot": [
+        0.0,
+        -0.0555,
+        0.0
+      ],
+      "rotation": [
+        -22.0,
+        86.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.4,
+      "amplitude": 0.0,
+      "phase": -0.123,
+      "emissive_only": true,
+      "birth": 0.2267,
+      "death": 1.0,
+      "fade_in": 0.1028,
+      "fade_out": 0.1516
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_signature_1",
+      "from": [
+        0.3927,
+        0.4265,
+        2.2104
+      ],
+      "size": [
+        0.0944,
+        0.1063,
+        0.0944
+      ],
+      "pivot": [
+        0.0,
+        0.4265,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        4.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.007,
+      "amplitude": 0.0,
+      "phase": 1.378,
+      "emissive_only": true,
+      "birth": 0.2136,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.1531
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_signature_2",
+      "from": [
+        -1.9346,
+        1.0931,
+        1.2807
+      ],
+      "size": [
+        0.1623,
+        0.2433,
+        0.1623
+      ],
+      "pivot": [
+        0.0,
+        1.0931,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        123.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.315,
+      "amplitude": 0.0,
+      "phase": 2.508,
+      "emissive_only": true,
+      "birth": 0.2001,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.1275
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_signature_3",
+      "from": [
+        -2.0205,
+        0.1727,
+        -1.2312
+      ],
+      "size": [
+        0.0962,
+        0.1347,
+        0.0962
+      ],
+      "pivot": [
+        0.0,
+        0.1727,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        94.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.981,
+      "amplitude": 0.0,
+      "phase": 3.682,
+      "emissive_only": true,
+      "birth": 0.2254,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1277
+    },
+    {
+      "name": "mifune_samuray_karsi_darbesi_signature_4",
+      "from": [
+        0.9922,
+        -0.327,
+        -2.1116
+      ],
+      "size": [
+        0.1468,
+        0.2395,
+        0.1468
+      ],
+      "pivot": [
+        0.0,
+        -0.327,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        4.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.163,
+      "amplitude": 0.0,
+      "phase": 5.194,
+      "emissive_only": true,
+      "birth": 0.2005,
+      "death": 1.0,
+      "fade_in": 0.0688,
+      "fade_out": 0.1361
+    }
+  ]
+}

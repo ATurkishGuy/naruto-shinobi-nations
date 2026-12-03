@@ -1,0 +1,1724 @@
+{
+  "format": 2,
+  "asset": "madara_susanoo",
+  "npc": "madara",
+  "technique": "Susanoo",
+  "kind": "FORM",
+  "theme": "CRYSTAL",
+  "blueprint": "articulated_guardian_form",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/madara.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "madara_susanoo_chest",
+      "from": [
+        -0.783,
+        0.15,
+        -0.4725
+      ],
+      "size": [
+        1.566,
+        1.2825,
+        0.945
+      ],
+      "pivot": [
+        0.0,
+        0.7913,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.2,
+      "amplitude": 0.035,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0189,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1062
+    },
+    {
+      "name": "madara_susanoo_helmet",
+      "from": [
+        -0.567,
+        1.512,
+        -0.513
+      ],
+      "size": [
+        1.134,
+        0.972,
+        1.026
+      ],
+      "pivot": [
+        0.0,
+        1.998,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.1,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0056,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1267
+    },
+    {
+      "name": "madara_susanoo_shoulder_-1",
+      "from": [
+        -0.837,
+        0.8505,
+        -0.405
+      ],
+      "size": [
+        0.405,
+        0.7425,
+        0.81
+      ],
+      "pivot": [
+        -0.837,
+        1.053,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0241,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "madara_susanoo_arm_-1",
+      "from": [
+        -1.053,
+        -0.0675,
+        -0.297
+      ],
+      "size": [
+        0.324,
+        1.242,
+        0.594
+      ],
+      "pivot": [
+        -1.026,
+        0.8775,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.0327,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.0809
+    },
+    {
+      "name": "madara_susanoo_eye_-1",
+      "from": [
+        -0.297,
+        2.0655,
+        -0.54
+      ],
+      "size": [
+        0.108,
+        0.0945,
+        0.0675
+      ],
+      "pivot": [
+        -0.243,
+        2.1128,
+        -0.5063
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0289,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.1431
+    },
+    {
+      "name": "madara_susanoo_shoulder_1",
+      "from": [
+        0.432,
+        0.8505,
+        -0.405
+      ],
+      "size": [
+        0.405,
+        0.7425,
+        0.81
+      ],
+      "pivot": [
+        0.837,
+        1.053,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0394,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "madara_susanoo_arm_1",
+      "from": [
+        0.729,
+        -0.0675,
+        -0.297
+      ],
+      "size": [
+        0.324,
+        1.242,
+        0.594
+      ],
+      "pivot": [
+        1.026,
+        0.8775,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0416,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.1287
+    },
+    {
+      "name": "madara_susanoo_eye_1",
+      "from": [
+        0.189,
+        2.0655,
+        -0.54
+      ],
+      "size": [
+        0.108,
+        0.0945,
+        0.0675
+      ],
+      "pivot": [
+        0.243,
+        2.1128,
+        -0.5063
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0415,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.142
+    },
+    {
+      "name": "madara_susanoo_rib_0_0",
+      "from": [
+        0.864,
+        -0.034,
+        -0.423
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.846
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0398,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "madara_susanoo_rib_0_1",
+      "from": [
+        0.405,
+        -0.034,
+        0.372
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.846
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0508,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "madara_susanoo_rib_0_2",
+      "from": [
+        -0.513,
+        -0.034,
+        0.372
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.846
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0451,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.0825
+    },
+    {
+      "name": "madara_susanoo_rib_0_3",
+      "from": [
+        -0.972,
+        -0.034,
+        -0.423
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.846
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0391,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1403
+    },
+    {
+      "name": "madara_susanoo_rib_0_4",
+      "from": [
+        -0.513,
+        -0.034,
+        -1.218
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.846
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0627,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "madara_susanoo_rib_0_5",
+      "from": [
+        0.405,
+        -0.034,
+        -1.218
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.846
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0566,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "madara_susanoo_rib_1_0",
+      "from": [
+        0.8303,
+        0.182,
+        -0.4074
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.8149
+      ],
+      "pivot": [
+        0.0,
+        0.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0659,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1491
+    },
+    {
+      "name": "madara_susanoo_rib_1_1",
+      "from": [
+        0.3881,
+        0.182,
+        0.3583
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.8149
+      ],
+      "pivot": [
+        0.0,
+        0.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0679,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.0975
+    },
+    {
+      "name": "madara_susanoo_rib_1_2",
+      "from": [
+        -0.4961,
+        0.182,
+        0.3583
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.8149
+      ],
+      "pivot": [
+        0.0,
+        0.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0662,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "madara_susanoo_rib_1_3",
+      "from": [
+        -0.9383,
+        0.182,
+        -0.4074
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.8149
+      ],
+      "pivot": [
+        0.0,
+        0.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0661,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "madara_susanoo_rib_1_4",
+      "from": [
+        -0.4961,
+        0.182,
+        -1.1732
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.8149
+      ],
+      "pivot": [
+        0.0,
+        0.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0779,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.0956
+    },
+    {
+      "name": "madara_susanoo_rib_1_5",
+      "from": [
+        0.3881,
+        0.182,
+        -1.1732
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.8149
+      ],
+      "pivot": [
+        0.0,
+        0.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0786,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.1491
+    },
+    {
+      "name": "madara_susanoo_rib_2_0",
+      "from": [
+        0.7965,
+        0.398,
+        -0.3919
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7838
+      ],
+      "pivot": [
+        0.0,
+        0.452,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.073,
+      "death": 1.0,
+      "fade_in": 0.0577,
+      "fade_out": 0.096
+    },
+    {
+      "name": "madara_susanoo_rib_2_1",
+      "from": [
+        0.3713,
+        0.398,
+        0.3447
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7838
+      ],
+      "pivot": [
+        0.0,
+        0.452,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0864,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "madara_susanoo_rib_2_2",
+      "from": [
+        -0.4792,
+        0.398,
+        0.3447
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7838
+      ],
+      "pivot": [
+        0.0,
+        0.452,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0775,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "madara_susanoo_rib_2_3",
+      "from": [
+        -0.9045,
+        0.398,
+        -0.3919
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7838
+      ],
+      "pivot": [
+        0.0,
+        0.452,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0839,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.0939
+    },
+    {
+      "name": "madara_susanoo_rib_2_4",
+      "from": [
+        -0.4793,
+        0.398,
+        -1.1284
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7838
+      ],
+      "pivot": [
+        0.0,
+        0.452,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0866,
+      "death": 1.0,
+      "fade_in": 0.0734,
+      "fade_out": 0.116
+    },
+    {
+      "name": "madara_susanoo_rib_2_5",
+      "from": [
+        0.3713,
+        0.398,
+        -1.1284
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7838
+      ],
+      "pivot": [
+        0.0,
+        0.452,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1023,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.0915
+    },
+    {
+      "name": "madara_susanoo_rib_3_0",
+      "from": [
+        0.7627,
+        0.614,
+        -0.3763
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7527
+      ],
+      "pivot": [
+        0.0,
+        0.668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.102,
+      "death": 1.0,
+      "fade_in": 0.0885,
+      "fade_out": 0.1213
+    },
+    {
+      "name": "madara_susanoo_rib_3_1",
+      "from": [
+        0.3544,
+        0.614,
+        0.331
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7527
+      ],
+      "pivot": [
+        0.0,
+        0.668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1016,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "madara_susanoo_rib_3_2",
+      "from": [
+        -0.4624,
+        0.614,
+        0.331
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7527
+      ],
+      "pivot": [
+        0.0,
+        0.668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1045,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.1531
+    },
+    {
+      "name": "madara_susanoo_rib_3_3",
+      "from": [
+        -0.8708,
+        0.614,
+        -0.3763
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7527
+      ],
+      "pivot": [
+        0.0,
+        0.668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1069,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.1421
+    },
+    {
+      "name": "madara_susanoo_rib_3_4",
+      "from": [
+        -0.4624,
+        0.614,
+        -1.0837
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7527
+      ],
+      "pivot": [
+        0.0,
+        0.668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1079,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.1443
+    },
+    {
+      "name": "madara_susanoo_rib_3_5",
+      "from": [
+        0.3544,
+        0.614,
+        -1.0837
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7527
+      ],
+      "pivot": [
+        0.0,
+        0.668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1084,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1212
+    },
+    {
+      "name": "madara_susanoo_rib_4_0",
+      "from": [
+        0.729,
+        0.83,
+        -0.3608
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7216
+      ],
+      "pivot": [
+        0.0,
+        0.884,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1178,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1302
+    },
+    {
+      "name": "madara_susanoo_rib_4_1",
+      "from": [
+        0.3375,
+        0.83,
+        0.3173
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7216
+      ],
+      "pivot": [
+        0.0,
+        0.884,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1228,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1559
+    },
+    {
+      "name": "madara_susanoo_rib_4_2",
+      "from": [
+        -0.4455,
+        0.83,
+        0.3173
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7216
+      ],
+      "pivot": [
+        0.0,
+        0.884,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1164,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.1233
+    },
+    {
+      "name": "madara_susanoo_rib_4_3",
+      "from": [
+        -0.837,
+        0.83,
+        -0.3608
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7216
+      ],
+      "pivot": [
+        0.0,
+        0.884,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.125,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "madara_susanoo_rib_4_4",
+      "from": [
+        -0.4455,
+        0.83,
+        -1.0389
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7216
+      ],
+      "pivot": [
+        0.0,
+        0.884,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.119,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.0922
+    },
+    {
+      "name": "madara_susanoo_rib_4_5",
+      "from": [
+        0.3375,
+        0.83,
+        -1.0389
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.7216
+      ],
+      "pivot": [
+        0.0,
+        0.884,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1422,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1054
+    },
+    {
+      "name": "madara_susanoo_rib_5_0",
+      "from": [
+        0.6953,
+        1.046,
+        -0.3452
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.6905
+      ],
+      "pivot": [
+        0.0,
+        1.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1262,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "madara_susanoo_rib_5_1",
+      "from": [
+        0.3206,
+        1.046,
+        0.3036
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.6905
+      ],
+      "pivot": [
+        0.0,
+        1.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1358,
+      "death": 1.0,
+      "fade_in": 0.0832,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "madara_susanoo_rib_5_2",
+      "from": [
+        -0.4286,
+        1.046,
+        0.3036
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.6905
+      ],
+      "pivot": [
+        0.0,
+        1.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1293,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "madara_susanoo_rib_5_3",
+      "from": [
+        -0.8033,
+        1.046,
+        -0.3452
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.6905
+      ],
+      "pivot": [
+        0.0,
+        1.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1428,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "madara_susanoo_rib_5_4",
+      "from": [
+        -0.4286,
+        1.046,
+        -0.9941
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.6905
+      ],
+      "pivot": [
+        0.0,
+        1.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1544,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "madara_susanoo_rib_5_5",
+      "from": [
+        0.3206,
+        1.046,
+        -0.9941
+      ],
+      "size": [
+        0.108,
+        0.108,
+        0.6905
+      ],
+      "pivot": [
+        0.0,
+        1.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1552,
+      "death": 1.0,
+      "fade_in": 0.0657,
+      "fade_out": 0.1109
+    },
+    {
+      "name": "madara_susanoo_signature_0",
+      "from": [
+        1.5575,
+        0.9693,
+        0.0911
+      ],
+      "size": [
+        0.1116,
+        0.1298,
+        0.1116
+      ],
+      "pivot": [
+        0.0,
+        0.9693,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        123.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.192,
+      "amplitude": 0.0,
+      "phase": 0.091,
+      "emissive_only": true,
+      "birth": 0.2117,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1058
+    },
+    {
+      "name": "madara_susanoo_signature_1",
+      "from": [
+        0.7236,
+        0.2913,
+        1.3051
+      ],
+      "size": [
+        0.1874,
+        0.2465,
+        0.1874
+      ],
+      "pivot": [
+        0.0,
+        0.2913,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        130.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.693,
+      "amplitude": 0.0,
+      "phase": 1.042,
+      "emissive_only": true,
+      "birth": 0.2212,
+      "death": 1.0,
+      "fade_in": 0.0822,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "madara_susanoo_signature_2",
+      "from": [
+        -0.7919,
+        0.0177,
+        1.3695
+      ],
+      "size": [
+        0.1823,
+        0.3134,
+        0.1823
+      ],
+      "pivot": [
+        0.0,
+        0.0177,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        10.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.746,
+      "amplitude": 0.0,
+      "phase": 2.018,
+      "emissive_only": true,
+      "birth": 0.2174,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "madara_susanoo_signature_3",
+      "from": [
+        -1.6474,
+        0.3251,
+        0.1823
+      ],
+      "size": [
+        0.0864,
+        0.1701,
+        0.0864
+      ],
+      "pivot": [
+        0.0,
+        0.3251,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        35.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.121,
+      "amplitude": 0.0,
+      "phase": 3.002,
+      "emissive_only": true,
+      "birth": 0.2123,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.1531
+    },
+    {
+      "name": "madara_susanoo_signature_4",
+      "from": [
+        -0.8616,
+        0.4705,
+        -1.4553
+      ],
+      "size": [
+        0.1041,
+        0.1722,
+        0.1041
+      ],
+      "pivot": [
+        0.0,
+        0.4705,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        115.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.11,
+      "amplitude": 0.0,
+      "phase": 4.189,
+      "emissive_only": true,
+      "birth": 0.2148,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "madara_susanoo_signature_5",
+      "from": [
+        0.5334,
+        -0.322,
+        -1.5657
+      ],
+      "size": [
+        0.1143,
+        0.2201,
+        0.1143
+      ],
+      "pivot": [
+        0.0,
+        -0.322,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        172.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.771,
+      "amplitude": 0.0,
+      "phase": 5.086,
+      "emissive_only": true,
+      "birth": 0.2239,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.0944
+    }
+  ]
+}

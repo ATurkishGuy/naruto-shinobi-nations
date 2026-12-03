@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "izumo_kamizuki_su_zinciri",
+  "npc": "izumo_kamizuki",
+  "technique": "Su Zinciri",
+  "kind": "STATUS",
+  "theme": "WATER",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.916,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/izumo_kamizuki.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_0",
+      "from": [
+        -0.3232,
+        -0.53,
+        0.2881
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        13.159,
+        -76.0,
+        -15.295
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0096,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_1",
+      "from": [
+        -0.9064,
+        -0.31,
+        -0.4159
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -10.019,
+        -213.0,
+        3.869
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0202,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1588
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_2",
+      "from": [
+        0.3285,
+        -0.09,
+        -0.232
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -14.915,
+        -350.0,
+        -6.55
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.0694,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_3",
+      "from": [
+        -0.9857,
+        0.13,
+        0.6507
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        7.245,
+        -127.0,
+        17.068
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.03,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1113
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_4",
+      "from": [
+        -0.5371,
+        0.35,
+        -1.2139
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        10.189,
+        -264.0,
+        -6.411
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_5",
+      "from": [
+        0.5611,
+        0.57,
+        0.7529
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -11.856,
+        -41.0,
+        5.964
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.043,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1492
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_6",
+      "from": [
+        -1.8991,
+        0.79,
+        -0.0483
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        11.98,
+        -178.0,
+        17.863
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0494,
+      "death": 1.0,
+      "fade_in": 0.0885,
+      "fade_out": 0.1576
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_impact_trail_7",
+      "from": [
+        0.7538,
+        1.01,
+        -1.2738
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -5.959,
+        -315.0,
+        -14.224
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0443,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0155,
+      "death": 1.0,
+      "fade_in": 0.11,
+      "fade_out": 0.081
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.162,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.0886
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.154,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1545
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1678,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1526,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1453,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.126
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1646,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1846,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1863,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.081
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1845,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2098,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.0965
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2108,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1969,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.0973
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_signature_0",
+      "from": [
+        0.941,
+        0.9989,
+        -0.099
+      ],
+      "size": [
+        0.1164,
+        0.1291,
+        0.1164
+      ],
+      "pivot": [
+        0.0,
+        0.9989,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        36.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.776,
+      "amplitude": 0.0,
+      "phase": -0.041,
+      "emissive_only": true,
+      "birth": 0.2169,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.1416
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_signature_1",
+      "from": [
+        -0.4585,
+        0.2654,
+        0.8667
+      ],
+      "size": [
+        0.0858,
+        0.1888,
+        0.0858
+      ],
+      "pivot": [
+        0.0,
+        0.2654,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        28.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.072,
+      "amplitude": 0.0,
+      "phase": 1.999,
+      "emissive_only": true,
+      "birth": 0.1916,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "izumo_kamizuki_su_zinciri_signature_2",
+      "from": [
+        -0.6073,
+        -0.2517,
+        -0.8918
+      ],
+      "size": [
+        0.1138,
+        0.1377,
+        0.1138
+      ],
+      "pivot": [
+        0.0,
+        -0.2517,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        142.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.127,
+      "amplitude": 0.0,
+      "phase": 4.13,
+      "emissive_only": true,
+      "birth": 0.214,
+      "death": 1.0,
+      "fade_in": 0.0656,
+      "fade_out": 0.081
+    }
+  ]
+}

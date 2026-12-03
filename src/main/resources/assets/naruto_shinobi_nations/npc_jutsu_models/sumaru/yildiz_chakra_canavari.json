@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "sumaru_yildiz_chakra_canavari",
+  "npc": "sumaru",
+  "technique": "Yildiz Chakra Canavari",
+  "kind": "SUMMON",
+  "theme": "WEAPON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sumaru.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "sumaru_yildiz_chakra_canavari_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0088,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.1463
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0031,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.1127
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0348,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1454
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0622,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0786,
+      "death": 1.0,
+      "fade_in": 0.0716,
+      "fade_out": 0.1478
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0819,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_signature_0",
+      "from": [
+        0.9418,
+        0.6479,
+        -0.1745
+      ],
+      "size": [
+        0.101,
+        0.1529,
+        0.101
+      ],
+      "pivot": [
+        0.0,
+        0.6479,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        93.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.25,
+      "amplitude": 0.0,
+      "phase": -0.124,
+      "emissive_only": true,
+      "birth": 0.1601,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.1173
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_signature_1",
+      "from": [
+        -0.2295,
+        -0.0696,
+        0.9255
+      ],
+      "size": [
+        0.12,
+        0.2796,
+        0.12
+      ],
+      "pivot": [
+        0.0,
+        -0.0696,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        137.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.771,
+      "amplitude": 0.0,
+      "phase": 1.741,
+      "emissive_only": true,
+      "birth": 0.1812,
+      "death": 1.0,
+      "fade_in": 0.0663,
+      "fade_out": 0.0881
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_signature_2",
+      "from": [
+        -1.0775,
+        0.5172,
+        -0.0973
+      ],
+      "size": [
+        0.1553,
+        0.3304,
+        0.1553
+      ],
+      "pivot": [
+        0.0,
+        0.5172,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        94.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.127,
+      "amplitude": 0.0,
+      "phase": 3.161,
+      "emissive_only": true,
+      "birth": 0.1981,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.0988
+    },
+    {
+      "name": "sumaru_yildiz_chakra_canavari_signature_3",
+      "from": [
+        -0.1006,
+        0.4694,
+        -1.053
+      ],
+      "size": [
+        0.1083,
+        0.1732,
+        0.1083
+      ],
+      "pivot": [
+        0.0,
+        0.4694,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        98.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.078,
+      "amplitude": 0.0,
+      "phase": 4.666,
+      "emissive_only": true,
+      "birth": 0.2099,
+      "death": 1.0,
+      "fade_in": 0.0674,
+      "fade_out": 0.1316
+    }
+  ]
+}

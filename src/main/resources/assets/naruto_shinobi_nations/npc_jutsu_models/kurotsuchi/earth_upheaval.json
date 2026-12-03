@@ -1,0 +1,806 @@
+{
+  "format": 2,
+  "asset": "kurotsuchi_earth_upheaval",
+  "npc": "kurotsuchi",
+  "technique": "Earth Upheaval",
+  "kind": "AREA",
+  "theme": "EARTH",
+  "blueprint": "fractured_earth_mass",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kurotsuchi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        2.05,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -2.58,
+        151.515,
+        10.684
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0239,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_1",
+      "from": [
+        0.4727,
+        0.0,
+        0.0729
+      ],
+      "size": [
+        0.36,
+        1.69,
+        0.36
+      ],
+      "pivot": [
+        0.6527,
+        0.0,
+        0.2529
+      ],
+      "rotation": [
+        -0.398,
+        61.922,
+        11.901
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0101,
+      "death": 1.0,
+      "fade_in": 0.1079,
+      "fade_out": 0.1035
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_2",
+      "from": [
+        0.556,
+        0.0,
+        0.4874
+      ],
+      "size": [
+        0.44,
+        1.33,
+        0.44
+      ],
+      "pivot": [
+        0.776,
+        0.0,
+        0.7074
+      ],
+      "rotation": [
+        8.352,
+        6.671,
+        -17.179
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0224,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.0993
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_3",
+      "from": [
+        0.484,
+        0.0,
+        1.1132
+      ],
+      "size": [
+        0.28,
+        0.97,
+        0.28
+      ],
+      "pivot": [
+        0.624,
+        0.0,
+        1.2532
+      ],
+      "rotation": [
+        -3.413,
+        34.998,
+        1.675
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_4",
+      "from": [
+        -0.1477,
+        0.0,
+        0.1685
+      ],
+      "size": [
+        0.36,
+        2.23,
+        0.36
+      ],
+      "pivot": [
+        0.0323,
+        0.0,
+        0.3485
+      ],
+      "rotation": [
+        5.801,
+        109.665,
+        16.969
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0511,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1235
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_5",
+      "from": [
+        -0.4116,
+        0.0,
+        0.4533
+      ],
+      "size": [
+        0.44,
+        1.87,
+        0.44
+      ],
+      "pivot": [
+        -0.1916,
+        0.0,
+        0.6733
+      ],
+      "rotation": [
+        10.853,
+        40.061,
+        -7.959
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0426,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_6",
+      "from": [
+        -0.7728,
+        0.0,
+        0.6979
+      ],
+      "size": [
+        0.28,
+        1.51,
+        0.28
+      ],
+      "pivot": [
+        -0.6328,
+        0.0,
+        0.8379
+      ],
+      "rotation": [
+        1.415,
+        165.003,
+        2.541
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0426,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_7",
+      "from": [
+        -1.3703,
+        0.0,
+        0.557
+      ],
+      "size": [
+        0.36,
+        1.15,
+        0.36
+      ],
+      "pivot": [
+        -1.1903,
+        0.0,
+        0.737
+      ],
+      "rotation": [
+        -3.128,
+        92.339,
+        5.311
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0656,
+      "death": 1.0,
+      "fade_in": 0.0606,
+      "fade_out": 0.1599
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_8",
+      "from": [
+        -0.564,
+        0.0,
+        -0.1557
+      ],
+      "size": [
+        0.44,
+        0.79,
+        0.44
+      ],
+      "pivot": [
+        -0.344,
+        0.0,
+        0.0643
+      ],
+      "rotation": [
+        -12.953,
+        67.826,
+        -10.869
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0735,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_9",
+      "from": [
+        -0.8281,
+        0.0,
+        -0.2686
+      ],
+      "size": [
+        0.28,
+        2.05,
+        0.28
+      ],
+      "pivot": [
+        -0.6881,
+        0.0,
+        -0.1286
+      ],
+      "rotation": [
+        -0.819,
+        128.504,
+        -13.956
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0861,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.0805
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_10",
+      "from": [
+        -1.0727,
+        0.0,
+        -0.7328
+      ],
+      "size": [
+        0.36,
+        1.69,
+        0.36
+      ],
+      "pivot": [
+        -0.8927,
+        0.0,
+        -0.5528
+      ],
+      "rotation": [
+        0.323,
+        47.424,
+        16.638
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0765,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_11",
+      "from": [
+        -1.0637,
+        0.0,
+        -1.3372
+      ],
+      "size": [
+        0.44,
+        1.33,
+        0.44
+      ],
+      "pivot": [
+        -0.8437,
+        0.0,
+        -1.1172
+      ],
+      "rotation": [
+        11.595,
+        10.945,
+        -15.599
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0992,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_12",
+      "from": [
+        -0.2358,
+        0.0,
+        -0.4766
+      ],
+      "size": [
+        0.28,
+        0.97,
+        0.28
+      ],
+      "pivot": [
+        -0.0958,
+        0.0,
+        -0.3366
+      ],
+      "rotation": [
+        -15.215,
+        69.124,
+        7.449
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0898,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_13",
+      "from": [
+        -0.1154,
+        0.0,
+        -0.877
+      ],
+      "size": [
+        0.36,
+        2.23,
+        0.36
+      ],
+      "pivot": [
+        0.0646,
+        0.0,
+        -0.697
+      ],
+      "rotation": [
+        -14.482,
+        92.319,
+        -6.837
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.093,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1359
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_14",
+      "from": [
+        0.248,
+        0.0,
+        -1.1599
+      ],
+      "size": [
+        0.44,
+        1.87,
+        0.44
+      ],
+      "pivot": [
+        0.468,
+        0.0,
+        -0.9399
+      ],
+      "rotation": [
+        -0.308,
+        79.805,
+        -4.34
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1215,
+      "death": 1.0,
+      "fade_in": 0.0718,
+      "fade_out": 0.1502
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_15",
+      "from": [
+        0.8946,
+        0.0,
+        -1.0832
+      ],
+      "size": [
+        0.28,
+        1.51,
+        0.28
+      ],
+      "pivot": [
+        1.0346,
+        0.0,
+        -0.9432
+      ],
+      "rotation": [
+        -10.354,
+        56.452,
+        10.872
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1265,
+      "death": 1.0,
+      "fade_in": 0.0884,
+      "fade_out": 0.1216
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_stone_16",
+      "from": [
+        0.1464,
+        0.0,
+        -0.3064
+      ],
+      "size": [
+        0.36,
+        1.15,
+        0.36
+      ],
+      "pivot": [
+        0.3264,
+        0.0,
+        -0.1264
+      ],
+      "rotation": [
+        -10.063,
+        178.129,
+        2.374
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.131,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1337
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0226,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.143
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_signature_0",
+      "from": [
+        1.4399,
+        0.2682,
+        0.0878
+      ],
+      "size": [
+        0.1069,
+        0.1874,
+        0.1069
+      ],
+      "pivot": [
+        0.0,
+        0.2682,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        123.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.728,
+      "amplitude": 0.0,
+      "phase": 0.094,
+      "emissive_only": true,
+      "birth": 0.1931,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_signature_1",
+      "from": [
+        0.1773,
+        -0.002,
+        1.408
+      ],
+      "size": [
+        0.1425,
+        0.2675,
+        0.1425
+      ],
+      "pivot": [
+        0.0,
+        -0.002,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        94.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.997,
+      "amplitude": 0.0,
+      "phase": 1.404,
+      "emissive_only": true,
+      "birth": 0.2158,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.0826
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_signature_2",
+      "from": [
+        -1.244,
+        0.4654,
+        0.8551
+      ],
+      "size": [
+        0.0828,
+        0.0994,
+        0.0828
+      ],
+      "pivot": [
+        0.0,
+        0.4654,
+        0.0
+      ],
+      "rotation": [
+        33.0,
+        175.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.574,
+      "amplitude": 0.0,
+      "phase": 2.501,
+      "emissive_only": true,
+      "birth": 0.2007,
+      "death": 1.0,
+      "fade_in": 0.0816,
+      "fade_out": 0.1455
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_signature_3",
+      "from": [
+        -1.1739,
+        1.0125,
+        -1.0389
+      ],
+      "size": [
+        0.0957,
+        0.209,
+        0.0957
+      ],
+      "pivot": [
+        0.0,
+        1.0125,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        68.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.508,
+      "amplitude": 0.0,
+      "phase": 3.863,
+      "emissive_only": true,
+      "birth": 0.2287,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.1502
+    },
+    {
+      "name": "kurotsuchi_earth_upheaval_signature_4",
+      "from": [
+        0.4621,
+        0.9239,
+        -1.4744
+      ],
+      "size": [
+        0.1463,
+        0.2529,
+        0.1463
+      ],
+      "pivot": [
+        0.0,
+        0.9239,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        28.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.079,
+      "amplitude": 0.0,
+      "phase": 5.077,
+      "emissive_only": true,
+      "birth": 0.222,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1491
+    }
+  ]
+}

@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "sora_ruzgar_canavari_kuresi",
+  "npc": "sora",
+  "technique": "Ruzgar Canavari Kuresi",
+  "kind": "PROJECTILE",
+  "theme": "WIND",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.652,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sora.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "sora_ruzgar_canavari_kuresi_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.0953
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0042,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.111
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.008,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.1266
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0302,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.125
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.036,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.1353
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0277,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1276
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0246,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.0828
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.1028,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0453,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0409,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0331,
+      "death": 1.0,
+      "fade_in": 0.0647,
+      "fade_out": 0.1163
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0434,
+      "death": 1.0,
+      "fade_in": 0.0672,
+      "fade_out": 0.0888
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0431,
+      "death": 1.0,
+      "fade_in": 0.0832,
+      "fade_out": 0.1023
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.045,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.1445
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0575,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.0803
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0444,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.0802
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.1084
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0638,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1391
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0544,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.0855
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0585,
+      "death": 1.0,
+      "fade_in": 0.077,
+      "fade_out": 0.1139
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0659,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0755,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.0935
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.067,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.1487
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0835,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0827,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1554
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0858,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.1144
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0778,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.1006
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0847,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.0942
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.1018,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.1038,
+      "death": 1.0,
+      "fade_in": 0.0732,
+      "fade_out": 0.0955
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1073,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.1553
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_signature_0",
+      "from": [
+        1.0944,
+        0.925,
+        -0.2029
+      ],
+      "size": [
+        0.1032,
+        0.2384,
+        0.1032
+      ],
+      "pivot": [
+        0.0,
+        0.925,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        167.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.789,
+      "amplitude": 0.0,
+      "phase": -0.131,
+      "emissive_only": true,
+      "birth": 0.2151,
+      "death": 1.0,
+      "fade_in": 0.074,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_signature_1",
+      "from": [
+        0.119,
+        0.5623,
+        1.1002
+      ],
+      "size": [
+        0.0884,
+        0.148,
+        0.0884
+      ],
+      "pivot": [
+        0.0,
+        0.5623,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        61.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.836,
+      "amplitude": 0.0,
+      "phase": 1.429,
+      "emissive_only": true,
+      "birth": 0.2105,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_signature_2",
+      "from": [
+        -0.8763,
+        -0.0592,
+        0.7584
+      ],
+      "size": [
+        0.1293,
+        0.2311,
+        0.1293
+      ],
+      "pivot": [
+        0.0,
+        -0.0592,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        24.0,
+        -8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.956,
+      "amplitude": 0.0,
+      "phase": 2.349,
+      "emissive_only": true,
+      "birth": 0.1926,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_signature_3",
+      "from": [
+        -0.9517,
+        0.0229,
+        -0.7983
+      ],
+      "size": [
+        0.1224,
+        0.137,
+        0.1224
+      ],
+      "pivot": [
+        0.0,
+        0.0229,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        36.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.027,
+      "amplitude": 0.0,
+      "phase": 3.833,
+      "emissive_only": true,
+      "birth": 0.2028,
+      "death": 1.0,
+      "fade_in": 0.1093,
+      "fade_out": 0.1039
+    },
+    {
+      "name": "sora_ruzgar_canavari_kuresi_signature_4",
+      "from": [
+        0.1982,
+        -0.1659,
+        -1.1905
+      ],
+      "size": [
+        0.1295,
+        0.1615,
+        0.1295
+      ],
+      "pivot": [
+        0.0,
+        -0.1659,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        146.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.682,
+      "amplitude": 0.0,
+      "phase": 4.942,
+      "emissive_only": true,
+      "birth": 0.2003,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1532
+    }
+  ]
+}

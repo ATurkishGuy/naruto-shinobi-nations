@@ -1,0 +1,76 @@
+{
+  "textures": {
+    "iron": "naruto_shinobi_nations:block/village_depot_iron",
+    "particle": "naruto_shinobi_nations:block/village_depot_iron"
+  },
+  "elements": [
+    {
+      "from": [
+        15,
+        -0.01,
+        0
+      ],
+      "to": [
+        16,
+        16.01,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": "#iron",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": "#iron",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        15,
+        0,
+        -0.01
+      ],
+      "to": [
+        16,
+        16,
+        16.01
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": "#iron",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": "#iron",
+          "cullface": "south"
+        }
+      }
+    }
+  ]
+}

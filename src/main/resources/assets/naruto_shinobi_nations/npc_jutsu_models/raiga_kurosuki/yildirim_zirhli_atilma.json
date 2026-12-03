@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "raiga_kurosuki_yildirim_zirhli_atilma",
+  "npc": "raiga_kurosuki",
+  "technique": "Yildirim Zirhli Atilma",
+  "kind": "TELEPORT",
+  "theme": "WATER",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.337,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/raiga_kurosuki.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0062,
+      "death": 1.0,
+      "fade_in": 0.1,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0161,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.142
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0066,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.0847
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0276,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.1104
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0271,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0347,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1391
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0168,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0398,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.1321
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0389,
+      "death": 1.0,
+      "fade_in": 0.0694,
+      "fade_out": 0.115
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0343,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0501,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1467
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0535,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1018
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1492
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0624,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1222
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0514,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1574
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0684,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0492,
+      "death": 1.0,
+      "fade_in": 0.1097,
+      "fade_out": 0.0919
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0573,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0548,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.1267
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0616,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0796,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0733,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.139
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0719,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0156,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0169,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1201
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0189,
+      "death": 1.0,
+      "fade_in": 0.0975,
+      "fade_out": 0.1083
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0042,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1038
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0176,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1139
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0176,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.1362
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.0571,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_signature_0",
+      "from": [
+        1.2971,
+        -0.1987,
+        -0.1269
+      ],
+      "size": [
+        0.1016,
+        0.2014,
+        0.1016
+      ],
+      "pivot": [
+        0.0,
+        -0.1987,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        107.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.73,
+      "amplitude": 0.0,
+      "phase": -0.056,
+      "emissive_only": true,
+      "birth": 0.2075,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1307
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_signature_1",
+      "from": [
+        -0.1036,
+        0.76,
+        1.2925
+      ],
+      "size": [
+        0.1133,
+        0.2499,
+        0.1133
+      ],
+      "pivot": [
+        0.0,
+        0.76,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        119.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.908,
+      "amplitude": 0.0,
+      "phase": 1.606,
+      "emissive_only": true,
+      "birth": 0.2136,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1336
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_signature_2",
+      "from": [
+        -1.4156,
+        0.9916,
+        0.1363
+      ],
+      "size": [
+        0.1672,
+        0.2946,
+        0.1672
+      ],
+      "pivot": [
+        0.0,
+        0.9916,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        3.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.767,
+      "amplitude": 0.0,
+      "phase": 2.978,
+      "emissive_only": true,
+      "birth": 0.2176,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1272
+    },
+    {
+      "name": "raiga_kurosuki_yildirim_zirhli_atilma_signature_3",
+      "from": [
+        -0.0421,
+        0.4558,
+        -1.4373
+      ],
+      "size": [
+        0.1761,
+        0.3575,
+        0.1761
+      ],
+      "pivot": [
+        0.0,
+        0.4558,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        65.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.628,
+      "amplitude": 0.0,
+      "phase": 4.746,
+      "emissive_only": true,
+      "birth": 0.2347,
+      "death": 1.0,
+      "fade_in": 0.068,
+      "fade_out": 0.1314
+    }
+  ]
+}

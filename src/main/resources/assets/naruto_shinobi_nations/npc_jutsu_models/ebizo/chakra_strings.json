@@ -1,0 +1,1486 @@
+{
+  "format": 2,
+  "asset": "ebizo_chakra_strings",
+  "npc": "ebizo",
+  "technique": "Chakra Strings",
+  "kind": "STATUS",
+  "theme": "POISON",
+  "blueprint": "animated_binding_tendrils",
+  "scale": 0.699,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ebizo.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "ebizo_chakra_strings_strand_0_0",
+      "from": [
+        1.48,
+        0.0,
+        -0.07
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.55,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0884,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_0_1",
+      "from": [
+        1.1838,
+        0.52,
+        0.1323
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.2538,
+        0.52,
+        0.2023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.22,
+      "emissive_only": false,
+      "birth": 0.1191,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.098
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_0_2",
+      "from": [
+        0.8697,
+        1.04,
+        0.2414
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.9397,
+        1.04,
+        0.3114
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.44,
+      "emissive_only": false,
+      "birth": 0.0897,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.0871
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_0_3",
+      "from": [
+        0.5598,
+        1.56,
+        0.2579
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.6298,
+        1.56,
+        0.3279
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0924,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_1_0",
+      "from": [
+        1.026,
+        0.0,
+        1.026
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.096,
+        0.0,
+        1.096
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.1232,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.0916
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_1_1",
+      "from": [
+        0.6735,
+        0.52,
+        0.9596
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.7435,
+        0.52,
+        1.0296
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 0.82,
+      "emissive_only": false,
+      "birth": 0.1181,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_1_2",
+      "from": [
+        0.3743,
+        1.04,
+        0.8147
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.4443,
+        1.04,
+        0.8847
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.04,
+      "emissive_only": false,
+      "birth": 0.1011,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.093
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_1_3",
+      "from": [
+        0.1435,
+        1.56,
+        0.6071
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.2135,
+        1.56,
+        0.6771
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.1287,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.121
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_2_0",
+      "from": [
+        -0.07,
+        0.0,
+        1.48
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.55
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.1167,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.1356
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_2_1",
+      "from": [
+        -0.2723,
+        0.52,
+        1.1838
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.2023,
+        0.52,
+        1.2538
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.42,
+      "emissive_only": false,
+      "birth": 0.1139,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1559
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_2_2",
+      "from": [
+        -0.3814,
+        1.04,
+        0.8697
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.3114,
+        1.04,
+        0.9397
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.64,
+      "emissive_only": false,
+      "birth": 0.1211,
+      "death": 1.0,
+      "fade_in": 0.0757,
+      "fade_out": 0.095
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_2_3",
+      "from": [
+        -0.3979,
+        1.56,
+        0.5598
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.3279,
+        1.56,
+        0.6298
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.86,
+      "emissive_only": false,
+      "birth": 0.1124,
+      "death": 1.0,
+      "fade_in": 0.0804,
+      "fade_out": 0.1106
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_3_0",
+      "from": [
+        -1.166,
+        0.0,
+        1.026
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.096,
+        0.0,
+        1.096
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 1.8,
+      "emissive_only": false,
+      "birth": 0.1254,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.0928
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_3_1",
+      "from": [
+        -1.0996,
+        0.52,
+        0.6735
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.0296,
+        0.52,
+        0.7435
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.02,
+      "emissive_only": false,
+      "birth": 0.1291,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_3_2",
+      "from": [
+        -0.9547,
+        1.04,
+        0.3743
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.8847,
+        1.04,
+        0.4443
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.24,
+      "emissive_only": false,
+      "birth": 0.1364,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1351
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_3_3",
+      "from": [
+        -0.7471,
+        1.56,
+        0.1435
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.6771,
+        1.56,
+        0.2135
+      ],
+      "rotation": [
+        12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.46,
+      "emissive_only": false,
+      "birth": 0.1291,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.1296
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_4_0",
+      "from": [
+        -1.62,
+        0.0,
+        -0.07
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.55,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.1562,
+      "death": 1.0,
+      "fade_in": 0.1063,
+      "fade_out": 0.1029
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_4_1",
+      "from": [
+        -1.3238,
+        0.52,
+        -0.2723
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.2538,
+        0.52,
+        -0.2023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.62,
+      "emissive_only": false,
+      "birth": 0.1569,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.1355
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_4_2",
+      "from": [
+        -1.0097,
+        1.04,
+        -0.3814
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.9397,
+        1.04,
+        -0.3114
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 2.84,
+      "emissive_only": false,
+      "birth": 0.1515,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.0955
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_4_3",
+      "from": [
+        -0.6998,
+        1.56,
+        -0.3979
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.6298,
+        1.56,
+        -0.3279
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.06,
+      "emissive_only": false,
+      "birth": 0.1367,
+      "death": 1.0,
+      "fade_in": 0.0995,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_5_0",
+      "from": [
+        -1.166,
+        0.0,
+        -1.166
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.096,
+        0.0,
+        -1.096
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.0,
+      "emissive_only": false,
+      "birth": 0.1405,
+      "death": 1.0,
+      "fade_in": 0.0953,
+      "fade_out": 0.0869
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_5_1",
+      "from": [
+        -0.8135,
+        0.52,
+        -1.0996
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.7435,
+        0.52,
+        -1.0296
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.22,
+      "emissive_only": false,
+      "birth": 0.1532,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1081
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_5_2",
+      "from": [
+        -0.5143,
+        1.04,
+        -0.9547
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.4443,
+        1.04,
+        -0.8847
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.44,
+      "emissive_only": false,
+      "birth": 0.1769,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_5_3",
+      "from": [
+        -0.2835,
+        1.56,
+        -0.7471
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.2135,
+        1.56,
+        -0.6771
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        12.728
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.66,
+      "emissive_only": false,
+      "birth": 0.1586,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.0915
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_6_0",
+      "from": [
+        -0.07,
+        0.0,
+        -1.62
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.0,
+        0.0,
+        -1.55
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.1664,
+      "death": 1.0,
+      "fade_in": 0.0608,
+      "fade_out": 0.1319
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_6_1",
+      "from": [
+        0.1323,
+        0.52,
+        -1.3238
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.2023,
+        0.52,
+        -1.2538
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 3.82,
+      "emissive_only": false,
+      "birth": 0.1849,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1091
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_6_2",
+      "from": [
+        0.2414,
+        1.04,
+        -1.0097
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.3114,
+        1.04,
+        -0.9397
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.04,
+      "emissive_only": false,
+      "birth": 0.1593,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.0894
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_6_3",
+      "from": [
+        0.2579,
+        1.56,
+        -0.6998
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.3279,
+        1.56,
+        -0.6298
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.26,
+      "emissive_only": false,
+      "birth": 0.1755,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.107
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_7_0",
+      "from": [
+        1.026,
+        0.0,
+        -1.166
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.096,
+        0.0,
+        -1.096
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.1698,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_7_1",
+      "from": [
+        0.9596,
+        0.52,
+        -0.8135
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.0296,
+        0.52,
+        -0.7435
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.42,
+      "emissive_only": false,
+      "birth": 0.1696,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.139
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_7_2",
+      "from": [
+        0.8147,
+        1.04,
+        -0.5143
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.8847,
+        1.04,
+        -0.4443
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.64,
+      "emissive_only": false,
+      "birth": 0.1976,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "ebizo_chakra_strings_strand_7_3",
+      "from": [
+        0.6071,
+        1.56,
+        -0.2835
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.6771,
+        1.56,
+        -0.2135
+      ],
+      "rotation": [
+        -12.728,
+        0.0,
+        -12.728
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 10.0,
+      "phase": 4.86,
+      "emissive_only": false,
+      "birth": 0.168,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.0955
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_0",
+      "from": [
+        1.65,
+        0.0,
+        -0.5875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1848,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_1",
+      "from": [
+        1.1521,
+        0.0,
+        0.6146
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.2015,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.1073
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_2",
+      "from": [
+        -0.05,
+        0.0,
+        1.1125
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.2065,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_3",
+      "from": [
+        -1.2521,
+        0.0,
+        0.6146
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.2081,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.1438
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_4",
+      "from": [
+        -1.75,
+        0.0,
+        -0.5875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.2052,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_5",
+      "from": [
+        -1.2521,
+        0.0,
+        -1.7896
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.2134,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_6",
+      "from": [
+        -0.05,
+        0.0,
+        -2.2875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1922,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "ebizo_chakra_strings_seal_base_7",
+      "from": [
+        1.1521,
+        0.0,
+        -1.7896
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1996,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1539
+    },
+    {
+      "name": "ebizo_chakra_strings_signature_0",
+      "from": [
+        1.3876,
+        0.9734,
+        0.2068
+      ],
+      "size": [
+        0.0822,
+        0.1487,
+        0.0822
+      ],
+      "pivot": [
+        0.0,
+        0.9734,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        11.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.717,
+      "amplitude": 0.0,
+      "phase": 0.172,
+      "emissive_only": true,
+      "birth": 0.219,
+      "death": 1.0,
+      "fade_in": 0.0731,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "ebizo_chakra_strings_signature_1",
+      "from": [
+        -0.8917,
+        0.513,
+        1.1216
+      ],
+      "size": [
+        0.1595,
+        0.2324,
+        0.1595
+      ],
+      "pivot": [
+        0.0,
+        0.513,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        58.0,
+        9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.172,
+      "amplitude": 0.0,
+      "phase": 2.165,
+      "emissive_only": true,
+      "birth": 0.2132,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "ebizo_chakra_strings_signature_2",
+      "from": [
+        -0.575,
+        0.9875,
+        -1.4473
+      ],
+      "size": [
+        0.1664,
+        0.3577,
+        0.1664
+      ],
+      "pivot": [
+        0.0,
+        0.9875,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        55.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.07,
+      "amplitude": 0.0,
+      "phase": 4.366,
+      "emissive_only": true,
+      "birth": 0.207,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1116
+    }
+  ]
+}

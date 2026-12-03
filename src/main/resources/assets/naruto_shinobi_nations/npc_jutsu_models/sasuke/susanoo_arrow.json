@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "sasuke_susanoo_arrow",
+  "npc": "sasuke",
+  "technique": "Susanoo Arrow",
+  "kind": "PROJECTILE",
+  "theme": "CRYSTAL",
+  "blueprint": "directional_arrow_needle",
+  "scale": 1.247,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sasuke.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "sasuke_susanoo_arrow_shaft",
+      "from": [
+        -0.055,
+        -0.055,
+        -1.65
+      ],
+      "size": [
+        0.11,
+        0.11,
+        3.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0107,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "sasuke_susanoo_arrow_point",
+      "from": [
+        -0.18,
+        -0.18,
+        1.98
+      ],
+      "size": [
+        0.36,
+        0.36,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.29
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0205,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "sasuke_susanoo_arrow_fletching_-1",
+      "from": [
+        -0.28,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        -0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0325,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1223
+    },
+    {
+      "name": "sasuke_susanoo_arrow_fletching_1",
+      "from": [
+        0.05,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0384,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.0992
+    },
+    {
+      "name": "sasuke_susanoo_arrow_signature_0",
+      "from": [
+        1.0818,
+        0.273,
+        -0.2998
+      ],
+      "size": [
+        0.1789,
+        0.4071,
+        0.1789
+      ],
+      "pivot": [
+        0.0,
+        0.273,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        95.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.405,
+      "amplitude": 0.0,
+      "phase": -0.178,
+      "emissive_only": true,
+      "birth": 0.1445,
+      "death": 1.0,
+      "fade_in": 0.0592,
+      "fade_out": 0.1591
+    },
+    {
+      "name": "sasuke_susanoo_arrow_signature_1",
+      "from": [
+        -0.1793,
+        0.1673,
+        1.1377
+      ],
+      "size": [
+        0.0894,
+        0.1747,
+        0.0894
+      ],
+      "pivot": [
+        0.0,
+        0.1673,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        173.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.147,
+      "amplitude": 0.0,
+      "phase": 1.684,
+      "emissive_only": true,
+      "birth": 0.1789,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1043
+    },
+    {
+      "name": "sasuke_susanoo_arrow_signature_2",
+      "from": [
+        -1.215,
+        0.7847,
+        0.1654
+      ],
+      "size": [
+        0.087,
+        0.1151,
+        0.087
+      ],
+      "pivot": [
+        0.0,
+        0.7847,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        45.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.51,
+      "amplitude": 0.0,
+      "phase": 2.965,
+      "emissive_only": true,
+      "birth": 0.2011,
+      "death": 1.0,
+      "fade_in": 0.0804,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "sasuke_susanoo_arrow_signature_3",
+      "from": [
+        0.0037,
+        0.5846,
+        -1.2718
+      ],
+      "size": [
+        0.1702,
+        0.2802,
+        0.1702
+      ],
+      "pivot": [
+        0.0,
+        0.5846,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        150.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.808,
+      "amplitude": 0.0,
+      "phase": 4.787,
+      "emissive_only": true,
+      "birth": 0.2238,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1378
+    }
+  ]
+}

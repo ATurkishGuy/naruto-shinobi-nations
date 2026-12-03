@@ -1,0 +1,908 @@
+{
+  "format": 2,
+  "asset": "orochimaru_giant_snake",
+  "npc": "orochimaru",
+  "technique": "Giant Snake",
+  "kind": "SUMMON",
+  "theme": "POISON",
+  "blueprint": "articulated_serpent",
+  "scale": 0.655,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/orochimaru.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "orochimaru_giant_snake_coil_0",
+      "from": [
+        -0.25,
+        0.0,
+        -2.8
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -2.55
+      ],
+      "rotation": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0099,
+      "death": 1.0,
+      "fade_in": 0.0841,
+      "fade_out": 0.1599
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_1",
+      "from": [
+        -0.2436,
+        0.116,
+        -2.38
+      ],
+      "size": [
+        0.4871,
+        0.4871,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -2.13
+      ],
+      "rotation": [
+        5.265,
+        7.905,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 0.5,
+      "emissive_only": false,
+      "birth": 0.0185,
+      "death": 1.0,
+      "fade_in": 0.0641,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_2",
+      "from": [
+        -0.2371,
+        0.1774,
+        -1.96
+      ],
+      "size": [
+        0.4743,
+        0.4743,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -1.71
+      ],
+      "rotation": [
+        3.242,
+        13.049,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_3",
+      "from": [
+        -0.2307,
+        0.1554,
+        -1.54
+      ],
+      "size": [
+        0.4614,
+        0.4614,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -1.29
+      ],
+      "rotation": [
+        0.424,
+        13.634,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 1.5,
+      "emissive_only": false,
+      "birth": 0.042,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_4",
+      "from": [
+        -0.2243,
+        0.0603,
+        -1.12
+      ],
+      "size": [
+        0.4486,
+        0.4486,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.87
+      ],
+      "rotation": [
+        -2.497,
+        9.456,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.0455,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_5",
+      "from": [
+        -0.2179,
+        -0.0631,
+        -0.7
+      ],
+      "size": [
+        0.4357,
+        0.4357,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.45
+      ],
+      "rotation": [
+        -4.807,
+        1.976,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 2.5,
+      "emissive_only": false,
+      "birth": 0.0429,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.1074
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_6",
+      "from": [
+        -0.2114,
+        -0.1569,
+        -0.28
+      ],
+      "size": [
+        0.4229,
+        0.4229,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.03
+      ],
+      "rotation": [
+        -5.94,
+        -6.195,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 3.0,
+      "emissive_only": false,
+      "birth": 0.0464,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.0994
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_7",
+      "from": [
+        -0.205,
+        -0.1768,
+        0.14
+      ],
+      "size": [
+        0.41,
+        0.41,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        0.39
+      ],
+      "rotation": [
+        -5.619,
+        -12.202,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 3.5,
+      "emissive_only": false,
+      "birth": 0.0505,
+      "death": 1.0,
+      "fade_in": 0.0837,
+      "fade_out": 0.0911
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_8",
+      "from": [
+        -0.1986,
+        -0.1136,
+        0.56
+      ],
+      "size": [
+        0.3971,
+        0.3971,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        0.81
+      ],
+      "rotation": [
+        -3.922,
+        -13.946,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 4.0,
+      "emissive_only": false,
+      "birth": 0.055,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_9",
+      "from": [
+        -0.1921,
+        0.003,
+        0.98
+      ],
+      "size": [
+        0.3843,
+        0.3843,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        1.23
+      ],
+      "rotation": [
+        -1.265,
+        -10.819,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 4.5,
+      "emissive_only": false,
+      "birth": 0.0709,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_10",
+      "from": [
+        -0.1857,
+        0.1183,
+        1.4
+      ],
+      "size": [
+        0.3714,
+        0.3714,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        1.65
+      ],
+      "rotation": [
+        1.702,
+        -3.912,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 5.0,
+      "emissive_only": false,
+      "birth": 0.0625,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.084
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_11",
+      "from": [
+        -0.1793,
+        0.1779,
+        1.82
+      ],
+      "size": [
+        0.3586,
+        0.3586,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        2.07
+      ],
+      "rotation": [
+        4.252,
+        4.362,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 5.5,
+      "emissive_only": false,
+      "birth": 0.0697,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.1122
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_12",
+      "from": [
+        -0.1729,
+        0.1538,
+        2.24
+      ],
+      "size": [
+        0.3457,
+        0.3457,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        2.49
+      ],
+      "rotation": [
+        5.761,
+        11.111,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 6.0,
+      "emissive_only": false,
+      "birth": 0.0871,
+      "death": 1.0,
+      "fade_in": 0.0606,
+      "fade_out": 0.1136
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_13",
+      "from": [
+        -0.1664,
+        0.0574,
+        2.66
+      ],
+      "size": [
+        0.3329,
+        0.3329,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        2.91
+      ],
+      "rotation": [
+        5.86,
+        13.98,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 6.5,
+      "emissive_only": false,
+      "birth": 0.0803,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1173
+    },
+    {
+      "name": "orochimaru_giant_snake_coil_14",
+      "from": [
+        -0.16,
+        -0.066,
+        3.08
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.5
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        3.33
+      ],
+      "rotation": [
+        4.523,
+        11.964,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.35,
+      "amplitude": 11.0,
+      "phase": 7.0,
+      "emissive_only": false,
+      "birth": 0.1012,
+      "death": 1.0,
+      "fade_in": 0.0744,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "orochimaru_giant_snake_serpent_head",
+      "from": [
+        -0.46,
+        0.0,
+        2.55
+      ],
+      "size": [
+        0.92,
+        0.64,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        0.32,
+        3.01
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 7.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0197,
+      "death": 1.0,
+      "fade_in": 0.0979,
+      "fade_out": 0.0927
+    },
+    {
+      "name": "orochimaru_giant_snake_jaw",
+      "from": [
+        -0.38,
+        -0.15,
+        2.95
+      ],
+      "size": [
+        0.76,
+        0.22,
+        0.66
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.98
+      ],
+      "rotation": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1233,
+      "death": 1.0,
+      "fade_in": 0.0731,
+      "fade_out": 0.1385
+    },
+    {
+      "name": "orochimaru_giant_snake_fang_-1",
+      "from": [
+        -0.23,
+        -0.19,
+        3.43
+      ],
+      "size": [
+        0.06,
+        0.28,
+        0.07
+      ],
+      "pivot": [
+        -0.2,
+        -0.05,
+        3.465
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1083,
+      "death": 1.0,
+      "fade_in": 0.1,
+      "fade_out": 0.1454
+    },
+    {
+      "name": "orochimaru_giant_snake_eye_-1",
+      "from": [
+        -0.3,
+        0.36,
+        3.2
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        -0.26,
+        0.4,
+        3.225
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1338,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "orochimaru_giant_snake_fang_1",
+      "from": [
+        0.17,
+        -0.19,
+        3.43
+      ],
+      "size": [
+        0.06,
+        0.28,
+        0.07
+      ],
+      "pivot": [
+        0.2,
+        -0.05,
+        3.465
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1365,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.0946
+    },
+    {
+      "name": "orochimaru_giant_snake_eye_1",
+      "from": [
+        0.22,
+        0.36,
+        3.2
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        0.26,
+        0.4,
+        3.225
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1479,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.1313
+    },
+    {
+      "name": "orochimaru_giant_snake_signature_0",
+      "from": [
+        1.0039,
+        0.212,
+        0.0513
+      ],
+      "size": [
+        0.1747,
+        0.2837,
+        0.1747
+      ],
+      "pivot": [
+        0.0,
+        0.212,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.736,
+      "amplitude": 0.0,
+      "phase": 0.126,
+      "emissive_only": true,
+      "birth": 0.18,
+      "death": 1.0,
+      "fade_in": 0.0725,
+      "fade_out": 0.152
+    },
+    {
+      "name": "orochimaru_giant_snake_signature_1",
+      "from": [
+        0.2164,
+        -0.1338,
+        0.9638
+      ],
+      "size": [
+        0.1841,
+        0.244,
+        0.1841
+      ],
+      "pivot": [
+        0.0,
+        -0.1338,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        35.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.709,
+      "amplitude": 0.0,
+      "phase": 1.287,
+      "emissive_only": true,
+      "birth": 0.2168,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "orochimaru_giant_snake_signature_2",
+      "from": [
+        -0.9169,
+        0.1379,
+        0.6359
+      ],
+      "size": [
+        0.1861,
+        0.2334,
+        0.1861
+      ],
+      "pivot": [
+        0.0,
+        0.1379,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        101.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.586,
+      "amplitude": 0.0,
+      "phase": 2.417,
+      "emissive_only": true,
+      "birth": 0.1939,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1033
+    },
+    {
+      "name": "orochimaru_giant_snake_signature_3",
+      "from": [
+        -0.8587,
+        0.9064,
+        -0.7938
+      ],
+      "size": [
+        0.0983,
+        0.1937,
+        0.0983
+      ],
+      "pivot": [
+        0.0,
+        0.9064,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        109.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.908,
+      "amplitude": 0.0,
+      "phase": 3.885,
+      "emissive_only": true,
+      "birth": 0.2293,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.1408
+    },
+    {
+      "name": "orochimaru_giant_snake_signature_4",
+      "from": [
+        0.3636,
+        1.053,
+        -1.0662
+      ],
+      "size": [
+        0.0896,
+        0.1376,
+        0.0896
+      ],
+      "pivot": [
+        0.0,
+        1.053,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        107.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.086,
+      "amplitude": 0.0,
+      "phase": 5.093,
+      "emissive_only": true,
+      "birth": 0.1976,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1373
+    }
+  ]
+}

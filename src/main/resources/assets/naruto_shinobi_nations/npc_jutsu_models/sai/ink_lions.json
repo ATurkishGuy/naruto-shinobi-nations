@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "sai_ink_lions",
+  "npc": "sai",
+  "technique": "Ink Lions",
+  "kind": "PROJECTILE",
+  "theme": "SHADOW",
+  "blueprint": "articulated_lion",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sai.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "sai_ink_lions_torso",
+      "from": [
+        -0.685,
+        0.35,
+        -0.9
+      ],
+      "size": [
+        1.37,
+        0.86,
+        1.85
+      ],
+      "pivot": [
+        0.0,
+        0.78,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0129,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.0859
+    },
+    {
+      "name": "sai_ink_lions_neck",
+      "from": [
+        -0.38,
+        0.72,
+        0.72
+      ],
+      "size": [
+        0.76,
+        0.72,
+        0.78
+      ],
+      "pivot": [
+        0.0,
+        0.82,
+        0.84
+      ],
+      "rotation": [
+        -12.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1198
+    },
+    {
+      "name": "sai_ink_lions_head",
+      "from": [
+        -0.48,
+        0.88,
+        1.2
+      ],
+      "size": [
+        0.96,
+        0.78,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        1.27,
+        1.66
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.3,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0025,
+      "death": 1.0,
+      "fade_in": 0.0583,
+      "fade_out": 0.1499
+    },
+    {
+      "name": "sai_ink_lions_muzzle",
+      "from": [
+        -0.33,
+        0.96,
+        1.95
+      ],
+      "size": [
+        0.66,
+        0.38,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        1.15,
+        2.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.025,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1316
+    },
+    {
+      "name": "sai_ink_lions_upper_leg_0_-1",
+      "from": [
+        -0.6606,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5206,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0227,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1389
+    },
+    {
+      "name": "sai_ink_lions_paw_0_-1",
+      "from": [
+        -0.7006,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5206,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0285,
+      "death": 1.0,
+      "fade_in": 0.0989,
+      "fade_out": 0.11
+    },
+    {
+      "name": "sai_ink_lions_upper_leg_1_-1",
+      "from": [
+        -0.6606,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5206,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0261,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.0927
+    },
+    {
+      "name": "sai_ink_lions_paw_1_-1",
+      "from": [
+        -0.7006,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5206,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "sai_ink_lions_ear_-1",
+      "from": [
+        -0.31,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        -0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0563,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "sai_ink_lions_eye_-1",
+      "from": [
+        -0.31,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        -0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0386,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.0855
+    },
+    {
+      "name": "sai_ink_lions_upper_leg_0_1",
+      "from": [
+        0.3806,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5206,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.057,
+      "death": 1.0,
+      "fade_in": 0.0956,
+      "fade_out": 0.1268
+    },
+    {
+      "name": "sai_ink_lions_paw_0_1",
+      "from": [
+        0.3406,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5206,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0503,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "sai_ink_lions_upper_leg_1_1",
+      "from": [
+        0.3806,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5206,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 6.283,
+      "emissive_only": false,
+      "birth": 0.0634,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.1569
+    },
+    {
+      "name": "sai_ink_lions_paw_1_1",
+      "from": [
+        0.3406,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5206,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0565,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "sai_ink_lions_ear_1",
+      "from": [
+        0.15,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0785,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "sai_ink_lions_eye_1",
+      "from": [
+        0.23,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0647,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.0989
+    },
+    {
+      "name": "sai_ink_lions_tail_0",
+      "from": [
+        -0.16,
+        0.76,
+        -1.0
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.86,
+        -1.0
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0784,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.1169
+    },
+    {
+      "name": "sai_ink_lions_tail_1",
+      "from": [
+        -0.16,
+        0.89,
+        -1.38
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.99,
+        -1.38
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0842,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.1163
+    },
+    {
+      "name": "sai_ink_lions_tail_2",
+      "from": [
+        -0.16,
+        1.02,
+        -1.76
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.12,
+        -1.76
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.097,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.125
+    },
+    {
+      "name": "sai_ink_lions_tail_3",
+      "from": [
+        -0.16,
+        1.15,
+        -2.14
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.25,
+        -2.14
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.1039,
+      "death": 1.0,
+      "fade_in": 0.1026,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "sai_ink_lions_signature_0",
+      "from": [
+        1.2671,
+        0.2262,
+        0.095
+      ],
+      "size": [
+        0.1806,
+        0.406,
+        0.1806
+      ],
+      "pivot": [
+        0.0,
+        0.2262,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        104.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.718,
+      "amplitude": 0.0,
+      "phase": 0.136,
+      "emissive_only": true,
+      "birth": 0.193,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "sai_ink_lions_signature_1",
+      "from": [
+        0.0814,
+        0.0595,
+        1.2785
+      ],
+      "size": [
+        0.1636,
+        0.2075,
+        0.1636
+      ],
+      "pivot": [
+        0.0,
+        0.0595,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        72.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.321,
+      "amplitude": 0.0,
+      "phase": 1.451,
+      "emissive_only": true,
+      "birth": 0.194,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1079
+    },
+    {
+      "name": "sai_ink_lions_signature_2",
+      "from": [
+        -1.4497,
+        -0.1794,
+        -0.1109
+      ],
+      "size": [
+        0.1601,
+        0.2416,
+        0.1601
+      ],
+      "pivot": [
+        0.0,
+        -0.1794,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        59.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.676,
+      "amplitude": 0.0,
+      "phase": 3.164,
+      "emissive_only": true,
+      "birth": 0.2028,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "sai_ink_lions_signature_3",
+      "from": [
+        -0.0167,
+        1.051,
+        -1.4226
+      ],
+      "size": [
+        0.1062,
+        0.1996,
+        0.1062
+      ],
+      "pivot": [
+        0.0,
+        1.051,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        178.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.981,
+      "amplitude": 0.0,
+      "phase": 4.739,
+      "emissive_only": true,
+      "birth": 0.2109,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.1192
+    }
+  ]
+}

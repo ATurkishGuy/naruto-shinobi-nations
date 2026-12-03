@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "brewing=false,facing=north": {
+      "model": "naruto_shinobi_nations:block/alchemy_table"
+    },
+    "brewing=true,facing=north": {
+      "model": "naruto_shinobi_nations:block/alchemy_table_brewing"
+    },
+    "brewing=false,facing=east": {
+      "model": "naruto_shinobi_nations:block/alchemy_table",
+      "y": 90
+    },
+    "brewing=true,facing=east": {
+      "model": "naruto_shinobi_nations:block/alchemy_table_brewing",
+      "y": 90
+    },
+    "brewing=false,facing=south": {
+      "model": "naruto_shinobi_nations:block/alchemy_table",
+      "y": 180
+    },
+    "brewing=true,facing=south": {
+      "model": "naruto_shinobi_nations:block/alchemy_table_brewing",
+      "y": 180
+    },
+    "brewing=false,facing=west": {
+      "model": "naruto_shinobi_nations:block/alchemy_table",
+      "y": 270
+    },
+    "brewing=true,facing=west": {
+      "model": "naruto_shinobi_nations:block/alchemy_table_brewing",
+      "y": 270
+    }
+  }
+}

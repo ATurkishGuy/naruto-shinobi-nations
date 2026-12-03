@@ -1,0 +1,398 @@
+{
+  "format": 2,
+  "asset": "hanzo_ibuse_zehir_sisi",
+  "npc": "hanzo",
+  "technique": "Ibuse Zehir Sisi",
+  "kind": "SUMMON",
+  "theme": "POISON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hanzo.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "hanzo_ibuse_zehir_sisi_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0211,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1198
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0131,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1494
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0498,
+      "death": 1.0,
+      "fade_in": 0.058,
+      "fade_out": 0.0962
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.053,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.071,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0764,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.1585
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_signature_0",
+      "from": [
+        0.927,
+        0.8786,
+        0.0817
+      ],
+      "size": [
+        0.1252,
+        0.2184,
+        0.1252
+      ],
+      "pivot": [
+        0.0,
+        0.8786,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        109.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.413,
+      "amplitude": 0.0,
+      "phase": 0.145,
+      "emissive_only": true,
+      "birth": 0.1821,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.123
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_signature_1",
+      "from": [
+        0.298,
+        0.6862,
+        0.8369
+      ],
+      "size": [
+        0.1727,
+        0.3271,
+        0.1727
+      ],
+      "pivot": [
+        0.0,
+        0.6862,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        111.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.328,
+      "amplitude": 0.0,
+      "phase": 1.176,
+      "emissive_only": true,
+      "birth": 0.1651,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_signature_2",
+      "from": [
+        -0.9793,
+        0.8045,
+        0.3574
+      ],
+      "size": [
+        0.1602,
+        0.3256,
+        0.1602
+      ],
+      "pivot": [
+        0.0,
+        0.8045,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        23.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.27,
+      "amplitude": 0.0,
+      "phase": 2.689,
+      "emissive_only": true,
+      "birth": 0.1745,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.0862
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_signature_3",
+      "from": [
+        -0.9637,
+        0.5123,
+        -0.5216
+      ],
+      "size": [
+        0.1419,
+        0.2635,
+        0.1419
+      ],
+      "pivot": [
+        0.0,
+        0.5123,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        150.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.042,
+      "amplitude": 0.0,
+      "phase": 3.609,
+      "emissive_only": true,
+      "birth": 0.1845,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "hanzo_ibuse_zehir_sisi_signature_4",
+      "from": [
+        0.3291,
+        0.5012,
+        -0.9957
+      ],
+      "size": [
+        0.1719,
+        0.3531,
+        0.1719
+      ],
+      "pivot": [
+        0.0,
+        0.5012,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        15.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.633,
+      "amplitude": 0.0,
+      "phase": 5.14,
+      "emissive_only": true,
+      "birth": 0.2131,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.13
+    }
+  ]
+}

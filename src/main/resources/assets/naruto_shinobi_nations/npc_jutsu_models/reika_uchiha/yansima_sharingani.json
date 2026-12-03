@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "reika_uchiha_yansima_sharingani",
+  "npc": "reika_uchiha",
+  "technique": "Yansima Sharingani",
+  "kind": "STATUS",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.767,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/reika_uchiha.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_0",
+      "from": [
+        -0.2021,
+        -0.53,
+        -0.3877
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        10.033,
+        -314.0,
+        13.092
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1172,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1418
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_1",
+      "from": [
+        -0.4901,
+        -0.31,
+        0.4799
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -9.655,
+        -91.0,
+        1.432
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0992,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_2",
+      "from": [
+        -0.9885,
+        -0.09,
+        -0.6648
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        10.722,
+        -228.0,
+        -4.584
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0949,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.1525
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_3",
+      "from": [
+        0.4564,
+        0.13,
+        -0.0181
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -0.424,
+        -5.0,
+        17.122
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.1164,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.0932
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_4",
+      "from": [
+        -1.3626,
+        0.35,
+        0.5895
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -1.51,
+        -142.0,
+        -23.566
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.1324,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_5",
+      "from": [
+        -0.2766,
+        0.57,
+        -1.384
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -4.428,
+        -279.0,
+        11.25
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.1249,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.0804
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_6",
+      "from": [
+        0.3476,
+        0.79,
+        1.127
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -5.222,
+        -56.0,
+        17.398
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.1125,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_7",
+      "from": [
+        -2.0975,
+        1.01,
+        -0.4734
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        3.062,
+        -193.0,
+        -5.457
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.1214,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1086
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_8",
+      "from": [
+        1.1135,
+        1.23,
+        -1.02
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        7.493,
+        -330.0,
+        -0.018
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.1495,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.149
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_impact_trail_9",
+      "from": [
+        -1.0706,
+        1.45,
+        1.8317
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        -9.682,
+        -107.0,
+        23.636
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.1237,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.144
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.0833,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1313,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1592
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1518,
+      "death": 1.0,
+      "fade_in": 0.0783,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1733,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.1122
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1488,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.0971
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1748,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.104
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1819,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1854,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.1244
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1911,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1735,
+      "death": 1.0,
+      "fade_in": 0.0681,
+      "fade_out": 0.1352
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1845,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.1372
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1858,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2129,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1098
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_signature_0",
+      "from": [
+        0.9,
+        0.2617,
+        -0.2443
+      ],
+      "size": [
+        0.1753,
+        0.3995,
+        0.1753
+      ],
+      "pivot": [
+        0.0,
+        0.2617,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        53.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.626,
+      "amplitude": 0.0,
+      "phase": -0.157,
+      "emissive_only": true,
+      "birth": 0.1914,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_signature_1",
+      "from": [
+        -0.0807,
+        0.7086,
+        0.9157
+      ],
+      "size": [
+        0.1686,
+        0.3829,
+        0.1686
+      ],
+      "pivot": [
+        0.0,
+        0.7086,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        138.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.123,
+      "amplitude": 0.0,
+      "phase": 1.567,
+      "emissive_only": true,
+      "birth": 0.2183,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1268
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_signature_2",
+      "from": [
+        -1.0392,
+        0.2098,
+        -0.2275
+      ],
+      "size": [
+        0.1086,
+        0.1411,
+        0.1086
+      ],
+      "pivot": [
+        0.0,
+        0.2098,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        167.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.037,
+      "amplitude": 0.0,
+      "phase": 3.316,
+      "emissive_only": true,
+      "birth": 0.2278,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1378
+    },
+    {
+      "name": "reika_uchiha_yansima_sharingani_signature_3",
+      "from": [
+        0.1019,
+        -0.2945,
+        -1.0344
+      ],
+      "size": [
+        0.0907,
+        0.1763,
+        0.0907
+      ],
+      "pivot": [
+        0.0,
+        -0.2945,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        160.0,
+        21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.828,
+      "amplitude": 0.0,
+      "phase": 4.86,
+      "emissive_only": true,
+      "birth": 0.2315,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.1177
+    }
+  ]
+}

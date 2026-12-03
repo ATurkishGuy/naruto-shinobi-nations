@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "fuguki_suikazan_samehada_chakra_emme",
+  "npc": "fuguki_suikazan",
+  "technique": "Samehada Chakra Emme",
+  "kind": "AREA",
+  "theme": "WATER",
+  "blueprint": "layered_world_domain",
+  "scale": 1.081,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/fuguki_suikazan.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0054,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.1221
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0083,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0292,
+      "death": 1.0,
+      "fade_in": 0.0925,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0302,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.099
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0293,
+      "death": 1.0,
+      "fade_in": 0.0963,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.039,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1216
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0556,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.064,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0527,
+      "death": 1.0,
+      "fade_in": 0.0656,
+      "fade_out": 0.1105
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0595,
+      "death": 1.0,
+      "fade_in": 0.1093,
+      "fade_out": 0.0906
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0699,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.67,
+        0.0
+      ],
+      "rotation": [
+        -3.029,
+        50.999,
+        11.241
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0676,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.1348
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.32,
+        0.4075
+      ],
+      "rotation": [
+        -11.604,
+        21.902,
+        -11.475
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0659,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1521
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.6,
+        1.0905
+      ],
+      "rotation": [
+        -1.853,
+        124.794,
+        9.011
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0931,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.125
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.25,
+        1.8658
+      ],
+      "rotation": [
+        -0.324,
+        168.986,
+        1.611
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0815,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1542
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.53,
+        0.9694
+      ],
+      "rotation": [
+        -1.315,
+        168.916,
+        9.443
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0855,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1007
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.18,
+        1.3366
+      ],
+      "rotation": [
+        -1.483,
+        17.083,
+        -2.65
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.1097,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1171
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.46,
+        1.3605
+      ],
+      "rotation": [
+        -5.89,
+        124.761,
+        9.511
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.1057,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.0975
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.74,
+        0.3344
+      ],
+      "rotation": [
+        -2.862,
+        10.356,
+        -5.693
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.0993,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.39,
+        0.0
+      ],
+      "rotation": [
+        -4.068,
+        55.384,
+        11.429
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.1172,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.67,
+        -0.6998
+      ],
+      "rotation": [
+        7.663,
+        116.462,
+        5.85
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.1253,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.32,
+        -0.5504
+      ],
+      "rotation": [
+        -0.79,
+        107.204,
+        10.91
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.1117,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1126
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.6,
+        -1.1602
+      ],
+      "rotation": [
+        -11.488,
+        24.399,
+        -11.324
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1374,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1114
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        -1.7331
+      ],
+      "rotation": [
+        -1.602,
+        17.46,
+        4.084
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1272,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1457
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.53,
+        -0.631
+      ],
+      "rotation": [
+        -0.41,
+        71.535,
+        -8.126
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.1315,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.18,
+        -0.8205
+      ],
+      "rotation": [
+        4.901,
+        165.621,
+        9.233
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.1538,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.0944
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.46,
+        -0.6267
+      ],
+      "rotation": [
+        3.213,
+        101.011,
+        5.831
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1445,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.1038
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_signature_0",
+      "from": [
+        1.8085,
+        0.7952,
+        -0.3407
+      ],
+      "size": [
+        0.1449,
+        0.2869,
+        0.1449
+      ],
+      "pivot": [
+        0.0,
+        0.7952,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        85.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.225,
+      "amplitude": 0.0,
+      "phase": -0.142,
+      "emissive_only": true,
+      "birth": 0.2198,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1314
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_signature_1",
+      "from": [
+        -0.0021,
+        0.8087,
+        1.8128
+      ],
+      "size": [
+        0.1707,
+        0.2514,
+        0.1707
+      ],
+      "pivot": [
+        0.0,
+        0.8087,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        166.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.634,
+      "amplitude": 0.0,
+      "phase": 1.527,
+      "emissive_only": true,
+      "birth": 0.2114,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1062
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_signature_2",
+      "from": [
+        -1.9865,
+        -0.0191,
+        -0.1531
+      ],
+      "size": [
+        0.1753,
+        0.3001,
+        0.1753
+      ],
+      "pivot": [
+        0.0,
+        -0.0191,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        28.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 3.176,
+      "emissive_only": true,
+      "birth": 0.1941,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "fuguki_suikazan_samehada_chakra_emme_signature_3",
+      "from": [
+        -0.31,
+        0.7363,
+        -1.9723
+      ],
+      "size": [
+        0.1712,
+        0.2324,
+        0.1712
+      ],
+      "pivot": [
+        0.0,
+        0.7363,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        2.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.158,
+      "amplitude": 0.0,
+      "phase": 4.594,
+      "emissive_only": true,
+      "birth": 0.2042,
+      "death": 1.0,
+      "fade_in": 0.074,
+      "fade_out": 0.1254
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "jinin_akebino_kask_kiran_ikili_darbe",
+  "npc": "jinin_akebino",
+  "technique": "Kask Kiran Ikili Darbe",
+  "kind": "COMBO",
+  "theme": "WATER",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.83,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/jinin_akebino.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_0",
+      "from": [
+        -0.6139,
+        -0.53,
+        0.2498
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -5.378,
+        -119.0,
+        -10.051
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0153,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_1",
+      "from": [
+        -0.5603,
+        -0.31,
+        -0.6628
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -2.005,
+        -256.0,
+        15.555
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.016,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_2",
+      "from": [
+        0.2174,
+        -0.09,
+        0.3139
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -0.717,
+        -33.0,
+        8.566
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0298,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.1191
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_3",
+      "from": [
+        -1.3457,
+        0.13,
+        0.0632
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        10.392,
+        -170.0,
+        9.094
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0129,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.0964
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_4",
+      "from": [
+        0.254,
+        0.35,
+        -0.9945
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.792,
+        -307.0,
+        15.591
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.033,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.143
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_5",
+      "from": [
+        -0.2841,
+        0.57,
+        1.1929
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -13.564,
+        -84.0,
+        -4.41
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0268,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1239
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_6",
+      "from": [
+        -1.537,
+        0.79,
+        -1.071
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        2.707,
+        -221.0,
+        -15.043
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0303,
+      "death": 1.0,
+      "fade_in": 0.0953,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_impact_trail_7",
+      "from": [
+        1.239,
+        1.01,
+        -0.1579
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        13.779,
+        -358.0,
+        24.719
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0389,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1557
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0079,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.151,
+      "death": 1.0,
+      "fade_in": 0.0886,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1381,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1382
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1732,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1035
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1516,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.0873
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1557,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1295
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1665,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1553
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1878,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.166,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.0963
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1968,
+      "death": 1.0,
+      "fade_in": 0.058,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1821,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.0887
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2132,
+      "death": 1.0,
+      "fade_in": 0.1018,
+      "fade_out": 0.1139
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2137,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_signature_0",
+      "from": [
+        0.9042,
+        0.571,
+        0.0373
+      ],
+      "size": [
+        0.1758,
+        0.4095,
+        0.1758
+      ],
+      "pivot": [
+        0.0,
+        0.571,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        78.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.607,
+      "amplitude": 0.0,
+      "phase": 0.126,
+      "emissive_only": true,
+      "birth": 0.1982,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.1385
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_signature_1",
+      "from": [
+        -0.6076,
+        0.8692,
+        0.7756
+      ],
+      "size": [
+        0.1266,
+        0.1707,
+        0.1266
+      ],
+      "pivot": [
+        0.0,
+        0.8692,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        20.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.726,
+      "amplitude": 0.0,
+      "phase": 2.146,
+      "emissive_only": true,
+      "birth": 0.2097,
+      "death": 1.0,
+      "fade_in": 0.0702,
+      "fade_out": 0.0805
+    },
+    {
+      "name": "jinin_akebino_kask_kiran_ikili_darbe_signature_2",
+      "from": [
+        -0.5626,
+        0.0636,
+        -0.9658
+      ],
+      "size": [
+        0.1728,
+        0.3823,
+        0.1728
+      ],
+      "pivot": [
+        0.0,
+        0.0636,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        169.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.82,
+      "amplitude": 0.0,
+      "phase": 4.216,
+      "emissive_only": true,
+      "birth": 0.2021,
+      "death": 1.0,
+      "fade_in": 0.0925,
+      "fade_out": 0.0873
+    }
+  ]
+}

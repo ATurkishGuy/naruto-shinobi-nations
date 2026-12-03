@@ -1,0 +1,1350 @@
+{
+  "format": 2,
+  "asset": "renjiro_kagemori_kirik_ayna_gecisi",
+  "npc": "renjiro_kagemori",
+  "technique": "Kirik Ayna Gecisi",
+  "kind": "TELEPORT",
+  "theme": "WEAPON",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.331,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/renjiro_kagemori.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_0",
+      "from": [
+        0.8928,
+        0.605,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0045,
+      "death": 1.0,
+      "fade_in": 0.096,
+      "fade_out": 0.1198
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_1",
+      "from": [
+        0.7373,
+        1.185,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0095,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.1198
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_2",
+      "from": [
+        0.3128,
+        1.6096,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0267,
+      "death": 1.0,
+      "fade_in": 0.1043,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_3",
+      "from": [
+        -0.2672,
+        1.765,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0225,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_4",
+      "from": [
+        -0.8472,
+        1.6096,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0302,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.0962
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_5",
+      "from": [
+        -1.2718,
+        1.185,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0241,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.1368
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_6",
+      "from": [
+        -1.4272,
+        0.605,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0367,
+      "death": 1.0,
+      "fade_in": 0.0804,
+      "fade_out": 0.0837
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_7",
+      "from": [
+        -1.2718,
+        0.025,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0265,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1291
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_8",
+      "from": [
+        -0.8472,
+        -0.3996,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0222,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.0938
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_9",
+      "from": [
+        -0.2672,
+        -0.555,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0297,
+      "death": 1.0,
+      "fade_in": 0.061,
+      "fade_out": 0.151
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_10",
+      "from": [
+        0.3128,
+        -0.3996,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.028,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_-1_11",
+      "from": [
+        0.7373,
+        0.025,
+        -0.735
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -6.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0413,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_0",
+      "from": [
+        0.8928,
+        0.605,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0535,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_1",
+      "from": [
+        0.7373,
+        1.185,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.047,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_2",
+      "from": [
+        0.3128,
+        1.6096,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0577,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_3",
+      "from": [
+        -0.2672,
+        1.765,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.0805
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_4",
+      "from": [
+        -0.8472,
+        1.6096,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0652,
+      "death": 1.0,
+      "fade_in": 0.0816,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_5",
+      "from": [
+        -1.2718,
+        1.185,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0584,
+      "death": 1.0,
+      "fade_in": 0.0744,
+      "fade_out": 0.1516
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_6",
+      "from": [
+        -1.4272,
+        0.605,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0588,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1407
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_7",
+      "from": [
+        -1.2718,
+        0.025,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0615,
+      "death": 1.0,
+      "fade_in": 0.0576,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_8",
+      "from": [
+        -0.8472,
+        -0.3996,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0725,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_9",
+      "from": [
+        -0.2672,
+        -0.555,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0732,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1111
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_10",
+      "from": [
+        0.3128,
+        -0.3996,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0643,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.088
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_portal_1_11",
+      "from": [
+        0.7373,
+        0.025,
+        0.645
+      ],
+      "size": [
+        0.5345,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.69
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 6.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0819,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0231,
+      "death": 1.0,
+      "fade_in": 0.0981,
+      "fade_out": 0.1213
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0153,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0239,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.0894
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0216,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1029
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0118,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0144,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.0982
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0003,
+      "death": 1.0,
+      "fade_in": 0.0732,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.0571,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_body_4",
+      "from": [
+        0.52,
+        -0.62,
+        -0.76
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.84,
+        0.12,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        32.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.6,
+      "amplitude": 0.18,
+      "phase": 3.2,
+      "emissive_only": true,
+      "birth": 0.0019,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_afterimage_head_4",
+      "from": [
+        0.59,
+        0.82,
+        -0.74
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.84,
+        1.07,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.6,
+      "amplitude": 0.18,
+      "phase": 3.2,
+      "emissive_only": true,
+      "birth": 0.0031,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.0826
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_signature_0",
+      "from": [
+        1.3034,
+        1.0069,
+        -0.0844
+      ],
+      "size": [
+        0.092,
+        0.1095,
+        0.092
+      ],
+      "pivot": [
+        0.0,
+        1.0069,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        104.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.845,
+      "amplitude": 0.0,
+      "phase": -0.028,
+      "emissive_only": true,
+      "birth": 0.2133,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_signature_1",
+      "from": [
+        0.5626,
+        0.0408,
+        1.1588
+      ],
+      "size": [
+        0.0923,
+        0.1774,
+        0.0923
+      ],
+      "pivot": [
+        0.0,
+        0.0408,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        50.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.064,
+      "amplitude": 0.0,
+      "phase": 1.103,
+      "emissive_only": true,
+      "birth": 0.2132,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_signature_2",
+      "from": [
+        -1.2175,
+        0.9297,
+        0.6368
+      ],
+      "size": [
+        0.126,
+        0.1855,
+        0.126
+      ],
+      "pivot": [
+        0.0,
+        0.9297,
+        0.0
+      ],
+      "rotation": [
+        -15.0,
+        139.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.967,
+      "amplitude": 0.0,
+      "phase": 2.597,
+      "emissive_only": true,
+      "birth": 0.2173,
+      "death": 1.0,
+      "fade_in": 0.0673,
+      "fade_out": 0.1023
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_signature_3",
+      "from": [
+        -1.1965,
+        0.4906,
+        -0.7799
+      ],
+      "size": [
+        0.1132,
+        0.2517,
+        0.1132
+      ],
+      "pivot": [
+        0.0,
+        0.4906,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        0.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.067,
+      "amplitude": 0.0,
+      "phase": 3.707,
+      "emissive_only": true,
+      "birth": 0.2079,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "renjiro_kagemori_kirik_ayna_gecisi_signature_4",
+      "from": [
+        0.3569,
+        0.9925,
+        -1.3629
+      ],
+      "size": [
+        0.1768,
+        0.4021,
+        0.1768
+      ],
+      "pivot": [
+        0.0,
+        0.9925,
+        0.0
+      ],
+      "rotation": [
+        2.0,
+        99.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.491,
+      "amplitude": 0.0,
+      "phase": 5.049,
+      "emissive_only": true,
+      "birth": 0.2035,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.092
+    }
+  ]
+}

@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "kimimaro_dans_akasma",
+  "npc": "kimimaro",
+  "technique": "Dans: Akasma",
+  "kind": "STATUS",
+  "theme": "POISON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.763,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kimimaro.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_0",
+      "from": [
+        -0.7725,
+        -0.53,
+        0.1728
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        14.877,
+        -137.0,
+        4.446
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0178,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_1",
+      "from": [
+        -0.4395,
+        -0.31,
+        -0.6786
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -9.897,
+        -274.0,
+        -1.235
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0198,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1574
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_2",
+      "from": [
+        -0.0017,
+        -0.09,
+        0.4906
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -11.069,
+        -51.0,
+        -24.786
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0101,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.0987
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_3",
+      "from": [
+        -1.4109,
+        0.13,
+        -0.2308
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        0.427,
+        -188.0,
+        -15.617
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0333,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.1102
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_4",
+      "from": [
+        0.4375,
+        0.35,
+        -0.7424
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -4.835,
+        -325.0,
+        20.631
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0373,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_5",
+      "from": [
+        -0.7503,
+        0.57,
+        1.1716
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -11.757,
+        -102.0,
+        5.96
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0225,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_6",
+      "from": [
+        -1.2423,
+        0.79,
+        -1.3686
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        4.208,
+        -239.0,
+        -11.374
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.1587
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_7",
+      "from": [
+        1.1157,
+        1.01,
+        0.3576
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        12.015,
+        -16.0,
+        4.645
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0311,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.1345
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_8",
+      "from": [
+        -2.1195,
+        1.23,
+        0.7353
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        8.965,
+        -153.0,
+        21.886
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0384,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1477
+    },
+    {
+      "name": "kimimaro_dans_akasma_impact_trail_9",
+      "from": [
+        0.2109,
+        1.45,
+        -1.9982
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        2.983,
+        -290.0,
+        -18.293
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0354,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "kimimaro_dans_akasma_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0224,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1487,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1404,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1202
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1637,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.154
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1659,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.1089
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1532,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1439
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1587,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1306
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1557,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1681,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.144
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.185,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1983,
+      "death": 1.0,
+      "fade_in": 0.0816,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2131,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "kimimaro_dans_akasma_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1835,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.1421
+    },
+    {
+      "name": "kimimaro_dans_akasma_signature_0",
+      "from": [
+        0.9428,
+        0.7435,
+        -0.1191
+      ],
+      "size": [
+        0.1104,
+        0.2503,
+        0.1104
+      ],
+      "pivot": [
+        0.0,
+        0.7435,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        129.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.099,
+      "amplitude": 0.0,
+      "phase": -0.064,
+      "emissive_only": true,
+      "birth": 0.1997,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "kimimaro_dans_akasma_signature_1",
+      "from": [
+        -0.103,
+        0.1975,
+        0.9469
+      ],
+      "size": [
+        0.1035,
+        0.1666,
+        0.1035
+      ],
+      "pivot": [
+        0.0,
+        0.1975,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        24.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.621,
+      "amplitude": 0.0,
+      "phase": 1.622,
+      "emissive_only": true,
+      "birth": 0.2067,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.1038
+    },
+    {
+      "name": "kimimaro_dans_akasma_signature_2",
+      "from": [
+        -1.0323,
+        1.0852,
+        -0.2201
+      ],
+      "size": [
+        0.0947,
+        0.2246,
+        0.0947
+      ],
+      "pivot": [
+        0.0,
+        1.0852,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        171.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.355,
+      "amplitude": 0.0,
+      "phase": 3.315,
+      "emissive_only": true,
+      "birth": 0.2247,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1414
+    },
+    {
+      "name": "kimimaro_dans_akasma_signature_3",
+      "from": [
+        -0.025,
+        0.3658,
+        -1.0526
+      ],
+      "size": [
+        0.1059,
+        0.1573,
+        0.1059
+      ],
+      "pivot": [
+        0.0,
+        0.3658,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        158.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.473,
+      "amplitude": 0.0,
+      "phase": 4.74,
+      "emissive_only": true,
+      "birth": 0.2159,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.0943
+    }
+  ]
+}

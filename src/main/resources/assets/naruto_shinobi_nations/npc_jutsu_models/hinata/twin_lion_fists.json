@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "hinata_twin_lion_fists",
+  "npc": "hinata",
+  "technique": "Twin Lion Fists",
+  "kind": "FORM",
+  "theme": "CHAKRA",
+  "blueprint": "articulated_lion",
+  "scale": 0.814,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hinata.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "hinata_twin_lion_fists_torso",
+      "from": [
+        -0.685,
+        0.35,
+        -0.9
+      ],
+      "size": [
+        1.37,
+        0.86,
+        1.85
+      ],
+      "pivot": [
+        0.0,
+        0.78,
+        0.025
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0158,
+      "death": 1.0,
+      "fade_in": 0.0757,
+      "fade_out": 0.1267
+    },
+    {
+      "name": "hinata_twin_lion_fists_neck",
+      "from": [
+        -0.38,
+        0.72,
+        0.72
+      ],
+      "size": [
+        0.76,
+        0.72,
+        0.78
+      ],
+      "pivot": [
+        0.0,
+        0.82,
+        0.84
+      ],
+      "rotation": [
+        -12.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "hinata_twin_lion_fists_head",
+      "from": [
+        -0.48,
+        0.88,
+        1.2
+      ],
+      "size": [
+        0.96,
+        0.78,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        1.27,
+        1.66
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.3,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0033,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.1151
+    },
+    {
+      "name": "hinata_twin_lion_fists_muzzle",
+      "from": [
+        -0.33,
+        0.96,
+        1.95
+      ],
+      "size": [
+        0.66,
+        0.38,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        1.15,
+        2.24
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0321,
+      "death": 1.0,
+      "fade_in": 0.1016,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "hinata_twin_lion_fists_upper_leg_0_-1",
+      "from": [
+        -0.6606,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5206,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1536
+    },
+    {
+      "name": "hinata_twin_lion_fists_paw_0_-1",
+      "from": [
+        -0.7006,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5206,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0477,
+      "death": 1.0,
+      "fade_in": 0.0885,
+      "fade_out": 0.1322
+    },
+    {
+      "name": "hinata_twin_lion_fists_upper_leg_1_-1",
+      "from": [
+        -0.6606,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        -0.5206,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        -4.0,
+        0.0,
+        -3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0477,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.0928
+    },
+    {
+      "name": "hinata_twin_lion_fists_paw_1_-1",
+      "from": [
+        -0.7006,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        -0.5206,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0527,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "hinata_twin_lion_fists_ear_-1",
+      "from": [
+        -0.31,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        -0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0594,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.0885
+    },
+    {
+      "name": "hinata_twin_lion_fists_eye_-1",
+      "from": [
+        -0.31,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        -0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0762,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "hinata_twin_lion_fists_upper_leg_0_1",
+      "from": [
+        0.3806,
+        -0.18,
+        0.55
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5206,
+        0.55,
+        0.7
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0681,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.1163
+    },
+    {
+      "name": "hinata_twin_lion_fists_paw_0_1",
+      "from": [
+        0.3406,
+        -0.36,
+        0.6
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5206,
+        -0.24,
+        0.86
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0973,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "hinata_twin_lion_fists_upper_leg_1_1",
+      "from": [
+        0.3806,
+        -0.18,
+        -0.62
+      ],
+      "size": [
+        0.28,
+        0.82,
+        0.34
+      ],
+      "pivot": [
+        0.5206,
+        0.55,
+        -0.47
+      ],
+      "rotation": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 2.0,
+      "amplitude": 15.0,
+      "phase": 6.283,
+      "emissive_only": false,
+      "birth": 0.0977,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "hinata_twin_lion_fists_paw_1_1",
+      "from": [
+        0.3406,
+        -0.36,
+        -0.57
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.52
+      ],
+      "pivot": [
+        0.5206,
+        -0.24,
+        -0.31
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1072,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.141
+    },
+    {
+      "name": "hinata_twin_lion_fists_ear_1",
+      "from": [
+        0.15,
+        1.53,
+        1.34
+      ],
+      "size": [
+        0.16,
+        0.48,
+        0.2
+      ],
+      "pivot": [
+        0.34,
+        1.55,
+        1.4
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.6,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0983,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "hinata_twin_lion_fists_eye_1",
+      "from": [
+        0.23,
+        1.33,
+        1.96
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.05
+      ],
+      "pivot": [
+        0.27,
+        1.37,
+        1.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1097,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "hinata_twin_lion_fists_tail_0",
+      "from": [
+        -0.16,
+        0.76,
+        -1.0
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.86,
+        -1.0
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1085,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.1259
+    },
+    {
+      "name": "hinata_twin_lion_fists_tail_1",
+      "from": [
+        -0.16,
+        0.89,
+        -1.38
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        0.99,
+        -1.38
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.1312,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.133
+    },
+    {
+      "name": "hinata_twin_lion_fists_tail_2",
+      "from": [
+        -0.16,
+        1.02,
+        -1.76
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.12,
+        -1.76
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.1244,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "hinata_twin_lion_fists_tail_3",
+      "from": [
+        -0.16,
+        1.15,
+        -2.14
+      ],
+      "size": [
+        0.32,
+        0.32,
+        0.54
+      ],
+      "pivot": [
+        0.0,
+        1.25,
+        -2.14
+      ],
+      "rotation": [
+        -13.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.7,
+      "amplitude": 14.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.1428,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "hinata_twin_lion_fists_signature_0",
+      "from": [
+        1.3215,
+        0.0335,
+        -0.0932
+      ],
+      "size": [
+        0.0956,
+        0.2184,
+        0.0956
+      ],
+      "pivot": [
+        0.0,
+        0.0335,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        150.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.099,
+      "amplitude": 0.0,
+      "phase": -0.033,
+      "emissive_only": true,
+      "birth": 0.2052,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "hinata_twin_lion_fists_signature_1",
+      "from": [
+        0.1072,
+        0.7677,
+        1.3093
+      ],
+      "size": [
+        0.1029,
+        0.1264,
+        0.1029
+      ],
+      "pivot": [
+        0.0,
+        0.7677,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        12.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.581,
+      "amplitude": 0.0,
+      "phase": 1.455,
+      "emissive_only": true,
+      "birth": 0.2223,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "hinata_twin_lion_fists_signature_2",
+      "from": [
+        -1.4503,
+        0.5044,
+        -0.1719
+      ],
+      "size": [
+        0.1663,
+        0.3381,
+        0.1663
+      ],
+      "pivot": [
+        0.0,
+        0.5044,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        149.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.111,
+      "amplitude": 0.0,
+      "phase": 3.206,
+      "emissive_only": true,
+      "birth": 0.2048,
+      "death": 1.0,
+      "fade_in": 0.11,
+      "fade_out": 0.1477
+    },
+    {
+      "name": "hinata_twin_lion_fists_signature_3",
+      "from": [
+        -0.1194,
+        0.9795,
+        -1.4629
+      ],
+      "size": [
+        0.1864,
+        0.2785,
+        0.1864
+      ],
+      "pivot": [
+        0.0,
+        0.9795,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        165.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.156,
+      "amplitude": 0.0,
+      "phase": 4.693,
+      "emissive_only": true,
+      "birth": 0.2274,
+      "death": 1.0,
+      "fade_in": 0.0742,
+      "fade_out": 0.143
+    }
+  ]
+}

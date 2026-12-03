@@ -1,0 +1,1724 @@
+{
+  "format": 2,
+  "asset": "sora_sahte_kuyruk_chakra_patlamasi",
+  "npc": "sora",
+  "technique": "Sahte Kuyruk Chakra Patlamasi",
+  "kind": "FORM",
+  "theme": "POISON",
+  "blueprint": "body_bound_chakra_form",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sora.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_chest",
+      "from": [
+        -0.493,
+        0.15,
+        -0.2975
+      ],
+      "size": [
+        0.986,
+        0.8075,
+        0.595
+      ],
+      "pivot": [
+        0.0,
+        0.5537,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.2,
+      "amplitude": 0.035,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0112,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.0953
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_helmet",
+      "from": [
+        -0.357,
+        0.952,
+        -0.323
+      ],
+      "size": [
+        0.714,
+        0.612,
+        0.646
+      ],
+      "pivot": [
+        0.0,
+        1.258,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.1,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_shoulder_-1",
+      "from": [
+        -0.527,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        -0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_arm_-1",
+      "from": [
+        -0.663,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        -0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.0234,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_eye_-1",
+      "from": [
+        -0.187,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        -0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0289,
+      "death": 1.0,
+      "fade_in": 0.0885,
+      "fade_out": 0.0978
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_shoulder_1",
+      "from": [
+        0.272,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.033,
+      "death": 1.0,
+      "fade_in": 0.0817,
+      "fade_out": 0.085
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_arm_1",
+      "from": [
+        0.459,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0409,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.1431
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_eye_1",
+      "from": [
+        0.119,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.044,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_0_0",
+      "from": [
+        0.544,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0405,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.137
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_0_1",
+      "from": [
+        0.255,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0457,
+      "death": 1.0,
+      "fade_in": 0.0707,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_0_2",
+      "from": [
+        -0.323,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0404,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_0_3",
+      "from": [
+        -0.612,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0364,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1432
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_0_4",
+      "from": [
+        -0.323,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0473,
+      "death": 1.0,
+      "fade_in": 0.0719,
+      "fade_out": 0.0854
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_0_5",
+      "from": [
+        0.255,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0472,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.153
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_1_0",
+      "from": [
+        0.5227,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0647,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.1147
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_1_1",
+      "from": [
+        0.2444,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0537,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_1_2",
+      "from": [
+        -0.3124,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.075,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.0852
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_1_3",
+      "from": [
+        -0.5907,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0581,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_1_4",
+      "from": [
+        -0.3124,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0777,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_1_5",
+      "from": [
+        0.2444,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0666,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_2_0",
+      "from": [
+        0.5015,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0702,
+      "death": 1.0,
+      "fade_in": 0.0592,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_2_1",
+      "from": [
+        0.2338,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0903,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_2_2",
+      "from": [
+        -0.3017,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0812,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1362
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_2_3",
+      "from": [
+        -0.5695,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0912,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.0964
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_2_4",
+      "from": [
+        -0.3018,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0813,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_2_5",
+      "from": [
+        0.2338,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0929,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.0832
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_3_0",
+      "from": [
+        0.4802,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.084,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.1061
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_3_1",
+      "from": [
+        0.2231,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1034,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_3_2",
+      "from": [
+        -0.2911,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.114,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.106
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_3_3",
+      "from": [
+        -0.5483,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1096,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.0823
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_3_4",
+      "from": [
+        -0.2911,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1086,
+      "death": 1.0,
+      "fade_in": 0.0589,
+      "fade_out": 0.147
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_3_5",
+      "from": [
+        0.2231,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1082,
+      "death": 1.0,
+      "fade_in": 0.0979,
+      "fade_out": 0.1333
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_4_0",
+      "from": [
+        0.459,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1106,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_4_1",
+      "from": [
+        0.2125,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1291,
+      "death": 1.0,
+      "fade_in": 0.1057,
+      "fade_out": 0.1316
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_4_2",
+      "from": [
+        -0.2805,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1163,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.087
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_4_3",
+      "from": [
+        -0.527,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.133,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.0932
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_4_4",
+      "from": [
+        -0.2805,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1401,
+      "death": 1.0,
+      "fade_in": 0.0781,
+      "fade_out": 0.09
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_4_5",
+      "from": [
+        0.2125,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1187,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.1435
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_5_0",
+      "from": [
+        0.4377,
+        0.666,
+        -0.2174
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.143,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_5_1",
+      "from": [
+        0.2019,
+        0.666,
+        0.1912
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1497,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.11
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_5_2",
+      "from": [
+        -0.2699,
+        0.666,
+        0.1912
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1384,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.1512
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_5_3",
+      "from": [
+        -0.5058,
+        0.666,
+        -0.2174
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1553,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.0877
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_5_4",
+      "from": [
+        -0.2699,
+        0.666,
+        -0.6259
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1444,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.1319
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_rib_5_5",
+      "from": [
+        0.2019,
+        0.666,
+        -0.6259
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1481,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.1372
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_signature_0",
+      "from": [
+        0.9431,
+        0.6594,
+        0.1008
+      ],
+      "size": [
+        0.1272,
+        0.1617,
+        0.1272
+      ],
+      "pivot": [
+        0.0,
+        0.6594,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        18.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.627,
+      "amplitude": 0.0,
+      "phase": 0.162,
+      "emissive_only": true,
+      "birth": 0.197,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1574
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_signature_1",
+      "from": [
+        0.3099,
+        0.4972,
+        0.866
+      ],
+      "size": [
+        0.1551,
+        0.3369,
+        0.1551
+      ],
+      "pivot": [
+        0.0,
+        0.4972,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        10.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.585,
+      "amplitude": 0.0,
+      "phase": 1.181,
+      "emissive_only": true,
+      "birth": 0.225,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.0916
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_signature_2",
+      "from": [
+        -0.6934,
+        0.9664,
+        0.734
+      ],
+      "size": [
+        0.1675,
+        0.205,
+        0.1675
+      ],
+      "pivot": [
+        0.0,
+        0.9664,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        121.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.68,
+      "amplitude": 0.0,
+      "phase": 2.211,
+      "emissive_only": true,
+      "birth": 0.2223,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_signature_3",
+      "from": [
+        -1.1013,
+        -0.2596,
+        -0.0659
+      ],
+      "size": [
+        0.1628,
+        0.2092,
+        0.1628
+      ],
+      "pivot": [
+        0.0,
+        -0.2596,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        13.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.11,
+      "amplitude": 0.0,
+      "phase": 3.126,
+      "emissive_only": true,
+      "birth": 0.195,
+      "death": 1.0,
+      "fade_in": 0.0651,
+      "fade_out": 0.157
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_signature_4",
+      "from": [
+        -0.7036,
+        0.338,
+        -0.8732
+      ],
+      "size": [
+        0.1443,
+        0.2949,
+        0.1443
+      ],
+      "pivot": [
+        0.0,
+        0.338,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        153.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.889,
+      "amplitude": 0.0,
+      "phase": 4.045,
+      "emissive_only": true,
+      "birth": 0.2062,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "sora_sahte_kuyruk_chakra_patlamasi_signature_5",
+      "from": [
+        0.3913,
+        1.0052,
+        -0.9758
+      ],
+      "size": [
+        0.1243,
+        0.1734,
+        0.1243
+      ],
+      "pivot": [
+        0.0,
+        1.0052,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        37.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.324,
+      "amplitude": 0.0,
+      "phase": 5.173,
+      "emissive_only": true,
+      "birth": 0.2231,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1051
+    }
+  ]
+}

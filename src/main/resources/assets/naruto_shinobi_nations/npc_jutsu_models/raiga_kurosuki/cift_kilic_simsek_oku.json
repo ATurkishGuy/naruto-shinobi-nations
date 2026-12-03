@@ -1,0 +1,1860 @@
+{
+  "format": 2,
+  "asset": "raiga_kurosuki_cift_kilic_simsek_oku",
+  "npc": "raiga_kurosuki",
+  "technique": "Cift Kilic Simsek Oku",
+  "kind": "BEAM",
+  "theme": "WATER",
+  "blueprint": "concentric_volumetric_beam",
+  "scale": 0.742,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/raiga_kurosuki.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_beam_core",
+      "from": [
+        -0.24,
+        -0.24,
+        0.0
+      ],
+      "size": [
+        0.48,
+        0.48,
+        5.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "EXTEND_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0084,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1001
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_0_0",
+      "from": [
+        0.2265,
+        -0.035,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0137,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1254
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_0_1",
+      "from": [
+        0.0165,
+        0.3287,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.1417
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_0_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0113,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_0_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0231,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_0_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0144,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_0_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0168,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.1154
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_1_0",
+      "from": [
+        0.2912,
+        -0.035,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.2,
+      "emissive_only": false,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_1_1",
+      "from": [
+        0.0212,
+        0.4327,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.37,
+      "emissive_only": false,
+      "birth": 0.0382,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_1_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.54,
+      "emissive_only": false,
+      "birth": 0.0177,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.0948
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_1_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.71,
+      "emissive_only": false,
+      "birth": 0.0301,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1535
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_1_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.88,
+      "emissive_only": false,
+      "birth": 0.0343,
+      "death": 1.0,
+      "fade_in": 0.1074,
+      "fade_out": 0.0911
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_1_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 1.05,
+      "emissive_only": false,
+      "birth": 0.0412,
+      "death": 1.0,
+      "fade_in": 0.1028,
+      "fade_out": 0.0984
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_2_0",
+      "from": [
+        0.2265,
+        -0.035,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": true,
+      "birth": 0.0455,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1549
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_2_1",
+      "from": [
+        0.0165,
+        0.3287,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.57,
+      "emissive_only": true,
+      "birth": 0.0486,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.1312
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_2_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.74,
+      "emissive_only": true,
+      "birth": 0.0428,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1256
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_2_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": true,
+      "birth": 0.0326,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_2_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 1.08,
+      "emissive_only": true,
+      "birth": 0.0519,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.1557
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_2_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": true,
+      "birth": 0.0579,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_3_0",
+      "from": [
+        0.2912,
+        -0.035,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0581,
+      "death": 1.0,
+      "fade_in": 0.1079,
+      "fade_out": 0.0904
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_3_1",
+      "from": [
+        0.0212,
+        0.4327,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.77,
+      "emissive_only": false,
+      "birth": 0.0531,
+      "death": 1.0,
+      "fade_in": 0.1079,
+      "fade_out": 0.099
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_3_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.94,
+      "emissive_only": false,
+      "birth": 0.0618,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_3_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.11,
+      "emissive_only": false,
+      "birth": 0.0459,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.0954
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_3_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.28,
+      "emissive_only": false,
+      "birth": 0.0619,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.1326
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_3_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.45,
+      "emissive_only": false,
+      "birth": 0.0626,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.1162
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_4_0",
+      "from": [
+        0.2265,
+        -0.035,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.07,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1142
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_4_1",
+      "from": [
+        0.0165,
+        0.3287,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.067,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_4_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0538,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_4_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0645,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_4_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0608,
+      "death": 1.0,
+      "fade_in": 0.0567,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_4_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0656,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1221
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_5_0",
+      "from": [
+        0.2912,
+        -0.035,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0799,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.1031
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_5_1",
+      "from": [
+        0.0212,
+        0.4327,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.17,
+      "emissive_only": false,
+      "birth": 0.0717,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_5_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.34,
+      "emissive_only": false,
+      "birth": 0.0843,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.1025
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_5_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.51,
+      "emissive_only": false,
+      "birth": 0.0713,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1169
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_5_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.0671,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_5_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.85,
+      "emissive_only": false,
+      "birth": 0.0727,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_6_0",
+      "from": [
+        0.2265,
+        -0.035,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.2,
+      "emissive_only": true,
+      "birth": 0.0822,
+      "death": 1.0,
+      "fade_in": 0.0791,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_6_1",
+      "from": [
+        0.0165,
+        0.3287,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.37,
+      "emissive_only": true,
+      "birth": 0.0719,
+      "death": 1.0,
+      "fade_in": 0.1075,
+      "fade_out": 0.1387
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_6_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.54,
+      "emissive_only": true,
+      "birth": 0.0882,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1426
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_6_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.71,
+      "emissive_only": true,
+      "birth": 0.0834,
+      "death": 1.0,
+      "fade_in": 0.0707,
+      "fade_out": 0.1188
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_6_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.88,
+      "emissive_only": true,
+      "birth": 0.0957,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_6_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 2.05,
+      "emissive_only": true,
+      "birth": 0.0908,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_7_0",
+      "from": [
+        0.2912,
+        -0.035,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": false,
+      "birth": 0.0821,
+      "death": 1.0,
+      "fade_in": 0.0772,
+      "fade_out": 0.0872
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_7_1",
+      "from": [
+        0.0212,
+        0.4327,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": false,
+      "birth": 0.0969,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_7_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": false,
+      "birth": 0.0994,
+      "death": 1.0,
+      "fade_in": 0.0606,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_7_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": false,
+      "birth": 0.1006,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.1227
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_7_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": false,
+      "birth": 0.0958,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_focus_7_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.1032,
+      "death": 1.0,
+      "fade_in": 0.0983,
+      "fade_out": 0.093
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_impact_head",
+      "from": [
+        -0.48,
+        -0.48,
+        5.12
+      ],
+      "size": [
+        0.96,
+        0.96,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 2.5,
+      "amplitude": 0.12,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_signature_0",
+      "from": [
+        0.8876,
+        0.17,
+        -0.1638
+      ],
+      "size": [
+        0.1573,
+        0.3397,
+        0.1573
+      ],
+      "pivot": [
+        0.0,
+        0.17,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        126.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.443,
+      "amplitude": 0.0,
+      "phase": -0.088,
+      "emissive_only": true,
+      "birth": 0.2068,
+      "death": 1.0,
+      "fade_in": 0.1093,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_signature_1",
+      "from": [
+        -0.1394,
+        0.672,
+        0.9125
+      ],
+      "size": [
+        0.1074,
+        0.2192,
+        0.1074
+      ],
+      "pivot": [
+        0.0,
+        0.672,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        135.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.936,
+      "amplitude": 0.0,
+      "phase": 1.659,
+      "emissive_only": true,
+      "birth": 0.2117,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1009
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_signature_2",
+      "from": [
+        -1.0371,
+        0.9702,
+        -0.1756
+      ],
+      "size": [
+        0.1451,
+        0.1681,
+        0.1451
+      ],
+      "pivot": [
+        0.0,
+        0.9702,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        27.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.831,
+      "amplitude": 0.0,
+      "phase": 3.248,
+      "emissive_only": true,
+      "birth": 0.2258,
+      "death": 1.0,
+      "fade_in": 0.075,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "raiga_kurosuki_cift_kilic_simsek_oku_signature_3",
+      "from": [
+        0.0553,
+        0.1892,
+        -1.0422
+      ],
+      "size": [
+        0.1638,
+        0.2312,
+        0.1638
+      ],
+      "pivot": [
+        0.0,
+        0.1892,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        10.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.102,
+      "amplitude": 0.0,
+      "phase": 4.854,
+      "emissive_only": true,
+      "birth": 0.2145,
+      "death": 1.0,
+      "fade_in": 0.0744,
+      "fade_out": 0.1127
+    }
+  ]
+}

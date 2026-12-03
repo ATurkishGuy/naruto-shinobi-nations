@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "izumo_kamizuki_su_surup_alani",
+  "npc": "izumo_kamizuki",
+  "technique": "Su Surup Alani",
+  "kind": "TRAP",
+  "theme": "WATER",
+  "blueprint": "layered_world_domain",
+  "scale": 0.934,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/izumo_kamizuki.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.0765,
+      "fade_out": 0.1199
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.1006,
+      "fade_out": 0.1057
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0066,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.1531
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1127
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0316,
+      "death": 1.0,
+      "fade_in": 0.1013,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.0888
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0414,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1185
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.0694,
+      "fade_out": 0.1352
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0292,
+      "death": 1.0,
+      "fade_in": 0.0818,
+      "fade_out": 0.1089
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0388,
+      "death": 1.0,
+      "fade_in": 0.0905,
+      "fade_out": 0.0963
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0348,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.125
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.39,
+        0.0
+      ],
+      "rotation": [
+        -7.495,
+        102.898,
+        2.704
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0619,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.1091
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.67,
+        0.4075
+      ],
+      "rotation": [
+        -11.533,
+        73.364,
+        4.788
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0507,
+      "death": 1.0,
+      "fade_in": 0.0743,
+      "fade_out": 0.1147
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.32,
+        1.0905
+      ],
+      "rotation": [
+        -1.937,
+        119.941,
+        -11.506
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0452,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.13
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.6,
+        1.8658
+      ],
+      "rotation": [
+        -1.524,
+        175.407,
+        -0.778
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0483,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1175
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        0.9694
+      ],
+      "rotation": [
+        -5.418,
+        74.276,
+        2.182
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0671,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.53,
+        1.3366
+      ],
+      "rotation": [
+        -9.43,
+        127.596,
+        -11.839
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0639,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.1593
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.18,
+        1.3605
+      ],
+      "rotation": [
+        5.991,
+        172.576,
+        2.999
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.0768,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.0994
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.46,
+        0.3344
+      ],
+      "rotation": [
+        -7.431,
+        163.835,
+        7.591
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.0701,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.1073
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.74,
+        0.0
+      ],
+      "rotation": [
+        -6.334,
+        87.593,
+        -7.401
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.0823,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.39,
+        -0.6998
+      ],
+      "rotation": [
+        -5.016,
+        109.574,
+        -11.547
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.0697,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1586
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.67,
+        -0.5504
+      ],
+      "rotation": [
+        1.604,
+        104.663,
+        -4.728
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.0881,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.153
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.32,
+        -1.1602
+      ],
+      "rotation": [
+        -8.117,
+        59.225,
+        5.611
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.0751,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.6,
+        -1.7331
+      ],
+      "rotation": [
+        -4.274,
+        160.657,
+        5.373
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.0856,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.1252
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.25,
+        -0.631
+      ],
+      "rotation": [
+        4.702,
+        66.166,
+        6.44
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.0872,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1296
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.53,
+        -0.8205
+      ],
+      "rotation": [
+        5.345,
+        129.804,
+        -5.574
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.082,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.0831
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.18,
+        -0.6267
+      ],
+      "rotation": [
+        1.94,
+        127.418,
+        8.224
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1037,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_signature_0",
+      "from": [
+        1.8308,
+        0.6102,
+        -0.301
+      ],
+      "size": [
+        0.1059,
+        0.2244,
+        0.1059
+      ],
+      "pivot": [
+        0.0,
+        0.6102,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        52.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.89,
+      "amplitude": 0.0,
+      "phase": -0.131,
+      "emissive_only": true,
+      "birth": 0.222,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.1445
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_signature_1",
+      "from": [
+        -0.0431,
+        -0.0362,
+        1.8172
+      ],
+      "size": [
+        0.1649,
+        0.2916,
+        0.1649
+      ],
+      "pivot": [
+        0.0,
+        -0.0362,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        172.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.857,
+      "amplitude": 0.0,
+      "phase": 1.55,
+      "emissive_only": true,
+      "birth": 0.2161,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1147
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_signature_2",
+      "from": [
+        -1.9889,
+        0.2128,
+        0.0321
+      ],
+      "size": [
+        0.1861,
+        0.4419,
+        0.1861
+      ],
+      "pivot": [
+        0.0,
+        0.2128,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        42.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.661,
+      "amplitude": 0.0,
+      "phase": 3.076,
+      "emissive_only": true,
+      "birth": 0.2013,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "izumo_kamizuki_su_surup_alani_signature_3",
+      "from": [
+        0.2391,
+        0.454,
+        -1.9596
+      ],
+      "size": [
+        0.176,
+        0.3203,
+        0.176
+      ],
+      "pivot": [
+        0.0,
+        0.454,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        7.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.211,
+      "amplitude": 0.0,
+      "phase": 4.885,
+      "emissive_only": true,
+      "birth": 0.2208,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1056
+    }
+  ]
+}

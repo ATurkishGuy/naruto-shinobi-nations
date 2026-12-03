@@ -1,0 +1,330 @@
+{
+  "format": 2,
+  "asset": "konan_paper_shuriken",
+  "npc": "konan",
+  "technique": "Paper Shuriken",
+  "kind": "PROJECTILE",
+  "theme": "SHADOW",
+  "blueprint": "volumetric_shuriken",
+  "scale": 0.377,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/konan.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "konan_paper_shuriken_hub",
+      "from": [
+        -0.28,
+        -0.28,
+        -0.1
+      ],
+      "size": [
+        0.56,
+        0.56,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0158,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "konan_paper_shuriken_blade_0",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0265,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "konan_paper_shuriken_blade_1",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0432,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1385
+    },
+    {
+      "name": "konan_paper_shuriken_blade_2",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.048,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "konan_paper_shuriken_blade_3",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0475,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1292
+    },
+    {
+      "name": "konan_paper_shuriken_signature_0",
+      "from": [
+        1.1455,
+        -0.2556,
+        -0.1136
+      ],
+      "size": [
+        0.0848,
+        0.1249,
+        0.0848
+      ],
+      "pivot": [
+        0.0,
+        -0.2556,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        146.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.532,
+      "amplitude": 0.0,
+      "phase": -0.06,
+      "emissive_only": true,
+      "birth": 0.1589,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "konan_paper_shuriken_signature_1",
+      "from": [
+        -0.2106,
+        -0.2143,
+        1.1222
+      ],
+      "size": [
+        0.1159,
+        0.2205,
+        0.1159
+      ],
+      "pivot": [
+        0.0,
+        -0.2143,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        128.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.776,
+      "amplitude": 0.0,
+      "phase": 1.699,
+      "emissive_only": true,
+      "birth": 0.1884,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "konan_paper_shuriken_signature_2",
+      "from": [
+        -1.2541,
+        0.6164,
+        -0.0829
+      ],
+      "size": [
+        0.1285,
+        0.1486,
+        0.1285
+      ],
+      "pivot": [
+        0.0,
+        0.6164,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        145.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.939,
+      "amplitude": 0.0,
+      "phase": 3.157,
+      "emissive_only": true,
+      "birth": 0.1811,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.1356
+    },
+    {
+      "name": "konan_paper_shuriken_signature_3",
+      "from": [
+        -0.0874,
+        -0.2459,
+        -1.2822
+      ],
+      "size": [
+        0.1845,
+        0.3038,
+        0.1845
+      ],
+      "pivot": [
+        0.0,
+        -0.2459,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        149.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.536,
+      "amplitude": 0.0,
+      "phase": 4.716,
+      "emissive_only": true,
+      "birth": 0.2158,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.1186
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "konohamaru_sarutobi_ates_stili_alev_bombasi",
+  "npc": "konohamaru_sarutobi",
+  "technique": "Ates Stili: Alev Bombasi",
+  "kind": "PROJECTILE",
+  "theme": "FIRE",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.707,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/konohamaru_sarutobi.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0245,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.1178
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.012,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.114
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0075,
+      "death": 1.0,
+      "fade_in": 0.1018,
+      "fade_out": 0.1009
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0177,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.0931
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0324,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.153
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0229,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1569
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1048
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0301,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.0856
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0253,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.0932
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.032,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.1221
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.049,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0427,
+      "death": 1.0,
+      "fade_in": 0.0848,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0524,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0567,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0674,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0458,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.11
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0568,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0757,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0771,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.1012
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0701,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1007
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0748,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0854,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0835,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1554
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0769,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.1276
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0737,
+      "death": 1.0,
+      "fade_in": 0.0791,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.076,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.129
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0892,
+      "death": 1.0,
+      "fade_in": 0.0817,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0912,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0861,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1205
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0947,
+      "death": 1.0,
+      "fade_in": 0.0622,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_signature_0",
+      "from": [
+        0.9409,
+        0.7939,
+        0.0145
+      ],
+      "size": [
+        0.1503,
+        0.2644,
+        0.1503
+      ],
+      "pivot": [
+        0.0,
+        0.7939,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        160.0,
+        -8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.716,
+      "amplitude": 0.0,
+      "phase": 0.088,
+      "emissive_only": true,
+      "birth": 0.2087,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_signature_1",
+      "from": [
+        -0.1272,
+        0.8266,
+        0.9754
+      ],
+      "size": [
+        0.0818,
+        0.1785,
+        0.0818
+      ],
+      "pivot": [
+        0.0,
+        0.8266,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        20.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.94,
+      "amplitude": 0.0,
+      "phase": 1.655,
+      "emissive_only": true,
+      "birth": 0.1923,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1187
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_signature_2",
+      "from": [
+        -1.0998,
+        0.3693,
+        -0.2175
+      ],
+      "size": [
+        0.1762,
+        0.3146,
+        0.1762
+      ],
+      "pivot": [
+        0.0,
+        0.3693,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        166.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.019,
+      "amplitude": 0.0,
+      "phase": 3.269,
+      "emissive_only": true,
+      "birth": 0.1984,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.0829
+    },
+    {
+      "name": "konohamaru_sarutobi_ates_stili_alev_bombasi_signature_3",
+      "from": [
+        -0.1392,
+        0.4912,
+        -1.1018
+      ],
+      "size": [
+        0.1667,
+        0.27,
+        0.1667
+      ],
+      "pivot": [
+        0.0,
+        0.4912,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        153.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.29,
+      "amplitude": 0.0,
+      "phase": 4.658,
+      "emissive_only": true,
+      "birth": 0.1992,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.1297
+    }
+  ]
+}

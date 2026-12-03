@@ -1,0 +1,253 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.hand_seals",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          1,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "right_arm",
+          "pivot": [
+            5,
+            22,
+            0
+          ]
+        },
+        {
+          "name": "right_palm",
+          "parent": "right_arm",
+          "pivot": [
+            5,
+            14.65,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.5,
+                13.25,
+                -1.35
+              ],
+              "size": [
+                3,
+                1.8,
+                2.7
+              ],
+              "uv": [
+                40,
+                28
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_thumb",
+          "parent": "right_palm",
+          "pivot": [
+            3.35,
+            13.85,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                2.85,
+                12.2,
+                -0.625
+              ],
+              "size": [
+                1,
+                1.65,
+                1.25
+              ],
+              "uv": [
+                44,
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_index",
+          "parent": "right_palm",
+          "pivot": [
+            4.2,
+            13.35,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.56,
+                11.3,
+                -0.75
+              ],
+              "size": [
+                1.28,
+                2.05,
+                1.5
+              ],
+              "uv": [
+                44,
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_middle",
+          "parent": "right_palm",
+          "pivot": [
+            5.8,
+            13.35,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.16,
+                11.3,
+                -0.75
+              ],
+              "size": [
+                1.28,
+                2.05,
+                1.5
+              ],
+              "uv": [
+                44,
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "pivot": [
+            -5,
+            22,
+            0
+          ]
+        },
+        {
+          "name": "left_palm",
+          "parent": "left_arm",
+          "pivot": [
+            -5,
+            14.65,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.5,
+                13.25,
+                -1.35
+              ],
+              "size": [
+                3,
+                1.8,
+                2.7
+              ],
+              "uv": [
+                32,
+                57
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_thumb",
+          "parent": "left_palm",
+          "pivot": [
+            -3.35,
+            13.85,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.85,
+                12.2,
+                -0.625
+              ],
+              "size": [
+                1,
+                1.65,
+                1.25
+              ],
+              "uv": [
+                36,
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_index",
+          "parent": "left_palm",
+          "pivot": [
+            -4.2,
+            13.35,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.84,
+                11.3,
+                -0.75
+              ],
+              "size": [
+                1.28,
+                2.05,
+                1.5
+              ],
+              "uv": [
+                36,
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_middle",
+          "parent": "left_palm",
+          "pivot": [
+            -5.8,
+            13.35,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6.4399999999999995,
+                11.3,
+                -0.75
+              ],
+              "size": [
+                1.28,
+                2.05,
+                1.5
+              ],
+              "uv": [
+                36,
+                60
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

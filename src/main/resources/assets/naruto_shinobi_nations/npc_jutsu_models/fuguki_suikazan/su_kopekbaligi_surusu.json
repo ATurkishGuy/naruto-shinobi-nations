@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "fuguki_suikazan_su_kopekbaligi_surusu",
+  "npc": "fuguki_suikazan",
+  "technique": "Su Kopekbaligi Surusu",
+  "kind": "SUMMON",
+  "theme": "WATER",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/fuguki_suikazan.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0169,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1025
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0101,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.046,
+      "death": 1.0,
+      "fade_in": 0.0773,
+      "fade_out": 0.1336
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0655,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0814,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.1164
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0937,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.1407
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_signature_0",
+      "from": [
+        0.9074,
+        0.3993,
+        -0.1589
+      ],
+      "size": [
+        0.1805,
+        0.4017,
+        0.1805
+      ],
+      "pivot": [
+        0.0,
+        0.3993,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        75.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.212,
+      "amplitude": 0.0,
+      "phase": -0.069,
+      "emissive_only": true,
+      "birth": 0.1829,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.095
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_signature_1",
+      "from": [
+        0.0246,
+        0.2585,
+        0.9516
+      ],
+      "size": [
+        0.0918,
+        0.184,
+        0.0918
+      ],
+      "pivot": [
+        0.0,
+        0.2585,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        105.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.351,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.1783,
+      "death": 1.0,
+      "fade_in": 0.0687,
+      "fade_out": 0.0856
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_signature_2",
+      "from": [
+        -1.0636,
+        0.9884,
+        0.094
+      ],
+      "size": [
+        0.1571,
+        0.2437,
+        0.1571
+      ],
+      "pivot": [
+        0.0,
+        0.9884,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        140.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.099,
+      "amplitude": 0.0,
+      "phase": 2.968,
+      "emissive_only": true,
+      "birth": 0.1881,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.13
+    },
+    {
+      "name": "fuguki_suikazan_su_kopekbaligi_surusu_signature_3",
+      "from": [
+        -0.1348,
+        0.826,
+        -1.0771
+      ],
+      "size": [
+        0.1573,
+        0.2332,
+        0.1573
+      ],
+      "pivot": [
+        0.0,
+        0.826,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        115.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.055,
+      "amplitude": 0.0,
+      "phase": 4.656,
+      "emissive_only": true,
+      "birth": 0.2132,
+      "death": 1.0,
+      "fade_in": 0.0643,
+      "fade_out": 0.1594
+    }
+  ]
+}

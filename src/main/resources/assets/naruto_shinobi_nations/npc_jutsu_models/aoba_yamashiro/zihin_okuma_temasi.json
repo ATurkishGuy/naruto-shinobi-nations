@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "aoba_yamashiro_zihin_okuma_temasi",
+  "npc": "aoba_yamashiro",
+  "technique": "Zihin Okuma Temasi",
+  "kind": "STATUS",
+  "theme": "MIND",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.936,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/aoba_yamashiro.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_0",
+      "from": [
+        -0.2384,
+        -0.53,
+        0.2564
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        7.677,
+        -63.0,
+        10.473
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.001,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1338
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_1",
+      "from": [
+        -0.965,
+        -0.31,
+        -0.2984
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        11.519,
+        -200.0,
+        -0.561
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0191,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1219
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_2",
+      "from": [
+        0.2796,
+        -0.09,
+        -0.397
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -4.408,
+        -337.0,
+        5.576
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.0908
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_3",
+      "from": [
+        -0.8023,
+        0.13,
+        0.7587
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        6.322,
+        -114.0,
+        -11.263
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0301,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_4",
+      "from": [
+        -0.7846,
+        0.35,
+        -1.159
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        6.972,
+        -251.0,
+        5.481
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1098
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_5",
+      "from": [
+        0.7278,
+        0.57,
+        0.5103
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        6.39,
+        -28.0,
+        -21.19
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0269,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_6",
+      "from": [
+        -1.8496,
+        0.79,
+        0.2831
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -4.398,
+        -165.0,
+        -9.196
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0482,
+      "death": 1.0,
+      "fade_in": 0.0606,
+      "fade_out": 0.0821
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_impact_trail_7",
+      "from": [
+        0.4597,
+        1.01,
+        -1.5078
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        12.078,
+        -302.0,
+        18.947
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0528,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1082
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0043,
+      "death": 1.0,
+      "fade_in": 0.0795,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1512,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.0917
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1686,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.0806
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1583,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.119
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1436,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.0804
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1489,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1054
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1558,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1905,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1707,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.0918
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1705,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2096,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.0913
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2031,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.1087
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2112,
+      "death": 1.0,
+      "fade_in": 0.0608,
+      "fade_out": 0.0873
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_signature_0",
+      "from": [
+        0.9048,
+        0.8202,
+        0.0913
+      ],
+      "size": [
+        0.1607,
+        0.2261,
+        0.1607
+      ],
+      "pivot": [
+        0.0,
+        0.8202,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        145.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.404,
+      "amplitude": 0.0,
+      "phase": 0.173,
+      "emissive_only": true,
+      "birth": 0.1935,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.1192
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_signature_1",
+      "from": [
+        -0.6412,
+        -0.268,
+        0.7529
+      ],
+      "size": [
+        0.1263,
+        0.2532,
+        0.1263
+      ],
+      "pivot": [
+        0.0,
+        -0.268,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        155.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.708,
+      "amplitude": 0.0,
+      "phase": 2.187,
+      "emissive_only": true,
+      "birth": 0.2034,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "aoba_yamashiro_zihin_okuma_temasi_signature_2",
+      "from": [
+        -0.4727,
+        -0.0306,
+        -1.0002
+      ],
+      "size": [
+        0.1607,
+        0.2276,
+        0.1607
+      ],
+      "pivot": [
+        0.0,
+        -0.0306,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        175.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.114,
+      "amplitude": 0.0,
+      "phase": 4.309,
+      "emissive_only": true,
+      "birth": 0.2007,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.0955
+    }
+  ]
+}

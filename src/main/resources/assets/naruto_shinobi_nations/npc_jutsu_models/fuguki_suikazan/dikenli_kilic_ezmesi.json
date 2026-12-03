@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "fuguki_suikazan_dikenli_kilic_ezmesi",
+  "npc": "fuguki_suikazan",
+  "technique": "Dikenli Kilic Ezmesi",
+  "kind": "AREA",
+  "theme": "WATER",
+  "blueprint": "layered_world_domain",
+  "scale": 1.081,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/fuguki_suikazan.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0207,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0081,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0202,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1176
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0357,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1353
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.022,
+      "death": 1.0,
+      "fade_in": 0.0715,
+      "fade_out": 0.0927
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0339,
+      "death": 1.0,
+      "fade_in": 0.0578,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0545,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.1267
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0364,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.1192
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0432,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0563,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.1539
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0747,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0633,
+      "death": 1.0,
+      "fade_in": 0.058,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.39,
+        0.0
+      ],
+      "rotation": [
+        -8.016,
+        154.598,
+        2.205
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0646,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.132
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.67,
+        0.4075
+      ],
+      "rotation": [
+        7.701,
+        13.015,
+        -2.136
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0677,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.32,
+        1.0905
+      ],
+      "rotation": [
+        -6.13,
+        114.534,
+        0.44
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0762,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.6,
+        1.8658
+      ],
+      "rotation": [
+        4.579,
+        34.208,
+        9.046
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.078,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        0.9694
+      ],
+      "rotation": [
+        -11.075,
+        59.782,
+        -5.854
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.095,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1271
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.53,
+        1.3366
+      ],
+      "rotation": [
+        0.923,
+        152.493,
+        2.603
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.1049,
+      "death": 1.0,
+      "fade_in": 0.0765,
+      "fade_out": 0.1494
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.18,
+        1.3605
+      ],
+      "rotation": [
+        -7.039,
+        27.187,
+        -10.968
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.107,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.0897
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.46,
+        0.3344
+      ],
+      "rotation": [
+        -9.806,
+        120.748,
+        -0.149
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.1132,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.74,
+        0.0
+      ],
+      "rotation": [
+        -4.417,
+        52.466,
+        -7.667
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.1207,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.0969
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.39,
+        -0.6998
+      ],
+      "rotation": [
+        8.081,
+        90.568,
+        -6.424
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.1207,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.67,
+        -0.5504
+      ],
+      "rotation": [
+        -0.022,
+        84.593,
+        -9.517
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.1309,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.32,
+        -1.1602
+      ],
+      "rotation": [
+        -5.692,
+        179.318,
+        -6.51
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1192,
+      "death": 1.0,
+      "fade_in": 0.1057,
+      "fade_out": 0.1364
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.6,
+        -1.7331
+      ],
+      "rotation": [
+        -1.352,
+        140.797,
+        -2.082
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1361,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.25,
+        -0.631
+      ],
+      "rotation": [
+        -8.625,
+        154.128,
+        -8.969
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.1364,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.1241
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.53,
+        -0.8205
+      ],
+      "rotation": [
+        -3.338,
+        149.849,
+        -9.04
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.133,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.0988
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.18,
+        -0.6267
+      ],
+      "rotation": [
+        -7.81,
+        138.566,
+        -10.429
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1595,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.155
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_signature_0",
+      "from": [
+        1.7991,
+        0.2136,
+        -0.3069
+      ],
+      "size": [
+        0.1765,
+        0.4069,
+        0.1765
+      ],
+      "pivot": [
+        0.0,
+        0.2136,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        156.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.838,
+      "amplitude": 0.0,
+      "phase": -0.115,
+      "emissive_only": true,
+      "birth": 0.2235,
+      "death": 1.0,
+      "fade_in": 0.0954,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_signature_1",
+      "from": [
+        -0.1853,
+        -0.2745,
+        1.8224
+      ],
+      "size": [
+        0.1487,
+        0.2387,
+        0.1487
+      ],
+      "pivot": [
+        0.0,
+        -0.2745,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        7.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.959,
+      "amplitude": 0.0,
+      "phase": 1.629,
+      "emissive_only": true,
+      "birth": 0.2,
+      "death": 1.0,
+      "fade_in": 0.0651,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_signature_2",
+      "from": [
+        -1.9902,
+        -0.3309,
+        -0.0627
+      ],
+      "size": [
+        0.1808,
+        0.2479,
+        0.1808
+      ],
+      "pivot": [
+        0.0,
+        -0.3309,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        84.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.418,
+      "amplitude": 0.0,
+      "phase": 3.127,
+      "emissive_only": true,
+      "birth": 0.207,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "fuguki_suikazan_dikenli_kilic_ezmesi_signature_3",
+      "from": [
+        -0.3634,
+        0.4888,
+        -1.9633
+      ],
+      "size": [
+        0.168,
+        0.2047,
+        0.168
+      ],
+      "pivot": [
+        0.0,
+        0.4888,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        140.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.989,
+      "amplitude": 0.0,
+      "phase": 4.565,
+      "emissive_only": true,
+      "birth": 0.2227,
+      "death": 1.0,
+      "fade_in": 0.0821,
+      "fade_out": 0.1437
+    }
+  ]
+}

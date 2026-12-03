@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "torune_aburame_bocek_kabuk_kacisi",
+  "npc": "torune_aburame",
+  "technique": "Bocek Kabuk Kacisi",
+  "kind": "TELEPORT",
+  "theme": "INSECT",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.342,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/torune_aburame.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0242,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.0931
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0161,
+      "death": 1.0,
+      "fade_in": 0.1079,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.1445
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0265,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1216
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0252,
+      "death": 1.0,
+      "fade_in": 0.0785,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0294,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.132
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0225,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.0988
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0406,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.1327
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0471,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0476,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1279
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0328,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.1168
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0508,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0467,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.088
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0457,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.055,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.1102
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0559,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1535
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0585,
+      "death": 1.0,
+      "fade_in": 0.105,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0528,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.119
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0552,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1502
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0773,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0766,
+      "death": 1.0,
+      "fade_in": 0.0901,
+      "fade_out": 0.0886
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0711,
+      "death": 1.0,
+      "fade_in": 0.0592,
+      "fade_out": 0.129
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0707,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.088,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1457
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.017,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.0921
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0179,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0099,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.105
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0035,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.1428
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0244,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.1035
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0086,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0216,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.145
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_signature_0",
+      "from": [
+        1.2628,
+        -0.2953,
+        -0.1278
+      ],
+      "size": [
+        0.173,
+        0.3797,
+        0.173
+      ],
+      "pivot": [
+        0.0,
+        -0.2953,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        96.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.515,
+      "amplitude": 0.0,
+      "phase": -0.031,
+      "emissive_only": true,
+      "birth": 0.2263,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_signature_1",
+      "from": [
+        -0.2088,
+        0.0191,
+        1.2901
+      ],
+      "size": [
+        0.1012,
+        0.192,
+        0.1012
+      ],
+      "pivot": [
+        0.0,
+        0.0191,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        24.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.885,
+      "amplitude": 0.0,
+      "phase": 1.688,
+      "emissive_only": true,
+      "birth": 0.2067,
+      "death": 1.0,
+      "fade_in": 0.096,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_signature_2",
+      "from": [
+        -1.3948,
+        1.0047,
+        -0.0302
+      ],
+      "size": [
+        0.0898,
+        0.1722,
+        0.0898
+      ],
+      "pivot": [
+        0.0,
+        1.0047,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        152.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.732,
+      "amplitude": 0.0,
+      "phase": 3.131,
+      "emissive_only": true,
+      "birth": 0.2085,
+      "death": 1.0,
+      "fade_in": 0.0946,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "torune_aburame_bocek_kabuk_kacisi_signature_3",
+      "from": [
+        -0.3126,
+        -0.2234,
+        -1.4045
+      ],
+      "size": [
+        0.151,
+        0.2188,
+        0.151
+      ],
+      "pivot": [
+        0.0,
+        -0.2234,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        83.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.077,
+      "amplitude": 0.0,
+      "phase": 4.536,
+      "emissive_only": true,
+      "birth": 0.2154,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.0916
+    }
+  ]
+}

@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "tsume_inuzuka_koku_soku_ulumasi",
+  "npc": "tsume_inuzuka",
+  "technique": "Koku Soku Ulumasi",
+  "kind": "AREA",
+  "theme": "CHAKRA",
+  "blueprint": "layered_world_domain",
+  "scale": 1.081,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tsume_inuzuka.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0225,
+      "death": 1.0,
+      "fade_in": 0.0977,
+      "fade_out": 0.1565
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.137
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.0848,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0381,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0384,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1364
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.087
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.033,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0501,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1031
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0473,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1156
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0594,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.0897
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.069,
+      "death": 1.0,
+      "fade_in": 0.1086,
+      "fade_out": 0.1386
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0695,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.104
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.39,
+        0.0
+      ],
+      "rotation": [
+        -9.003,
+        5.553,
+        7.194
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0823,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1015
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.67,
+        0.4075
+      ],
+      "rotation": [
+        -2.011,
+        84.695,
+        10.655
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0866,
+      "death": 1.0,
+      "fade_in": 0.1097,
+      "fade_out": 0.1009
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.32,
+        1.0905
+      ],
+      "rotation": [
+        -0.819,
+        69.045,
+        -2.807
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0807,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.0838
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.6,
+        1.8658
+      ],
+      "rotation": [
+        4.757,
+        108.682,
+        9.713
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0927,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.0971
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        0.9694
+      ],
+      "rotation": [
+        -3.701,
+        105.503,
+        -9.454
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0905,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.53,
+        1.3366
+      ],
+      "rotation": [
+        -9.255,
+        8.21,
+        -3.132
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0908,
+      "death": 1.0,
+      "fade_in": 0.1028,
+      "fade_out": 0.126
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.18,
+        1.3605
+      ],
+      "rotation": [
+        -5.646,
+        85.554,
+        -7.58
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.0915,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.46,
+        0.3344
+      ],
+      "rotation": [
+        11.834,
+        65.611,
+        6.261
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.12,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.74,
+        0.0
+      ],
+      "rotation": [
+        -10.283,
+        39.002,
+        -11.078
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.1208,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.39,
+        -0.6998
+      ],
+      "rotation": [
+        3.679,
+        176.032,
+        6.446
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.1152,
+      "death": 1.0,
+      "fade_in": 0.0841,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.67,
+        -0.5504
+      ],
+      "rotation": [
+        -0.112,
+        88.822,
+        4.587
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.1218,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.32,
+        -1.1602
+      ],
+      "rotation": [
+        -8.865,
+        127.666,
+        -11.055
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1355,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.6,
+        -1.7331
+      ],
+      "rotation": [
+        -0.882,
+        129.689,
+        -7.784
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.142,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.0898
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.25,
+        -0.631
+      ],
+      "rotation": [
+        4.472,
+        66.555,
+        11.153
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.1323,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.0814
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.53,
+        -0.8205
+      ],
+      "rotation": [
+        2.152,
+        128.243,
+        0.768
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.1448,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.11
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.18,
+        -0.6267
+      ],
+      "rotation": [
+        -2.207,
+        163.12,
+        6.237
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1354,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_signature_0",
+      "from": [
+        1.809,
+        0.2078,
+        0.0055
+      ],
+      "size": [
+        0.1774,
+        0.4124,
+        0.1774
+      ],
+      "pivot": [
+        0.0,
+        0.2078,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        48.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.626,
+      "amplitude": 0.0,
+      "phase": 0.05,
+      "emissive_only": true,
+      "birth": 0.1871,
+      "death": 1.0,
+      "fade_in": 0.0744,
+      "fade_out": 0.1062
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_signature_1",
+      "from": [
+        0.0628,
+        0.6319,
+        1.8129
+      ],
+      "size": [
+        0.1632,
+        0.2657,
+        0.1632
+      ],
+      "pivot": [
+        0.0,
+        0.6319,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        175.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.275,
+      "amplitude": 0.0,
+      "phase": 1.495,
+      "emissive_only": true,
+      "birth": 0.2135,
+      "death": 1.0,
+      "fade_in": 0.0767,
+      "fade_out": 0.123
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_signature_2",
+      "from": [
+        -1.967,
+        0.6222,
+        -0.3046
+      ],
+      "size": [
+        0.1606,
+        0.3171,
+        0.1606
+      ],
+      "pivot": [
+        0.0,
+        0.6222,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        149.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.819,
+      "amplitude": 0.0,
+      "phase": 3.26,
+      "emissive_only": true,
+      "birth": 0.2191,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.151
+    },
+    {
+      "name": "tsume_inuzuka_koku_soku_ulumasi_signature_3",
+      "from": [
+        -0.1417,
+        0.0049,
+        -1.9819
+      ],
+      "size": [
+        0.1656,
+        0.3327,
+        0.1656
+      ],
+      "pivot": [
+        0.0,
+        0.0049,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        137.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.829,
+      "amplitude": 0.0,
+      "phase": 4.681,
+      "emissive_only": true,
+      "birth": 0.2263,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.0922
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "format": 2,
+  "asset": "seiran_ketsuryu_kizil_golem",
+  "npc": "seiran_ketsuryu",
+  "technique": "Kizil Golem",
+  "kind": "SUMMON",
+  "theme": "EARTH",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/seiran_ketsuryu.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "seiran_ketsuryu_kizil_golem_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0141,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0047,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.129
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0365,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1049
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0684,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0758,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.1086
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0783,
+      "death": 1.0,
+      "fade_in": 0.1075,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_signature_0",
+      "from": [
+        0.9001,
+        0.9667,
+        0.041
+      ],
+      "size": [
+        0.1823,
+        0.2613,
+        0.1823
+      ],
+      "pivot": [
+        0.0,
+        0.9667,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        157.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.04,
+      "amplitude": 0.0,
+      "phase": 0.133,
+      "emissive_only": true,
+      "birth": 0.1563,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.0834
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_signature_1",
+      "from": [
+        0.1933,
+        -0.2356,
+        0.9072
+      ],
+      "size": [
+        0.1203,
+        0.2848,
+        0.1203
+      ],
+      "pivot": [
+        0.0,
+        -0.2356,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        82.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.009,
+      "amplitude": 0.0,
+      "phase": 1.315,
+      "emissive_only": true,
+      "birth": 0.1766,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_signature_2",
+      "from": [
+        -0.9136,
+        0.2872,
+        0.4788
+      ],
+      "size": [
+        0.1876,
+        0.3467,
+        0.1876
+      ],
+      "pivot": [
+        0.0,
+        0.2872,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        72.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.105,
+      "amplitude": 0.0,
+      "phase": 2.532,
+      "emissive_only": true,
+      "birth": 0.187,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.1279
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_signature_3",
+      "from": [
+        -0.7643,
+        0.5268,
+        -0.7867
+      ],
+      "size": [
+        0.1369,
+        0.1888,
+        0.1369
+      ],
+      "pivot": [
+        0.0,
+        0.5268,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        87.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.737,
+      "amplitude": 0.0,
+      "phase": 3.943,
+      "emissive_only": true,
+      "birth": 0.1898,
+      "death": 1.0,
+      "fade_in": 0.0715,
+      "fade_out": 0.1266
+    },
+    {
+      "name": "seiran_ketsuryu_kizil_golem_signature_4",
+      "from": [
+        0.1928,
+        0.0029,
+        -1.0283
+      ],
+      "size": [
+        0.1222,
+        0.1515,
+        0.1222
+      ],
+      "pivot": [
+        0.0,
+        0.0029,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        84.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.235,
+      "amplitude": 0.0,
+      "phase": 4.969,
+      "emissive_only": true,
+      "birth": 0.2129,
+      "death": 1.0,
+      "fade_in": 0.0581,
+      "fade_out": 0.1463
+    }
+  ]
+}

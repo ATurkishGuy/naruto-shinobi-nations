@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "karui_lightning_slash",
+  "npc": "karui",
+  "technique": "Lightning Slash",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.783,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/karui.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "karui_lightning_slash_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0238,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1225
+    },
+    {
+      "name": "karui_lightning_slash_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0369,
+      "death": 1.0,
+      "fade_in": 0.0567,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "karui_lightning_slash_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0344,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.0835
+    },
+    {
+      "name": "karui_lightning_slash_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.06,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "karui_lightning_slash_signature_0",
+      "from": [
+        1.0092,
+        0.4909,
+        -0.2029
+      ],
+      "size": [
+        0.0995,
+        0.1115,
+        0.0995
+      ],
+      "pivot": [
+        0.0,
+        0.4909,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        5.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.476,
+      "amplitude": 0.0,
+      "phase": -0.144,
+      "emissive_only": true,
+      "birth": 0.1873,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1069
+    },
+    {
+      "name": "karui_lightning_slash_signature_1",
+      "from": [
+        -0.6656,
+        -0.3319,
+        0.8187
+      ],
+      "size": [
+        0.1409,
+        0.2943,
+        0.1409
+      ],
+      "pivot": [
+        0.0,
+        -0.3319,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        116.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.006,
+      "amplitude": 0.0,
+      "phase": 2.161,
+      "emissive_only": true,
+      "birth": 0.1905,
+      "death": 1.0,
+      "fade_in": 0.09,
+      "fade_out": 0.0874
+    },
+    {
+      "name": "karui_lightning_slash_signature_2",
+      "from": [
+        -0.6226,
+        0.1428,
+        -1.0224
+      ],
+      "size": [
+        0.1855,
+        0.401,
+        0.1855
+      ],
+      "pivot": [
+        0.0,
+        0.1428,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        55.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.095,
+      "amplitude": 0.0,
+      "phase": 4.194,
+      "emissive_only": true,
+      "birth": 0.2192,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.0923
+    }
+  ]
+}

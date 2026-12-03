@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "yugito_nii_claw",
+  "npc": "yugito_nii",
+  "technique": "Claw",
+  "kind": "COMBO",
+  "theme": "FIRE",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.735,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/yugito_nii.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "yugito_nii_claw_impact_trail_0",
+      "from": [
+        -0.7207,
+        -0.53,
+        0.2195
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        7.25,
+        -127.0,
+        -11.592
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0158,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_1",
+      "from": [
+        -0.5406,
+        -0.31,
+        -0.6768
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        11.655,
+        -264.0,
+        -16.188
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0209,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.1492
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_2",
+      "from": [
+        0.0936,
+        -0.09,
+        0.3986
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -6.417,
+        -41.0,
+        -18.957
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_3",
+      "from": [
+        -1.4194,
+        0.13,
+        -0.0672
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        1.46,
+        -178.0,
+        -16.21
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0351,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.1278
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_4",
+      "from": [
+        0.312,
+        0.35,
+        -0.892
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.431,
+        -315.0,
+        -2.487
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0321,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_5",
+      "from": [
+        -0.5254,
+        0.57,
+        1.1992
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        4.907,
+        -92.0,
+        14.607
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0256,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.0956
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_6",
+      "from": [
+        -1.451,
+        0.79,
+        -1.217
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -7.099,
+        -229.0,
+        12.64
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0244,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.155
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_7",
+      "from": [
+        1.1709,
+        1.01,
+        0.0735
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -3.624,
+        -6.0,
+        21.954
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0292,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.1327
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_8",
+      "from": [
+        -1.9495,
+        1.23,
+        1.0073
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        8.346,
+        -143.0,
+        17.041
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0478,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1006
+    },
+    {
+      "name": "yugito_nii_claw_impact_trail_9",
+      "from": [
+        -0.1292,
+        1.45,
+        -2.0893
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        8.399,
+        -280.0,
+        2.307
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.0867
+    },
+    {
+      "name": "yugito_nii_claw_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0029,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.0881
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1595,
+      "death": 1.0,
+      "fade_in": 0.0872,
+      "fade_out": 0.1267
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1465,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1089
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1568,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1793,
+      "death": 1.0,
+      "fade_in": 0.11,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1675,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1615,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1792,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.1127
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.184,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.1083
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1904,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2076,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.1544
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1933,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "yugito_nii_claw_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1805,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1307
+    },
+    {
+      "name": "yugito_nii_claw_signature_0",
+      "from": [
+        0.9031,
+        0.5888,
+        -0.0211
+      ],
+      "size": [
+        0.1885,
+        0.3844,
+        0.1885
+      ],
+      "pivot": [
+        0.0,
+        0.5888,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        30.0,
+        -14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.122,
+      "amplitude": 0.0,
+      "phase": 0.073,
+      "emissive_only": true,
+      "birth": 0.1874,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.1194
+    },
+    {
+      "name": "yugito_nii_claw_signature_1",
+      "from": [
+        0.1244,
+        1.0358,
+        0.934
+      ],
+      "size": [
+        0.1012,
+        0.2248,
+        0.1012
+      ],
+      "pivot": [
+        0.0,
+        1.0358,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        59.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.152,
+      "amplitude": 0.0,
+      "phase": 1.395,
+      "emissive_only": true,
+      "birth": 0.2247,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "yugito_nii_claw_signature_2",
+      "from": [
+        -1.0456,
+        -0.0764,
+        -0.0572
+      ],
+      "size": [
+        0.0914,
+        0.21,
+        0.0914
+      ],
+      "pivot": [
+        0.0,
+        -0.0764,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        48.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.84,
+      "amplitude": 0.0,
+      "phase": 3.153,
+      "emissive_only": true,
+      "birth": 0.2041,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1444
+    },
+    {
+      "name": "yugito_nii_claw_signature_3",
+      "from": [
+        -0.2312,
+        0.0478,
+        -1.0602
+      ],
+      "size": [
+        0.1456,
+        0.335,
+        0.1456
+      ],
+      "pivot": [
+        0.0,
+        0.0478,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        43.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.962,
+      "amplitude": 0.0,
+      "phase": 4.553,
+      "emissive_only": true,
+      "birth": 0.2262,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.152
+    }
+  ]
+}

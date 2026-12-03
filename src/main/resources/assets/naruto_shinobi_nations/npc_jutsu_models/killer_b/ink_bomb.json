@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "killer_b_ink_bomb",
+  "npc": "killer_b",
+  "technique": "Ink Bomb",
+  "kind": "PROJECTILE",
+  "theme": "SHADOW",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.656,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/killer_b.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "killer_b_ink_bomb_core",
+      "from": [
+        -0.68,
+        -0.68,
+        -0.68
+      ],
+      "size": [
+        1.36,
+        1.36,
+        1.36
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.0954
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_0",
+      "from": [
+        0.81,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0239,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.1134
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_1",
+      "from": [
+        0.6477,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0062,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.1293
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_2",
+      "from": [
+        0.2227,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0552,
+      "fade_out": 0.0886
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_3",
+      "from": [
+        -0.3027,
+        -0.04,
+        0.5734
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0157,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_4",
+      "from": [
+        -0.7277,
+        -0.04,
+        0.2646
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0253,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.1201
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_5",
+      "from": [
+        -0.89,
+        -0.04,
+        -0.235
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.0918
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_6",
+      "from": [
+        -0.7277,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0404,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.0873
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_7",
+      "from": [
+        -0.3027,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0975,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_8",
+      "from": [
+        0.2227,
+        -0.04,
+        -1.0434
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0281,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.1379
+    },
+    {
+      "name": "killer_b_ink_bomb_equator_9",
+      "from": [
+        0.6477,
+        -0.04,
+        -0.7346
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.47
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0525,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1485
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_0",
+      "from": [
+        0.5806,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0529,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_1",
+      "from": [
+        0.4273,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0549,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_2",
+      "from": [
+        0.0261,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0509,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.141
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_3",
+      "from": [
+        -0.4698,
+        0.7281,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.056,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1511
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_4",
+      "from": [
+        -0.871,
+        0.4366,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0557,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1239
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_5",
+      "from": [
+        -1.0242,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0523,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_6",
+      "from": [
+        -0.871,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0645,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1067
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_7",
+      "from": [
+        -0.4698,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0565,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_8",
+      "from": [
+        0.0261,
+        -0.7981,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0758,
+      "death": 1.0,
+      "fade_in": 0.0743,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "killer_b_ink_bomb_meridian_9",
+      "from": [
+        0.4273,
+        -0.5066,
+        -0.035
+      ],
+      "size": [
+        0.4437,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0676,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1557
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_0",
+      "from": [
+        -0.03,
+        0.5412,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0828,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.0977
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_1",
+      "from": [
+        -0.03,
+        0.3984,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0765,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_2",
+      "from": [
+        -0.03,
+        0.0244,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0743,
+      "death": 1.0,
+      "fade_in": 0.0651,
+      "fade_out": 0.1241
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_3",
+      "from": [
+        -0.03,
+        -0.4379,
+        0.6814
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0769,
+      "death": 1.0,
+      "fade_in": 0.0848,
+      "fade_out": 0.0881
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_4",
+      "from": [
+        -0.03,
+        -0.8119,
+        0.4097
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0762,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_5",
+      "from": [
+        -0.03,
+        -0.9548,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0757,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.1057
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_6",
+      "from": [
+        -0.03,
+        -0.8119,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0985,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.1199
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_7",
+      "from": [
+        -0.03,
+        -0.4379,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0781,
+      "death": 1.0,
+      "fade_in": 0.061,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_8",
+      "from": [
+        -0.03,
+        0.0244,
+        -0.7414
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.1043,
+      "death": 1.0,
+      "fade_in": 0.1026,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "killer_b_ink_bomb_crossflow_9",
+      "from": [
+        -0.03,
+        0.3984,
+        -0.4697
+      ],
+      "size": [
+        0.06,
+        0.4136,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.0854,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.0942
+    },
+    {
+      "name": "killer_b_ink_bomb_signature_0",
+      "from": [
+        1.0868,
+        0.5369,
+        -0.2299
+      ],
+      "size": [
+        0.1122,
+        0.2534,
+        0.1122
+      ],
+      "pivot": [
+        0.0,
+        0.5369,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        37.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.867,
+      "amplitude": 0.0,
+      "phase": -0.151,
+      "emissive_only": true,
+      "birth": 0.1996,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "killer_b_ink_bomb_signature_1",
+      "from": [
+        0.3141,
+        0.5476,
+        0.9888
+      ],
+      "size": [
+        0.1862,
+        0.3195,
+        0.1862
+      ],
+      "pivot": [
+        0.0,
+        0.5476,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        70.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.641,
+      "amplitude": 0.0,
+      "phase": 1.211,
+      "emissive_only": true,
+      "birth": 0.1986,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.1294
+    },
+    {
+      "name": "killer_b_ink_bomb_signature_2",
+      "from": [
+        -0.9925,
+        0.6216,
+        0.6225
+      ],
+      "size": [
+        0.1159,
+        0.2068,
+        0.1159
+      ],
+      "pivot": [
+        0.0,
+        0.6216,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        61.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.066,
+      "amplitude": 0.0,
+      "phase": 2.512,
+      "emissive_only": true,
+      "birth": 0.196,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "killer_b_ink_bomb_signature_3",
+      "from": [
+        -1.0216,
+        1.0188,
+        -0.7009
+      ],
+      "size": [
+        0.1195,
+        0.148,
+        0.1195
+      ],
+      "pivot": [
+        0.0,
+        1.0188,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        77.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.892,
+      "amplitude": 0.0,
+      "phase": 3.73,
+      "emissive_only": true,
+      "birth": 0.2103,
+      "death": 1.0,
+      "fade_in": 0.0901,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "killer_b_ink_bomb_signature_4",
+      "from": [
+        0.2776,
+        -0.0476,
+        -1.1869
+      ],
+      "size": [
+        0.1827,
+        0.2933,
+        0.1827
+      ],
+      "pivot": [
+        0.0,
+        -0.0476,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        37.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.095,
+      "amplitude": 0.0,
+      "phase": 5.037,
+      "emissive_only": true,
+      "birth": 0.2325,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.0823
+    }
+  ]
+}

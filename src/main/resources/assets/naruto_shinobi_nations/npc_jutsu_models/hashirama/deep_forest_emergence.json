@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "hashirama_deep_forest_emergence",
+  "npc": "hashirama",
+  "technique": "Deep Forest Emergence",
+  "kind": "AREA",
+  "theme": "WOOD",
+  "blueprint": "growing_tree_root_structure",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hashirama.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "hashirama_deep_forest_emergence_trunk",
+      "from": [
+        -0.34,
+        0.0,
+        -0.34
+      ],
+      "size": [
+        0.68,
+        3.15,
+        0.68
+      ],
+      "pivot": [
+        0.0,
+        1.575,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0128,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_0",
+      "from": [
+        -0.1,
+        0.85,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        0.85
+      ],
+      "pivot": [
+        0.0,
+        0.85,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0137,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_0",
+      "from": [
+        0.51,
+        0.97,
+        -0.34
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        0.85,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_1",
+      "from": [
+        -0.1,
+        1.23,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.09
+      ],
+      "pivot": [
+        0.0,
+        1.23,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        -32.727,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1185
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_1",
+      "from": [
+        0.577,
+        1.35,
+        0.2493
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        0.917,
+        1.64,
+        0.5893
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.117
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_2",
+      "from": [
+        -0.1,
+        1.61,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.33
+      ],
+      "pivot": [
+        0.0,
+        1.61,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        -65.455,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0422,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.159
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_2",
+      "from": [
+        0.2125,
+        1.73,
+        0.8698
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        0.5525,
+        2.02,
+        1.2098
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0344,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.0963
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_3",
+      "from": [
+        -0.1,
+        1.99,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        0.85
+      ],
+      "pivot": [
+        0.0,
+        1.99,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        -98.182,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.0372,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.09
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_3",
+      "from": [
+        -0.461,
+        2.11,
+        0.5013
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        -0.121,
+        2.4,
+        0.8413
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.0419,
+      "death": 1.0,
+      "fade_in": 0.1016,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_4",
+      "from": [
+        -0.1,
+        0.85,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.09
+      ],
+      "pivot": [
+        0.0,
+        0.85,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        -130.909,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0441,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_4",
+      "from": [
+        -1.0538,
+        0.97,
+        0.4838
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        -0.7138,
+        1.26,
+        0.8238
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0547,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_5",
+      "from": [
+        -0.1,
+        1.23,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.33
+      ],
+      "pivot": [
+        0.0,
+        1.23,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        -163.636,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.0564,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_5",
+      "from": [
+        -1.6161,
+        1.35,
+        0.0347
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        -1.2761,
+        1.64,
+        0.3747
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.0553,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_6",
+      "from": [
+        -0.1,
+        1.61,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        0.85
+      ],
+      "pivot": [
+        0.0,
+        1.61,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        -196.364,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0763,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1047
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_6",
+      "from": [
+        -1.1556,
+        1.73,
+        -0.5795
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        -0.8156,
+        2.02,
+        -0.2395
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0789,
+      "death": 1.0,
+      "fade_in": 0.0593,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_7",
+      "from": [
+        -0.1,
+        1.99,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.09
+      ],
+      "pivot": [
+        0.0,
+        1.99,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        -229.091,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 2.8,
+      "emissive_only": false,
+      "birth": 0.0858,
+      "death": 1.0,
+      "fade_in": 0.0949,
+      "fade_out": 0.1346
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_7",
+      "from": [
+        -1.0538,
+        2.11,
+        -1.1638
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        -0.7138,
+        2.4,
+        -0.8238
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 2.8,
+      "emissive_only": false,
+      "birth": 0.0799,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1356
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_8",
+      "from": [
+        -0.1,
+        0.85,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.33
+      ],
+      "pivot": [
+        0.0,
+        0.85,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        -261.818,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 3.2,
+      "emissive_only": false,
+      "birth": 0.0888,
+      "death": 1.0,
+      "fade_in": 0.0882,
+      "fade_out": 0.1171
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_8",
+      "from": [
+        -0.5293,
+        0.97,
+        -1.6565
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        -0.1893,
+        1.26,
+        -1.3165
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 3.2,
+      "emissive_only": false,
+      "birth": 0.1041,
+      "death": 1.0,
+      "fade_in": 0.0977,
+      "fade_out": 0.1081
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_9",
+      "from": [
+        -0.1,
+        1.23,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        0.85
+      ],
+      "pivot": [
+        0.0,
+        1.23,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        -294.545,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.0968,
+      "death": 1.0,
+      "fade_in": 0.0651,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_9",
+      "from": [
+        0.0131,
+        1.35,
+        -1.1132
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        0.3531,
+        1.64,
+        -0.7732
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.0983,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_branch_10",
+      "from": [
+        -0.1,
+        1.61,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.09
+      ],
+      "pivot": [
+        0.0,
+        1.61,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        -327.273,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 0.8,
+      "amplitude": 4.0,
+      "phase": 4.0,
+      "emissive_only": false,
+      "birth": 0.1013,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.0837
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_crown_10",
+      "from": [
+        0.577,
+        1.73,
+        -0.9293
+      ],
+      "size": [
+        0.68,
+        0.58,
+        0.68
+      ],
+      "pivot": [
+        0.917,
+        2.02,
+        -0.5893
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 0.9,
+      "amplitude": 5.0,
+      "phase": 4.0,
+      "emissive_only": false,
+      "birth": 0.1028,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1163
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_0",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0009,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.157
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_1",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_2",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0068,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.0896
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_3",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0049,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1296
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_4",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.0958
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_5",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0171,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_6",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0058,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1418
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_root_7",
+      "from": [
+        -0.1,
+        -0.06,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.18,
+        1.71
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "EXTEND_Z",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0088,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_signature_0",
+      "from": [
+        1.4308,
+        1.0827,
+        -0.2037
+      ],
+      "size": [
+        0.125,
+        0.1939,
+        0.125
+      ],
+      "pivot": [
+        0.0,
+        1.0827,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        24.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.812,
+      "amplitude": 0.0,
+      "phase": -0.094,
+      "emissive_only": true,
+      "birth": 0.2015,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1156
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_signature_1",
+      "from": [
+        0.6107,
+        0.5819,
+        1.2961
+      ],
+      "size": [
+        0.1008,
+        0.172,
+        0.1008
+      ],
+      "pivot": [
+        0.0,
+        0.5819,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        25.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.305,
+      "amplitude": 0.0,
+      "phase": 1.114,
+      "emissive_only": true,
+      "birth": 0.2089,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.081
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_signature_2",
+      "from": [
+        -1.2688,
+        0.673,
+        0.8263
+      ],
+      "size": [
+        0.11,
+        0.1212,
+        0.11
+      ],
+      "pivot": [
+        0.0,
+        0.673,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        46.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.067,
+      "amplitude": 0.0,
+      "phase": 2.514,
+      "emissive_only": true,
+      "birth": 0.2254,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1239
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_signature_3",
+      "from": [
+        -1.3796,
+        1.042,
+        -0.7922
+      ],
+      "size": [
+        0.1335,
+        0.2452,
+        0.1335
+      ],
+      "pivot": [
+        0.0,
+        1.042,
+        0.0
+      ],
+      "rotation": [
+        -15.0,
+        86.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.375,
+      "amplitude": 0.0,
+      "phase": 3.646,
+      "emissive_only": true,
+      "birth": 0.1979,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1465
+    },
+    {
+      "name": "hashirama_deep_forest_emergence_signature_4",
+      "from": [
+        0.2828,
+        -0.0913,
+        -1.5237
+      ],
+      "size": [
+        0.1289,
+        0.1799,
+        0.1289
+      ],
+      "pivot": [
+        0.0,
+        -0.0913,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        131.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.817,
+      "amplitude": 0.0,
+      "phase": 4.946,
+      "emissive_only": true,
+      "birth": 0.2141,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1557
+    }
+  ]
+}

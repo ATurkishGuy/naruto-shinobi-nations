@@ -1,0 +1,432 @@
+{
+  "format": 2,
+  "asset": "leaf_chunin_kunai_barrage",
+  "npc": "leaf_chunin",
+  "technique": "Kunai Barrage",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "weighted_kunai",
+  "scale": 0.373,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/leaf_chunin.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "leaf_chunin_kunai_barrage_handle",
+      "from": [
+        -0.1,
+        -0.1,
+        -1.15
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.18
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0132,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_blade",
+      "from": [
+        -0.26,
+        -0.06,
+        -0.02
+      ],
+      "size": [
+        0.52,
+        0.12,
+        1.35
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.655
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0259,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1158
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_0",
+      "from": [
+        0.1505,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0346,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_1",
+      "from": [
+        0.0832,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.028,
+      "death": 1.0,
+      "fade_in": 0.0621,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_2",
+      "from": [
+        -0.0795,
+        0.195,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0508,
+      "death": 1.0,
+      "fade_in": 0.0673,
+      "fade_out": 0.1041
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_3",
+      "from": [
+        -0.2421,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0426,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_4",
+      "from": [
+        -0.3095,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0744,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.1247
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_5",
+      "from": [
+        -0.2421,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0671,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_6",
+      "from": [
+        -0.0795,
+        -0.265,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0747,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_pommel_7",
+      "from": [
+        0.0832,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0985,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.1169
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_signature_0",
+      "from": [
+        0.8817,
+        1.0069,
+        -0.1075
+      ],
+      "size": [
+        0.1349,
+        0.1964,
+        0.1349
+      ],
+      "pivot": [
+        0.0,
+        1.0069,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        89.0,
+        8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.146,
+      "amplitude": 0.0,
+      "phase": -0.042,
+      "emissive_only": true,
+      "birth": 0.2187,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "leaf_chunin_kunai_barrage_signature_1",
+      "from": [
+        -1.0237,
+        -0.2013,
+        -0.1771
+      ],
+      "size": [
+        0.1576,
+        0.3743,
+        0.1576
+      ],
+      "pivot": [
+        0.0,
+        -0.2013,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        128.0,
+        -7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.63,
+      "amplitude": 0.0,
+      "phase": 3.245,
+      "emissive_only": true,
+      "birth": 0.2001,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.1517
+    }
+  ]
+}

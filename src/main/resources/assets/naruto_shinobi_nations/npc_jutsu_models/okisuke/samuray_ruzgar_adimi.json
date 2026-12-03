@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "okisuke_samuray_ruzgar_adimi",
+  "npc": "okisuke",
+  "technique": "Samuray Ruzgar Adimi",
+  "kind": "TELEPORT",
+  "theme": "WIND",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.355,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/okisuke.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0249,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0156,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1137
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0325,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.0908
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0179,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1022
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0295,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.0913
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0251,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.094
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.042,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.138
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0345,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0286,
+      "death": 1.0,
+      "fade_in": 0.0558,
+      "fade_out": 0.1271
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0505,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1591
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0611,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.043,
+      "death": 1.0,
+      "fade_in": 0.0635,
+      "fade_out": 0.1542
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0633,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.0982
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0591,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0567,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1321
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0569,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.1414
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0669,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0636,
+      "death": 1.0,
+      "fade_in": 0.0848,
+      "fade_out": 0.1069
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0755,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.0819
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0625,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0823,
+      "death": 1.0,
+      "fade_in": 0.074,
+      "fade_out": 0.1131
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0179,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0121,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1218
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.018,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.005,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1436
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0216,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.141
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0064,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.1314
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0094,
+      "death": 1.0,
+      "fade_in": 0.0832,
+      "fade_out": 0.1505
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_signature_0",
+      "from": [
+        1.3055,
+        0.236,
+        0.0044
+      ],
+      "size": [
+        0.0874,
+        0.1766,
+        0.0874
+      ],
+      "pivot": [
+        0.0,
+        0.236,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        105.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.113,
+      "amplitude": 0.0,
+      "phase": 0.036,
+      "emissive_only": true,
+      "birth": 0.2244,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.129
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_signature_1",
+      "from": [
+        -0.0799,
+        0.2801,
+        1.2922
+      ],
+      "size": [
+        0.1152,
+        0.15,
+        0.1152
+      ],
+      "pivot": [
+        0.0,
+        0.2801,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        51.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.878,
+      "amplitude": 0.0,
+      "phase": 1.587,
+      "emissive_only": true,
+      "birth": 0.2228,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_signature_2",
+      "from": [
+        -1.4042,
+        0.7129,
+        -0.1162
+      ],
+      "size": [
+        0.111,
+        0.2374,
+        0.111
+      ],
+      "pivot": [
+        0.0,
+        0.7129,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        107.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.006,
+      "amplitude": 0.0,
+      "phase": 3.187,
+      "emissive_only": true,
+      "birth": 0.2265,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "okisuke_samuray_ruzgar_adimi_signature_3",
+      "from": [
+        -0.1165,
+        -0.0515,
+        -1.3964
+      ],
+      "size": [
+        0.0962,
+        0.1436,
+        0.0962
+      ],
+      "pivot": [
+        0.0,
+        -0.0515,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        112.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.737,
+      "amplitude": 0.0,
+      "phase": 4.662,
+      "emissive_only": true,
+      "birth": 0.2069,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1014
+    }
+  ]
+}

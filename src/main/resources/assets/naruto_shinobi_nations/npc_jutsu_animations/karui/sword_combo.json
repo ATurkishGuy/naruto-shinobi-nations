@@ -1,0 +1,285 @@
+{
+  "format": 1,
+  "asset": "karui_sword_combo",
+  "material": {
+    "translucent": true,
+    "normal_alpha": 0.91,
+    "emissive_alpha": 0.76,
+    "emissive_scale": 1.014,
+    "light_mix": 0.24
+  },
+  "trail": {
+    "copies": 0,
+    "spacing": 0.46
+  },
+  "clips": {
+    "charge": {
+      "duration": 12.0,
+      "loop": false,
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "translation": [
+            0.0,
+            -0.18,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            -14.0
+          ],
+          "scale": [
+            0.04,
+            0.04,
+            0.04
+          ],
+          "alpha": 0.0
+        },
+        {
+          "time": 0.38,
+          "translation": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -8.0,
+            0.0
+          ],
+          "scale": [
+            0.4176,
+            0.4176,
+            0.4176
+          ],
+          "alpha": 0.72
+        },
+        {
+          "time": 0.78,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            4.0,
+            0.0
+          ],
+          "scale": [
+            0.7776,
+            0.7776,
+            0.7776
+          ],
+          "alpha": 1.0
+        },
+        {
+          "time": 1.0,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.72,
+            0.72,
+            0.72
+          ],
+          "alpha": 1.0
+        }
+      ]
+    },
+    "cast": {
+      "duration": 12.0,
+      "loop": false,
+      "easing": "EASE_IN_OUT",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "translation": [
+            0.0,
+            -0.06,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.18,
+            0.18,
+            0.18
+          ],
+          "alpha": 0.0
+        },
+        {
+          "time": 0.14,
+          "translation": [
+            0.0,
+            0.04,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.1,
+            1.1,
+            1.1
+          ],
+          "alpha": 1.0
+        },
+        {
+          "time": 0.3,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0
+        },
+        {
+          "time": 0.82,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "alpha": 1.0
+        },
+        {
+          "time": 1.0,
+          "translation": [
+            0.0,
+            0.027,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.88,
+            0.88,
+            0.88
+          ],
+          "alpha": 0.0
+        }
+      ]
+    },
+    "impact": {
+      "duration": 10.0,
+      "loop": false,
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            0.22,
+            0.22,
+            0.22
+          ],
+          "alpha": 1.0
+        },
+        {
+          "time": 0.22,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.12,
+            1.12,
+            1.12
+          ],
+          "alpha": 1.0
+        },
+        {
+          "time": 0.58,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            18.0,
+            0.0
+          ],
+          "scale": [
+            1.22,
+            1.22,
+            1.22
+          ],
+          "alpha": 0.62
+        },
+        {
+          "time": 1.0,
+          "translation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            34.0,
+            0.0
+          ],
+          "scale": [
+            1.45,
+            1.45,
+            1.45
+          ],
+          "alpha": 0.0
+        }
+      ]
+    }
+  }
+}

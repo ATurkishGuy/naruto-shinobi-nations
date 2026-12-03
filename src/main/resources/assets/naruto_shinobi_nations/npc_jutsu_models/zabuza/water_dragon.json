@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "zabuza_water_dragon",
+  "npc": "zabuza",
+  "technique": "Water Dragon",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "articulated_elemental_dragon",
+  "scale": 0.72,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/zabuza.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "zabuza_water_dragon_spine_0",
+      "from": [
+        -0.215,
+        0.0394,
+        -2.7
+      ],
+      "size": [
+        0.43,
+        0.3612,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.22,
+        -2.41
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0203,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "zabuza_water_dragon_spine_1",
+      "from": [
+        -0.2264,
+        0.1682,
+        -2.2455
+      ],
+      "size": [
+        0.4527,
+        0.3803,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.3583,
+        -1.9555
+      ],
+      "rotation": [
+        4.181,
+        4.078,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 0.45,
+      "emissive_only": false,
+      "birth": 0.0064,
+      "death": 1.0,
+      "fade_in": 0.0577,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "zabuza_water_dragon_spine_2",
+      "from": [
+        -0.2377,
+        0.2354,
+        -1.7909
+      ],
+      "size": [
+        0.4755,
+        0.3994,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4351,
+        -1.5009
+      ],
+      "rotation": [
+        7.13,
+        7.446,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 0.9,
+      "emissive_only": false,
+      "birth": 0.0249,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "zabuza_water_dragon_spine_3",
+      "from": [
+        -0.2491,
+        0.207,
+        -1.3364
+      ],
+      "size": [
+        0.4982,
+        0.4185,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4162,
+        -1.0464
+      ],
+      "rotation": [
+        7.975,
+        9.521,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 1.35,
+      "emissive_only": false,
+      "birth": 0.0333,
+      "death": 1.0,
+      "fade_in": 0.0877,
+      "fade_out": 0.083
+    },
+    {
+      "name": "zabuza_water_dragon_spine_4",
+      "from": [
+        -0.2605,
+        0.0912,
+        -0.8818
+      ],
+      "size": [
+        0.5209,
+        0.4376,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.31,
+        -0.5918
+      ],
+      "rotation": [
+        6.468,
+        9.94,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 1.8,
+      "emissive_only": false,
+      "birth": 0.0243,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "zabuza_water_dragon_spine_5",
+      "from": [
+        -0.2718,
+        -0.0645,
+        -0.4273
+      ],
+      "size": [
+        0.5436,
+        0.4567,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.1638,
+        -0.1373
+      ],
+      "rotation": [
+        3.053,
+        8.632,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0257,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "zabuza_water_dragon_spine_6",
+      "from": [
+        -0.2832,
+        -0.1953,
+        0.0273
+      ],
+      "size": [
+        0.5664,
+        0.4757,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0425,
+        0.3173
+      ],
+      "rotation": [
+        -1.262,
+        5.823,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 2.7,
+      "emissive_only": false,
+      "birth": 0.0337,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.0968
+    },
+    {
+      "name": "zabuza_water_dragon_spine_7",
+      "from": [
+        -0.2945,
+        -0.2472,
+        0.4818
+      ],
+      "size": [
+        0.5891,
+        0.4948,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0002,
+        0.7718
+      ],
+      "rotation": [
+        -5.205,
+        2.002,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 3.15,
+      "emissive_only": false,
+      "birth": 0.048,
+      "death": 1.0,
+      "fade_in": 0.0821,
+      "fade_out": 0.1108
+    },
+    {
+      "name": "zabuza_water_dragon_spine_8",
+      "from": [
+        -0.2991,
+        -0.1955,
+        0.9364
+      ],
+      "size": [
+        0.5982,
+        0.5025,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0557,
+        1.2264
+      ],
+      "rotation": [
+        -7.613,
+        -2.167,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.128
+    },
+    {
+      "name": "zabuza_water_dragon_spine_9",
+      "from": [
+        -0.2877,
+        -0.0574,
+        1.3909
+      ],
+      "size": [
+        0.5755,
+        0.4834,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.1843,
+        1.6809
+      ],
+      "rotation": [
+        -7.775,
+        -5.959,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 4.05,
+      "emissive_only": false,
+      "birth": 0.0395,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.0948
+    },
+    {
+      "name": "zabuza_water_dragon_spine_10",
+      "from": [
+        -0.2764,
+        0.0966,
+        1.8455
+      ],
+      "size": [
+        0.5527,
+        0.4643,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.3287,
+        2.1355
+      ],
+      "rotation": [
+        -5.644,
+        -8.716,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 4.5,
+      "emissive_only": false,
+      "birth": 0.0592,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "zabuza_water_dragon_spine_11",
+      "from": [
+        -0.265,
+        0.2022,
+        2.3
+      ],
+      "size": [
+        0.53,
+        0.4452,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.4248,
+        2.59
+      ],
+      "rotation": [
+        -1.849,
+        -9.957,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.0571,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.098
+    },
+    {
+      "name": "zabuza_water_dragon_head",
+      "from": [
+        -0.48,
+        0.05,
+        2.55
+      ],
+      "size": [
+        0.96,
+        0.82,
+        0.92
+      ],
+      "pivot": [
+        0.0,
+        0.46,
+        2.83
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0174,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "zabuza_water_dragon_muzzle",
+      "from": [
+        -0.34,
+        0.16,
+        3.27
+      ],
+      "size": [
+        0.68,
+        0.4,
+        0.7
+      ],
+      "pivot": [
+        0.0,
+        0.36,
+        3.62
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0563,
+      "death": 1.0,
+      "fade_in": 0.0732,
+      "fade_out": 0.1034
+    },
+    {
+      "name": "zabuza_water_dragon_horn_-1",
+      "from": [
+        -0.34,
+        0.67,
+        2.65
+      ],
+      "size": [
+        0.1,
+        0.72,
+        0.13
+      ],
+      "pivot": [
+        -0.38,
+        0.68,
+        2.73
+      ],
+      "rotation": [
+        -28.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SWAY_Z",
+      "speed": 1.0,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0768,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.0963
+    },
+    {
+      "name": "zabuza_water_dragon_eye_-1",
+      "from": [
+        -0.32,
+        0.54,
+        3.34
+      ],
+      "size": [
+        0.09,
+        0.09,
+        0.06
+      ],
+      "pivot": [
+        -0.275,
+        0.585,
+        3.37
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0741,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1535
+    },
+    {
+      "name": "zabuza_water_dragon_horn_1",
+      "from": [
+        0.24,
+        0.67,
+        2.65
+      ],
+      "size": [
+        0.1,
+        0.72,
+        0.13
+      ],
+      "pivot": [
+        0.38,
+        0.68,
+        2.73
+      ],
+      "rotation": [
+        -28.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SWAY_Z",
+      "speed": 1.0,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.064,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "zabuza_water_dragon_eye_1",
+      "from": [
+        0.23,
+        0.54,
+        3.34
+      ],
+      "size": [
+        0.09,
+        0.09,
+        0.06
+      ],
+      "pivot": [
+        0.275,
+        0.585,
+        3.37
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0701,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1283
+    },
+    {
+      "name": "zabuza_water_dragon_leg_0_-1",
+      "from": [
+        -0.34,
+        -0.45,
+        0.75
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        -0.4,
+        0.18,
+        0.83
+      ],
+      "rotation": [
+        -18.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.076,
+      "death": 1.0,
+      "fade_in": 0.0719,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "zabuza_water_dragon_leg_0_1",
+      "from": [
+        0.19,
+        -0.45,
+        0.75
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        0.4,
+        0.18,
+        0.83
+      ],
+      "rotation": [
+        18.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0787,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.1011
+    },
+    {
+      "name": "zabuza_water_dragon_leg_1_-1",
+      "from": [
+        -0.34,
+        -0.45,
+        -1.0
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        -0.4,
+        0.18,
+        -0.92
+      ],
+      "rotation": [
+        -25.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0978,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "zabuza_water_dragon_leg_1_1",
+      "from": [
+        0.19,
+        -0.45,
+        -1.0
+      ],
+      "size": [
+        0.15,
+        0.72,
+        0.2
+      ],
+      "pivot": [
+        0.4,
+        0.18,
+        -0.92
+      ],
+      "rotation": [
+        25.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.4,
+      "amplitude": 8.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.0943,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "zabuza_water_dragon_signature_0",
+      "from": [
+        1.4387,
+        0.1311,
+        -0.032
+      ],
+      "size": [
+        0.1221,
+        0.2134,
+        0.1221
+      ],
+      "pivot": [
+        0.0,
+        0.1311,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        120.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.646,
+      "amplitude": 0.0,
+      "phase": 0.019,
+      "emissive_only": true,
+      "birth": 0.2126,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1246
+    },
+    {
+      "name": "zabuza_water_dragon_signature_1",
+      "from": [
+        0.1974,
+        -0.0214,
+        1.4335
+      ],
+      "size": [
+        0.093,
+        0.1855,
+        0.093
+      ],
+      "pivot": [
+        0.0,
+        -0.0214,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        137.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.116,
+      "amplitude": 0.0,
+      "phase": 1.407,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.087
+    },
+    {
+      "name": "zabuza_water_dragon_signature_2",
+      "from": [
+        -1.2468,
+        0.9102,
+        0.8596
+      ],
+      "size": [
+        0.1355,
+        0.2255,
+        0.1355
+      ],
+      "pivot": [
+        0.0,
+        0.9102,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        18.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.992,
+      "amplitude": 0.0,
+      "phase": 2.475,
+      "emissive_only": true,
+      "birth": 0.2244,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.1456
+    },
+    {
+      "name": "zabuza_water_dragon_signature_3",
+      "from": [
+        -1.2531,
+        0.8461,
+        -1.0236
+      ],
+      "size": [
+        0.1678,
+        0.285,
+        0.1678
+      ],
+      "pivot": [
+        0.0,
+        0.8461,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        80.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.789,
+      "amplitude": 0.0,
+      "phase": 3.819,
+      "emissive_only": true,
+      "birth": 0.2228,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "zabuza_water_dragon_signature_4",
+      "from": [
+        0.2489,
+        0.9323,
+        -1.5442
+      ],
+      "size": [
+        0.1618,
+        0.3373,
+        0.1618
+      ],
+      "pivot": [
+        0.0,
+        0.9323,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        29.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.774,
+      "amplitude": 0.0,
+      "phase": 4.934,
+      "emissive_only": true,
+      "birth": 0.2222,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.0915
+    }
+  ]
+}

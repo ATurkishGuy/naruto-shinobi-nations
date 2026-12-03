@@ -1,0 +1,330 @@
+{
+  "format": 2,
+  "asset": "naruto_rasenshuriken",
+  "npc": "naruto",
+  "technique": "Rasenshuriken",
+  "kind": "PROJECTILE",
+  "theme": "WIND",
+  "blueprint": "volumetric_shuriken",
+  "scale": 0.378,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/naruto.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "naruto_rasenshuriken_hub",
+      "from": [
+        -0.28,
+        -0.28,
+        -0.1
+      ],
+      "size": [
+        0.56,
+        0.56,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0096,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1173
+    },
+    {
+      "name": "naruto_rasenshuriken_blade_0",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0142,
+      "death": 1.0,
+      "fade_in": 0.0592,
+      "fade_out": 0.116
+    },
+    {
+      "name": "naruto_rasenshuriken_blade_1",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0422,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "naruto_rasenshuriken_blade_2",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0566,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.0989
+    },
+    {
+      "name": "naruto_rasenshuriken_blade_3",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.29,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0494,
+      "death": 1.0,
+      "fade_in": 0.0966,
+      "fade_out": 0.1341
+    },
+    {
+      "name": "naruto_rasenshuriken_signature_0",
+      "from": [
+        1.1105,
+        0.0209,
+        0.1346
+      ],
+      "size": [
+        0.126,
+        0.3009,
+        0.126
+      ],
+      "pivot": [
+        0.0,
+        0.0209,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        33.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.128,
+      "amplitude": 0.0,
+      "phase": 0.167,
+      "emissive_only": true,
+      "birth": 0.1532,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.12
+    },
+    {
+      "name": "naruto_rasenshuriken_signature_1",
+      "from": [
+        -0.0596,
+        0.8407,
+        1.11
+      ],
+      "size": [
+        0.1596,
+        0.2513,
+        0.1596
+      ],
+      "pivot": [
+        0.0,
+        0.8407,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        36.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.901,
+      "amplitude": 0.0,
+      "phase": 1.554,
+      "emissive_only": true,
+      "birth": 0.1705,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.1364
+    },
+    {
+      "name": "naruto_rasenshuriken_signature_2",
+      "from": [
+        -1.2559,
+        1.0163,
+        0.0913
+      ],
+      "size": [
+        0.156,
+        0.2199,
+        0.156
+      ],
+      "pivot": [
+        0.0,
+        1.0163,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        160.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.052,
+      "amplitude": 0.0,
+      "phase": 2.999,
+      "emissive_only": true,
+      "birth": 0.1777,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.1063
+    },
+    {
+      "name": "naruto_rasenshuriken_signature_3",
+      "from": [
+        0.1082,
+        0.646,
+        -1.2411
+      ],
+      "size": [
+        0.1272,
+        0.2428,
+        0.1272
+      ],
+      "pivot": [
+        0.0,
+        0.646,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        141.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.378,
+      "amplitude": 0.0,
+      "phase": 4.857,
+      "emissive_only": true,
+      "birth": 0.2031,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1423
+    }
+  ]
+}

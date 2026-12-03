@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "fuka_chakra_opucugu",
+  "npc": "fuka",
+  "technique": "Chakra Opucugu",
+  "kind": "STATUS",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.011,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/fuka.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_0",
+      "from": [
+        -0.8081,
+        -0.53,
+        -0.1968
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        9.739,
+        -194.0,
+        -16.2
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0133,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_1",
+      "from": [
+        0.0873,
+        -0.31,
+        -0.3812
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        2.284,
+        -331.0,
+        0.314
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0107,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_2",
+      "from": [
+        -0.6549,
+        -0.09,
+        0.6228
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        0.158,
+        -108.0,
+        19.766
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0098,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.1567
+    },
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_3",
+      "from": [
+        -0.8173,
+        0.13,
+        -0.9519
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        13.775,
+        -245.0,
+        -11.309
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0323,
+      "death": 1.0,
+      "fade_in": 0.0977,
+      "fade_out": 0.1012
+    },
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_4",
+      "from": [
+        0.6184,
+        0.35,
+        0.3196
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        12.446,
+        -22.0,
+        18.589
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0324,
+      "death": 1.0,
+      "fade_in": 0.0583,
+      "fade_out": 0.0927
+    },
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_5",
+      "from": [
+        -1.6337,
+        0.57,
+        0.3659
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        14.243,
+        -159.0,
+        -16.386
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0298,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1278
+    },
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_6",
+      "from": [
+        0.2288,
+        0.79,
+        -1.4302
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        12.598,
+        -296.0,
+        -2.406
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1031
+    },
+    {
+      "name": "fuka_chakra_opucugu_impact_trail_7",
+      "from": [
+        0.0653,
+        1.01,
+        1.4875
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        13.51,
+        -73.0,
+        -22.236
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0447,
+      "death": 1.0,
+      "fade_in": 0.1008,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "fuka_chakra_opucugu_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.0935
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1369,
+      "death": 1.0,
+      "fade_in": 0.0567,
+      "fade_out": 0.1162
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1533,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1384
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1563,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1548,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1728,
+      "death": 1.0,
+      "fade_in": 0.0954,
+      "fade_out": 0.1456
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1555,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1821,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.1451
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1874,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1411
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.175,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.0897
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1927,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1007
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2056,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "fuka_chakra_opucugu_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2129,
+      "death": 1.0,
+      "fade_in": 0.0752,
+      "fade_out": 0.0921
+    },
+    {
+      "name": "fuka_chakra_opucugu_signature_0",
+      "from": [
+        0.9083,
+        0.7875,
+        0.0706
+      ],
+      "size": [
+        0.1604,
+        0.2595,
+        0.1604
+      ],
+      "pivot": [
+        0.0,
+        0.7875,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        163.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.838,
+      "amplitude": 0.0,
+      "phase": 0.151,
+      "emissive_only": true,
+      "birth": 0.2005,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.131
+    },
+    {
+      "name": "fuka_chakra_opucugu_signature_1",
+      "from": [
+        -0.543,
+        -0.025,
+        0.8096
+      ],
+      "size": [
+        0.1461,
+        0.2407,
+        0.1461
+      ],
+      "pivot": [
+        0.0,
+        -0.025,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        131.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.7,
+      "amplitude": 0.0,
+      "phase": 2.06,
+      "emissive_only": true,
+      "birth": 0.2066,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1055
+    },
+    {
+      "name": "fuka_chakra_opucugu_signature_2",
+      "from": [
+        -0.4548,
+        1.0099,
+        -1.0135
+      ],
+      "size": [
+        0.1691,
+        0.3504,
+        0.1691
+      ],
+      "pivot": [
+        0.0,
+        1.0099,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        42.0,
+        -14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.865,
+      "amplitude": 0.0,
+      "phase": 4.333,
+      "emissive_only": true,
+      "birth": 0.2286,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.1074
+    }
+  ]
+}

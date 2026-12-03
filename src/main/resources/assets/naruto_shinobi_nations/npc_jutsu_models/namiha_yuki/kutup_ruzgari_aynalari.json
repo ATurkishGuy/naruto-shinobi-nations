@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "namiha_yuki_kutup_ruzgari_aynalari",
+  "npc": "namiha_yuki",
+  "technique": "Kutup Ruzgari Aynalari",
+  "kind": "SUMMON",
+  "theme": "WATER",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/namiha_yuki.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0124,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1256
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0113,
+      "death": 1.0,
+      "fade_in": 0.1079,
+      "fade_out": 0.121
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0535,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.113
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0715,
+      "death": 1.0,
+      "fade_in": 0.0991,
+      "fade_out": 0.1057
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0717,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.0875
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1012,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_signature_0",
+      "from": [
+        0.9395,
+        0.5511,
+        -0.1001
+      ],
+      "size": [
+        0.1193,
+        0.225,
+        0.1193
+      ],
+      "pivot": [
+        0.0,
+        0.5511,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        29.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.107,
+      "amplitude": 0.0,
+      "phase": -0.04,
+      "emissive_only": true,
+      "birth": 0.1767,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_signature_1",
+      "from": [
+        -0.235,
+        0.4177,
+        0.9134
+      ],
+      "size": [
+        0.147,
+        0.2058,
+        0.147
+      ],
+      "pivot": [
+        0.0,
+        0.4177,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        58.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.704,
+      "amplitude": 0.0,
+      "phase": 1.733,
+      "emissive_only": true,
+      "birth": 0.1924,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_signature_2",
+      "from": [
+        -1.0745,
+        0.732,
+        -0.1084
+      ],
+      "size": [
+        0.1501,
+        0.2477,
+        0.1501
+      ],
+      "pivot": [
+        0.0,
+        0.732,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        133.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.365,
+      "amplitude": 0.0,
+      "phase": 3.175,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.0835,
+      "fade_out": 0.1001
+    },
+    {
+      "name": "namiha_yuki_kutup_ruzgari_aynalari_signature_3",
+      "from": [
+        0.0854,
+        0.0463,
+        -1.0771
+      ],
+      "size": [
+        0.1863,
+        0.3806,
+        0.1863
+      ],
+      "pivot": [
+        0.0,
+        0.0463,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        127.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.226,
+      "amplitude": 0.0,
+      "phase": 4.892,
+      "emissive_only": true,
+      "birth": 0.1971,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1086
+    }
+  ]
+}

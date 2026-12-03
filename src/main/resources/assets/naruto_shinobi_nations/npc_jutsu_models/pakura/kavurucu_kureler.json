@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "pakura_kavurucu_kureler",
+  "npc": "pakura",
+  "technique": "Kavurucu Kureler",
+  "kind": "SUMMON",
+  "theme": "SAND",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/pakura.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "pakura_kavurucu_kureler_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0118,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "pakura_kavurucu_kureler_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0053,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.0977
+    },
+    {
+      "name": "pakura_kavurucu_kureler_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0501,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.095
+    },
+    {
+      "name": "pakura_kavurucu_kureler_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0587,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.0954
+    },
+    {
+      "name": "pakura_kavurucu_kureler_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0812,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.0865
+    },
+    {
+      "name": "pakura_kavurucu_kureler_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0821,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.1173
+    },
+    {
+      "name": "pakura_kavurucu_kureler_signature_0",
+      "from": [
+        0.8954,
+        -0.1902,
+        -0.2356
+      ],
+      "size": [
+        0.1893,
+        0.3942,
+        0.1893
+      ],
+      "pivot": [
+        0.0,
+        -0.1902,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        124.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.022,
+      "amplitude": 0.0,
+      "phase": -0.141,
+      "emissive_only": true,
+      "birth": 0.1867,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1478
+    },
+    {
+      "name": "pakura_kavurucu_kureler_signature_1",
+      "from": [
+        -0.0363,
+        0.477,
+        0.9108
+      ],
+      "size": [
+        0.1758,
+        0.213,
+        0.1758
+      ],
+      "pivot": [
+        0.0,
+        0.477,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        113.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.508,
+      "amplitude": 0.0,
+      "phase": 1.519,
+      "emissive_only": true,
+      "birth": 0.1961,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "pakura_kavurucu_kureler_signature_2",
+      "from": [
+        -1.043,
+        -0.3099,
+        -0.2253
+      ],
+      "size": [
+        0.1144,
+        0.1639,
+        0.1144
+      ],
+      "pivot": [
+        0.0,
+        -0.3099,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        155.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.752,
+      "amplitude": 0.0,
+      "phase": 3.31,
+      "emissive_only": true,
+      "birth": 0.1884,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.0956
+    },
+    {
+      "name": "pakura_kavurucu_kureler_signature_3",
+      "from": [
+        -0.039,
+        1.0348,
+        -1.0821
+      ],
+      "size": [
+        0.1662,
+        0.1902,
+        0.1662
+      ],
+      "pivot": [
+        0.0,
+        1.0348,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        28.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.96,
+      "amplitude": 0.0,
+      "phase": 4.757,
+      "emissive_only": true,
+      "birth": 0.2197,
+      "death": 1.0,
+      "fade_in": 0.058,
+      "fade_out": 0.0826
+    }
+  ]
+}

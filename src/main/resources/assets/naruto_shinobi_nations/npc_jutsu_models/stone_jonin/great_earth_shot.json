@@ -1,0 +1,636 @@
+{
+  "format": 2,
+  "asset": "stone_jonin_great_earth_shot",
+  "npc": "stone_jonin",
+  "technique": "Great Earth Shot",
+  "kind": "PROJECTILE",
+  "theme": "EARTH",
+  "blueprint": "fractured_earth_mass",
+  "scale": 0.493,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/stone_jonin.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "stone_jonin_great_earth_shot_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        1.39,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -14.81,
+        28.226,
+        -3.07
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1503
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_1",
+      "from": [
+        0.4398,
+        0.0,
+        0.1453
+      ],
+      "size": [
+        0.36,
+        1.03,
+        0.36
+      ],
+      "pivot": [
+        0.6198,
+        0.0,
+        0.3253
+      ],
+      "rotation": [
+        -10.585,
+        59.89,
+        4.044
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0135,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1417
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_2",
+      "from": [
+        0.3765,
+        0.0,
+        0.6441
+      ],
+      "size": [
+        0.44,
+        0.67,
+        0.44
+      ],
+      "pivot": [
+        0.5965,
+        0.0,
+        0.8641
+      ],
+      "rotation": [
+        5.81,
+        47.062,
+        -15.723
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0188,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.1546
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_3",
+      "from": [
+        0.0288,
+        0.0,
+        1.2498
+      ],
+      "size": [
+        0.28,
+        1.93,
+        0.28
+      ],
+      "pivot": [
+        0.1688,
+        0.0,
+        1.3898
+      ],
+      "rotation": [
+        8.944,
+        46.963,
+        2.097
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0272,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1078
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_4",
+      "from": [
+        -0.3041,
+        0.0,
+        0.1473
+      ],
+      "size": [
+        0.36,
+        1.57,
+        0.36
+      ],
+      "pivot": [
+        -0.1241,
+        0.0,
+        0.3273
+      ],
+      "rotation": [
+        13.504,
+        42.822,
+        -10.77
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0464,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.1159
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_5",
+      "from": [
+        -0.744,
+        0.0,
+        0.2442
+      ],
+      "size": [
+        0.44,
+        1.21,
+        0.44
+      ],
+      "pivot": [
+        -0.524,
+        0.0,
+        0.4642
+      ],
+      "rotation": [
+        -5.338,
+        178.874,
+        3.175
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0473,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.0943
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_6",
+      "from": [
+        -1.1595,
+        0.0,
+        0.1113
+      ],
+      "size": [
+        0.28,
+        0.85,
+        0.28
+      ],
+      "pivot": [
+        -1.0195,
+        0.0,
+        0.2513
+      ],
+      "rotation": [
+        -3.741,
+        46.386,
+        9.322
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0546,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.0998
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_7",
+      "from": [
+        -1.5393,
+        0.0,
+        -0.515
+      ],
+      "size": [
+        0.36,
+        2.11,
+        0.36
+      ],
+      "pivot": [
+        -1.3593,
+        0.0,
+        -0.335
+      ],
+      "rotation": [
+        8.918,
+        11.158,
+        -9.414
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0429,
+      "death": 1.0,
+      "fade_in": 0.0841,
+      "fade_out": 0.1067
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_8",
+      "from": [
+        -0.482,
+        0.0,
+        -0.4521
+      ],
+      "size": [
+        0.44,
+        1.75,
+        0.44
+      ],
+      "pivot": [
+        -0.262,
+        0.0,
+        -0.2321
+      ],
+      "rotation": [
+        13.614,
+        177.077,
+        -1.036
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0479,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_9",
+      "from": [
+        -0.3882,
+        0.0,
+        -0.7945
+      ],
+      "size": [
+        0.28,
+        1.39,
+        0.28
+      ],
+      "pivot": [
+        -0.2482,
+        0.0,
+        -0.6545
+      ],
+      "rotation": [
+        11.898,
+        3.085,
+        3.095
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0721,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_10",
+      "from": [
+        -0.0534,
+        0.0,
+        -1.2223
+      ],
+      "size": [
+        0.36,
+        1.03,
+        0.36
+      ],
+      "pivot": [
+        0.1266,
+        0.0,
+        -1.0423
+      ],
+      "rotation": [
+        -3.824,
+        146.565,
+        -16.221
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0578,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.1525
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_11",
+      "from": [
+        0.5753,
+        0.0,
+        -1.3722
+      ],
+      "size": [
+        0.44,
+        0.67,
+        0.44
+      ],
+      "pivot": [
+        0.7953,
+        0.0,
+        -1.1522
+      ],
+      "rotation": [
+        17.509,
+        8.258,
+        9.604
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0819,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.142
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_stone_12",
+      "from": [
+        0.1699,
+        0.0,
+        -0.3027
+      ],
+      "size": [
+        0.28,
+        1.93,
+        0.28
+      ],
+      "pivot": [
+        0.3099,
+        0.0,
+        -0.1627
+      ],
+      "rotation": [
+        -12.071,
+        143.124,
+        -5.386
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.091,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.02,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_signature_0",
+      "from": [
+        1.432,
+        0.2995,
+        -0.188
+      ],
+      "size": [
+        0.1256,
+        0.219,
+        0.1256
+      ],
+      "pivot": [
+        0.0,
+        0.2995,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        92.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.844,
+      "amplitude": 0.0,
+      "phase": -0.084,
+      "emissive_only": true,
+      "birth": 0.1757,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1176
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_signature_1",
+      "from": [
+        -0.1083,
+        0.3448,
+        1.4195
+      ],
+      "size": [
+        0.1605,
+        0.2067,
+        0.1605
+      ],
+      "pivot": [
+        0.0,
+        0.3448,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        38.0,
+        -14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.468,
+      "amplitude": 0.0,
+      "phase": 1.59,
+      "emissive_only": true,
+      "birth": 0.2054,
+      "death": 1.0,
+      "fade_in": 0.1084,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_signature_2",
+      "from": [
+        -1.5563,
+        0.7611,
+        -0.1921
+      ],
+      "size": [
+        0.1238,
+        0.2109,
+        0.1238
+      ],
+      "pivot": [
+        0.0,
+        0.7611,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        54.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.912,
+      "amplitude": 0.0,
+      "phase": 3.228,
+      "emissive_only": true,
+      "birth": 0.2122,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "stone_jonin_great_earth_shot_signature_3",
+      "from": [
+        0.0425,
+        -0.0766,
+        -1.5629
+      ],
+      "size": [
+        0.1337,
+        0.1699,
+        0.1337
+      ],
+      "pivot": [
+        0.0,
+        -0.0766,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        103.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.325,
+      "amplitude": 0.0,
+      "phase": 4.785,
+      "emissive_only": true,
+      "birth": 0.2059,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1358
+    }
+  ]
+}

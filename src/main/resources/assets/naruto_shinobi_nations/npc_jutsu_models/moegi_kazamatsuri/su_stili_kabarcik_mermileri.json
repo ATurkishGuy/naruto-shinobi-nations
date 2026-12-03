@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "moegi_kazamatsuri_su_stili_kabarcik_mermileri",
+  "npc": "moegi_kazamatsuri",
+  "technique": "Su Stili: Kabarcik Mermileri",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.713,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/moegi_kazamatsuri.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0107,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1176
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0064,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.1225
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0114,
+      "death": 1.0,
+      "fade_in": 0.1013,
+      "fade_out": 0.0817
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0223,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.109
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0159,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.097
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0371,
+      "death": 1.0,
+      "fade_in": 0.078,
+      "fade_out": 0.0803
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0247,
+      "death": 1.0,
+      "fade_in": 0.0552,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0319,
+      "death": 1.0,
+      "fade_in": 0.0635,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0449,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1095
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0416,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0313,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.0852
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0371,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0431,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.0909
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0537,
+      "death": 1.0,
+      "fade_in": 0.0785,
+      "fade_out": 0.1201
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0427,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1004
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0633,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.1292
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0478,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0588,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1049
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0676,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.157
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.078,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0812,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.157
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0791,
+      "death": 1.0,
+      "fade_in": 0.1075,
+      "fade_out": 0.1491
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0843,
+      "death": 1.0,
+      "fade_in": 0.077,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0694,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1011
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0889,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.1168
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0812,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0913,
+      "death": 1.0,
+      "fade_in": 0.0975,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0897,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.1434
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0857,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0948,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1509
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1056,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1072
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_signature_0",
+      "from": [
+        0.919,
+        -0.137,
+        -0.2547
+      ],
+      "size": [
+        0.1744,
+        0.2242,
+        0.1744
+      ],
+      "pivot": [
+        0.0,
+        -0.137,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        43.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.281,
+      "amplitude": 0.0,
+      "phase": -0.165,
+      "emissive_only": true,
+      "birth": 0.2002,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_signature_1",
+      "from": [
+        -0.1465,
+        0.7587,
+        0.9517
+      ],
+      "size": [
+        0.1301,
+        0.2236,
+        0.1301
+      ],
+      "pivot": [
+        0.0,
+        0.7587,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        5.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.388,
+      "amplitude": 0.0,
+      "phase": 1.651,
+      "emissive_only": true,
+      "birth": 0.2212,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.1417
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_signature_2",
+      "from": [
+        -1.0673,
+        -0.1217,
+        -0.158
+      ],
+      "size": [
+        0.1055,
+        0.2195,
+        0.1055
+      ],
+      "pivot": [
+        0.0,
+        -0.1217,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        99.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.049,
+      "amplitude": 0.0,
+      "phase": 3.245,
+      "emissive_only": true,
+      "birth": 0.2096,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.1066
+    },
+    {
+      "name": "moegi_kazamatsuri_su_stili_kabarcik_mermileri_signature_3",
+      "from": [
+        -0.2223,
+        0.0177,
+        -1.0913
+      ],
+      "size": [
+        0.1622,
+        0.1786,
+        0.1622
+      ],
+      "pivot": [
+        0.0,
+        0.0177,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        168.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.624,
+      "amplitude": 0.0,
+      "phase": 4.573,
+      "emissive_only": true,
+      "birth": 0.2091,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1536
+    }
+  ]
+}

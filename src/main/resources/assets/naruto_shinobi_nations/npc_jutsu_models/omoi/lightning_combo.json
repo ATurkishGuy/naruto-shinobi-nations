@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "omoi_lightning_combo",
+  "npc": "omoi",
+  "technique": "Lightning Combo",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.964,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/omoi.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "omoi_lightning_combo_impact_trail_0",
+      "from": [
+        -0.8178,
+        -0.53,
+        -0.1418
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        6.353,
+        -186.0,
+        -2.946
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0085,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.1278
+    },
+    {
+      "name": "omoi_lightning_combo_impact_trail_1",
+      "from": [
+        0.0432,
+        -0.31,
+        -0.4491
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        8.698,
+        -323.0,
+        22.847
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0048,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.1338
+    },
+    {
+      "name": "omoi_lightning_combo_impact_trail_2",
+      "from": [
+        -0.552,
+        -0.09,
+        0.6485
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -11.197,
+        -100.0,
+        1.773
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0137,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1565
+    },
+    {
+      "name": "omoi_lightning_combo_impact_trail_3",
+      "from": [
+        -0.932,
+        0.13,
+        -0.8884
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -7.835,
+        -237.0,
+        0.323
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0346,
+      "death": 1.0,
+      "fade_in": 0.0672,
+      "fade_out": 0.0862
+    },
+    {
+      "name": "omoi_lightning_combo_impact_trail_4",
+      "from": [
+        0.6667,
+        0.35,
+        0.171
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        14.828,
+        -14.0,
+        -2.878
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0398,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.0875
+    },
+    {
+      "name": "omoi_lightning_combo_impact_trail_5",
+      "from": [
+        -1.557,
+        0.57,
+        0.5303
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        13.363,
+        -151.0,
+        -7.916
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0217,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "omoi_lightning_combo_impact_trail_6",
+      "from": [
+        0.0373,
+        0.79,
+        -1.5076
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        12.951,
+        -288.0,
+        10.094
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.027,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.1399
+    },
+    {
+      "name": "omoi_lightning_combo_impact_trail_7",
+      "from": [
+        0.2815,
+        1.01,
+        1.4045
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -7.908,
+        -65.0,
+        23.595
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0519,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "omoi_lightning_combo_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0072,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.0865
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1461,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.095
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1584,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1546
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1553,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.113
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1769,
+      "death": 1.0,
+      "fade_in": 0.1006,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1509,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.123
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1763,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.1285
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1709,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1616,
+      "death": 1.0,
+      "fade_in": 0.0833,
+      "fade_out": 0.1215
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1682,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.199,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.1223
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1845,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1326
+    },
+    {
+      "name": "omoi_lightning_combo_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2065,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "omoi_lightning_combo_signature_0",
+      "from": [
+        0.9079,
+        0.1992,
+        -0.1891
+      ],
+      "size": [
+        0.1737,
+        0.3478,
+        0.1737
+      ],
+      "pivot": [
+        0.0,
+        0.1992,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        141.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": -0.102,
+      "emissive_only": true,
+      "birth": 0.2221,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "omoi_lightning_combo_signature_1",
+      "from": [
+        -0.5183,
+        0.8775,
+        0.8341
+      ],
+      "size": [
+        0.0977,
+        0.1797,
+        0.0977
+      ],
+      "pivot": [
+        0.0,
+        0.8775,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        110.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.293,
+      "amplitude": 0.0,
+      "phase": 2.059,
+      "emissive_only": true,
+      "birth": 0.2266,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "omoi_lightning_combo_signature_2",
+      "from": [
+        -0.6591,
+        -0.2983,
+        -0.9175
+      ],
+      "size": [
+        0.1863,
+        0.2339,
+        0.1863
+      ],
+      "pivot": [
+        0.0,
+        -0.2983,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        176.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.805,
+      "amplitude": 0.0,
+      "phase": 4.111,
+      "emissive_only": true,
+      "birth": 0.2249,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.1562
+    }
+  ]
+}

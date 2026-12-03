@@ -1,0 +1,296 @@
+{
+  "format": 2,
+  "asset": "iruka_giant_shuriken",
+  "npc": "iruka",
+  "technique": "Giant Shuriken",
+  "kind": "PROJECTILE",
+  "theme": "FIRE",
+  "blueprint": "volumetric_shuriken",
+  "scale": 0.499,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/iruka.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "iruka_giant_shuriken_hub",
+      "from": [
+        -0.28,
+        -0.28,
+        -0.1
+      ],
+      "size": [
+        0.56,
+        0.56,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.01,
+      "death": 1.0,
+      "fade_in": 0.0946,
+      "fade_out": 0.0969
+    },
+    {
+      "name": "iruka_giant_shuriken_blade_0",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0261,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.126
+    },
+    {
+      "name": "iruka_giant_shuriken_blade_1",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0429,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "iruka_giant_shuriken_blade_2",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        198.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.045,
+      "death": 1.0,
+      "fade_in": 0.1008,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "iruka_giant_shuriken_blade_3",
+      "from": [
+        -0.13,
+        0.24,
+        -0.08
+      ],
+      "size": [
+        0.26,
+        1.17,
+        0.16
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 12.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0635,
+      "death": 1.0,
+      "fade_in": 0.0913,
+      "fade_out": 0.1412
+    },
+    {
+      "name": "iruka_giant_shuriken_signature_0",
+      "from": [
+        1.0136,
+        0.2764,
+        -0.1105
+      ],
+      "size": [
+        0.11,
+        0.126,
+        0.11
+      ],
+      "pivot": [
+        0.0,
+        0.2764,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        55.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.03,
+      "amplitude": 0.0,
+      "phase": -0.052,
+      "emissive_only": true,
+      "birth": 0.1611,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.1378
+    },
+    {
+      "name": "iruka_giant_shuriken_signature_1",
+      "from": [
+        -0.7519,
+        0.3108,
+        0.7522
+      ],
+      "size": [
+        0.1661,
+        0.2655,
+        0.1661
+      ],
+      "pivot": [
+        0.0,
+        0.3108,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        177.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.323,
+      "amplitude": 0.0,
+      "phase": 2.246,
+      "emissive_only": true,
+      "birth": 0.1996,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.0866
+    },
+    {
+      "name": "iruka_giant_shuriken_signature_2",
+      "from": [
+        -0.6557,
+        -0.2203,
+        -0.9849
+      ],
+      "size": [
+        0.1637,
+        0.3571,
+        0.1637
+      ],
+      "pivot": [
+        0.0,
+        -0.2203,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        67.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.933,
+      "amplitude": 0.0,
+      "phase": 4.146,
+      "emissive_only": true,
+      "birth": 0.2209,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.0987
+    }
+  ]
+}

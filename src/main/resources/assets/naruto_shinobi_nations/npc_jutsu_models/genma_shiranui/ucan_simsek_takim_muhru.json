@@ -1,0 +1,1248 @@
+{
+  "format": 2,
+  "asset": "genma_shiranui_ucan_simsek_takim_muhru",
+  "npc": "genma_shiranui",
+  "technique": "Ucan Simsek Takim Muhru",
+  "kind": "TELEPORT",
+  "theme": "LIGHTNING",
+  "blueprint": "dual_portal_afterimage",
+  "scale": 1.335,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/genma_shiranui.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_0",
+      "from": [
+        0.8004,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1519
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_1",
+      "from": [
+        0.6611,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0052,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1266
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0254,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0233,
+      "death": 1.0,
+      "fade_in": 0.0882,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0306,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.092
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0191,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0195,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1426
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0418,
+      "death": 1.0,
+      "fade_in": 0.0858,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0458,
+      "death": 1.0,
+      "fade_in": 0.0884,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.1509
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0413,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.1168
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_-1_11",
+      "from": [
+        0.6611,
+        0.085,
+        -0.615
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        -0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0392,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1224
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_0",
+      "from": [
+        0.8004,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0506,
+      "death": 1.0,
+      "fade_in": 0.0861,
+      "fade_out": 0.1387
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_1",
+      "from": [
+        0.6611,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.0578,
+      "fade_out": 0.1349
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_2",
+      "from": [
+        0.2804,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0406,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.0855
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_3",
+      "from": [
+        -0.2396,
+        1.645,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0483,
+      "death": 1.0,
+      "fade_in": 0.0942,
+      "fade_out": 0.139
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_4",
+      "from": [
+        -0.7596,
+        1.5057,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0621,
+      "death": 1.0,
+      "fade_in": 0.0841,
+      "fade_out": 0.0904
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_5",
+      "from": [
+        -1.1403,
+        1.125,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        150.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0564,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.0895
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_6",
+      "from": [
+        -1.2796,
+        0.605,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0516,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_7",
+      "from": [
+        -1.1403,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        210.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.057,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.1412
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_8",
+      "from": [
+        -0.7596,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0728,
+      "death": 1.0,
+      "fade_in": 0.0578,
+      "fade_out": 0.0981
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_9",
+      "from": [
+        -0.2396,
+        -0.435,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.068,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.0808
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_10",
+      "from": [
+        0.2804,
+        -0.2957,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0711,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_portal_1_11",
+      "from": [
+        0.6611,
+        0.085,
+        0.525
+      ],
+      "size": [
+        0.4792,
+        0.09,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.57
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        330.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0686,
+      "death": 1.0,
+      "fade_in": 0.0886,
+      "fade_out": 0.1036
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_body_0",
+      "from": [
+        -0.6,
+        -0.62,
+        -0.2
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        -0.28,
+        0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0014,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_head_0",
+      "from": [
+        -0.53,
+        0.82,
+        -0.18
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        -0.28,
+        1.07,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.0,
+      "amplitude": 0.18,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0049,
+      "death": 1.0,
+      "fade_in": 0.0949,
+      "fade_out": 0.1199
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_body_1",
+      "from": [
+        -0.32,
+        -0.62,
+        -0.34
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.0,
+        0.12,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0152,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1462
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_head_1",
+      "from": [
+        -0.25,
+        0.82,
+        -0.32
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.07,
+        -0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.4,
+      "amplitude": 0.18,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0123,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.0865
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_body_2",
+      "from": [
+        -0.04,
+        -0.62,
+        -0.48
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.28,
+        0.12,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0088,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.1087
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_head_2",
+      "from": [
+        0.03,
+        0.82,
+        -0.46
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.28,
+        1.07,
+        -0.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 2.8,
+      "amplitude": 0.18,
+      "phase": 1.6,
+      "emissive_only": true,
+      "birth": 0.0015,
+      "death": 1.0,
+      "fade_in": 0.0785,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_body_3",
+      "from": [
+        0.24,
+        -0.62,
+        -0.62
+      ],
+      "size": [
+        0.64,
+        1.48,
+        0.4
+      ],
+      "pivot": [
+        0.56,
+        0.12,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0053,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_afterimage_head_3",
+      "from": [
+        0.31,
+        0.82,
+        -0.6
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.36
+      ],
+      "pivot": [
+        0.56,
+        1.07,
+        -0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "FLICKER",
+      "speed": 3.2,
+      "amplitude": 0.18,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.0162,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1027
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_signature_0",
+      "from": [
+        1.2863,
+        0.5282,
+        -0.0855
+      ],
+      "size": [
+        0.127,
+        0.2197,
+        0.127
+      ],
+      "pivot": [
+        0.0,
+        0.5282,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        55.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.767,
+      "amplitude": 0.0,
+      "phase": -0.016,
+      "emissive_only": true,
+      "birth": 0.2248,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_signature_1",
+      "from": [
+        0.1077,
+        -0.2542,
+        1.2545
+      ],
+      "size": [
+        0.1641,
+        0.2434,
+        0.1641
+      ],
+      "pivot": [
+        0.0,
+        -0.2542,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        139.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.255,
+      "amplitude": 0.0,
+      "phase": 1.43,
+      "emissive_only": true,
+      "birth": 0.2066,
+      "death": 1.0,
+      "fade_in": 0.0783,
+      "fade_out": 0.148
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_signature_2",
+      "from": [
+        -1.433,
+        0.2051,
+        0.0581
+      ],
+      "size": [
+        0.1826,
+        0.4301,
+        0.1826
+      ],
+      "pivot": [
+        0.0,
+        0.2051,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        11.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.728,
+      "amplitude": 0.0,
+      "phase": 3.031,
+      "emissive_only": true,
+      "birth": 0.1988,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "genma_shiranui_ucan_simsek_takim_muhru_signature_3",
+      "from": [
+        -0.167,
+        1.0059,
+        -1.4128
+      ],
+      "size": [
+        0.133,
+        0.2007,
+        0.133
+      ],
+      "pivot": [
+        0.0,
+        1.0059,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        95.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.196,
+      "amplitude": 0.0,
+      "phase": 4.638,
+      "emissive_only": true,
+      "birth": 0.2097,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.1029
+    }
+  ]
+}

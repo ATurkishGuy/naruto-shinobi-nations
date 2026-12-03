@@ -1,0 +1,1010 @@
+{
+  "format": 2,
+  "asset": "naruto_shadow_clone_barrage",
+  "npc": "naruto",
+  "technique": "Shadow Clone Barrage",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 0.699,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/naruto.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "naruto_shadow_clone_barrage_body_0",
+      "from": [
+        -1.555,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -1.275,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0035,
+      "death": 1.0,
+      "fade_in": 0.0983,
+      "fade_out": 0.1189
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_head_0",
+      "from": [
+        -1.505,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -1.275,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.1134
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_0_-1",
+      "from": [
+        -1.615,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.595,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0274,
+      "death": 1.0,
+      "fade_in": 0.0864,
+      "fade_out": 0.1554
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_0_-1",
+      "from": [
+        -1.425,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.415,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0218,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.0931
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_0_1",
+      "from": [
+        -1.075,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.955,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0149,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1547
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_0_1",
+      "from": [
+        -1.255,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.135,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0217,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1588
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_body_1",
+      "from": [
+        -0.705,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -0.425,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0193,
+      "death": 1.0,
+      "fade_in": 0.0925,
+      "fade_out": 0.098
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_head_1",
+      "from": [
+        -0.655,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -0.425,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.012,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_1_-1",
+      "from": [
+        -0.765,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.745,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0312,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1148
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_1_-1",
+      "from": [
+        -0.575,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.565,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.056,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1429
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_1_1",
+      "from": [
+        -0.225,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.105,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0506,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_1_1",
+      "from": [
+        -0.405,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.285,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0403,
+      "death": 1.0,
+      "fade_in": 0.0711,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_body_2",
+      "from": [
+        0.145,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.425,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0047,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.0874
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_head_2",
+      "from": [
+        0.195,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.425,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0109,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.145
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_2_-1",
+      "from": [
+        0.085,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.105,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0731,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1336
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_2_-1",
+      "from": [
+        0.275,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.285,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.131
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_2_1",
+      "from": [
+        0.625,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.745,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.0702,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.0909
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_2_1",
+      "from": [
+        0.445,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.565,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0767,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.1255
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_body_3",
+      "from": [
+        0.995,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        1.275,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0105,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.0802
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_head_3",
+      "from": [
+        1.045,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        1.275,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0112,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.1182
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_3_-1",
+      "from": [
+        0.935,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.955,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0831,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1069
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_3_-1",
+      "from": [
+        1.125,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.135,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 5.542,
+      "emissive_only": false,
+      "birth": 0.0943,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1194
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_arm_3_1",
+      "from": [
+        1.475,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.595,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 5.542,
+      "emissive_only": false,
+      "birth": 0.0763,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_leg_3_1",
+      "from": [
+        1.295,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.415,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0841,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.1268
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_signature_0",
+      "from": [
+        2.1251,
+        0.5664,
+        0.3341
+      ],
+      "size": [
+        0.0849,
+        0.1956,
+        0.0849
+      ],
+      "pivot": [
+        0.0,
+        0.5664,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        33.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.35,
+      "amplitude": 0.0,
+      "phase": 0.172,
+      "emissive_only": true,
+      "birth": 0.181,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.135
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_signature_1",
+      "from": [
+        0.3855,
+        -0.272,
+        2.0544
+      ],
+      "size": [
+        0.1859,
+        0.3805,
+        0.1859
+      ],
+      "pivot": [
+        0.0,
+        -0.272,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        84.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.086,
+      "amplitude": 0.0,
+      "phase": 1.352,
+      "emissive_only": true,
+      "birth": 0.2146,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.0822
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_signature_2",
+      "from": [
+        -2.04,
+        0.4863,
+        0.8991
+      ],
+      "size": [
+        0.1203,
+        0.1523,
+        0.1203
+      ],
+      "pivot": [
+        0.0,
+        0.4863,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        91.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.086,
+      "amplitude": 0.0,
+      "phase": 2.69,
+      "emissive_only": true,
+      "birth": 0.1962,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_signature_3",
+      "from": [
+        -1.8007,
+        0.6769,
+        -1.381
+      ],
+      "size": [
+        0.0988,
+        0.19,
+        0.0988
+      ],
+      "pivot": [
+        0.0,
+        0.6769,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        109.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.877,
+      "amplitude": 0.0,
+      "phase": 3.792,
+      "emissive_only": true,
+      "birth": 0.2069,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1545
+    },
+    {
+      "name": "naruto_shadow_clone_barrage_signature_4",
+      "from": [
+        0.8698,
+        0.9984,
+        -2.054
+      ],
+      "size": [
+        0.1207,
+        0.1707,
+        0.1207
+      ],
+      "pivot": [
+        0.0,
+        0.9984,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        9.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.002,
+      "amplitude": 0.0,
+      "phase": 5.149,
+      "emissive_only": true,
+      "birth": 0.2206,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1452
+    }
+  ]
+}

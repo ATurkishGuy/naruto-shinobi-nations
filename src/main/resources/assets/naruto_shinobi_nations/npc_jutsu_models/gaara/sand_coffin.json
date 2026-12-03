@@ -1,0 +1,1826 @@
+{
+  "format": 2,
+  "asset": "gaara_sand_coffin",
+  "npc": "gaara",
+  "technique": "Sand Coffin",
+  "kind": "STATUS",
+  "theme": "SAND",
+  "blueprint": "hollow_volumetric_dome",
+  "scale": 0.459,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/gaara.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "gaara_sand_coffin_dome_0_0",
+      "from": [
+        2.53,
+        -0.06,
+        -0.895
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0036,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "gaara_sand_coffin_dome_0_1",
+      "from": [
+        1.7714,
+        -0.06,
+        0.9364
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0058,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.137
+    },
+    {
+      "name": "gaara_sand_coffin_dome_0_2",
+      "from": [
+        -0.06,
+        -0.06,
+        1.695
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0202,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1244
+    },
+    {
+      "name": "gaara_sand_coffin_dome_0_3",
+      "from": [
+        -1.8914,
+        -0.06,
+        0.9364
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0202,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.108
+    },
+    {
+      "name": "gaara_sand_coffin_dome_0_4",
+      "from": [
+        -2.65,
+        -0.06,
+        -0.895
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0179,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.0895
+    },
+    {
+      "name": "gaara_sand_coffin_dome_0_5",
+      "from": [
+        -1.8914,
+        -0.06,
+        -2.7264
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0314,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "gaara_sand_coffin_dome_0_6",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.485
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0276,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "gaara_sand_coffin_dome_0_7",
+      "from": [
+        1.7714,
+        -0.06,
+        -2.7264
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0225,
+      "death": 1.0,
+      "fade_in": 0.1044,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_0",
+      "from": [
+        2.4032,
+        0.51,
+        -0.8512
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0178,
+      "death": 1.0,
+      "fade_in": 0.1003,
+      "fade_out": 0.131
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_1",
+      "from": [
+        1.6818,
+        0.51,
+        0.8905
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0343,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_2",
+      "from": [
+        -0.06,
+        0.51,
+        1.612
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0243,
+      "death": 1.0,
+      "fade_in": 0.1044,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_3",
+      "from": [
+        -1.8018,
+        0.51,
+        0.8905
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.029,
+      "death": 1.0,
+      "fade_in": 0.0636,
+      "fade_out": 0.0962
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_4",
+      "from": [
+        -2.5232,
+        0.51,
+        -0.8512
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0337,
+      "death": 1.0,
+      "fade_in": 0.0567,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_5",
+      "from": [
+        -1.8018,
+        0.51,
+        -2.593
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0353,
+      "death": 1.0,
+      "fade_in": 0.1013,
+      "fade_out": 0.112
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_6",
+      "from": [
+        -0.06,
+        0.51,
+        -3.3145
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0487,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.1081
+    },
+    {
+      "name": "gaara_sand_coffin_dome_1_7",
+      "from": [
+        1.6818,
+        0.51,
+        -2.593
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.052,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_0",
+      "from": [
+        2.0354,
+        1.08,
+        -0.7241
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.098
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_1",
+      "from": [
+        1.4216,
+        1.08,
+        0.7575
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0457,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_2",
+      "from": [
+        -0.06,
+        1.08,
+        1.3713
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0571,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_3",
+      "from": [
+        -1.5416,
+        1.08,
+        0.7575
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0568,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_4",
+      "from": [
+        -2.1554,
+        1.08,
+        -0.7241
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0443,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.1163
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_5",
+      "from": [
+        -1.5416,
+        1.08,
+        -2.2057
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0605,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1553
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_6",
+      "from": [
+        -0.06,
+        1.08,
+        -2.8195
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0459,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1112
+    },
+    {
+      "name": "gaara_sand_coffin_dome_2_7",
+      "from": [
+        1.4216,
+        1.08,
+        -2.2057
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0664,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_0",
+      "from": [
+        1.4624,
+        1.65,
+        -0.5261
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.064,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_1",
+      "from": [
+        1.0165,
+        1.65,
+        0.5504
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0624,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_2",
+      "from": [
+        -0.06,
+        1.65,
+        0.9963
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0573,
+      "death": 1.0,
+      "fade_in": 0.0881,
+      "fade_out": 0.103
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_3",
+      "from": [
+        -1.1365,
+        1.65,
+        0.5504
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0637,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.1544
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_4",
+      "from": [
+        -1.5824,
+        1.65,
+        -0.5261
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0664,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.1085
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_5",
+      "from": [
+        -1.1365,
+        1.65,
+        -1.6026
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0562,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_6",
+      "from": [
+        -0.06,
+        1.65,
+        -2.0485
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0754,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "gaara_sand_coffin_dome_3_7",
+      "from": [
+        1.0165,
+        1.65,
+        -1.6026
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0715,
+      "death": 1.0,
+      "fade_in": 0.1016,
+      "fade_out": 0.1244
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_0",
+      "from": [
+        0.7404,
+        2.22,
+        -0.2766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0667,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_1",
+      "from": [
+        0.5059,
+        2.22,
+        0.2894
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0782,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_2",
+      "from": [
+        -0.06,
+        2.22,
+        0.5238
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0657,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1131
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_3",
+      "from": [
+        -0.6259,
+        2.22,
+        0.2894
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0697,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_4",
+      "from": [
+        -0.8604,
+        2.22,
+        -0.2766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.083,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.0968
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_5",
+      "from": [
+        -0.6259,
+        2.22,
+        -0.8425
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0724,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1494
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_6",
+      "from": [
+        -0.06,
+        2.22,
+        -1.0769
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0763,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "gaara_sand_coffin_dome_4_7",
+      "from": [
+        0.5059,
+        2.22,
+        -0.8425
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0847,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_0",
+      "from": [
+        0.18,
+        2.79,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0787,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.146
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_1",
+      "from": [
+        0.1097,
+        2.79,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0899,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.0913
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_2",
+      "from": [
+        -0.06,
+        2.79,
+        0.1571
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.093,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1519
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_3",
+      "from": [
+        -0.2297,
+        2.79,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0839,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.128
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_4",
+      "from": [
+        -0.3,
+        2.79,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1013,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.097
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_5",
+      "from": [
+        -0.2297,
+        2.79,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1045,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1116
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_6",
+      "from": [
+        -0.06,
+        2.79,
+        -0.3229
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0884,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "gaara_sand_coffin_dome_5_7",
+      "from": [
+        0.1097,
+        2.79,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0976,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "gaara_sand_coffin_signature_0",
+      "from": [
+        2.2211,
+        0.7445,
+        -0.2675
+      ],
+      "size": [
+        0.1408,
+        0.3299,
+        0.1408
+      ],
+      "pivot": [
+        0.0,
+        0.7445,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        165.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.006,
+      "amplitude": 0.0,
+      "phase": -0.086,
+      "emissive_only": true,
+      "birth": 0.2018,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.155
+    },
+    {
+      "name": "gaara_sand_coffin_signature_1",
+      "from": [
+        0.5464,
+        0.2407,
+        2.1204
+      ],
+      "size": [
+        0.1797,
+        0.2859,
+        0.1797
+      ],
+      "pivot": [
+        0.0,
+        0.2407,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        165.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.298,
+      "amplitude": 0.0,
+      "phase": 1.291,
+      "emissive_only": true,
+      "birth": 0.2165,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.1299
+    },
+    {
+      "name": "gaara_sand_coffin_signature_2",
+      "from": [
+        -1.7982,
+        0.7363,
+        1.4474
+      ],
+      "size": [
+        0.1356,
+        0.2517,
+        0.1356
+      ],
+      "pivot": [
+        0.0,
+        0.7363,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        76.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.303,
+      "amplitude": 0.0,
+      "phase": 2.422,
+      "emissive_only": true,
+      "birth": 0.2105,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.083
+    },
+    {
+      "name": "gaara_sand_coffin_signature_3",
+      "from": [
+        -1.9222,
+        -0.131,
+        -1.3809
+      ],
+      "size": [
+        0.0957,
+        0.2112,
+        0.0957
+      ],
+      "pivot": [
+        0.0,
+        -0.131,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        166.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.897,
+      "amplitude": 0.0,
+      "phase": 3.76,
+      "emissive_only": true,
+      "birth": 0.2274,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1276
+    },
+    {
+      "name": "gaara_sand_coffin_signature_4",
+      "from": [
+        0.7267,
+        -0.0076,
+        -2.2333
+      ],
+      "size": [
+        0.158,
+        0.316,
+        0.158
+      ],
+      "pivot": [
+        0.0,
+        -0.0076,
+        0.0
+      ],
+      "rotation": [
+        4.0,
+        115.0,
+        11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.844,
+      "amplitude": 0.0,
+      "phase": 5.07,
+      "emissive_only": true,
+      "birth": 0.2168,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1073
+    }
+  ]
+}

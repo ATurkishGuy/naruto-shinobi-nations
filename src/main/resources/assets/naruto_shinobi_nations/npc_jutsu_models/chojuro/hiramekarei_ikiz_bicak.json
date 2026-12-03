@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "chojuro_hiramekarei_ikiz_bicak",
+  "npc": "chojuro",
+  "technique": "Hiramekarei Ikiz Bicak",
+  "kind": "COMBO",
+  "theme": "WATER",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.895,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/chojuro.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_0",
+      "from": [
+        -0.1323,
+        -0.53,
+        0.1779
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -11.433,
+        -44.0,
+        1.379
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_1",
+      "from": [
+        -0.9999,
+        -0.31,
+        -0.1101
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -12.404,
+        -181.0,
+        -4.893
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.014,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.153
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_2",
+      "from": [
+        0.1448,
+        -0.09,
+        -0.6085
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        5.796,
+        -318.0,
+        5.271
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0322,
+      "death": 1.0,
+      "fade_in": 0.0882,
+      "fade_out": 0.0877
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_3",
+      "from": [
+        -0.5019,
+        0.13,
+        0.8364
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -8.817,
+        -95.0,
+        -22.213
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.1112
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_4",
+      "from": [
+        -1.1095,
+        0.35,
+        -0.9826
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        2.676,
+        -232.0,
+        -12.652
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0283,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.1287
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_5",
+      "from": [
+        0.864,
+        0.57,
+        0.1034
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -3.131,
+        -9.0,
+        -14.655
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0314,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1524
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_6",
+      "from": [
+        -1.647,
+        0.79,
+        0.7276
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -3.43,
+        -146.0,
+        3.379
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0393,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_impact_trail_7",
+      "from": [
+        -0.0466,
+        1.01,
+        -1.7175
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -10.011,
+        -283.0,
+        -22.28
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0326,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0198,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1412
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1531,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1511
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1629,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.0936
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1729,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1128
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1753,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1496
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1661,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.0821
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1896,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1514
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1887,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1426
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1744,
+      "death": 1.0,
+      "fade_in": 0.0569,
+      "fade_out": 0.1351
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.166,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.1159
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.197,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.1292
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2035,
+      "death": 1.0,
+      "fade_in": 0.0781,
+      "fade_out": 0.1559
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_signature_0",
+      "from": [
+        0.9372,
+        0.2775,
+        -0.17
+      ],
+      "size": [
+        0.1127,
+        0.1566,
+        0.1127
+      ],
+      "pivot": [
+        0.0,
+        0.2775,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        48.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.407,
+      "amplitude": 0.0,
+      "phase": -0.114,
+      "emissive_only": true,
+      "birth": 0.2236,
+      "death": 1.0,
+      "fade_in": 0.1024,
+      "fade_out": 0.1259
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_signature_1",
+      "from": [
+        -0.6831,
+        -0.1011,
+        0.7173
+      ],
+      "size": [
+        0.1629,
+        0.3858,
+        0.1629
+      ],
+      "pivot": [
+        0.0,
+        -0.1011,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        71.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.561,
+      "amplitude": 0.0,
+      "phase": 2.216,
+      "emissive_only": true,
+      "birth": 0.2098,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "chojuro_hiramekarei_ikiz_bicak_signature_2",
+      "from": [
+        -0.5695,
+        1.0389,
+        -0.9626
+      ],
+      "size": [
+        0.1736,
+        0.2279,
+        0.1736
+      ],
+      "pivot": [
+        0.0,
+        1.0389,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        43.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.853,
+      "amplitude": 0.0,
+      "phase": 4.209,
+      "emissive_only": true,
+      "birth": 0.2018,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1381
+    }
+  ]
+}

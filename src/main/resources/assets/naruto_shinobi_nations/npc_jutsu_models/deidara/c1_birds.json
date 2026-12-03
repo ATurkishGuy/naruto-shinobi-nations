@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "deidara_c1_birds",
+  "npc": "deidara",
+  "technique": "C1 Birds",
+  "kind": "PROJECTILE",
+  "theme": "CLAY",
+  "blueprint": "articulated_chakra_bird",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/deidara.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "deidara_c1_birds_body",
+      "from": [
+        -0.42,
+        -0.18,
+        -0.72
+      ],
+      "size": [
+        0.84,
+        0.9,
+        1.55
+      ],
+      "pivot": [
+        0.0,
+        0.27,
+        0.055
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.8,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0247,
+      "death": 1.0,
+      "fade_in": 0.0963,
+      "fade_out": 0.1087
+    },
+    {
+      "name": "deidara_c1_birds_head",
+      "from": [
+        -0.34,
+        0.42,
+        0.58
+      ],
+      "size": [
+        0.68,
+        0.64,
+        0.68
+      ],
+      "pivot": [
+        0.0,
+        0.74,
+        0.92
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0071,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.0842
+    },
+    {
+      "name": "deidara_c1_birds_beak",
+      "from": [
+        -0.18,
+        0.57,
+        1.2
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        1.2
+      ],
+      "rotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.017,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.091
+    },
+    {
+      "name": "deidara_c1_birds_wing_-1_0",
+      "from": [
+        -2.35,
+        0.28,
+        -0.42
+      ],
+      "size": [
+        2.05,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -8.0,
+        12.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0288,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1261
+    },
+    {
+      "name": "deidara_c1_birds_wing_-1_1",
+      "from": [
+        -2.3555,
+        0.245,
+        -0.42
+      ],
+      "size": [
+        1.8655,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -12.0,
+        15.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.15,
+      "emissive_only": false,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "deidara_c1_birds_wing_-1_2",
+      "from": [
+        -2.361,
+        0.21,
+        -0.42
+      ],
+      "size": [
+        1.681,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -16.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.3,
+      "emissive_only": false,
+      "birth": 0.0313,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1072
+    },
+    {
+      "name": "deidara_c1_birds_wing_-1_3",
+      "from": [
+        -2.3665,
+        0.175,
+        -0.42
+      ],
+      "size": [
+        1.4965,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -20.0,
+        21.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.45,
+      "emissive_only": false,
+      "birth": 0.0473,
+      "death": 1.0,
+      "fade_in": 0.058,
+      "fade_out": 0.1463
+    },
+    {
+      "name": "deidara_c1_birds_wing_-1_4",
+      "from": [
+        -2.372,
+        0.14,
+        -0.42
+      ],
+      "size": [
+        1.312,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -24.0,
+        24.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0414,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "deidara_c1_birds_eye_-1",
+      "from": [
+        -0.25,
+        0.79,
+        1.17
+      ],
+      "size": [
+        0.07,
+        0.07,
+        0.05
+      ],
+      "pivot": [
+        -0.215,
+        0.825,
+        1.195
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0576,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1018
+    },
+    {
+      "name": "deidara_c1_birds_wing_1_0",
+      "from": [
+        0.3,
+        0.28,
+        -0.42
+      ],
+      "size": [
+        2.05,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        -12.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0446,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "deidara_c1_birds_wing_1_1",
+      "from": [
+        0.49,
+        0.245,
+        -0.42
+      ],
+      "size": [
+        1.8655,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        -15.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.292,
+      "emissive_only": false,
+      "birth": 0.0539,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1335
+    },
+    {
+      "name": "deidara_c1_birds_wing_1_2",
+      "from": [
+        0.68,
+        0.21,
+        -0.42
+      ],
+      "size": [
+        1.681,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.442,
+      "emissive_only": false,
+      "birth": 0.0668,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "deidara_c1_birds_wing_1_3",
+      "from": [
+        0.87,
+        0.175,
+        -0.42
+      ],
+      "size": [
+        1.4965,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        -21.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.592,
+      "emissive_only": false,
+      "birth": 0.0601,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "deidara_c1_birds_wing_1_4",
+      "from": [
+        1.06,
+        0.14,
+        -0.42
+      ],
+      "size": [
+        1.312,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        -24.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.742,
+      "emissive_only": false,
+      "birth": 0.0618,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "deidara_c1_birds_eye_1",
+      "from": [
+        0.18,
+        0.79,
+        1.17
+      ],
+      "size": [
+        0.07,
+        0.07,
+        0.05
+      ],
+      "pivot": [
+        0.215,
+        0.825,
+        1.195
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0699,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.1029
+    },
+    {
+      "name": "deidara_c1_birds_tail_feather_0",
+      "from": [
+        -0.35,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.1
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        -10.5,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0822,
+      "death": 1.0,
+      "fade_in": 0.0738,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "deidara_c1_birds_tail_feather_1",
+      "from": [
+        -0.17,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.32
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        -3.5,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0777,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1421
+    },
+    {
+      "name": "deidara_c1_birds_tail_feather_2",
+      "from": [
+        0.01,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.1
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        3.5,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0721,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.0986
+    },
+    {
+      "name": "deidara_c1_birds_tail_feather_3",
+      "from": [
+        0.19,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.32
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        10.5,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.0998,
+      "death": 1.0,
+      "fade_in": 0.0775,
+      "fade_out": 0.094
+    },
+    {
+      "name": "deidara_c1_birds_signature_0",
+      "from": [
+        1.2955,
+        0.9423,
+        0.1424
+      ],
+      "size": [
+        0.1716,
+        0.2385,
+        0.1716
+      ],
+      "pivot": [
+        0.0,
+        0.9423,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        43.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.193,
+      "amplitude": 0.0,
+      "phase": 0.164,
+      "emissive_only": true,
+      "birth": 0.197,
+      "death": 1.0,
+      "fade_in": 0.0707,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "deidara_c1_birds_signature_1",
+      "from": [
+        0.5221,
+        0.0339,
+        1.1682
+      ],
+      "size": [
+        0.1812,
+        0.3616,
+        0.1812
+      ],
+      "pivot": [
+        0.0,
+        0.0339,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        67.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.742,
+      "amplitude": 0.0,
+      "phase": 1.118,
+      "emissive_only": true,
+      "birth": 0.1853,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "deidara_c1_birds_signature_2",
+      "from": [
+        -1.1928,
+        0.2721,
+        0.7714
+      ],
+      "size": [
+        0.1726,
+        0.3503,
+        0.1726
+      ],
+      "pivot": [
+        0.0,
+        0.2721,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        140.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.271,
+      "amplitude": 0.0,
+      "phase": 2.482,
+      "emissive_only": true,
+      "birth": 0.2201,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "deidara_c1_birds_signature_3",
+      "from": [
+        -1.3173,
+        0.0996,
+        -0.6904
+      ],
+      "size": [
+        0.1297,
+        0.309,
+        0.1297
+      ],
+      "pivot": [
+        0.0,
+        0.0996,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        96.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.021,
+      "amplitude": 0.0,
+      "phase": 3.605,
+      "emissive_only": true,
+      "birth": 0.2017,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1591
+    },
+    {
+      "name": "deidara_c1_birds_signature_4",
+      "from": [
+        0.1852,
+        -0.0154,
+        -1.4427
+      ],
+      "size": [
+        0.1305,
+        0.2137,
+        0.1305
+      ],
+      "pivot": [
+        0.0,
+        -0.0154,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        100.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.094,
+      "amplitude": 0.0,
+      "phase": 4.892,
+      "emissive_only": true,
+      "birth": 0.2027,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1583
+    }
+  ]
+}

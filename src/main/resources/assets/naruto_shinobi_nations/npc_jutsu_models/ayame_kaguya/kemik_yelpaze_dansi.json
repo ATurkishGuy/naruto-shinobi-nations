@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "ayame_kaguya_kemik_yelpaze_dansi",
+  "npc": "ayame_kaguya",
+  "technique": "Kemik Yelpaze Dansi",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.897,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ayame_kaguya.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_0",
+      "from": [
+        -0.7219,
+        -0.53,
+        0.1624
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -2.237,
+        -139.0,
+        18.022
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0159,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_1",
+      "from": [
+        -0.3594,
+        -0.31,
+        -0.6768
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -8.693,
+        -276.0,
+        17.838
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0174,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_2",
+      "from": [
+        0.0374,
+        -0.09,
+        0.507
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -12.545,
+        -53.0,
+        3.468
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0098,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_3",
+      "from": [
+        -1.3457,
+        0.13,
+        -0.2632
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        12.162,
+        -190.0,
+        3.975
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0137,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.0937
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_4",
+      "from": [
+        0.5193,
+        0.35,
+        -0.71
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        3.349,
+        -327.0,
+        22.25
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0293,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_5",
+      "from": [
+        -0.7345,
+        0.57,
+        1.1614
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -10.118,
+        -104.0,
+        24.576
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0346,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1378
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_6",
+      "from": [
+        -1.1375,
+        0.79,
+        -1.3944
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        9.288,
+        -241.0,
+        -1.057
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0385,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_impact_trail_7",
+      "from": [
+        1.1588,
+        1.01,
+        0.413
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        1.3,
+        -18.0,
+        21.622
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0462,
+      "death": 1.0,
+      "fade_in": 0.1072,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0137,
+      "death": 1.0,
+      "fade_in": 0.0688,
+      "fade_out": 0.0803
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.163,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.0946
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1306,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1469
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1398,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1646,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.0852
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1794,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1663,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1862,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1338
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1982,
+      "death": 1.0,
+      "fade_in": 0.0674,
+      "fade_out": 0.1552
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1785,
+      "death": 1.0,
+      "fade_in": 0.0743,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1976,
+      "death": 1.0,
+      "fade_in": 0.063,
+      "fade_out": 0.0913
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1963,
+      "death": 1.0,
+      "fade_in": 0.1087,
+      "fade_out": 0.1277
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1896,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.135
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_signature_0",
+      "from": [
+        0.9498,
+        0.9591,
+        -0.0873
+      ],
+      "size": [
+        0.099,
+        0.2225,
+        0.099
+      ],
+      "pivot": [
+        0.0,
+        0.9591,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        148.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.184,
+      "amplitude": 0.0,
+      "phase": -0.038,
+      "emissive_only": true,
+      "birth": 0.1949,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_signature_1",
+      "from": [
+        -0.6159,
+        -0.2645,
+        0.7738
+      ],
+      "size": [
+        0.1044,
+        0.1639,
+        0.1044
+      ],
+      "pivot": [
+        0.0,
+        -0.2645,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        149.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.991,
+      "amplitude": 0.0,
+      "phase": 2.17,
+      "emissive_only": true,
+      "birth": 0.2057,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.1095
+    },
+    {
+      "name": "ayame_kaguya_kemik_yelpaze_dansi_signature_2",
+      "from": [
+        -0.575,
+        1.0044,
+        -0.93
+      ],
+      "size": [
+        0.136,
+        0.192,
+        0.136
+      ],
+      "pivot": [
+        0.0,
+        1.0044,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        63.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.934,
+      "amplitude": 0.0,
+      "phase": 4.181,
+      "emissive_only": true,
+      "birth": 0.2238,
+      "death": 1.0,
+      "fade_in": 0.0967,
+      "fade_out": 0.1407
+    }
+  ]
+}

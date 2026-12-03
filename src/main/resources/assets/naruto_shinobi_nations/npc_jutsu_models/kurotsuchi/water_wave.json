@@ -1,0 +1,772 @@
+{
+  "format": 2,
+  "asset": "kurotsuchi_water_wave",
+  "npc": "kurotsuchi",
+  "technique": "Water Wave",
+  "kind": "AREA",
+  "theme": "FIRE",
+  "blueprint": "advancing_elemental_surge",
+  "scale": 0.789,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kurotsuchi.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "kurotsuchi_water_wave_surge_0",
+      "from": [
+        -3.96,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.4,
+        1.05,
+        0.96
+      ],
+      "pivot": [
+        -3.76,
+        0.525,
+        0.48
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0248,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.0998
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_1",
+      "from": [
+        -3.49,
+        0.0,
+        0.1151
+      ],
+      "size": [
+        0.4,
+        1.2346,
+        0.96
+      ],
+      "pivot": [
+        -3.29,
+        0.6173,
+        0.5951
+      ],
+      "rotation": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.42,
+      "emissive_only": false,
+      "birth": 0.0097,
+      "death": 1.0,
+      "fade_in": 0.077,
+      "fade_out": 0.1231
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_2",
+      "from": [
+        -3.02,
+        0.0,
+        0.202
+      ],
+      "size": [
+        0.4,
+        1.3276,
+        0.96
+      ],
+      "pivot": [
+        -2.82,
+        0.6638,
+        0.682
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.84,
+      "emissive_only": false,
+      "birth": 0.0169,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_3",
+      "from": [
+        -2.55,
+        0.0,
+        0.2394
+      ],
+      "size": [
+        0.4,
+        1.2828,
+        0.96
+      ],
+      "pivot": [
+        -2.35,
+        0.6414,
+        0.7194
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0291,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_4",
+      "from": [
+        -2.08,
+        0.0,
+        0.2182
+      ],
+      "size": [
+        0.4,
+        1.1224,
+        0.96
+      ],
+      "pivot": [
+        -1.88,
+        0.5612,
+        0.6982
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.0394,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_5",
+      "from": [
+        -1.61,
+        0.0,
+        0.1436
+      ],
+      "size": [
+        0.4,
+        0.9261,
+        0.96
+      ],
+      "pivot": [
+        -1.41,
+        0.4631,
+        0.6236
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.1,
+      "emissive_only": false,
+      "birth": 0.0448,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.139
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_6",
+      "from": [
+        -1.14,
+        0.0,
+        0.0339
+      ],
+      "size": [
+        0.4,
+        0.7913,
+        0.96
+      ],
+      "pivot": [
+        -0.94,
+        0.3957,
+        0.5139
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.52,
+      "emissive_only": false,
+      "birth": 0.0561,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1457
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_7",
+      "from": [
+        -0.67,
+        0.0,
+        -0.0842
+      ],
+      "size": [
+        0.4,
+        0.7849,
+        0.96
+      ],
+      "pivot": [
+        -0.47,
+        0.3925,
+        0.3958
+      ],
+      "rotation": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.94,
+      "emissive_only": false,
+      "birth": 0.0547,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1194
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_8",
+      "from": [
+        -0.2,
+        0.0,
+        -0.1816
+      ],
+      "size": [
+        0.4,
+        0.9101,
+        0.96
+      ],
+      "pivot": [
+        0.0,
+        0.4551,
+        0.2984
+      ],
+      "rotation": [
+        0.0,
+        32.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.36,
+      "emissive_only": false,
+      "birth": 0.0586,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.1292
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_9",
+      "from": [
+        0.27,
+        0.0,
+        -0.2346
+      ],
+      "size": [
+        0.4,
+        1.1048,
+        0.96
+      ],
+      "pivot": [
+        0.47,
+        0.5524,
+        0.2454
+      ],
+      "rotation": [
+        0.0,
+        36.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.78,
+      "emissive_only": false,
+      "birth": 0.0902,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_10",
+      "from": [
+        0.74,
+        0.0,
+        -0.2301
+      ],
+      "size": [
+        0.4,
+        1.2722,
+        0.96
+      ],
+      "pivot": [
+        0.94,
+        0.6361,
+        0.2499
+      ],
+      "rotation": [
+        0.0,
+        40.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.0967,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.0899
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_11",
+      "from": [
+        1.21,
+        0.0,
+        -0.1693
+      ],
+      "size": [
+        0.4,
+        1.3294,
+        0.96
+      ],
+      "pivot": [
+        1.41,
+        0.6647,
+        0.3107
+      ],
+      "rotation": [
+        0.0,
+        44.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.0826,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_12",
+      "from": [
+        1.68,
+        0.0,
+        -0.0671
+      ],
+      "size": [
+        0.4,
+        1.2479,
+        0.96
+      ],
+      "pivot": [
+        1.88,
+        0.624,
+        0.4129
+      ],
+      "rotation": [
+        0.0,
+        48.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.04,
+      "emissive_only": false,
+      "birth": 0.0935,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_13",
+      "from": [
+        2.15,
+        0.0,
+        0.0516
+      ],
+      "size": [
+        0.4,
+        1.0681,
+        0.96
+      ],
+      "pivot": [
+        2.35,
+        0.5341,
+        0.5316
+      ],
+      "rotation": [
+        0.0,
+        52.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.46,
+      "emissive_only": false,
+      "birth": 0.1186,
+      "death": 1.0,
+      "fade_in": 0.0601,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_14",
+      "from": [
+        2.62,
+        0.0,
+        0.1577
+      ],
+      "size": [
+        0.4,
+        0.8794,
+        0.96
+      ],
+      "pivot": [
+        2.82,
+        0.4397,
+        0.6377
+      ],
+      "rotation": [
+        0.0,
+        56.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.88,
+      "emissive_only": false,
+      "birth": 0.1079,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.0996
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_15",
+      "from": [
+        3.09,
+        0.0,
+        0.2251
+      ],
+      "size": [
+        0.4,
+        0.7753,
+        0.96
+      ],
+      "pivot": [
+        3.29,
+        0.3876,
+        0.7051
+      ],
+      "rotation": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.3,
+      "emissive_only": false,
+      "birth": 0.1338,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1533
+    },
+    {
+      "name": "kurotsuchi_water_wave_surge_16",
+      "from": [
+        3.56,
+        0.0,
+        0.2374
+      ],
+      "size": [
+        0.4,
+        0.8076,
+        0.96
+      ],
+      "pivot": [
+        3.76,
+        0.4038,
+        0.7174
+      ],
+      "rotation": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.72,
+      "emissive_only": false,
+      "birth": 0.139,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.1002
+    },
+    {
+      "name": "kurotsuchi_water_wave_signature_0",
+      "from": [
+        2.1556,
+        0.0994,
+        -0.1334
+      ],
+      "size": [
+        0.085,
+        0.0946,
+        0.085
+      ],
+      "pivot": [
+        0.0,
+        0.0994,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        73.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.747,
+      "amplitude": 0.0,
+      "phase": -0.041,
+      "emissive_only": true,
+      "birth": 0.1978,
+      "death": 1.0,
+      "fade_in": 0.1052,
+      "fade_out": 0.1119
+    },
+    {
+      "name": "kurotsuchi_water_wave_signature_1",
+      "from": [
+        0.41,
+        0.0974,
+        2.051
+      ],
+      "size": [
+        0.1823,
+        0.3686,
+        0.1823
+      ],
+      "pivot": [
+        0.0,
+        0.0974,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        110.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.342,
+      "amplitude": 0.0,
+      "phase": 1.341,
+      "emissive_only": true,
+      "birth": 0.1897,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.1131
+    },
+    {
+      "name": "kurotsuchi_water_wave_signature_2",
+      "from": [
+        -2.0085,
+        -0.0195,
+        0.9552
+      ],
+      "size": [
+        0.1065,
+        0.1666,
+        0.1065
+      ],
+      "pivot": [
+        0.0,
+        -0.0195,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        131.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.67,
+      "amplitude": 0.0,
+      "phase": 2.665,
+      "emissive_only": true,
+      "birth": 0.1933,
+      "death": 1.0,
+      "fade_in": 0.0964,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "kurotsuchi_water_wave_signature_3",
+      "from": [
+        -1.6438,
+        0.3411,
+        -1.5903
+      ],
+      "size": [
+        0.1232,
+        0.2307,
+        0.1232
+      ],
+      "pivot": [
+        0.0,
+        0.3411,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        15.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.568,
+      "amplitude": 0.0,
+      "phase": 3.91,
+      "emissive_only": true,
+      "birth": 0.2233,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.0902
+    },
+    {
+      "name": "kurotsuchi_water_wave_signature_4",
+      "from": [
+        0.5579,
+        0.4831,
+        -2.185
+      ],
+      "size": [
+        0.1586,
+        0.2912,
+        0.1586
+      ],
+      "pivot": [
+        0.0,
+        0.4831,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        31.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.864,
+      "amplitude": 0.0,
+      "phase": 5.006,
+      "emissive_only": true,
+      "birth": 0.2154,
+      "death": 1.0,
+      "fade_in": 0.0967,
+      "fade_out": 0.1058
+    }
+  ]
+}

@@ -1,0 +1,1282 @@
+{
+  "format": 2,
+  "asset": "madara_meteor",
+  "npc": "madara",
+  "technique": "Meteor",
+  "kind": "AREA",
+  "theme": "WEAPON",
+  "blueprint": "layered_world_domain",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/madara.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "madara_meteor_domain_0",
+      "from": [
+        2.64,
+        -0.06,
+        -0.622
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.004,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "madara_meteor_domain_1",
+      "from": [
+        2.2783,
+        -0.06,
+        0.728
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0248,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.0951
+    },
+    {
+      "name": "madara_meteor_domain_2",
+      "from": [
+        1.29,
+        -0.06,
+        1.7162
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0176,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "madara_meteor_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        2.078
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.0894
+    },
+    {
+      "name": "madara_meteor_domain_4",
+      "from": [
+        -1.41,
+        -0.06,
+        1.7162
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0197,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1341
+    },
+    {
+      "name": "madara_meteor_domain_5",
+      "from": [
+        -2.3983,
+        -0.06,
+        0.728
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.022,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1272
+    },
+    {
+      "name": "madara_meteor_domain_6",
+      "from": [
+        -2.76,
+        -0.06,
+        -0.622
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0433,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.1422
+    },
+    {
+      "name": "madara_meteor_domain_7",
+      "from": [
+        -2.3983,
+        -0.06,
+        -1.972
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0436,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "madara_meteor_domain_8",
+      "from": [
+        -1.41,
+        -0.06,
+        -2.9603
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0564,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.0898
+    },
+    {
+      "name": "madara_meteor_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.322
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0413,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.1221
+    },
+    {
+      "name": "madara_meteor_domain_10",
+      "from": [
+        1.29,
+        -0.06,
+        -2.9603
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0456,
+      "death": 1.0,
+      "fade_in": 0.0772,
+      "fade_out": 0.0915
+    },
+    {
+      "name": "madara_meteor_domain_11",
+      "from": [
+        2.2783,
+        -0.06,
+        -1.972
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0686,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "madara_meteor_eruption_0",
+      "from": [
+        0.575,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.675,
+        0.46,
+        0.0
+      ],
+      "rotation": [
+        -6.891,
+        79.169,
+        10.481
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "madara_meteor_eruption_1",
+      "from": [
+        1.9607,
+        0.0,
+        0.5696
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        2.0607,
+        0.74,
+        0.6696
+      ],
+      "rotation": [
+        -9.267,
+        79.3,
+        -5.534
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0576,
+      "death": 1.0,
+      "fade_in": 0.0954,
+      "fade_out": 0.1588
+    },
+    {
+      "name": "madara_meteor_eruption_2",
+      "from": [
+        1.44,
+        0.0,
+        1.0188
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        1.54,
+        0.39,
+        1.1188
+      ],
+      "rotation": [
+        -1.938,
+        90.672,
+        -4.693
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0616,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.1587
+    },
+    {
+      "name": "madara_meteor_eruption_3",
+      "from": [
+        0.8641,
+        0.0,
+        1.227
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.9641,
+        0.67,
+        1.327
+      ],
+      "rotation": [
+        -7.096,
+        147.488,
+        -1.85
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0751,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "madara_meteor_eruption_4",
+      "from": [
+        0.3255,
+        0.0,
+        1.2096
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.4255,
+        0.32,
+        1.3096
+      ],
+      "rotation": [
+        -6.639,
+        135.011,
+        -1.206
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0889,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.1087
+    },
+    {
+      "name": "madara_meteor_eruption_5",
+      "from": [
+        -0.1,
+        0.0,
+        1.0137
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.6,
+        1.1137
+      ],
+      "rotation": [
+        9.624,
+        67.734,
+        -5.965
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0855,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.1414
+    },
+    {
+      "name": "madara_meteor_eruption_6",
+      "from": [
+        -0.3628,
+        0.0,
+        0.7089
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        -0.2628,
+        0.25,
+        0.8089
+      ],
+      "rotation": [
+        7.092,
+        12.351,
+        -5.249
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.088,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.0937
+    },
+    {
+      "name": "madara_meteor_eruption_7",
+      "from": [
+        -1.4767,
+        0.0,
+        1.7949
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -1.3767,
+        0.53,
+        1.8949
+      ],
+      "rotation": [
+        -2.597,
+        6.877,
+        7.335
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.1018,
+      "death": 1.0,
+      "fade_in": 0.0599,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "madara_meteor_eruption_8",
+      "from": [
+        -1.7819,
+        0.0,
+        1.122
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.6819,
+        0.18,
+        1.222
+      ],
+      "rotation": [
+        -5.708,
+        153.796,
+        5.338
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.0902,
+      "death": 1.0,
+      "fade_in": 0.0918,
+      "fade_out": 0.1191
+    },
+    {
+      "name": "madara_meteor_eruption_9",
+      "from": [
+        -1.8269,
+        0.0,
+        0.4611
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -1.7269,
+        0.46,
+        0.5611
+      ],
+      "rotation": [
+        6.615,
+        61.362,
+        7.81
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.0977,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "madara_meteor_eruption_10",
+      "from": [
+        -1.6525,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -1.5525,
+        0.74,
+        0.0
+      ],
+      "rotation": [
+        -9.175,
+        122.183,
+        -3.914
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.1197,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.0953
+    },
+    {
+      "name": "madara_meteor_eruption_11",
+      "from": [
+        -1.3261,
+        0.0,
+        -0.4984
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.2261,
+        0.39,
+        -0.3984
+      ],
+      "rotation": [
+        -6.473,
+        34.344,
+        5.404
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1223,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.1062
+    },
+    {
+      "name": "madara_meteor_eruption_12",
+      "from": [
+        -0.9301,
+        0.0,
+        -0.7031
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -0.8301,
+        0.67,
+        -0.6031
+      ],
+      "rotation": [
+        -4.782,
+        17.779,
+        -11.817
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1233,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.1485
+    },
+    {
+      "name": "madara_meteor_eruption_13",
+      "from": [
+        -0.5483,
+        0.0,
+        -0.7171
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.4483,
+        0.32,
+        -0.6171
+      ],
+      "rotation": [
+        -7.926,
+        73.253,
+        9.097
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.125,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.1115
+    },
+    {
+      "name": "madara_meteor_eruption_14",
+      "from": [
+        -0.7967,
+        0.0,
+        -2.2442
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -0.6967,
+        0.6,
+        -2.1442
+      ],
+      "rotation": [
+        10.18,
+        18.109,
+        11.801
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.1239,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.0872
+    },
+    {
+      "name": "madara_meteor_eruption_15",
+      "from": [
+        -0.1,
+        0.0,
+        -2.0913
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        -1.9913
+      ],
+      "rotation": [
+        -5.338,
+        136.506,
+        -7.676
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1388,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1116
+    },
+    {
+      "name": "madara_meteor_eruption_16",
+      "from": [
+        0.434,
+        0.0,
+        -1.7434
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.534,
+        0.53,
+        -1.6434
+      ],
+      "rotation": [
+        -5.73,
+        88.193,
+        11.579
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.68,
+      "amplitude": 0.08,
+      "phase": 5.28,
+      "emissive_only": false,
+      "birth": 0.1388,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.0842
+    },
+    {
+      "name": "madara_meteor_eruption_17",
+      "from": [
+        0.761,
+        0.0,
+        -1.285
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        0.861,
+        0.18,
+        -1.185
+      ],
+      "rotation": [
+        -1.423,
+        72.036,
+        -11.172
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.71,
+      "amplitude": 0.08,
+      "phase": 5.61,
+      "emissive_only": false,
+      "birth": 0.1454,
+      "death": 1.0,
+      "fade_in": 0.074,
+      "fade_out": 0.0947
+    },
+    {
+      "name": "madara_meteor_eruption_18",
+      "from": [
+        0.872,
+        0.0,
+        -0.8062
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.972,
+        0.46,
+        -0.7062
+      ],
+      "rotation": [
+        -10.744,
+        94.133,
+        -6.444
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.74,
+      "amplitude": 0.08,
+      "phase": 5.94,
+      "emissive_only": false,
+      "birth": 0.1342,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "madara_meteor_eruption_19",
+      "from": [
+        0.7923,
+        0.0,
+        -0.3899
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.8923,
+        0.74,
+        -0.2899
+      ],
+      "rotation": [
+        3.758,
+        34.209,
+        -1.747
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.77,
+      "amplitude": 0.08,
+      "phase": 6.27,
+      "emissive_only": false,
+      "birth": 0.1561,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1052
+    },
+    {
+      "name": "madara_meteor_signature_0",
+      "from": [
+        2.1514,
+        0.1457,
+        -0.1551
+      ],
+      "size": [
+        0.0918,
+        0.134,
+        0.0918
+      ],
+      "pivot": [
+        0.0,
+        0.1457,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        58.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.648,
+      "amplitude": 0.0,
+      "phase": -0.05,
+      "emissive_only": true,
+      "birth": 0.1931,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.1175
+    },
+    {
+      "name": "madara_meteor_signature_1",
+      "from": [
+        0.297,
+        -0.1356,
+        2.0915
+      ],
+      "size": [
+        0.1531,
+        0.3438,
+        0.1531
+      ],
+      "pivot": [
+        0.0,
+        -0.1356,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        111.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.752,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.2179,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1318
+    },
+    {
+      "name": "madara_meteor_signature_2",
+      "from": [
+        -1.8463,
+        0.9125,
+        1.2188
+      ],
+      "size": [
+        0.0935,
+        0.1204,
+        0.0935
+      ],
+      "pivot": [
+        0.0,
+        0.9125,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        141.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.868,
+      "amplitude": 0.0,
+      "phase": 2.529,
+      "emissive_only": true,
+      "birth": 0.1942,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.1145
+    },
+    {
+      "name": "madara_meteor_signature_3",
+      "from": [
+        -1.9256,
+        0.622,
+        -1.2488
+      ],
+      "size": [
+        0.1377,
+        0.2931,
+        0.1377
+      ],
+      "pivot": [
+        0.0,
+        0.622,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        96.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.292,
+      "amplitude": 0.0,
+      "phase": 3.708,
+      "emissive_only": true,
+      "birth": 0.2082,
+      "death": 1.0,
+      "fade_in": 0.0879,
+      "fade_out": 0.1252
+    },
+    {
+      "name": "madara_meteor_signature_4",
+      "from": [
+        0.2636,
+        -0.1077,
+        -2.2273
+      ],
+      "size": [
+        0.0996,
+        0.2166,
+        0.0996
+      ],
+      "pivot": [
+        0.0,
+        -0.1077,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        58.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.926,
+      "amplitude": 0.0,
+      "phase": 4.855,
+      "emissive_only": true,
+      "birth": 0.2077,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1094
+    }
+  ]
+}

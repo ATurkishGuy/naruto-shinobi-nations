@@ -1,0 +1,466 @@
+{
+  "format": 2,
+  "asset": "izumo_kamizuki_cift_kunai_akisi",
+  "npc": "izumo_kamizuki",
+  "technique": "Cift Kunai Akisi",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "weighted_kunai",
+  "scale": 0.353,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/izumo_kamizuki.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_handle",
+      "from": [
+        -0.1,
+        -0.1,
+        -1.15
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.18
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0059,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.1466
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_blade",
+      "from": [
+        -0.26,
+        -0.06,
+        -0.02
+      ],
+      "size": [
+        0.52,
+        0.12,
+        1.5
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.73
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0267,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1548
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_0",
+      "from": [
+        0.1505,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0166,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.0837
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_1",
+      "from": [
+        0.0832,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.042,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.1382
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_2",
+      "from": [
+        -0.0795,
+        0.195,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0447,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_3",
+      "from": [
+        -0.2421,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0499,
+      "death": 1.0,
+      "fade_in": 0.0991,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_4",
+      "from": [
+        -0.3095,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0494,
+      "death": 1.0,
+      "fade_in": 0.055,
+      "fade_out": 0.0878
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_5",
+      "from": [
+        -0.2421,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0631,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_6",
+      "from": [
+        -0.0795,
+        -0.265,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0731,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_pommel_7",
+      "from": [
+        0.0832,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0701,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_signature_0",
+      "from": [
+        0.9777,
+        -0.1447,
+        -0.2364
+      ],
+      "size": [
+        0.1619,
+        0.249,
+        0.1619
+      ],
+      "pivot": [
+        0.0,
+        -0.1447,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        104.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.207,
+      "amplitude": 0.0,
+      "phase": -0.146,
+      "emissive_only": true,
+      "birth": 0.2084,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_signature_1",
+      "from": [
+        -0.6471,
+        0.7829,
+        0.8241
+      ],
+      "size": [
+        0.1771,
+        0.3135,
+        0.1771
+      ],
+      "pivot": [
+        0.0,
+        0.7829,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        34.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.801,
+      "amplitude": 0.0,
+      "phase": 2.12,
+      "emissive_only": true,
+      "birth": 0.2124,
+      "death": 1.0,
+      "fade_in": 0.0742,
+      "fade_out": 0.1049
+    },
+    {
+      "name": "izumo_kamizuki_cift_kunai_akisi_signature_2",
+      "from": [
+        -0.4672,
+        0.9643,
+        -1.0633
+      ],
+      "size": [
+        0.1397,
+        0.3022,
+        0.1397
+      ],
+      "pivot": [
+        0.0,
+        0.9643,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        165.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.268,
+      "amplitude": 0.0,
+      "phase": 4.332,
+      "emissive_only": true,
+      "birth": 0.2219,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1037
+    }
+  ]
+}

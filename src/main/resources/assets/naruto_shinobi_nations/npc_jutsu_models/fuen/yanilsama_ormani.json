@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "fuen_yanilsama_ormani",
+  "npc": "fuen",
+  "technique": "Yanilsama Ormani",
+  "kind": "STATUS",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.969,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/fuen.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_0",
+      "from": [
+        -0.7264,
+        -0.53,
+        -0.3571
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -8.906,
+        -220.0,
+        -14.69
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0168,
+      "death": 1.0,
+      "fade_in": 0.0908,
+      "fade_out": 0.1488
+    },
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_1",
+      "from": [
+        0.1592,
+        -0.31,
+        -0.1304
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -10.58,
+        -357.0,
+        18.594
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0253,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_2",
+      "from": [
+        -0.9479,
+        -0.09,
+        0.4467
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -0.606,
+        -134.0,
+        -11.55
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0277,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_3",
+      "from": [
+        -0.4036,
+        0.13,
+        -1.0399
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        1.61,
+        -271.0,
+        2.725
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0151,
+      "death": 1.0,
+      "fade_in": 0.0739,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_4",
+      "from": [
+        0.3294,
+        0.35,
+        0.7323
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        3.904,
+        -48.0,
+        -22.404
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.026,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1487
+    },
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_5",
+      "from": [
+        -1.7151,
+        0.57,
+        -0.2133
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -6.995,
+        -185.0,
+        20.374
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0288,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.0806
+    },
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_6",
+      "from": [
+        0.7463,
+        0.79,
+        -1.0112
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        7.949,
+        -322.0,
+        10.583
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0413,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "fuen_yanilsama_ormani_impact_trail_7",
+      "from": [
+        -0.6797,
+        1.01,
+        1.5396
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        4.212,
+        -99.0,
+        -17.453
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0435,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "fuen_yanilsama_ormani_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0103,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.114
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1503,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.1343
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1686,
+      "death": 1.0,
+      "fade_in": 0.0967,
+      "fade_out": 0.0867
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1624,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.1201
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1493,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.1234
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1482,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.174,
+      "death": 1.0,
+      "fade_in": 0.0647,
+      "fade_out": 0.1039
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.177,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1168
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1996,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.0808
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1788,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1098
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2068,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2112,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.0947
+    },
+    {
+      "name": "fuen_yanilsama_ormani_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2078,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.097
+    },
+    {
+      "name": "fuen_yanilsama_ormani_signature_0",
+      "from": [
+        0.9025,
+        0.8709,
+        -0.0056
+      ],
+      "size": [
+        0.1872,
+        0.2655,
+        0.1872
+      ],
+      "pivot": [
+        0.0,
+        0.8709,
+        0.0
+      ],
+      "rotation": [
+        19.0,
+        102.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.48,
+      "amplitude": 0.0,
+      "phase": 0.088,
+      "emissive_only": true,
+      "birth": 0.224,
+      "death": 1.0,
+      "fade_in": 0.1025,
+      "fade_out": 0.1297
+    },
+    {
+      "name": "fuen_yanilsama_ormani_signature_1",
+      "from": [
+        -0.4296,
+        0.6806,
+        0.8766
+      ],
+      "size": [
+        0.0951,
+        0.1347,
+        0.0951
+      ],
+      "pivot": [
+        0.0,
+        0.6806,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        162.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.007,
+      "amplitude": 0.0,
+      "phase": 1.963,
+      "emissive_only": true,
+      "birth": 0.1926,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.114
+    },
+    {
+      "name": "fuen_yanilsama_ormani_signature_2",
+      "from": [
+        -0.4422,
+        0.9393,
+        -0.9678
+      ],
+      "size": [
+        0.0971,
+        0.1263,
+        0.0971
+      ],
+      "pivot": [
+        0.0,
+        0.9393,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        44.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.691,
+      "amplitude": 0.0,
+      "phase": 4.308,
+      "emissive_only": true,
+      "birth": 0.2073,
+      "death": 1.0,
+      "fade_in": 0.0681,
+      "fade_out": 0.1562
+    }
+  ]
+}

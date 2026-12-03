@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "shisui_kotoamatsukami",
+  "npc": "shisui",
+  "technique": "Kotoamatsukami",
+  "kind": "STATUS",
+  "theme": "MIND",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.049,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shisui.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_0",
+      "from": [
+        -0.817,
+        -0.53,
+        -0.0513
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        11.548,
+        -173.0,
+        -24.216
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0056,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.0806
+    },
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_1",
+      "from": [
+        -0.0472,
+        -0.31,
+        -0.5443
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        2.597,
+        -310.0,
+        23.401
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0241,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.0854
+    },
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_2",
+      "from": [
+        -0.3802,
+        -0.09,
+        0.659
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        1.175,
+        -87.0,
+        10.991
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0166,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_3",
+      "from": [
+        -1.0962,
+        0.13,
+        -0.753
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -9.782,
+        -224.0,
+        -20.112
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0125,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.157
+    },
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_4",
+      "from": [
+        0.6998,
+        0.35,
+        -0.0805
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -6.205,
+        -1.0,
+        -4.678
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0339,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1268
+    },
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_5",
+      "from": [
+        -1.3861,
+        0.57,
+        0.7699
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        4.407,
+        -138.0,
+        15.404
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0371,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.0946
+    },
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_6",
+      "from": [
+        -0.291,
+        0.79,
+        -1.5744
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -10.713,
+        -275.0,
+        -21.64
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0385,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1315
+    },
+    {
+      "name": "shisui_kotoamatsukami_impact_trail_7",
+      "from": [
+        0.602,
+        1.01,
+        1.2081
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        6.395,
+        -52.0,
+        10.339
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.08
+    },
+    {
+      "name": "shisui_kotoamatsukami_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0151,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1308,
+      "death": 1.0,
+      "fade_in": 0.0687,
+      "fade_out": 0.0818
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1364,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.1477
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.171,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1407
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1446,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.1123
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.178,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1269
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1796,
+      "death": 1.0,
+      "fade_in": 0.0577,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1586,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.0888
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.187,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.1531
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1812,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1815,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1855,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "shisui_kotoamatsukami_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1872,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "shisui_kotoamatsukami_signature_0",
+      "from": [
+        0.9522,
+        0.68,
+        -0.0041
+      ],
+      "size": [
+        0.0938,
+        0.1064,
+        0.0938
+      ],
+      "pivot": [
+        0.0,
+        0.68,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        151.0,
+        -8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.735,
+      "amplitude": 0.0,
+      "phase": 0.043,
+      "emissive_only": true,
+      "birth": 0.1852,
+      "death": 1.0,
+      "fade_in": 0.0795,
+      "fade_out": 0.0946
+    },
+    {
+      "name": "shisui_kotoamatsukami_signature_1",
+      "from": [
+        -0.5542,
+        -0.1892,
+        0.795
+      ],
+      "size": [
+        0.1832,
+        0.3824,
+        0.1832
+      ],
+      "pivot": [
+        0.0,
+        -0.1892,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        115.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.152,
+      "amplitude": 0.0,
+      "phase": 2.052,
+      "emissive_only": true,
+      "birth": 0.196,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.1387
+    },
+    {
+      "name": "shisui_kotoamatsukami_signature_2",
+      "from": [
+        -0.637,
+        0.1455,
+        -0.9151
+      ],
+      "size": [
+        0.1655,
+        0.2735,
+        0.1655
+      ],
+      "pivot": [
+        0.0,
+        0.1455,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        175.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.708,
+      "amplitude": 0.0,
+      "phase": 4.125,
+      "emissive_only": true,
+      "birth": 0.1952,
+      "death": 1.0,
+      "fade_in": 0.0976,
+      "fade_out": 0.1209
+    }
+  ]
+}

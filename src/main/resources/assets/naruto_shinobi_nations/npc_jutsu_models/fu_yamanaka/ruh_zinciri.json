@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "fu_yamanaka_ruh_zinciri",
+  "npc": "fu_yamanaka",
+  "technique": "Ruh Zinciri",
+  "kind": "STATUS",
+  "theme": "MIND",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.002,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/fu_yamanaka.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_0",
+      "from": [
+        -0.0396,
+        -0.53,
+        0.0236
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        4.242,
+        -18.0,
+        -1.645
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_1",
+      "from": [
+        -0.9457,
+        -0.31,
+        0.1451
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -5.406,
+        -155.0,
+        -4.55
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.0996,
+      "fade_out": 0.142
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_2",
+      "from": [
+        -0.1353,
+        -0.09,
+        -0.8047
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -13.893,
+        -292.0,
+        15.616
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0225,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_3",
+      "from": [
+        -0.0831,
+        0.13,
+        0.7776
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        1.91,
+        -69.0,
+        -15.217
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0171,
+      "death": 1.0,
+      "fade_in": 0.0659,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_4",
+      "from": [
+        -1.4266,
+        0.35,
+        -0.591
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        1.69,
+        -206.0,
+        -6.58
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0237,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.1226
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_5",
+      "from": [
+        0.8232,
+        0.57,
+        -0.4801
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        14.015,
+        -343.0,
+        -8.071
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.029,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1341
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_6",
+      "from": [
+        -1.16,
+        0.79,
+        1.1817
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        1.007,
+        -120.0,
+        22.679
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0311,
+      "death": 1.0,
+      "fade_in": 0.1025,
+      "fade_out": 0.1426
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_impact_trail_7",
+      "from": [
+        -0.7934,
+        1.01,
+        -1.7175
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        1.258,
+        -257.0,
+        8.338
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0404,
+      "death": 1.0,
+      "fade_in": 0.11,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0178,
+      "death": 1.0,
+      "fade_in": 0.0833,
+      "fade_out": 0.1007
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1621,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.1221
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1324,
+      "death": 1.0,
+      "fade_in": 0.0581,
+      "fade_out": 0.1472
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1557,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.1252
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1641,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1235
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1676,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1882,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1514
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1724,
+      "death": 1.0,
+      "fade_in": 0.1075,
+      "fade_out": 0.1164
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1714,
+      "death": 1.0,
+      "fade_in": 0.0956,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.179,
+      "death": 1.0,
+      "fade_in": 0.0822,
+      "fade_out": 0.0988
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1917,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2048,
+      "death": 1.0,
+      "fade_in": 0.077,
+      "fade_out": 0.103
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2143,
+      "death": 1.0,
+      "fade_in": 0.0671,
+      "fade_out": 0.0831
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_signature_0",
+      "from": [
+        0.9052,
+        0.1924,
+        0.0209
+      ],
+      "size": [
+        0.1775,
+        0.2444,
+        0.1775
+      ],
+      "pivot": [
+        0.0,
+        0.1924,
+        0.0
+      ],
+      "rotation": [
+        7.0,
+        60.0,
+        -26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.183,
+      "amplitude": 0.0,
+      "phase": 0.11,
+      "emissive_only": true,
+      "birth": 0.1998,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.0885
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_signature_1",
+      "from": [
+        -0.4762,
+        1.0019,
+        0.8419
+      ],
+      "size": [
+        0.1468,
+        0.1978,
+        0.1468
+      ],
+      "pivot": [
+        0.0,
+        1.0019,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        55.0,
+        -14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.872,
+      "amplitude": 0.0,
+      "phase": 1.985,
+      "emissive_only": true,
+      "birth": 0.1908,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "fu_yamanaka_ruh_zinciri_signature_2",
+      "from": [
+        -0.5721,
+        -0.1422,
+        -0.9604
+      ],
+      "size": [
+        0.1726,
+        0.3047,
+        0.1726
+      ],
+      "pivot": [
+        0.0,
+        -0.1422,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        43.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.594,
+      "amplitude": 0.0,
+      "phase": 4.205,
+      "emissive_only": true,
+      "birth": 0.23,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1003
+    }
+  ]
+}

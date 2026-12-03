@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "anbu_body_flicker_slash",
+  "npc": "anbu",
+  "technique": "Body Flicker Slash",
+  "kind": "TELEPORT",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.992,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/anbu.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "anbu_body_flicker_slash_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0061,
+      "death": 1.0,
+      "fade_in": 0.0553,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "anbu_body_flicker_slash_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0028,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.0917
+    },
+    {
+      "name": "anbu_body_flicker_slash_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0067,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.0805
+    },
+    {
+      "name": "anbu_body_flicker_slash_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0158,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "anbu_body_flicker_slash_signature_0",
+      "from": [
+        0.9817,
+        0.75,
+        0.0147
+      ],
+      "size": [
+        0.1675,
+        0.2789,
+        0.1675
+      ],
+      "pivot": [
+        0.0,
+        0.75,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        15.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.384,
+      "amplitude": 0.0,
+      "phase": 0.092,
+      "emissive_only": true,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1212
+    },
+    {
+      "name": "anbu_body_flicker_slash_signature_1",
+      "from": [
+        -0.4598,
+        0.1056,
+        0.9441
+      ],
+      "size": [
+        0.0804,
+        0.1035,
+        0.0804
+      ],
+      "pivot": [
+        0.0,
+        0.1056,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        126.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.688,
+      "amplitude": 0.0,
+      "phase": 1.974,
+      "emissive_only": true,
+      "birth": 0.0132,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1444
+    },
+    {
+      "name": "anbu_body_flicker_slash_signature_2",
+      "from": [
+        -0.488,
+        0.4778,
+        -1.0665
+      ],
+      "size": [
+        0.1563,
+        0.2888,
+        0.1563
+      ],
+      "pivot": [
+        0.0,
+        0.4778,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        113.0,
+        11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.017,
+      "amplitude": 0.0,
+      "phase": 4.319,
+      "emissive_only": true,
+      "birth": 0.0169,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.1312
+    }
+  ]
+}

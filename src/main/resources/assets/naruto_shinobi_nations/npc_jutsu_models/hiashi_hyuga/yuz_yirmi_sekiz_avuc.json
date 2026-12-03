@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "hiashi_hyuga_yuz_yirmi_sekiz_avuc",
+  "npc": "hiashi_hyuga",
+  "technique": "Yuz Yirmi Sekiz Avuc",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.66,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hiashi_hyuga.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_0",
+      "from": [
+        -0.081,
+        -0.53,
+        -0.0721
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -1.032,
+        -4.0,
+        -0.975
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0185,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_1",
+      "from": [
+        -0.9307,
+        -0.31,
+        0.265
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        1.315,
+        -141.0,
+        -17.565
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0151,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_2",
+      "from": [
+        -0.3742,
+        -0.09,
+        -0.8526
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -7.353,
+        -278.0,
+        -16.853
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0074,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_3",
+      "from": [
+        0.0592,
+        0.13,
+        0.67
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        0.627,
+        -55.0,
+        1.251
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0297,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_4",
+      "from": [
+        -1.5755,
+        0.35,
+        -0.3329
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        2.569,
+        -192.0,
+        -14.506
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0292,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_5",
+      "from": [
+        0.6343,
+        0.57,
+        -0.7695
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -9.85,
+        -329.0,
+        -0.026
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_6",
+      "from": [
+        -0.8879,
+        0.79,
+        1.3227
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        11.792,
+        -106.0,
+        -21.718
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0408,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_7",
+      "from": [
+        -1.2336,
+        1.01,
+        -1.5791
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -7.122,
+        -243.0,
+        2.098
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0366,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1235
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_8",
+      "from": [
+        1.249,
+        1.23,
+        0.5293
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        4.683,
+        -20.0,
+        18.489
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1206
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_impact_trail_9",
+      "from": [
+        -2.3394,
+        1.45,
+        0.6893
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        -13.495,
+        -157.0,
+        20.332
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0509,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.0847
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1082
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.15,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1232
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1642,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1222
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.172,
+      "death": 1.0,
+      "fade_in": 0.1021,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1659,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.0922
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1752,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.109
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1696,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.102
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1662,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1945,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.1408
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1951,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1347
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1985,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.1487
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1973,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.1446
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1913,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_signature_0",
+      "from": [
+        0.9457,
+        -0.2274,
+        0.1155
+      ],
+      "size": [
+        0.0837,
+        0.1041,
+        0.0837
+      ],
+      "pivot": [
+        0.0,
+        -0.2274,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        59.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.758,
+      "amplitude": 0.0,
+      "phase": 0.158,
+      "emissive_only": true,
+      "birth": 0.1871,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.149
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_signature_1",
+      "from": [
+        0.0785,
+        0.9554,
+        0.9212
+      ],
+      "size": [
+        0.136,
+        0.2446,
+        0.136
+      ],
+      "pivot": [
+        0.0,
+        0.9554,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        88.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.073,
+      "amplitude": 0.0,
+      "phase": 1.424,
+      "emissive_only": true,
+      "birth": 0.225,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.0807
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_signature_2",
+      "from": [
+        -1.0726,
+        -0.2909,
+        -0.1188
+      ],
+      "size": [
+        0.1473,
+        0.2607,
+        0.1473
+      ],
+      "pivot": [
+        0.0,
+        -0.2909,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        65.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.411,
+      "amplitude": 0.0,
+      "phase": 3.187,
+      "emissive_only": true,
+      "birth": 0.2124,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.1574
+    },
+    {
+      "name": "hiashi_hyuga_yuz_yirmi_sekiz_avuc_signature_3",
+      "from": [
+        -0.0062,
+        0.4822,
+        -1.0583
+      ],
+      "size": [
+        0.1194,
+        0.2344,
+        0.1194
+      ],
+      "pivot": [
+        0.0,
+        0.4822,
+        0.0
+      ],
+      "rotation": [
+        32.0,
+        37.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.174,
+      "amplitude": 0.0,
+      "phase": 4.766,
+      "emissive_only": true,
+      "birth": 0.2345,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.0844
+    }
+  ]
+}

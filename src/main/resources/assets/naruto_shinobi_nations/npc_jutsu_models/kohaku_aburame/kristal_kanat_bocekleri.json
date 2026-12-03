@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "kohaku_aburame_kristal_kanat_bocekleri",
+  "npc": "kohaku_aburame",
+  "technique": "Kristal Kanat Bocekleri",
+  "kind": "SUMMON",
+  "theme": "CRYSTAL",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kohaku_aburame.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0071,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.0837
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0142,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.0806
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0517,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.0856
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0608,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1445
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0658,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1572
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0835,
+      "death": 1.0,
+      "fade_in": 0.0946,
+      "fade_out": 0.1115
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_signature_0",
+      "from": [
+        0.9208,
+        0.9977,
+        -0.0502
+      ],
+      "size": [
+        0.1576,
+        0.1987,
+        0.1576
+      ],
+      "pivot": [
+        0.0,
+        0.9977,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        105.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.982,
+      "amplitude": 0.0,
+      "phase": 0.029,
+      "emissive_only": true,
+      "birth": 0.1636,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.137
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_signature_1",
+      "from": [
+        -0.068,
+        0.932,
+        0.9558
+      ],
+      "size": [
+        0.0878,
+        0.1906,
+        0.0878
+      ],
+      "pivot": [
+        0.0,
+        0.932,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        72.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.179,
+      "amplitude": 0.0,
+      "phase": 1.595,
+      "emissive_only": true,
+      "birth": 0.1696,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.0811
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_signature_2",
+      "from": [
+        -1.0685,
+        -0.0872,
+        -0.0635
+      ],
+      "size": [
+        0.1369,
+        0.2732,
+        0.1369
+      ],
+      "pivot": [
+        0.0,
+        -0.0872,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        25.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.172,
+      "amplitude": 0.0,
+      "phase": 3.137,
+      "emissive_only": true,
+      "birth": 0.2106,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1299
+    },
+    {
+      "name": "kohaku_aburame_kristal_kanat_bocekleri_signature_3",
+      "from": [
+        0.0434,
+        1.0432,
+        -1.0847
+      ],
+      "size": [
+        0.1884,
+        0.4277,
+        0.1884
+      ],
+      "pivot": [
+        0.0,
+        1.0432,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        170.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.591,
+      "amplitude": 0.0,
+      "phase": 4.85,
+      "emissive_only": true,
+      "birth": 0.2216,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.136
+    }
+  ]
+}

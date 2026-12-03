@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "suigetsu_sword_wave",
+  "npc": "suigetsu",
+  "technique": "Sword Wave",
+  "kind": "COMBO",
+  "theme": "WATER",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.783,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/suigetsu.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "suigetsu_sword_wave_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.013,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "suigetsu_sword_wave_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0282,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1425
+    },
+    {
+      "name": "suigetsu_sword_wave_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0356,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.1386
+    },
+    {
+      "name": "suigetsu_sword_wave_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0619,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.0916
+    },
+    {
+      "name": "suigetsu_sword_wave_signature_0",
+      "from": [
+        1.0218,
+        -0.1456,
+        -0.0369
+      ],
+      "size": [
+        0.0962,
+        0.2122,
+        0.0962
+      ],
+      "pivot": [
+        0.0,
+        -0.1456,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        135.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.899,
+      "amplitude": 0.0,
+      "phase": 0.01,
+      "emissive_only": true,
+      "birth": 0.1615,
+      "death": 1.0,
+      "fade_in": 0.0847,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "suigetsu_sword_wave_signature_1",
+      "from": [
+        -0.4251,
+        -0.1029,
+        0.9442
+      ],
+      "size": [
+        0.1249,
+        0.1821,
+        0.1249
+      ],
+      "pivot": [
+        0.0,
+        -0.1029,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        130.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.776,
+      "amplitude": 0.0,
+      "phase": 1.917,
+      "emissive_only": true,
+      "birth": 0.1965,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.1338
+    },
+    {
+      "name": "suigetsu_sword_wave_signature_2",
+      "from": [
+        -0.4226,
+        -0.1205,
+        -1.0692
+      ],
+      "size": [
+        0.1236,
+        0.2019,
+        0.1236
+      ],
+      "pivot": [
+        0.0,
+        -0.1205,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        110.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.005,
+      "amplitude": 0.0,
+      "phase": 4.368,
+      "emissive_only": true,
+      "birth": 0.204,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1141
+    }
+  ]
+}

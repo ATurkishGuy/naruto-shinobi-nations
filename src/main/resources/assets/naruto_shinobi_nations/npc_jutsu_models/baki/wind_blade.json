@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "baki_wind_blade",
+  "npc": "baki",
+  "technique": "Wind Blade",
+  "kind": "BEAM",
+  "theme": "WIND",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 1.305,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/baki.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "baki_wind_blade_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0243,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.0871
+    },
+    {
+      "name": "baki_wind_blade_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0313,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1509
+    },
+    {
+      "name": "baki_wind_blade_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0428,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "baki_wind_blade_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.0806
+    },
+    {
+      "name": "baki_wind_blade_signature_0",
+      "from": [
+        0.9952,
+        0.8345,
+        0.0092
+      ],
+      "size": [
+        0.1435,
+        0.3089,
+        0.1435
+      ],
+      "pivot": [
+        0.0,
+        0.8345,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        131.0,
+        -5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.186,
+      "amplitude": 0.0,
+      "phase": 0.076,
+      "emissive_only": true,
+      "birth": 0.184,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "baki_wind_blade_signature_1",
+      "from": [
+        -0.5058,
+        0.0831,
+        0.8957
+      ],
+      "size": [
+        0.1808,
+        0.3598,
+        0.1808
+      ],
+      "pivot": [
+        0.0,
+        0.0831,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        99.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.336,
+      "amplitude": 0.0,
+      "phase": 1.969,
+      "emissive_only": true,
+      "birth": 0.1994,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "baki_wind_blade_signature_2",
+      "from": [
+        -0.5149,
+        0.3298,
+        -1.0259
+      ],
+      "size": [
+        0.1165,
+        0.2329,
+        0.1165
+      ],
+      "pivot": [
+        0.0,
+        0.3298,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        34.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.809,
+      "amplitude": 0.0,
+      "phase": 4.271,
+      "emissive_only": true,
+      "birth": 0.1937,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.0963
+    }
+  ]
+}

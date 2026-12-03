@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "yahiko_su_stili_keskin_yagmur",
+  "npc": "yahiko",
+  "technique": "Su Stili: Keskin Yagmur",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.709,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/yahiko.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0098,
+      "death": 1.0,
+      "fade_in": 0.0715,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0186,
+      "death": 1.0,
+      "fade_in": 0.0712,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.024,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.1327
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.1434
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.0868
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0302,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1199
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0378,
+      "death": 1.0,
+      "fade_in": 0.1085,
+      "fade_out": 0.1212
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0219,
+      "death": 1.0,
+      "fade_in": 0.0941,
+      "fade_out": 0.1213
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.0902
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0446,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0393,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0317,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1379
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0527,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.0928
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.039,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.092
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.062,
+      "death": 1.0,
+      "fade_in": 0.09,
+      "fade_out": 0.0939
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0543,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1565
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0592,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.1468
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0657,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1539
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0602,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.0882
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.075,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.086
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0657,
+      "death": 1.0,
+      "fade_in": 0.0972,
+      "fade_out": 0.1515
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0614,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.073,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0801,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.1571
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0769,
+      "death": 1.0,
+      "fade_in": 0.093,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0829,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0865,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.086
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0889,
+      "death": 1.0,
+      "fade_in": 0.0964,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0952,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1131
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0955,
+      "death": 1.0,
+      "fade_in": 0.0991,
+      "fade_out": 0.116
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1083,
+      "death": 1.0,
+      "fade_in": 0.0774,
+      "fade_out": 0.0986
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_signature_0",
+      "from": [
+        0.9249,
+        0.7392,
+        -0.1759
+      ],
+      "size": [
+        0.1833,
+        0.2693,
+        0.1833
+      ],
+      "pivot": [
+        0.0,
+        0.7392,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        64.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.782,
+      "amplitude": 0.0,
+      "phase": -0.083,
+      "emissive_only": true,
+      "birth": 0.2236,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.102
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_signature_1",
+      "from": [
+        0.0174,
+        0.8666,
+        0.9725
+      ],
+      "size": [
+        0.0911,
+        0.1851,
+        0.0911
+      ],
+      "pivot": [
+        0.0,
+        0.8666,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        80.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.423,
+      "amplitude": 0.0,
+      "phase": 1.509,
+      "emissive_only": true,
+      "birth": 0.2032,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.154
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_signature_2",
+      "from": [
+        -1.0765,
+        -0.2292,
+        -0.1416
+      ],
+      "size": [
+        0.1196,
+        0.2106,
+        0.1196
+      ],
+      "pivot": [
+        0.0,
+        -0.2292,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        105.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.918,
+      "amplitude": 0.0,
+      "phase": 3.222,
+      "emissive_only": true,
+      "birth": 0.2307,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "yahiko_su_stili_keskin_yagmur_signature_3",
+      "from": [
+        0.0798,
+        0.7184,
+        -1.0588
+      ],
+      "size": [
+        0.0933,
+        0.2209,
+        0.0933
+      ],
+      "pivot": [
+        0.0,
+        0.7184,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        109.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.094,
+      "amplitude": 0.0,
+      "phase": 4.837,
+      "emissive_only": true,
+      "birth": 0.2094,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.144
+    }
+  ]
+}

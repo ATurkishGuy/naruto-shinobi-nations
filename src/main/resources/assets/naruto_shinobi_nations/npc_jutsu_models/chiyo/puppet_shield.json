@@ -1,0 +1,1010 @@
+{
+  "format": 2,
+  "asset": "chiyo_puppet_shield",
+  "npc": "chiyo",
+  "technique": "Puppet Shield",
+  "kind": "BARRIER",
+  "theme": "POISON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.433,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/chiyo.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "chiyo_puppet_shield_body_0",
+      "from": [
+        -1.555,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -1.275,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0135,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.0846
+    },
+    {
+      "name": "chiyo_puppet_shield_head_0",
+      "from": [
+        -1.505,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -1.275,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0111,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1499
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_0_-1",
+      "from": [
+        -1.615,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.595,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0198,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_0_-1",
+      "from": [
+        -1.425,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.415,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0205,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1379
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_0_1",
+      "from": [
+        -1.075,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.955,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.0822
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_0_1",
+      "from": [
+        -1.255,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -1.135,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0335,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "chiyo_puppet_shield_body_1",
+      "from": [
+        -0.705,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        -0.425,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.0994,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "chiyo_puppet_shield_head_1",
+      "from": [
+        -0.655,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        -0.425,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0143,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.1505
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_1_-1",
+      "from": [
+        -0.765,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.745,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0522,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.0957
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_1_-1",
+      "from": [
+        -0.575,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.565,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0546,
+      "death": 1.0,
+      "fade_in": 0.1033,
+      "fade_out": 0.131
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_1_1",
+      "from": [
+        -0.225,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.105,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.942,
+      "emissive_only": false,
+      "birth": 0.0602,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.0862
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_1_1",
+      "from": [
+        -0.405,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.285,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0741,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.1321
+    },
+    {
+      "name": "chiyo_puppet_shield_body_2",
+      "from": [
+        0.145,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.425,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0088,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "chiyo_puppet_shield_head_2",
+      "from": [
+        0.195,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.425,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1287
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_2_-1",
+      "from": [
+        0.085,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.105,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0849,
+      "death": 1.0,
+      "fade_in": 0.0556,
+      "fade_out": 0.1198
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_2_-1",
+      "from": [
+        0.275,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.285,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.0931,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.1553
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_2_1",
+      "from": [
+        0.625,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.745,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 4.742,
+      "emissive_only": false,
+      "birth": 0.1128,
+      "death": 1.0,
+      "fade_in": 0.0979,
+      "fade_out": 0.0804
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_2_1",
+      "from": [
+        0.445,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.565,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.1004,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1283
+    },
+    {
+      "name": "chiyo_puppet_shield_body_3",
+      "from": [
+        0.995,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        1.275,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.014,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1403
+    },
+    {
+      "name": "chiyo_puppet_shield_head_3",
+      "from": [
+        1.045,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        1.275,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.013,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.106
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_3_-1",
+      "from": [
+        0.935,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.955,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.1219,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.104
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_3_-1",
+      "from": [
+        1.125,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.135,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 5.542,
+      "emissive_only": false,
+      "birth": 0.1309,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "chiyo_puppet_shield_arm_3_1",
+      "from": [
+        1.475,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.595,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 5.542,
+      "emissive_only": false,
+      "birth": 0.1298,
+      "death": 1.0,
+      "fade_in": 0.0964,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "chiyo_puppet_shield_leg_3_1",
+      "from": [
+        1.295,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        1.415,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.1366,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.1412
+    },
+    {
+      "name": "chiyo_puppet_shield_signature_0",
+      "from": [
+        2.147,
+        -0.2685,
+        -0.1463
+      ],
+      "size": [
+        0.1019,
+        0.2387,
+        0.1019
+      ],
+      "pivot": [
+        0.0,
+        -0.2685,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        60.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.051,
+      "amplitude": 0.0,
+      "phase": -0.043,
+      "emissive_only": true,
+      "birth": 0.2078,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.1549
+    },
+    {
+      "name": "chiyo_puppet_shield_signature_1",
+      "from": [
+        0.8196,
+        0.6897,
+        1.9452
+      ],
+      "size": [
+        0.1357,
+        0.296,
+        0.1357
+      ],
+      "pivot": [
+        0.0,
+        0.6897,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        153.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.952,
+      "amplitude": 0.0,
+      "phase": 1.156,
+      "emissive_only": true,
+      "birth": 0.2176,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.0886
+    },
+    {
+      "name": "chiyo_puppet_shield_signature_2",
+      "from": [
+        -1.8574,
+        1.0639,
+        1.219
+      ],
+      "size": [
+        0.1735,
+        0.4042,
+        0.1735
+      ],
+      "pivot": [
+        0.0,
+        1.0639,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        81.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.89,
+      "amplitude": 0.0,
+      "phase": 2.506,
+      "emissive_only": true,
+      "birth": 0.2187,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.1123
+    },
+    {
+      "name": "chiyo_puppet_shield_signature_3",
+      "from": [
+        -1.8964,
+        0.8481,
+        -1.3462
+      ],
+      "size": [
+        0.1804,
+        0.2352,
+        0.1804
+      ],
+      "pivot": [
+        0.0,
+        0.8481,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        36.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.539,
+      "amplitude": 0.0,
+      "phase": 3.749,
+      "emissive_only": true,
+      "birth": 0.1941,
+      "death": 1.0,
+      "fade_in": 0.0644,
+      "fade_out": 0.1316
+    },
+    {
+      "name": "chiyo_puppet_shield_signature_4",
+      "from": [
+        0.7698,
+        -0.1672,
+        -2.1063
+      ],
+      "size": [
+        0.1499,
+        0.3252,
+        0.1499
+      ],
+      "pivot": [
+        0.0,
+        -0.1672,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        133.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.418,
+      "amplitude": 0.0,
+      "phase": 5.106,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1168
+    }
+  ]
+}

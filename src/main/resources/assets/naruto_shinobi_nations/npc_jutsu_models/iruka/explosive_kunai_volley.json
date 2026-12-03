@@ -1,0 +1,466 @@
+{
+  "format": 2,
+  "asset": "iruka_explosive_kunai_volley",
+  "npc": "iruka",
+  "technique": "Explosive Kunai Volley",
+  "kind": "PROJECTILE",
+  "theme": "FIRE",
+  "blueprint": "weighted_kunai",
+  "scale": 0.353,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/iruka.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "iruka_explosive_kunai_volley_handle",
+      "from": [
+        -0.1,
+        -0.1,
+        -1.15
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.18
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.017,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_blade",
+      "from": [
+        -0.26,
+        -0.06,
+        -0.02
+      ],
+      "size": [
+        0.52,
+        0.12,
+        1.5
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.73
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0284,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1288
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_0",
+      "from": [
+        0.1505,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0349,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_1",
+      "from": [
+        0.0832,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0371,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.154
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_2",
+      "from": [
+        -0.0795,
+        0.195,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0316,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.104
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_3",
+      "from": [
+        -0.2421,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0451,
+      "death": 1.0,
+      "fade_in": 0.1021,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_4",
+      "from": [
+        -0.3095,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0612,
+      "death": 1.0,
+      "fade_in": 0.0995,
+      "fade_out": 0.1398
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_5",
+      "from": [
+        -0.2421,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0749,
+      "death": 1.0,
+      "fade_in": 0.073,
+      "fade_out": 0.0942
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_6",
+      "from": [
+        -0.0795,
+        -0.265,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0799,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1059
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_pommel_7",
+      "from": [
+        0.0832,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0818,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1576
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_signature_0",
+      "from": [
+        0.9787,
+        -0.0322,
+        -0.263
+      ],
+      "size": [
+        0.1491,
+        0.2051,
+        0.1491
+      ],
+      "pivot": [
+        0.0,
+        -0.0322,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        29.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.365,
+      "amplitude": 0.0,
+      "phase": -0.177,
+      "emissive_only": true,
+      "birth": 0.1804,
+      "death": 1.0,
+      "fade_in": 0.0652,
+      "fade_out": 0.0855
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_signature_1",
+      "from": [
+        -0.5704,
+        -0.1776,
+        0.8799
+      ],
+      "size": [
+        0.1221,
+        0.1354,
+        0.1221
+      ],
+      "pivot": [
+        0.0,
+        -0.1776,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        141.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.811,
+      "amplitude": 0.0,
+      "phase": 2.067,
+      "emissive_only": true,
+      "birth": 0.1998,
+      "death": 1.0,
+      "fade_in": 0.11,
+      "fade_out": 0.1151
+    },
+    {
+      "name": "iruka_explosive_kunai_volley_signature_2",
+      "from": [
+        -0.7186,
+        0.5783,
+        -0.9555
+      ],
+      "size": [
+        0.1796,
+        0.2958,
+        0.1796
+      ],
+      "pivot": [
+        0.0,
+        0.5783,
+        0.0
+      ],
+      "rotation": [
+        -22.0,
+        125.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.205,
+      "amplitude": 0.0,
+      "phase": 4.084,
+      "emissive_only": true,
+      "birth": 0.2292,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1173
+    }
+  ]
+}

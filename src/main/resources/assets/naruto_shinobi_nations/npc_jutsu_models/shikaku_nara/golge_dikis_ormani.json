@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "shikaku_nara_golge_dikis_ormani",
+  "npc": "shikaku_nara",
+  "technique": "Golge Dikis Ormani",
+  "kind": "AREA",
+  "theme": "SHADOW",
+  "blueprint": "layered_world_domain",
+  "scale": 1.081,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shikaku_nara.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0064,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.1502
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0184,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1512
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.1545
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0297,
+      "death": 1.0,
+      "fade_in": 0.0675,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0217,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0394,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.157
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.077,
+      "fade_out": 0.1067
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0507,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0646,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0582,
+      "death": 1.0,
+      "fade_in": 0.0779,
+      "fade_out": 0.098
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0689,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0687,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.18,
+        0.0
+      ],
+      "rotation": [
+        8.874,
+        63.423,
+        1.615
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0686,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1134
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.46,
+        0.4075
+      ],
+      "rotation": [
+        1.714,
+        37.683,
+        6.884
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0717,
+      "death": 1.0,
+      "fade_in": 0.0718,
+      "fade_out": 0.1523
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.74,
+        1.0905
+      ],
+      "rotation": [
+        -7.146,
+        147.188,
+        -9.811
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0771,
+      "death": 1.0,
+      "fade_in": 0.0686,
+      "fade_out": 0.1438
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.39,
+        1.8658
+      ],
+      "rotation": [
+        5.243,
+        123.215,
+        -6.22
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0808,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.1517
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.67,
+        0.9694
+      ],
+      "rotation": [
+        -7.147,
+        33.076,
+        -7.604
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0876,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.32,
+        1.3366
+      ],
+      "rotation": [
+        -2.683,
+        15.457,
+        4.433
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.1016,
+      "death": 1.0,
+      "fade_in": 0.0833,
+      "fade_out": 0.1387
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.6,
+        1.3605
+      ],
+      "rotation": [
+        11.024,
+        164.018,
+        -1.272
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.1054,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.115
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.25,
+        0.3344
+      ],
+      "rotation": [
+        7.311,
+        53.114,
+        7.252
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.0969,
+      "death": 1.0,
+      "fade_in": 0.0816,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.53,
+        0.0
+      ],
+      "rotation": [
+        -11.38,
+        34.839,
+        -9.332
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.1189,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1257
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.18,
+        -0.6998
+      ],
+      "rotation": [
+        -11.504,
+        81.339,
+        0.897
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.1194,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.46,
+        -0.5504
+      ],
+      "rotation": [
+        0.425,
+        7.785,
+        -11.064
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.1243,
+      "death": 1.0,
+      "fade_in": 0.0808,
+      "fade_out": 0.13
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.74,
+        -1.1602
+      ],
+      "rotation": [
+        8.561,
+        96.943,
+        2.824
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1222,
+      "death": 1.0,
+      "fade_in": 0.0876,
+      "fade_out": 0.1254
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.39,
+        -1.7331
+      ],
+      "rotation": [
+        -6.862,
+        55.638,
+        -7.253
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1345,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.0885
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.67,
+        -0.631
+      ],
+      "rotation": [
+        9.071,
+        164.353,
+        -10.623
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.1442,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.32,
+        -0.8205
+      ],
+      "rotation": [
+        10.742,
+        111.516,
+        -7.341
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.1475,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1065
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.6,
+        -0.6267
+      ],
+      "rotation": [
+        -4.259,
+        66.757,
+        -5.216
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1414,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1054
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_signature_0",
+      "from": [
+        1.8044,
+        -0.2167,
+        -0.2358
+      ],
+      "size": [
+        0.1801,
+        0.3441,
+        0.1801
+      ],
+      "pivot": [
+        0.0,
+        -0.2167,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        40.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.656,
+      "amplitude": 0.0,
+      "phase": -0.077,
+      "emissive_only": true,
+      "birth": 0.187,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_signature_1",
+      "from": [
+        0.2748,
+        -0.1233,
+        1.8091
+      ],
+      "size": [
+        0.122,
+        0.2901,
+        0.122
+      ],
+      "pivot": [
+        0.0,
+        -0.1233,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        157.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.551,
+      "amplitude": 0.0,
+      "phase": 1.393,
+      "emissive_only": true,
+      "birth": 0.215,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.1092
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_signature_2",
+      "from": [
+        -1.9178,
+        0.867,
+        0.2515
+      ],
+      "size": [
+        0.0808,
+        0.1376,
+        0.0808
+      ],
+      "pivot": [
+        0.0,
+        0.867,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        58.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.95,
+      "amplitude": 0.0,
+      "phase": 2.987,
+      "emissive_only": true,
+      "birth": 0.2291,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.1213
+    },
+    {
+      "name": "shikaku_nara_golge_dikis_ormani_signature_3",
+      "from": [
+        0.197,
+        0.2904,
+        -1.9553
+      ],
+      "size": [
+        0.1496,
+        0.24,
+        0.1496
+      ],
+      "pivot": [
+        0.0,
+        0.2904,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        135.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.783,
+      "amplitude": 0.0,
+      "phase": 4.856,
+      "emissive_only": true,
+      "birth": 0.2038,
+      "death": 1.0,
+      "fade_in": 0.0768,
+      "fade_out": 0.1484
+    }
+  ]
+}

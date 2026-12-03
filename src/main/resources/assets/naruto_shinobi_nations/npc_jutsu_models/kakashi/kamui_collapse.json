@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "kakashi_kamui_collapse",
+  "npc": "kakashi",
+  "technique": "Kamui Collapse",
+  "kind": "STATUS",
+  "theme": "SHADOW",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.703,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kakashi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_0",
+      "from": [
+        -0.0839,
+        -0.53,
+        -0.0443
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        8.923,
+        -8.0,
+        -1.845
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0113,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.1471
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_1",
+      "from": [
+        -0.9551,
+        -0.31,
+        0.2327
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -3.879,
+        -145.0,
+        18.547
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0041,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_2",
+      "from": [
+        -0.322,
+        -0.09,
+        -0.8434
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -1.763,
+        -282.0,
+        21.124
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0149,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_3",
+      "from": [
+        0.0041,
+        0.13,
+        0.7057
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -11.409,
+        -59.0,
+        -9.689
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0296,
+      "death": 1.0,
+      "fade_in": 0.0961,
+      "fade_out": 0.1428
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_4",
+      "from": [
+        -1.5566,
+        0.35,
+        -0.4087
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        10.573,
+        -196.0,
+        -18.494
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0155,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_5",
+      "from": [
+        0.6783,
+        0.57,
+        -0.6902
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        8.043,
+        -333.0,
+        -16.225
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0213,
+      "death": 1.0,
+      "fade_in": 0.0995,
+      "fade_out": 0.1316
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_6",
+      "from": [
+        -0.9862,
+        0.79,
+        1.2907
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -5.216,
+        -110.0,
+        -11.321
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0387,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_7",
+      "from": [
+        -1.1286,
+        1.01,
+        -1.628
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -0.744,
+        -247.0,
+        -4.935
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.032,
+      "death": 1.0,
+      "fade_in": 0.0656,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_8",
+      "from": [
+        1.2009,
+        1.23,
+        0.6484
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        -12.702,
+        -24.0,
+        -16.189
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0421,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1531
+    },
+    {
+      "name": "kakashi_kamui_collapse_impact_trail_9",
+      "from": [
+        -2.3899,
+        1.45,
+        0.5576
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        -11.815,
+        -161.0,
+        7.095
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0339,
+      "death": 1.0,
+      "fade_in": 0.0948,
+      "fade_out": 0.1248
+    },
+    {
+      "name": "kakashi_kamui_collapse_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0128,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.161,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.1106
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1376,
+      "death": 1.0,
+      "fade_in": 0.0629,
+      "fade_out": 0.1567
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1557,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.1235
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1748,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.1097
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1582,
+      "death": 1.0,
+      "fade_in": 0.0588,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.162,
+      "death": 1.0,
+      "fade_in": 0.1093,
+      "fade_out": 0.1225
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1833,
+      "death": 1.0,
+      "fade_in": 0.0787,
+      "fade_out": 0.1097
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1894,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1961,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2039,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.1412
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1843,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "kakashi_kamui_collapse_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1922,
+      "death": 1.0,
+      "fade_in": 0.055,
+      "fade_out": 0.1054
+    },
+    {
+      "name": "kakashi_kamui_collapse_signature_0",
+      "from": [
+        0.8957,
+        0.5355,
+        -0.2405
+      ],
+      "size": [
+        0.1867,
+        0.2654,
+        0.1867
+      ],
+      "pivot": [
+        0.0,
+        0.5355,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        76.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.168,
+      "amplitude": 0.0,
+      "phase": -0.148,
+      "emissive_only": true,
+      "birth": 0.1963,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1347
+    },
+    {
+      "name": "kakashi_kamui_collapse_signature_1",
+      "from": [
+        -0.0027,
+        0.8115,
+        0.9223
+      ],
+      "size": [
+        0.1502,
+        0.2201,
+        0.1502
+      ],
+      "pivot": [
+        0.0,
+        0.8115,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        84.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.191,
+      "amplitude": 0.0,
+      "phase": 1.498,
+      "emissive_only": true,
+      "birth": 0.2178,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "kakashi_kamui_collapse_signature_2",
+      "from": [
+        -1.0416,
+        0.5808,
+        -0.2147
+      ],
+      "size": [
+        0.1091,
+        0.2443,
+        0.1091
+      ],
+      "pivot": [
+        0.0,
+        0.5808,
+        0.0
+      ],
+      "rotation": [
+        23.0,
+        148.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.263,
+      "amplitude": 0.0,
+      "phase": 3.302,
+      "emissive_only": true,
+      "birth": 0.1957,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "kakashi_kamui_collapse_signature_3",
+      "from": [
+        -0.1088,
+        -0.0875,
+        -1.0805
+      ],
+      "size": [
+        0.1618,
+        0.2613,
+        0.1618
+      ],
+      "pivot": [
+        0.0,
+        -0.0875,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        180.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.726,
+      "amplitude": 0.0,
+      "phase": 4.685,
+      "emissive_only": true,
+      "birth": 0.214,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1361
+    }
+  ]
+}

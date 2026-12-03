@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "ebisu_klon_egitim_dizisi",
+  "npc": "ebisu",
+  "technique": "Klon Egitim Dizisi",
+  "kind": "SUMMON",
+  "theme": "CHAKRA",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ebisu.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "ebisu_klon_egitim_dizisi_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0029,
+      "death": 1.0,
+      "fade_in": 0.0969,
+      "fade_out": 0.1364
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0114,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0391,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1127
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0573,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0776,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.081,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.122
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_signature_0",
+      "from": [
+        0.9104,
+        0.1536,
+        0.0781
+      ],
+      "size": [
+        0.1549,
+        0.312,
+        0.1549
+      ],
+      "pivot": [
+        0.0,
+        0.1536,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        124.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.312,
+      "amplitude": 0.0,
+      "phase": 0.156,
+      "emissive_only": true,
+      "birth": 0.1858,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_signature_1",
+      "from": [
+        -0.0651,
+        0.4198,
+        0.9312
+      ],
+      "size": [
+        0.1377,
+        0.2658,
+        0.1377
+      ],
+      "pivot": [
+        0.0,
+        0.4198,
+        0.0
+      ],
+      "rotation": [
+        9.0,
+        15.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.621,
+      "amplitude": 0.0,
+      "phase": 1.567,
+      "emissive_only": true,
+      "birth": 0.194,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.0899
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_signature_2",
+      "from": [
+        -1.08,
+        -0.0548,
+        0.0576
+      ],
+      "size": [
+        0.1823,
+        0.3008,
+        0.1823
+      ],
+      "pivot": [
+        0.0,
+        -0.0548,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        135.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.887,
+      "amplitude": 0.0,
+      "phase": 2.992,
+      "emissive_only": true,
+      "birth": 0.2039,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.0935
+    },
+    {
+      "name": "ebisu_klon_egitim_dizisi_signature_3",
+      "from": [
+        0.0828,
+        0.0568,
+        -1.0636
+      ],
+      "size": [
+        0.1528,
+        0.1712,
+        0.1528
+      ],
+      "pivot": [
+        0.0,
+        0.0568,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        148.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.342,
+      "amplitude": 0.0,
+      "phase": 4.872,
+      "emissive_only": true,
+      "birth": 0.1956,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.1076
+    }
+  ]
+}

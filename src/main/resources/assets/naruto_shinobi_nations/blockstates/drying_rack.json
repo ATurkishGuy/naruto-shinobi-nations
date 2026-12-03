@@ -1,0 +1,383 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "1|2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_fresh"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "1|2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_dry"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_fresh"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_dry"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_fresh"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_dry"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_fresh"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "hanging": "4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_dry"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "1|2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_fresh",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "1|2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_dry",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_fresh",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_dry",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_fresh",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_dry",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_fresh",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "hanging": "4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_dry",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "1|2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_fresh",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "1|2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_dry",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_fresh",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_dry",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_fresh",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_dry",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_fresh",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "hanging": "4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_dry",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "1|2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_fresh",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "1|2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_0_dry",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "2|3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_fresh",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "2|3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_1_dry",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "3|4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_fresh",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "3|4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_2_dry",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "4",
+        "dry": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_fresh",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "hanging": "4",
+        "dry": "true"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/drying_rack_bundle_3_dry",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,1724 @@
+{
+  "format": 2,
+  "asset": "might_guy_sekizinci_kapi_gece_guy",
+  "npc": "might_guy",
+  "technique": "Sekizinci Kapi: Gece Guy",
+  "kind": "FORM",
+  "theme": "SHADOW",
+  "blueprint": "body_bound_chakra_form",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/might_guy.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_chest",
+      "from": [
+        -0.493,
+        0.15,
+        -0.2975
+      ],
+      "size": [
+        0.986,
+        0.8075,
+        0.595
+      ],
+      "pivot": [
+        0.0,
+        0.5537,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 1.2,
+      "amplitude": 0.035,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0184,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1057
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_helmet",
+      "from": [
+        -0.357,
+        0.952,
+        -0.323
+      ],
+      "size": [
+        0.714,
+        0.612,
+        0.646
+      ],
+      "pivot": [
+        0.0,
+        1.258,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.1,
+      "amplitude": 3.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.012,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.0823
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_shoulder_-1",
+      "from": [
+        -0.527,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        -0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0077,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.0983
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_arm_-1",
+      "from": [
+        -0.663,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        -0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": -1.0,
+      "emissive_only": false,
+      "birth": 0.017,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1142
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_eye_-1",
+      "from": [
+        -0.187,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        -0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.094
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_shoulder_1",
+      "from": [
+        0.272,
+        0.5355,
+        -0.255
+      ],
+      "size": [
+        0.255,
+        0.4675,
+        0.51
+      ],
+      "pivot": [
+        0.527,
+        0.663,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -12.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 1.4,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0261,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.1265
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_arm_1",
+      "from": [
+        0.459,
+        -0.0425,
+        -0.187
+      ],
+      "size": [
+        0.204,
+        0.782,
+        0.374
+      ],
+      "pivot": [
+        0.646,
+        0.5525,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_X",
+      "speed": 1.5,
+      "amplitude": 7.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_eye_1",
+      "from": [
+        0.119,
+        1.3005,
+        -0.34
+      ],
+      "size": [
+        0.068,
+        0.0595,
+        0.0425
+      ],
+      "pivot": [
+        0.153,
+        1.3302,
+        -0.3188
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0285,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_0_0",
+      "from": [
+        0.544,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0449,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_0_1",
+      "from": [
+        0.255,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0471,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.1421
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_0_2",
+      "from": [
+        -0.323,
+        -0.014,
+        0.2342
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0553,
+      "death": 1.0,
+      "fade_in": 0.0571,
+      "fade_out": 0.0832
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_0_3",
+      "from": [
+        -0.612,
+        -0.014,
+        -0.2663
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0503,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.1045
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_0_4",
+      "from": [
+        -0.323,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0553,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.1398
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_0_5",
+      "from": [
+        0.255,
+        -0.014,
+        -0.7669
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5326
+      ],
+      "pivot": [
+        0.0,
+        0.02,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0476,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_1_0",
+      "from": [
+        0.5227,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1301
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_1_1",
+      "from": [
+        0.2444,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0574,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1209
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_1_2",
+      "from": [
+        -0.3124,
+        0.122,
+        0.2256
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0717,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.0807
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_1_3",
+      "from": [
+        -0.5907,
+        0.122,
+        -0.2565
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0719,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.0808
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_1_4",
+      "from": [
+        -0.3124,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0655,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1144
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_1_5",
+      "from": [
+        0.2444,
+        0.122,
+        -0.7387
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.5131
+      ],
+      "pivot": [
+        0.0,
+        0.156,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0777,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.1469
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_2_0",
+      "from": [
+        0.5015,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0884,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_2_1",
+      "from": [
+        0.2338,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_2_2",
+      "from": [
+        -0.3017,
+        0.258,
+        0.217
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0779,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.1276
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_2_3",
+      "from": [
+        -0.5695,
+        0.258,
+        -0.2467
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0927,
+      "death": 1.0,
+      "fade_in": 0.0609,
+      "fade_out": 0.0964
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_2_4",
+      "from": [
+        -0.3018,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0833,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_2_5",
+      "from": [
+        0.2338,
+        0.258,
+        -0.7105
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4935
+      ],
+      "pivot": [
+        0.0,
+        0.292,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1005,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_3_0",
+      "from": [
+        0.4802,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0936,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_3_1",
+      "from": [
+        0.2231,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1107,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_3_2",
+      "from": [
+        -0.2911,
+        0.394,
+        0.2084
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0902,
+      "death": 1.0,
+      "fade_in": 0.1055,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_3_3",
+      "from": [
+        -0.5483,
+        0.394,
+        -0.2369
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.098,
+      "death": 1.0,
+      "fade_in": 0.0683,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_3_4",
+      "from": [
+        -0.2911,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1089,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.0842
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_3_5",
+      "from": [
+        0.2231,
+        0.394,
+        -0.6823
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4739
+      ],
+      "pivot": [
+        0.0,
+        0.428,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1005,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_4_0",
+      "from": [
+        0.459,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1058,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1082
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_4_1",
+      "from": [
+        0.2125,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1302,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1303
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_4_2",
+      "from": [
+        -0.2805,
+        0.53,
+        0.1998
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1135,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.148
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_4_3",
+      "from": [
+        -0.527,
+        0.53,
+        -0.2272
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1322,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_4_4",
+      "from": [
+        -0.2805,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.123,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_4_5",
+      "from": [
+        0.2125,
+        0.53,
+        -0.6541
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4543
+      ],
+      "pivot": [
+        0.0,
+        0.564,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1395,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_5_0",
+      "from": [
+        0.4377,
+        0.666,
+        -0.2174
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1227,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1247
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_5_1",
+      "from": [
+        0.2019,
+        0.666,
+        0.1912
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1309,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.1111
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_5_2",
+      "from": [
+        -0.2699,
+        0.666,
+        0.1912
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1375,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1291
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_5_3",
+      "from": [
+        -0.5058,
+        0.666,
+        -0.2174
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1524,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.1306
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_5_4",
+      "from": [
+        -0.2699,
+        0.666,
+        -0.6259
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1413,
+      "death": 1.0,
+      "fade_in": 0.1057,
+      "fade_out": 0.1108
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_rib_5_5",
+      "from": [
+        0.2019,
+        0.666,
+        -0.6259
+      ],
+      "size": [
+        0.068,
+        0.068,
+        0.4347
+      ],
+      "pivot": [
+        0.0,
+        0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.02,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1568,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_signature_0",
+      "from": [
+        0.9632,
+        0.4073,
+        -0.1603
+      ],
+      "size": [
+        0.1019,
+        0.2133,
+        0.1019
+      ],
+      "pivot": [
+        0.0,
+        0.4073,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        65.0,
+        -7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.525,
+      "amplitude": 0.0,
+      "phase": -0.107,
+      "emissive_only": true,
+      "birth": 0.2049,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.0895
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_signature_1",
+      "from": [
+        0.4135,
+        1.0808,
+        0.8392
+      ],
+      "size": [
+        0.1255,
+        0.2714,
+        0.1255
+      ],
+      "pivot": [
+        0.0,
+        1.0808,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        93.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.978,
+      "amplitude": 0.0,
+      "phase": 1.085,
+      "emissive_only": true,
+      "birth": 0.1947,
+      "death": 1.0,
+      "fade_in": 0.0655,
+      "fade_out": 0.143
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_signature_2",
+      "from": [
+        -0.7196,
+        0.8076,
+        0.7176
+      ],
+      "size": [
+        0.1256,
+        0.1634,
+        0.1256
+      ],
+      "pivot": [
+        0.0,
+        0.8076,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        18.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.746,
+      "amplitude": 0.0,
+      "phase": 2.27,
+      "emissive_only": true,
+      "birth": 0.2256,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.0897
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_signature_3",
+      "from": [
+        -1.0921,
+        0.4604,
+        0.0499
+      ],
+      "size": [
+        0.161,
+        0.2578,
+        0.161
+      ],
+      "pivot": [
+        0.0,
+        0.4604,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        117.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.103,
+      "amplitude": 0.0,
+      "phase": 3.013,
+      "emissive_only": true,
+      "birth": 0.1942,
+      "death": 1.0,
+      "fade_in": 0.0853,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_signature_4",
+      "from": [
+        -0.4473,
+        1.0727,
+        -1.0219
+      ],
+      "size": [
+        0.1461,
+        0.2799,
+        0.1461
+      ],
+      "pivot": [
+        0.0,
+        1.0727,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        129.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.829,
+      "amplitude": 0.0,
+      "phase": 4.337,
+      "emissive_only": true,
+      "birth": 0.2001,
+      "death": 1.0,
+      "fade_in": 0.1044,
+      "fade_out": 0.1338
+    },
+    {
+      "name": "might_guy_sekizinci_kapi_gece_guy_signature_5",
+      "from": [
+        0.377,
+        -0.2525,
+        -0.973
+      ],
+      "size": [
+        0.0876,
+        0.1263,
+        0.0876
+      ],
+      "pivot": [
+        0.0,
+        -0.2525,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        4.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.125,
+      "amplitude": 0.0,
+      "phase": 5.138,
+      "emissive_only": true,
+      "birth": 0.2123,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.1473
+    }
+  ]
+}

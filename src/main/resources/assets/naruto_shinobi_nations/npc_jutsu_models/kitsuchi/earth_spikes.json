@@ -1,0 +1,636 @@
+{
+  "format": 2,
+  "asset": "kitsuchi_earth_spikes",
+  "npc": "kitsuchi",
+  "technique": "Earth Spikes",
+  "kind": "AREA",
+  "theme": "EARTH",
+  "blueprint": "fractured_earth_mass",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kitsuchi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "kitsuchi_earth_spikes_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        2.11,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -11.936,
+        136.589,
+        -16.271
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0022,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.1169
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_1",
+      "from": [
+        0.4398,
+        0.0,
+        0.1453
+      ],
+      "size": [
+        0.36,
+        1.75,
+        0.36
+      ],
+      "pivot": [
+        0.6198,
+        0.0,
+        0.3253
+      ],
+      "rotation": [
+        -4.593,
+        117.334,
+        -1.049
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0251,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_2",
+      "from": [
+        0.3765,
+        0.0,
+        0.6441
+      ],
+      "size": [
+        0.44,
+        1.39,
+        0.44
+      ],
+      "pivot": [
+        0.5965,
+        0.0,
+        0.8641
+      ],
+      "rotation": [
+        6.973,
+        145.62,
+        2.707
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0411,
+      "death": 1.0,
+      "fade_in": 0.0873,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_3",
+      "from": [
+        0.0288,
+        0.0,
+        1.2498
+      ],
+      "size": [
+        0.28,
+        1.03,
+        0.28
+      ],
+      "pivot": [
+        0.1688,
+        0.0,
+        1.3898
+      ],
+      "rotation": [
+        -14.354,
+        134.192,
+        -9.146
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0509,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1481
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_4",
+      "from": [
+        -0.3041,
+        0.0,
+        0.1473
+      ],
+      "size": [
+        0.36,
+        0.67,
+        0.36
+      ],
+      "pivot": [
+        -0.1241,
+        0.0,
+        0.3273
+      ],
+      "rotation": [
+        -2.124,
+        8.255,
+        -14.184
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0449,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.1416
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_5",
+      "from": [
+        -0.744,
+        0.0,
+        0.2442
+      ],
+      "size": [
+        0.44,
+        1.93,
+        0.44
+      ],
+      "pivot": [
+        -0.524,
+        0.0,
+        0.4642
+      ],
+      "rotation": [
+        10.501,
+        104.819,
+        -13.655
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0524,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_6",
+      "from": [
+        -1.1595,
+        0.0,
+        0.1113
+      ],
+      "size": [
+        0.28,
+        1.57,
+        0.28
+      ],
+      "pivot": [
+        -1.0195,
+        0.0,
+        0.2513
+      ],
+      "rotation": [
+        0.815,
+        65.112,
+        -17.821
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0725,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_7",
+      "from": [
+        -1.5393,
+        0.0,
+        -0.515
+      ],
+      "size": [
+        0.36,
+        1.21,
+        0.36
+      ],
+      "pivot": [
+        -1.3593,
+        0.0,
+        -0.335
+      ],
+      "rotation": [
+        10.32,
+        60.596,
+        17.165
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0811,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.1033
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_8",
+      "from": [
+        -0.482,
+        0.0,
+        -0.4521
+      ],
+      "size": [
+        0.44,
+        0.85,
+        0.44
+      ],
+      "pivot": [
+        -0.262,
+        0.0,
+        -0.2321
+      ],
+      "rotation": [
+        2.24,
+        65.367,
+        -10.926
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0919,
+      "death": 1.0,
+      "fade_in": 0.1026,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_9",
+      "from": [
+        -0.3882,
+        0.0,
+        -0.7945
+      ],
+      "size": [
+        0.28,
+        2.11,
+        0.28
+      ],
+      "pivot": [
+        -0.2482,
+        0.0,
+        -0.6545
+      ],
+      "rotation": [
+        -10.215,
+        28.239,
+        4.526
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0892,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.1599
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_10",
+      "from": [
+        -0.0534,
+        0.0,
+        -1.2223
+      ],
+      "size": [
+        0.36,
+        1.75,
+        0.36
+      ],
+      "pivot": [
+        0.1266,
+        0.0,
+        -1.0423
+      ],
+      "rotation": [
+        -17.67,
+        7.6,
+        12.842
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1097,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.141
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_11",
+      "from": [
+        0.5753,
+        0.0,
+        -1.3722
+      ],
+      "size": [
+        0.44,
+        1.39,
+        0.44
+      ],
+      "pivot": [
+        0.7953,
+        0.0,
+        -1.1522
+      ],
+      "rotation": [
+        -12.265,
+        151.051,
+        -5.553
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1169,
+      "death": 1.0,
+      "fade_in": 0.1046,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "kitsuchi_earth_spikes_stone_12",
+      "from": [
+        0.1699,
+        0.0,
+        -0.3027
+      ],
+      "size": [
+        0.28,
+        1.03,
+        0.28
+      ],
+      "pivot": [
+        0.3099,
+        0.0,
+        -0.1627
+      ],
+      "rotation": [
+        -16.266,
+        172.071,
+        -3.563
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1279,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "kitsuchi_earth_spikes_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0112,
+      "death": 1.0,
+      "fade_in": 0.0726,
+      "fade_out": 0.0817
+    },
+    {
+      "name": "kitsuchi_earth_spikes_signature_0",
+      "from": [
+        1.4465,
+        -0.1176,
+        -0.1304
+      ],
+      "size": [
+        0.1029,
+        0.123,
+        0.1029
+      ],
+      "pivot": [
+        0.0,
+        -0.1176,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        85.0,
+        -14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.39,
+      "amplitude": 0.0,
+      "phase": -0.053,
+      "emissive_only": true,
+      "birth": 0.1949,
+      "death": 1.0,
+      "fade_in": 0.0737,
+      "fade_out": 0.1439
+    },
+    {
+      "name": "kitsuchi_earth_spikes_signature_1",
+      "from": [
+        -0.1853,
+        -0.0552,
+        1.4357
+      ],
+      "size": [
+        0.1179,
+        0.1488,
+        0.1179
+      ],
+      "pivot": [
+        0.0,
+        -0.0552,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        61.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.845,
+      "amplitude": 0.0,
+      "phase": 1.655,
+      "emissive_only": true,
+      "birth": 0.194,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.1492
+    },
+    {
+      "name": "kitsuchi_earth_spikes_signature_2",
+      "from": [
+        -1.5411,
+        -0.1726,
+        0.1914
+      ],
+      "size": [
+        0.1257,
+        0.214,
+        0.1257
+      ],
+      "pivot": [
+        0.0,
+        -0.1726,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        38.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.807,
+      "amplitude": 0.0,
+      "phase": 2.971,
+      "emissive_only": true,
+      "birth": 0.1935,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1393
+    },
+    {
+      "name": "kitsuchi_earth_spikes_signature_3",
+      "from": [
+        0.1251,
+        0.3137,
+        -1.564
+      ],
+      "size": [
+        0.1557,
+        0.1922,
+        0.1557
+      ],
+      "pivot": [
+        0.0,
+        0.3137,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        30.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.097,
+      "amplitude": 0.0,
+      "phase": 4.848,
+      "emissive_only": true,
+      "birth": 0.2288,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1147
+    }
+  ]
+}

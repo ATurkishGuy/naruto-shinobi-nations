@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "akatsuchi_golem",
+  "npc": "akatsuchi",
+  "technique": "Golem",
+  "kind": "SUMMON",
+  "theme": "EARTH",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/akatsuchi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "akatsuchi_golem_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0013,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "akatsuchi_golem_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0077,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.145
+    },
+    {
+      "name": "akatsuchi_golem_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0505,
+      "death": 1.0,
+      "fade_in": 0.0606,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "akatsuchi_golem_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0577,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.1115
+    },
+    {
+      "name": "akatsuchi_golem_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0826,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.1201
+    },
+    {
+      "name": "akatsuchi_golem_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1009,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1143
+    },
+    {
+      "name": "akatsuchi_golem_signature_0",
+      "from": [
+        0.8993,
+        -0.2236,
+        -0.213
+      ],
+      "size": [
+        0.187,
+        0.3345,
+        0.187
+      ],
+      "pivot": [
+        0.0,
+        -0.2236,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        171.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.523,
+      "amplitude": 0.0,
+      "phase": -0.12,
+      "emissive_only": true,
+      "birth": 0.1777,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1148
+    },
+    {
+      "name": "akatsuchi_golem_signature_1",
+      "from": [
+        0.0736,
+        1.0709,
+        0.9185
+      ],
+      "size": [
+        0.1421,
+        0.2097,
+        0.1421
+      ],
+      "pivot": [
+        0.0,
+        1.0709,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        2.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.766,
+      "amplitude": 0.0,
+      "phase": 1.426,
+      "emissive_only": true,
+      "birth": 0.1776,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "akatsuchi_golem_signature_2",
+      "from": [
+        -1.0434,
+        0.4856,
+        -0.2282
+      ],
+      "size": [
+        0.116,
+        0.2691,
+        0.116
+      ],
+      "pivot": [
+        0.0,
+        0.4856,
+        0.0
+      ],
+      "rotation": [
+        2.0,
+        17.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.187,
+      "amplitude": 0.0,
+      "phase": 3.313,
+      "emissive_only": true,
+      "birth": 0.1892,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1502
+    },
+    {
+      "name": "akatsuchi_golem_signature_3",
+      "from": [
+        -0.1908,
+        -0.2502,
+        -1.046
+      ],
+      "size": [
+        0.1104,
+        0.2041,
+        0.1104
+      ],
+      "pivot": [
+        0.0,
+        -0.2502,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        51.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.089,
+      "amplitude": 0.0,
+      "phase": 4.576,
+      "emissive_only": true,
+      "birth": 0.2241,
+      "death": 1.0,
+      "fade_in": 0.0773,
+      "fade_out": 0.1087
+    }
+  ]
+}

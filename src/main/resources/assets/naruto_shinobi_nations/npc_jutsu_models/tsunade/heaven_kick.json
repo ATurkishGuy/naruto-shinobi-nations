@@ -1,0 +1,1282 @@
+{
+  "format": 2,
+  "asset": "tsunade_heaven_kick",
+  "npc": "tsunade",
+  "technique": "Heaven Kick",
+  "kind": "AREA",
+  "theme": "CHAKRA",
+  "blueprint": "layered_world_domain",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tsunade.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "tsunade_heaven_kick_domain_0",
+      "from": [
+        2.64,
+        -0.06,
+        -0.622
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0158,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_1",
+      "from": [
+        2.2783,
+        -0.06,
+        0.728
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0109,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.141
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_2",
+      "from": [
+        1.29,
+        -0.06,
+        1.7162
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0134,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.1384
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        2.078
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0183,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1053
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_4",
+      "from": [
+        -1.41,
+        -0.06,
+        1.7162
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0364,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.1079
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_5",
+      "from": [
+        -2.3983,
+        -0.06,
+        0.728
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0383,
+      "death": 1.0,
+      "fade_in": 0.0872,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_6",
+      "from": [
+        -2.76,
+        -0.06,
+        -0.622
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0426,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_7",
+      "from": [
+        -2.3983,
+        -0.06,
+        -1.972
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0483,
+      "death": 1.0,
+      "fade_in": 0.1047,
+      "fade_out": 0.1398
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_8",
+      "from": [
+        -1.41,
+        -0.06,
+        -2.9603
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0357,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.1244
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.322
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0591,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_10",
+      "from": [
+        1.29,
+        -0.06,
+        -2.9603
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0671,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.0972
+    },
+    {
+      "name": "tsunade_heaven_kick_domain_11",
+      "from": [
+        2.2783,
+        -0.06,
+        -1.972
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.076,
+      "fade_out": 0.159
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_0",
+      "from": [
+        0.575,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.675,
+        0.74,
+        0.0
+      ],
+      "rotation": [
+        7.595,
+        35.831,
+        11.07
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0711,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.11
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_1",
+      "from": [
+        1.9607,
+        0.0,
+        0.5696
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        2.0607,
+        0.39,
+        0.6696
+      ],
+      "rotation": [
+        -8.39,
+        131.512,
+        -0.054
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0648,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.104
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_2",
+      "from": [
+        1.44,
+        0.0,
+        1.0188
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        1.54,
+        0.67,
+        1.1188
+      ],
+      "rotation": [
+        -10.477,
+        21.385,
+        10.075
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0623,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.1413
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_3",
+      "from": [
+        0.8641,
+        0.0,
+        1.227
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.9641,
+        0.32,
+        1.327
+      ],
+      "rotation": [
+        7.26,
+        3.268,
+        -1.382
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0764,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_4",
+      "from": [
+        0.3255,
+        0.0,
+        1.2096
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.4255,
+        0.6,
+        1.3096
+      ],
+      "rotation": [
+        -7.747,
+        140.456,
+        11.685
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0741,
+      "death": 1.0,
+      "fade_in": 0.0888,
+      "fade_out": 0.1232
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_5",
+      "from": [
+        -0.1,
+        0.0,
+        1.0137
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        1.1137
+      ],
+      "rotation": [
+        -0.708,
+        119.894,
+        1.656
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0862,
+      "death": 1.0,
+      "fade_in": 0.1043,
+      "fade_out": 0.0916
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_6",
+      "from": [
+        -0.3628,
+        0.0,
+        0.7089
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -0.2628,
+        0.53,
+        0.8089
+      ],
+      "rotation": [
+        -11.587,
+        24.216,
+        1.791
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.0805,
+      "death": 1.0,
+      "fade_in": 0.0718,
+      "fade_out": 0.108
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_7",
+      "from": [
+        -1.4767,
+        0.0,
+        1.7949
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.3767,
+        0.18,
+        1.8949
+      ],
+      "rotation": [
+        -3.015,
+        66.692,
+        -9.438
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.0955,
+      "death": 1.0,
+      "fade_in": 0.1097,
+      "fade_out": 0.1599
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_8",
+      "from": [
+        -1.7819,
+        0.0,
+        1.122
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -1.6819,
+        0.46,
+        1.222
+      ],
+      "rotation": [
+        7.467,
+        5.347,
+        -11.788
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.0935,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_9",
+      "from": [
+        -1.8269,
+        0.0,
+        0.4611
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -1.7269,
+        0.74,
+        0.5611
+      ],
+      "rotation": [
+        1.258,
+        159.454,
+        2.931
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.1036,
+      "death": 1.0,
+      "fade_in": 0.1002,
+      "fade_out": 0.0966
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_10",
+      "from": [
+        -1.6525,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.5525,
+        0.39,
+        0.0
+      ],
+      "rotation": [
+        6.075,
+        83.202,
+        0.799
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.1124,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1139
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_11",
+      "from": [
+        -1.3261,
+        0.0,
+        -0.4984
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -1.2261,
+        0.67,
+        -0.3984
+      ],
+      "rotation": [
+        8.669,
+        6.152,
+        1.833
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1116,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.0991
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_12",
+      "from": [
+        -0.9301,
+        0.0,
+        -0.7031
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.8301,
+        0.32,
+        -0.6031
+      ],
+      "rotation": [
+        4.255,
+        31.587,
+        -8.775
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1211,
+      "death": 1.0,
+      "fade_in": 0.0648,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_13",
+      "from": [
+        -0.5483,
+        0.0,
+        -0.7171
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -0.4483,
+        0.6,
+        -0.6171
+      ],
+      "rotation": [
+        7.573,
+        164.075,
+        -6.936
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.1189,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1254
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_14",
+      "from": [
+        -0.7967,
+        0.0,
+        -2.2442
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        -0.6967,
+        0.25,
+        -2.1442
+      ],
+      "rotation": [
+        -7.848,
+        179.87,
+        5.424
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.1334,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.0979
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_15",
+      "from": [
+        -0.1,
+        0.0,
+        -2.0913
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.53,
+        -1.9913
+      ],
+      "rotation": [
+        -9.743,
+        72.245,
+        3.608
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1411,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1449
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_16",
+      "from": [
+        0.434,
+        0.0,
+        -1.7434
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        0.534,
+        0.18,
+        -1.6434
+      ],
+      "rotation": [
+        8.706,
+        52.516,
+        -1.418
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.68,
+      "amplitude": 0.08,
+      "phase": 5.28,
+      "emissive_only": false,
+      "birth": 0.1308,
+      "death": 1.0,
+      "fade_in": 0.0853,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_17",
+      "from": [
+        0.761,
+        0.0,
+        -1.285
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.861,
+        0.46,
+        -1.185
+      ],
+      "rotation": [
+        -6.686,
+        119.925,
+        5.445
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.71,
+      "amplitude": 0.08,
+      "phase": 5.61,
+      "emissive_only": false,
+      "birth": 0.1344,
+      "death": 1.0,
+      "fade_in": 0.0801,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_18",
+      "from": [
+        0.872,
+        0.0,
+        -0.8062
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.972,
+        0.74,
+        -0.7062
+      ],
+      "rotation": [
+        -11.175,
+        124.153,
+        7.928
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.74,
+      "amplitude": 0.08,
+      "phase": 5.94,
+      "emissive_only": false,
+      "birth": 0.1302,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1272
+    },
+    {
+      "name": "tsunade_heaven_kick_eruption_19",
+      "from": [
+        0.7923,
+        0.0,
+        -0.3899
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.8923,
+        0.39,
+        -0.2899
+      ],
+      "rotation": [
+        11.802,
+        21.476,
+        -7.391
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.77,
+      "amplitude": 0.08,
+      "phase": 6.27,
+      "emissive_only": false,
+      "birth": 0.1567,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "tsunade_heaven_kick_signature_0",
+      "from": [
+        2.1092,
+        1.0233,
+        -0.2797
+      ],
+      "size": [
+        0.1638,
+        0.3311,
+        0.1638
+      ],
+      "pivot": [
+        0.0,
+        1.0233,
+        0.0
+      ],
+      "rotation": [
+        -28.0,
+        175.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.01,
+      "amplitude": 0.0,
+      "phase": -0.09,
+      "emissive_only": true,
+      "birth": 0.1875,
+      "death": 1.0,
+      "fade_in": 0.1075,
+      "fade_out": 0.1315
+    },
+    {
+      "name": "tsunade_heaven_kick_signature_1",
+      "from": [
+        0.6408,
+        -0.123,
+        2.0135
+      ],
+      "size": [
+        0.1378,
+        0.2027,
+        0.1378
+      ],
+      "pivot": [
+        0.0,
+        -0.123,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        16.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.026,
+      "amplitude": 0.0,
+      "phase": 1.242,
+      "emissive_only": true,
+      "birth": 0.2057,
+      "death": 1.0,
+      "fade_in": 0.0999,
+      "fade_out": 0.1198
+    },
+    {
+      "name": "tsunade_heaven_kick_signature_2",
+      "from": [
+        -1.9655,
+        0.167,
+        1.043
+      ],
+      "size": [
+        0.1295,
+        0.2163,
+        0.1295
+      ],
+      "pivot": [
+        0.0,
+        0.167,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        4.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.162,
+      "amplitude": 0.0,
+      "phase": 2.614,
+      "emissive_only": true,
+      "birth": 0.2294,
+      "death": 1.0,
+      "fade_in": 0.0688,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "tsunade_heaven_kick_signature_3",
+      "from": [
+        -1.7136,
+        0.8387,
+        -1.5538
+      ],
+      "size": [
+        0.1602,
+        0.3247,
+        0.1602
+      ],
+      "pivot": [
+        0.0,
+        0.8387,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        80.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.688,
+      "amplitude": 0.0,
+      "phase": 3.876,
+      "emissive_only": true,
+      "birth": 0.1974,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1578
+    },
+    {
+      "name": "tsunade_heaven_kick_signature_4",
+      "from": [
+        0.788,
+        0.0044,
+        -2.1024
+      ],
+      "size": [
+        0.1629,
+        0.2356,
+        0.1629
+      ],
+      "pivot": [
+        0.0,
+        0.0044,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        49.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.82,
+      "amplitude": 0.0,
+      "phase": 5.119,
+      "emissive_only": true,
+      "birth": 0.2133,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.0919
+    }
+  ]
+}

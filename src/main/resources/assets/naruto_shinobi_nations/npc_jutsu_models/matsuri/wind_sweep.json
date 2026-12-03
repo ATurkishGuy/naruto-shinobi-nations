@@ -1,0 +1,1792 @@
+{
+  "format": 2,
+  "asset": "matsuri_wind_sweep",
+  "npc": "matsuri",
+  "technique": "Wind Sweep",
+  "kind": "AREA",
+  "theme": "WIND",
+  "blueprint": "stacked_world_vortex",
+  "scale": 1.038,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/matsuri.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "matsuri_wind_sweep_vortex_0_0",
+      "from": [
+        0.95,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0186,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_0_1",
+      "from": [
+        0.6571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0271,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1145
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_0_2",
+      "from": [
+        -0.05,
+        -0.05,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1544
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_0_3",
+      "from": [
+        -0.7571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0172,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.1155
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_0_4",
+      "from": [
+        -1.05,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0144,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1353
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_0_5",
+      "from": [
+        -0.7571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0154,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.1587
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_0_6",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0262,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_0_7",
+      "from": [
+        0.6571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.0866
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_0",
+      "from": [
+        1.7141,
+        0.37,
+        -0.6096
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.23,
+      "emissive_only": false,
+      "birth": 0.0329,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_1",
+      "from": [
+        1.1974,
+        0.37,
+        0.6378
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0358,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.0826
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_2",
+      "from": [
+        -0.05,
+        0.37,
+        1.1545
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.57,
+      "emissive_only": false,
+      "birth": 0.0356,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.0895
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_3",
+      "from": [
+        -1.2974,
+        0.37,
+        0.6378
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.74,
+      "emissive_only": false,
+      "birth": 0.0438,
+      "death": 1.0,
+      "fade_in": 0.0958,
+      "fade_out": 0.154
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_4",
+      "from": [
+        -1.8141,
+        0.37,
+        -0.6096
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": false,
+      "birth": 0.042,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.081
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_5",
+      "from": [
+        -1.2974,
+        0.37,
+        -1.8571
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.08,
+      "emissive_only": false,
+      "birth": 0.0489,
+      "death": 1.0,
+      "fade_in": 0.0797,
+      "fade_out": 0.1494
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_6",
+      "from": [
+        -0.05,
+        0.37,
+        -2.3738
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0487,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_1_7",
+      "from": [
+        1.1974,
+        0.37,
+        -1.8571
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.42,
+      "emissive_only": false,
+      "birth": 0.069,
+      "death": 1.0,
+      "fade_in": 0.0643,
+      "fade_out": 0.1212
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_0",
+      "from": [
+        2.1864,
+        0.79,
+        -0.7728
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.46,
+      "emissive_only": false,
+      "birth": 0.0716,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.0921
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_1",
+      "from": [
+        1.5314,
+        0.79,
+        0.8085
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.63,
+      "emissive_only": false,
+      "birth": 0.073,
+      "death": 1.0,
+      "fade_in": 0.0719,
+      "fade_out": 0.1261
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_2",
+      "from": [
+        -0.05,
+        0.79,
+        1.4635
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0719,
+      "death": 1.0,
+      "fade_in": 0.109,
+      "fade_out": 0.1541
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_3",
+      "from": [
+        -1.6314,
+        0.79,
+        0.8085
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": false,
+      "birth": 0.0745,
+      "death": 1.0,
+      "fade_in": 0.1089,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_4",
+      "from": [
+        -2.2864,
+        0.79,
+        -0.7728
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": false,
+      "birth": 0.0787,
+      "death": 1.0,
+      "fade_in": 0.0841,
+      "fade_out": 0.1518
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_5",
+      "from": [
+        -1.6314,
+        0.79,
+        -2.3542
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": false,
+      "birth": 0.0737,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_6",
+      "from": [
+        -0.05,
+        0.79,
+        -3.0092
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": false,
+      "birth": 0.0921,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1247
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_2_7",
+      "from": [
+        1.5314,
+        0.79,
+        -2.3542
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0722,
+      "death": 1.0,
+      "fade_in": 0.0633,
+      "fade_out": 0.0817
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_0",
+      "from": [
+        2.1864,
+        1.21,
+        -0.7728
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.69,
+      "emissive_only": true,
+      "birth": 0.0747,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.0946
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_1",
+      "from": [
+        1.5314,
+        1.21,
+        0.8085
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.86,
+      "emissive_only": true,
+      "birth": 0.087,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1262
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_2",
+      "from": [
+        -0.05,
+        1.21,
+        1.4635
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.03,
+      "emissive_only": true,
+      "birth": 0.1034,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.086
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_3",
+      "from": [
+        -1.6314,
+        1.21,
+        0.8085
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.2,
+      "emissive_only": true,
+      "birth": 0.0844,
+      "death": 1.0,
+      "fade_in": 0.0615,
+      "fade_out": 0.104
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_4",
+      "from": [
+        -2.2864,
+        1.21,
+        -0.7728
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.37,
+      "emissive_only": true,
+      "birth": 0.089,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.0974
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_5",
+      "from": [
+        -1.6314,
+        1.21,
+        -2.3542
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.54,
+      "emissive_only": true,
+      "birth": 0.0913,
+      "death": 1.0,
+      "fade_in": 0.0896,
+      "fade_out": 0.1255
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_6",
+      "from": [
+        -0.05,
+        1.21,
+        -3.0092
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.71,
+      "emissive_only": true,
+      "birth": 0.1087,
+      "death": 1.0,
+      "fade_in": 0.0872,
+      "fade_out": 0.1544
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_3_7",
+      "from": [
+        1.5314,
+        1.21,
+        -2.3542
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.5457
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.88,
+      "emissive_only": true,
+      "birth": 0.1188,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.131
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_0",
+      "from": [
+        1.7141,
+        1.63,
+        -0.6096
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 0.92,
+      "emissive_only": false,
+      "birth": 0.1118,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.0846
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_1",
+      "from": [
+        1.1974,
+        1.63,
+        0.6378
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.09,
+      "emissive_only": false,
+      "birth": 0.1192,
+      "death": 1.0,
+      "fade_in": 0.0578,
+      "fade_out": 0.1172
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_2",
+      "from": [
+        -0.05,
+        1.63,
+        1.1545
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.1256,
+      "death": 1.0,
+      "fade_in": 0.0799,
+      "fade_out": 0.1162
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_3",
+      "from": [
+        -1.2974,
+        1.63,
+        0.6378
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.43,
+      "emissive_only": false,
+      "birth": 0.1243,
+      "death": 1.0,
+      "fade_in": 0.0625,
+      "fade_out": 0.1489
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_4",
+      "from": [
+        -1.8141,
+        1.63,
+        -0.6096
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.1202,
+      "death": 1.0,
+      "fade_in": 0.0979,
+      "fade_out": 0.1487
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_5",
+      "from": [
+        -1.2974,
+        1.63,
+        -1.8571
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.77,
+      "emissive_only": false,
+      "birth": 0.1367,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1351
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_6",
+      "from": [
+        -0.05,
+        1.63,
+        -2.3738
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.94,
+      "emissive_only": false,
+      "birth": 0.1301,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_4_7",
+      "from": [
+        1.1974,
+        1.63,
+        -1.8571
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2193
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 2.11,
+      "emissive_only": false,
+      "birth": 0.1255,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_0",
+      "from": [
+        0.95,
+        2.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.15,
+      "emissive_only": false,
+      "birth": 0.1453,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.1106
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_1",
+      "from": [
+        0.6571,
+        2.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.1474,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_2",
+      "from": [
+        -0.05,
+        2.05,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.49,
+      "emissive_only": false,
+      "birth": 0.152,
+      "death": 1.0,
+      "fade_in": 0.0705,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_3",
+      "from": [
+        -0.7571,
+        2.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.66,
+      "emissive_only": false,
+      "birth": 0.1374,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1542
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_4",
+      "from": [
+        -1.05,
+        2.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.83,
+      "emissive_only": false,
+      "birth": 0.1473,
+      "death": 1.0,
+      "fade_in": 0.0696,
+      "fade_out": 0.129
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_5",
+      "from": [
+        -0.7571,
+        2.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.1501,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.0838
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_6",
+      "from": [
+        -0.05,
+        2.05,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.17,
+      "emissive_only": false,
+      "birth": 0.1545,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "matsuri_wind_sweep_vortex_5_7",
+      "from": [
+        0.6571,
+        2.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.34,
+      "emissive_only": false,
+      "birth": 0.1688,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.1522
+    },
+    {
+      "name": "matsuri_wind_sweep_signature_0",
+      "from": [
+        1.8288,
+        0.9235,
+        0.0588
+      ],
+      "size": [
+        0.134,
+        0.2459,
+        0.134
+      ],
+      "pivot": [
+        0.0,
+        0.9235,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        154.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.413,
+      "amplitude": 0.0,
+      "phase": 0.066,
+      "emissive_only": true,
+      "birth": 0.216,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.1521
+    },
+    {
+      "name": "matsuri_wind_sweep_signature_1",
+      "from": [
+        0.226,
+        -0.201,
+        1.7901
+      ],
+      "size": [
+        0.1687,
+        0.2685,
+        0.1687
+      ],
+      "pivot": [
+        0.0,
+        -0.201,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        127.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.091,
+      "amplitude": 0.0,
+      "phase": 1.407,
+      "emissive_only": true,
+      "birth": 0.2165,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "matsuri_wind_sweep_signature_2",
+      "from": [
+        -1.9558,
+        0.6371,
+        -0.211
+      ],
+      "size": [
+        0.1233,
+        0.2743,
+        0.1233
+      ],
+      "pivot": [
+        0.0,
+        0.6371,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        95.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.896,
+      "amplitude": 0.0,
+      "phase": 3.22,
+      "emissive_only": true,
+      "birth": 0.2101,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "matsuri_wind_sweep_signature_3",
+      "from": [
+        -0.0675,
+        0.4153,
+        -1.993
+      ],
+      "size": [
+        0.1863,
+        0.4205,
+        0.1863
+      ],
+      "pivot": [
+        0.0,
+        0.4153,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        14.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.834,
+      "amplitude": 0.0,
+      "phase": 4.726,
+      "emissive_only": true,
+      "birth": 0.2334,
+      "death": 1.0,
+      "fade_in": 0.0724,
+      "fade_out": 0.1228
+    }
+  ]
+}

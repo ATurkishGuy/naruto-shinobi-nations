@@ -1,0 +1,398 @@
+{
+  "format": 2,
+  "asset": "chiriku_bin_kollu_kanon",
+  "npc": "chiriku",
+  "technique": "Bin Kollu Kanon",
+  "kind": "SUMMON",
+  "theme": "WEAPON",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/chiriku.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "chiriku_bin_kollu_kanon_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0114,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.0953
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0058,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.107
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0533,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1301
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0489,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1102
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0657,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0776,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1476
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_signature_0",
+      "from": [
+        0.9065,
+        -0.0087,
+        -0.1289
+      ],
+      "size": [
+        0.1857,
+        0.2488,
+        0.1857
+      ],
+      "pivot": [
+        0.0,
+        -0.0087,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        48.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.225,
+      "amplitude": 0.0,
+      "phase": -0.036,
+      "emissive_only": true,
+      "birth": 0.1614,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_signature_1",
+      "from": [
+        0.1512,
+        0.2062,
+        0.8743
+      ],
+      "size": [
+        0.1898,
+        0.2142,
+        0.1898
+      ],
+      "pivot": [
+        0.0,
+        0.2062,
+        0.0
+      ],
+      "rotation": [
+        -12.0,
+        90.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.061,
+      "amplitude": 0.0,
+      "phase": 1.322,
+      "emissive_only": true,
+      "birth": 0.18,
+      "death": 1.0,
+      "fade_in": 0.0642,
+      "fade_out": 0.0848
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_signature_2",
+      "from": [
+        -0.7651,
+        0.6058,
+        0.6487
+      ],
+      "size": [
+        0.0814,
+        0.1191,
+        0.0814
+      ],
+      "pivot": [
+        0.0,
+        0.6058,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        109.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.674,
+      "amplitude": 0.0,
+      "phase": 2.381,
+      "emissive_only": true,
+      "birth": 0.1743,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_signature_3",
+      "from": [
+        -0.919,
+        0.7552,
+        -0.6134
+      ],
+      "size": [
+        0.1516,
+        0.273,
+        0.1516
+      ],
+      "pivot": [
+        0.0,
+        0.7552,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        66.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.075,
+      "amplitude": 0.0,
+      "phase": 3.709,
+      "emissive_only": true,
+      "birth": 0.2035,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "chiriku_bin_kollu_kanon_signature_4",
+      "from": [
+        0.1547,
+        0.5782,
+        -1.0416
+      ],
+      "size": [
+        0.1326,
+        0.2629,
+        0.1326
+      ],
+      "pivot": [
+        0.0,
+        0.5782,
+        0.0
+      ],
+      "rotation": [
+        -17.0,
+        40.0,
+        19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.894,
+      "amplitude": 0.0,
+      "phase": 4.935,
+      "emissive_only": true,
+      "birth": 0.1961,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.0983
+    }
+  ]
+}

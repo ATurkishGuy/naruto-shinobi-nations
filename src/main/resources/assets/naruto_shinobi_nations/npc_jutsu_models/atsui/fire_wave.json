@@ -1,0 +1,636 @@
+{
+  "format": 2,
+  "asset": "atsui_fire_wave",
+  "npc": "atsui",
+  "technique": "Fire Wave",
+  "kind": "PROJECTILE",
+  "theme": "FIRE",
+  "blueprint": "advancing_elemental_surge",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/atsui.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "atsui_fire_wave_surge_0",
+      "from": [
+        -3.255,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.4,
+        0.85,
+        0.84
+      ],
+      "pivot": [
+        -3.055,
+        0.425,
+        0.42
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0188,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.1173
+    },
+    {
+      "name": "atsui_fire_wave_surge_1",
+      "from": [
+        -2.785,
+        0.0,
+        0.1151
+      ],
+      "size": [
+        0.4,
+        1.0346,
+        0.84
+      ],
+      "pivot": [
+        -2.585,
+        0.5173,
+        0.5351
+      ],
+      "rotation": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 0.42,
+      "emissive_only": false,
+      "birth": 0.0075,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "atsui_fire_wave_surge_2",
+      "from": [
+        -2.315,
+        0.0,
+        0.202
+      ],
+      "size": [
+        0.4,
+        1.1276,
+        0.84
+      ],
+      "pivot": [
+        -2.115,
+        0.5638,
+        0.622
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 0.84,
+      "emissive_only": false,
+      "birth": 0.0261,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "atsui_fire_wave_surge_3",
+      "from": [
+        -1.845,
+        0.0,
+        0.2394
+      ],
+      "size": [
+        0.4,
+        1.0828,
+        0.84
+      ],
+      "pivot": [
+        -1.645,
+        0.5414,
+        0.6594
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0272,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.0889
+    },
+    {
+      "name": "atsui_fire_wave_surge_4",
+      "from": [
+        -1.375,
+        0.0,
+        0.2182
+      ],
+      "size": [
+        0.4,
+        0.9224,
+        0.84
+      ],
+      "pivot": [
+        -1.175,
+        0.4612,
+        0.6382
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.0466,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1373
+    },
+    {
+      "name": "atsui_fire_wave_surge_5",
+      "from": [
+        -0.905,
+        0.0,
+        0.1436
+      ],
+      "size": [
+        0.4,
+        0.7261,
+        0.84
+      ],
+      "pivot": [
+        -0.705,
+        0.363,
+        0.5636
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 2.1,
+      "emissive_only": false,
+      "birth": 0.0468,
+      "death": 1.0,
+      "fade_in": 0.1095,
+      "fade_out": 0.1358
+    },
+    {
+      "name": "atsui_fire_wave_surge_6",
+      "from": [
+        -0.435,
+        0.0,
+        0.0339
+      ],
+      "size": [
+        0.4,
+        0.5913,
+        0.84
+      ],
+      "pivot": [
+        -0.235,
+        0.2957,
+        0.4539
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 2.52,
+      "emissive_only": false,
+      "birth": 0.0536,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "atsui_fire_wave_surge_7",
+      "from": [
+        0.035,
+        0.0,
+        -0.0842
+      ],
+      "size": [
+        0.4,
+        0.5849,
+        0.84
+      ],
+      "pivot": [
+        0.235,
+        0.2924,
+        0.3358
+      ],
+      "rotation": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 2.94,
+      "emissive_only": false,
+      "birth": 0.0411,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "atsui_fire_wave_surge_8",
+      "from": [
+        0.505,
+        0.0,
+        -0.1816
+      ],
+      "size": [
+        0.4,
+        0.7101,
+        0.84
+      ],
+      "pivot": [
+        0.705,
+        0.355,
+        0.2384
+      ],
+      "rotation": [
+        0.0,
+        32.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 3.36,
+      "emissive_only": false,
+      "birth": 0.0617,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "atsui_fire_wave_surge_9",
+      "from": [
+        0.975,
+        0.0,
+        -0.2346
+      ],
+      "size": [
+        0.4,
+        0.9048,
+        0.84
+      ],
+      "pivot": [
+        1.175,
+        0.4524,
+        0.1854
+      ],
+      "rotation": [
+        0.0,
+        36.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 3.78,
+      "emissive_only": false,
+      "birth": 0.0685,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.0948
+    },
+    {
+      "name": "atsui_fire_wave_surge_10",
+      "from": [
+        1.445,
+        0.0,
+        -0.2301
+      ],
+      "size": [
+        0.4,
+        1.0722,
+        0.84
+      ],
+      "pivot": [
+        1.645,
+        0.5361,
+        0.1899
+      ],
+      "rotation": [
+        0.0,
+        40.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.0587,
+      "death": 1.0,
+      "fade_in": 0.0811,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "atsui_fire_wave_surge_11",
+      "from": [
+        1.915,
+        0.0,
+        -0.1693
+      ],
+      "size": [
+        0.4,
+        1.1294,
+        0.84
+      ],
+      "pivot": [
+        2.115,
+        0.5647,
+        0.2507
+      ],
+      "rotation": [
+        0.0,
+        44.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.0695,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.118
+    },
+    {
+      "name": "atsui_fire_wave_surge_12",
+      "from": [
+        2.385,
+        0.0,
+        -0.0671
+      ],
+      "size": [
+        0.4,
+        1.0479,
+        0.84
+      ],
+      "pivot": [
+        2.585,
+        0.524,
+        0.3529
+      ],
+      "rotation": [
+        0.0,
+        48.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 5.04,
+      "emissive_only": false,
+      "birth": 0.0858,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "atsui_fire_wave_surge_13",
+      "from": [
+        2.855,
+        0.0,
+        0.0516
+      ],
+      "size": [
+        0.4,
+        0.8681,
+        0.84
+      ],
+      "pivot": [
+        3.055,
+        0.434,
+        0.4716
+      ],
+      "rotation": [
+        0.0,
+        52.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.12,
+      "phase": 5.46,
+      "emissive_only": false,
+      "birth": 0.0926,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "atsui_fire_wave_signature_0",
+      "from": [
+        1.8549,
+        0.6588,
+        -0.0614
+      ],
+      "size": [
+        0.0901,
+        0.2107,
+        0.0901
+      ],
+      "pivot": [
+        0.0,
+        0.6588,
+        0.0
+      ],
+      "rotation": [
+        10.0,
+        123.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.993,
+      "amplitude": 0.0,
+      "phase": -0.009,
+      "emissive_only": true,
+      "birth": 0.1738,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0802
+    },
+    {
+      "name": "atsui_fire_wave_signature_1",
+      "from": [
+        0.0726,
+        1.0787,
+        1.8134
+      ],
+      "size": [
+        0.1609,
+        0.3856,
+        0.1609
+      ],
+      "pivot": [
+        0.0,
+        1.0787,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        130.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.422,
+      "amplitude": 0.0,
+      "phase": 1.49,
+      "emissive_only": true,
+      "birth": 0.2112,
+      "death": 1.0,
+      "fade_in": 0.0682,
+      "fade_out": 0.1123
+    },
+    {
+      "name": "atsui_fire_wave_signature_2",
+      "from": [
+        -1.9643,
+        0.4098,
+        0.0442
+      ],
+      "size": [
+        0.1352,
+        0.2704,
+        0.1352
+      ],
+      "pivot": [
+        0.0,
+        0.4098,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        24.0,
+        33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.948,
+      "amplitude": 0.0,
+      "phase": 3.083,
+      "emissive_only": true,
+      "birth": 0.2028,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "atsui_fire_wave_signature_3",
+      "from": [
+        -0.4172,
+        -0.1049,
+        -1.9648
+      ],
+      "size": [
+        0.1855,
+        0.358,
+        0.1855
+      ],
+      "pivot": [
+        0.0,
+        -0.1049,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        25.0,
+        -7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.993,
+      "amplitude": 0.0,
+      "phase": 4.541,
+      "emissive_only": true,
+      "birth": 0.2279,
+      "death": 1.0,
+      "fade_in": 0.1021,
+      "fade_out": 0.086
+    }
+  ]
+}

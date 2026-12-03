@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "shigure_su_senbon_burgusu",
+  "npc": "shigure",
+  "technique": "Su Senbon Burgusu",
+  "kind": "PROJECTILE",
+  "theme": "WATER",
+  "blueprint": "directional_arrow_needle",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shigure.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "shigure_su_senbon_burgusu_shaft",
+      "from": [
+        -0.055,
+        -0.055,
+        -1.65
+      ],
+      "size": [
+        0.11,
+        0.11,
+        3.45
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.075
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0142,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "shigure_su_senbon_burgusu_point",
+      "from": [
+        -0.18,
+        -0.18,
+        1.73
+      ],
+      "size": [
+        0.36,
+        0.36,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.04
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0288,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.151
+    },
+    {
+      "name": "shigure_su_senbon_burgusu_fletching_-1",
+      "from": [
+        -0.28,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        -0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0493,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "shigure_su_senbon_burgusu_fletching_1",
+      "from": [
+        0.05,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0439,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.1185
+    },
+    {
+      "name": "shigure_su_senbon_burgusu_signature_0",
+      "from": [
+        0.9819,
+        -0.1897,
+        0.013
+      ],
+      "size": [
+        0.1675,
+        0.3962,
+        0.1675
+      ],
+      "pivot": [
+        0.0,
+        -0.1897,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        57.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.053,
+      "amplitude": 0.0,
+      "phase": 0.091,
+      "emissive_only": true,
+      "birth": 0.1618,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1003
+    },
+    {
+      "name": "shigure_su_senbon_burgusu_signature_1",
+      "from": [
+        -0.5676,
+        -0.2646,
+        0.8869
+      ],
+      "size": [
+        0.0981,
+        0.1635,
+        0.0981
+      ],
+      "pivot": [
+        0.0,
+        -0.2646,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        105.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.79,
+      "amplitude": 0.0,
+      "phase": 2.077,
+      "emissive_only": true,
+      "birth": 0.1712,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.153
+    },
+    {
+      "name": "shigure_su_senbon_burgusu_signature_2",
+      "from": [
+        -0.5937,
+        0.2673,
+        -0.9569
+      ],
+      "size": [
+        0.0817,
+        0.182,
+        0.0817
+      ],
+      "pivot": [
+        0.0,
+        0.2673,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        59.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.875,
+      "amplitude": 0.0,
+      "phase": 4.169,
+      "emissive_only": true,
+      "birth": 0.1984,
+      "death": 1.0,
+      "fade_in": 0.1016,
+      "fade_out": 0.1178
+    }
+  ]
+}

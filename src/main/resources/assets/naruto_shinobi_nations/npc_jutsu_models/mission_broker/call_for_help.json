@@ -1,0 +1,330 @@
+{
+  "format": 2,
+  "asset": "mission_broker_call_for_help",
+  "npc": "mission_broker",
+  "technique": "Call for Help",
+  "kind": "AREA",
+  "theme": "CHAKRA",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/mission_broker.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "mission_broker_call_for_help_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0014,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.0885
+    },
+    {
+      "name": "mission_broker_call_for_help_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0003,
+      "death": 1.0,
+      "fade_in": 0.0741,
+      "fade_out": 0.1296
+    },
+    {
+      "name": "mission_broker_call_for_help_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0565,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.1477
+    },
+    {
+      "name": "mission_broker_call_for_help_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0739,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.0828
+    },
+    {
+      "name": "mission_broker_call_for_help_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.073,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "mission_broker_call_for_help_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1045,
+      "death": 1.0,
+      "fade_in": 0.096,
+      "fade_out": 0.158
+    },
+    {
+      "name": "mission_broker_call_for_help_signature_0",
+      "from": [
+        0.9281,
+        0.6726,
+        0.0602
+      ],
+      "size": [
+        0.1283,
+        0.1912,
+        0.1283
+      ],
+      "pivot": [
+        0.0,
+        0.6726,
+        0.0
+      ],
+      "rotation": [
+        2.0,
+        81.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.506,
+      "amplitude": 0.0,
+      "phase": 0.125,
+      "emissive_only": true,
+      "birth": 0.17,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "mission_broker_call_for_help_signature_1",
+      "from": [
+        -0.7272,
+        0.2699,
+        0.6821
+      ],
+      "size": [
+        0.1633,
+        0.1921,
+        0.1633
+      ],
+      "pivot": [
+        0.0,
+        0.2699,
+        0.0
+      ],
+      "rotation": [
+        22.0,
+        99.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.618,
+      "amplitude": 0.0,
+      "phase": 2.273,
+      "emissive_only": true,
+      "birth": 0.2102,
+      "death": 1.0,
+      "fade_in": 0.061,
+      "fade_out": 0.1083
+    },
+    {
+      "name": "mission_broker_call_for_help_signature_2",
+      "from": [
+        -0.4008,
+        0.8455,
+        -0.9825
+      ],
+      "size": [
+        0.0943,
+        0.1229,
+        0.0943
+      ],
+      "pivot": [
+        0.0,
+        0.8455,
+        0.0
+      ],
+      "rotation": [
+        16.0,
+        89.0,
+        -33.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.32,
+      "amplitude": 0.0,
+      "phase": 4.351,
+      "emissive_only": true,
+      "birth": 0.2234,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1401
+    }
+  ]
+}

@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "moegi_kazamatsuri_agac_stili_sarmasik_bagi",
+  "npc": "moegi_kazamatsuri",
+  "technique": "Agac Stili: Sarmasik Bagi",
+  "kind": "STATUS",
+  "theme": "WOOD",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.0,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/moegi_kazamatsuri.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_0",
+      "from": [
+        -0.7982,
+        -0.53,
+        -0.2302
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -5.818,
+        -199.0,
+        -18.286
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0103,
+      "death": 1.0,
+      "fade_in": 0.1084,
+      "fade_out": 0.0895
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_1",
+      "from": [
+        0.1099,
+        -0.31,
+        -0.3359
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        7.601,
+        -336.0,
+        -8.452
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0109,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1411
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_2",
+      "from": [
+        -0.717,
+        -0.09,
+        0.5996
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -6.615,
+        -113.0,
+        23.619
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_3",
+      "from": [
+        -0.7415,
+        0.13,
+        -0.9833
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        2.407,
+        -250.0,
+        -21.37
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0257,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.115
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_4",
+      "from": [
+        0.5779,
+        0.35,
+        0.4085
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        10.745,
+        -27.0,
+        14.66
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0214,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.1079
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_5",
+      "from": [
+        -1.6696,
+        0.57,
+        0.2583
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -13.669,
+        -164.0,
+        -3.597
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0384,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.0869
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_6",
+      "from": [
+        0.3423,
+        0.79,
+        -1.3686
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -1.521,
+        -301.0,
+        -8.954
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0357,
+      "death": 1.0,
+      "fade_in": 0.0755,
+      "fade_out": 0.1307
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_impact_trail_7",
+      "from": [
+        -0.0749,
+        1.01,
+        1.5237
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -14.747,
+        -78.0,
+        0.649
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0497,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.0937
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0151,
+      "death": 1.0,
+      "fade_in": 0.0993,
+      "fade_out": 0.1306
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1412,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1636,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.155
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.142,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1523
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.143,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1098
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1795,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1654,
+      "death": 1.0,
+      "fade_in": 0.0791,
+      "fade_out": 0.1154
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1624,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.1074
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.164,
+      "death": 1.0,
+      "fade_in": 0.0914,
+      "fade_out": 0.1043
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1944,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.0843
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1859,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1063
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2081,
+      "death": 1.0,
+      "fade_in": 0.0772,
+      "fade_out": 0.1287
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2198,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.083
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_signature_0",
+      "from": [
+        0.9258,
+        -0.3205,
+        -0.1259
+      ],
+      "size": [
+        0.1455,
+        0.2022,
+        0.1455
+      ],
+      "pivot": [
+        0.0,
+        -0.3205,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        88.0,
+        -12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.806,
+      "amplitude": 0.0,
+      "phase": -0.053,
+      "emissive_only": true,
+      "birth": 0.1919,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1349
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_signature_1",
+      "from": [
+        -0.676,
+        0.0094,
+        0.7233
+      ],
+      "size": [
+        0.1576,
+        0.3127,
+        0.1576
+      ],
+      "pivot": [
+        0.0,
+        0.0094,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        156.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.947,
+      "amplitude": 0.0,
+      "phase": 2.211,
+      "emissive_only": true,
+      "birth": 0.222,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "moegi_kazamatsuri_agac_stili_sarmasik_bagi_signature_2",
+      "from": [
+        -0.6813,
+        0.8115,
+        -0.8145
+      ],
+      "size": [
+        0.0879,
+        0.1824,
+        0.0879
+      ],
+      "pivot": [
+        0.0,
+        0.8115,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        54.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.681,
+      "amplitude": 0.0,
+      "phase": 4.021,
+      "emissive_only": true,
+      "birth": 0.2121,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1495
+    }
+  ]
+}

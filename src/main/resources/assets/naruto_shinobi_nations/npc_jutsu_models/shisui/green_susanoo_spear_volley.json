@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "shisui_green_susanoo_spear_volley",
+  "npc": "shisui",
+  "technique": "Green Susanoo Spear Volley",
+  "kind": "FORM",
+  "theme": "CRYSTAL",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 1.384,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shisui.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "shisui_green_susanoo_spear_volley_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0059,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "shisui_green_susanoo_spear_volley_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0406,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "shisui_green_susanoo_spear_volley_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.064,
+      "death": 1.0,
+      "fade_in": 0.0818,
+      "fade_out": 0.146
+    },
+    {
+      "name": "shisui_green_susanoo_spear_volley_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0879,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.1416
+    },
+    {
+      "name": "shisui_green_susanoo_spear_volley_signature_0",
+      "from": [
+        0.9828,
+        0.4788,
+        0.035
+      ],
+      "size": [
+        0.1618,
+        0.3675,
+        0.1618
+      ],
+      "pivot": [
+        0.0,
+        0.4788,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        63.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.292,
+      "amplitude": 0.0,
+      "phase": 0.109,
+      "emissive_only": true,
+      "birth": 0.1516,
+      "death": 1.0,
+      "fade_in": 0.1084,
+      "fade_out": 0.1145
+    },
+    {
+      "name": "shisui_green_susanoo_spear_volley_signature_1",
+      "from": [
+        -0.7287,
+        -0.1253,
+        0.7718
+      ],
+      "size": [
+        0.1526,
+        0.2069,
+        0.1526
+      ],
+      "pivot": [
+        0.0,
+        -0.1253,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        116.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.809,
+      "amplitude": 0.0,
+      "phase": 2.227,
+      "emissive_only": true,
+      "birth": 0.1743,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "shisui_green_susanoo_spear_volley_signature_2",
+      "from": [
+        -0.5944,
+        0.3064,
+        -0.9935
+      ],
+      "size": [
+        0.1283,
+        0.2966,
+        0.1283
+      ],
+      "pivot": [
+        0.0,
+        0.3064,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        41.0,
+        -34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.099,
+      "amplitude": 0.0,
+      "phase": 4.194,
+      "emissive_only": true,
+      "birth": 0.2015,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.1561
+    }
+  ]
+}

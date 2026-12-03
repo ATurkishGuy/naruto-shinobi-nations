@@ -1,0 +1,1282 @@
+{
+  "format": 2,
+  "asset": "kurotsuchi_quicklime",
+  "npc": "kurotsuchi",
+  "technique": "Quicklime",
+  "kind": "AREA",
+  "theme": "FIRE",
+  "blueprint": "layered_world_domain",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kurotsuchi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kurotsuchi_quicklime_domain_0",
+      "from": [
+        2.64,
+        -0.06,
+        -0.622
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0187,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.0973
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_1",
+      "from": [
+        2.2783,
+        -0.06,
+        0.728
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0198,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_2",
+      "from": [
+        1.29,
+        -0.06,
+        1.7162
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0327,
+      "death": 1.0,
+      "fade_in": 0.0889,
+      "fade_out": 0.1454
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        2.078
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0208,
+      "death": 1.0,
+      "fade_in": 0.0769,
+      "fade_out": 0.083
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_4",
+      "from": [
+        -1.41,
+        -0.06,
+        1.7162
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0191,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.1025
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_5",
+      "from": [
+        -2.3983,
+        -0.06,
+        0.728
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0299,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_6",
+      "from": [
+        -2.76,
+        -0.06,
+        -0.622
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0389,
+      "death": 1.0,
+      "fade_in": 0.0601,
+      "fade_out": 0.1552
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_7",
+      "from": [
+        -2.3983,
+        -0.06,
+        -1.972
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0312,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.1535
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_8",
+      "from": [
+        -1.41,
+        -0.06,
+        -2.9603
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0566,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.322
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.054,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_10",
+      "from": [
+        1.29,
+        -0.06,
+        -2.9603
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0483,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.1003
+    },
+    {
+      "name": "kurotsuchi_quicklime_domain_11",
+      "from": [
+        2.2783,
+        -0.06,
+        -1.972
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.2441
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0607,
+      "death": 1.0,
+      "fade_in": 0.096,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_0",
+      "from": [
+        0.575,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.675,
+        0.46,
+        0.0
+      ],
+      "rotation": [
+        8.854,
+        4.777,
+        5.62
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0695,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.099
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_1",
+      "from": [
+        1.9607,
+        0.0,
+        0.5696
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        2.0607,
+        0.74,
+        0.6696
+      ],
+      "rotation": [
+        -5.702,
+        105.228,
+        -0.778
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0773,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.107
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_2",
+      "from": [
+        1.44,
+        0.0,
+        1.0188
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        1.54,
+        0.39,
+        1.1188
+      ],
+      "rotation": [
+        -6.711,
+        75.455,
+        -3.921
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0649,
+      "death": 1.0,
+      "fade_in": 0.0977,
+      "fade_out": 0.1497
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_3",
+      "from": [
+        0.8641,
+        0.0,
+        1.227
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.9641,
+        0.67,
+        1.327
+      ],
+      "rotation": [
+        -9.927,
+        76.898,
+        -11.352
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0805,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.0942
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_4",
+      "from": [
+        0.3255,
+        0.0,
+        1.2096
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.4255,
+        0.32,
+        1.3096
+      ],
+      "rotation": [
+        1.747,
+        42.404,
+        7.912
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0843,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.0814
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_5",
+      "from": [
+        -0.1,
+        0.0,
+        1.0137
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.6,
+        1.1137
+      ],
+      "rotation": [
+        -3.876,
+        61.072,
+        -6.813
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0894,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.1234
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_6",
+      "from": [
+        -0.3628,
+        0.0,
+        0.7089
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        -0.2628,
+        0.25,
+        0.8089
+      ],
+      "rotation": [
+        -11.944,
+        86.598,
+        -0.662
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.0823,
+      "death": 1.0,
+      "fade_in": 0.0801,
+      "fade_out": 0.1128
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_7",
+      "from": [
+        -1.4767,
+        0.0,
+        1.7949
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -1.3767,
+        0.53,
+        1.8949
+      ],
+      "rotation": [
+        -6.194,
+        160.473,
+        -10.334
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.0902,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_8",
+      "from": [
+        -1.7819,
+        0.0,
+        1.122
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.6819,
+        0.18,
+        1.222
+      ],
+      "rotation": [
+        6.332,
+        43.512,
+        -5.117
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.0993,
+      "death": 1.0,
+      "fade_in": 0.0745,
+      "fade_out": 0.0948
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_9",
+      "from": [
+        -1.8269,
+        0.0,
+        0.4611
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -1.7269,
+        0.46,
+        0.5611
+      ],
+      "rotation": [
+        -0.835,
+        121.28,
+        -5.78
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.0928,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.109
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_10",
+      "from": [
+        -1.6525,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -1.5525,
+        0.74,
+        0.0
+      ],
+      "rotation": [
+        -0.264,
+        17.403,
+        3.103
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.0966,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.141
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_11",
+      "from": [
+        -1.3261,
+        0.0,
+        -0.4984
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -1.2261,
+        0.39,
+        -0.3984
+      ],
+      "rotation": [
+        0.527,
+        78.786,
+        0.657
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1204,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.1174
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_12",
+      "from": [
+        -0.9301,
+        0.0,
+        -0.7031
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -0.8301,
+        0.67,
+        -0.6031
+      ],
+      "rotation": [
+        2.999,
+        155.211,
+        9.585
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1212,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1461
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_13",
+      "from": [
+        -0.5483,
+        0.0,
+        -0.7171
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.4483,
+        0.32,
+        -0.6171
+      ],
+      "rotation": [
+        -9.142,
+        99.83,
+        -6.008
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.128,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_14",
+      "from": [
+        -0.7967,
+        0.0,
+        -2.2442
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -0.6967,
+        0.6,
+        -2.1442
+      ],
+      "rotation": [
+        1.831,
+        96.349,
+        6.344
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.1241,
+      "death": 1.0,
+      "fade_in": 0.0763,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_15",
+      "from": [
+        -0.1,
+        0.0,
+        -2.0913
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.25,
+        -1.9913
+      ],
+      "rotation": [
+        1.39,
+        132.717,
+        -10.411
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1342,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.1364
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_16",
+      "from": [
+        0.434,
+        0.0,
+        -1.7434
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.534,
+        0.53,
+        -1.6434
+      ],
+      "rotation": [
+        -8.54,
+        142.047,
+        10.219
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.68,
+      "amplitude": 0.08,
+      "phase": 5.28,
+      "emissive_only": false,
+      "birth": 0.1434,
+      "death": 1.0,
+      "fade_in": 0.0995,
+      "fade_out": 0.1191
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_17",
+      "from": [
+        0.761,
+        0.0,
+        -1.285
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        0.861,
+        0.18,
+        -1.185
+      ],
+      "rotation": [
+        3.389,
+        145.662,
+        8.682
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.71,
+      "amplitude": 0.08,
+      "phase": 5.61,
+      "emissive_only": false,
+      "birth": 0.1349,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.0961
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_18",
+      "from": [
+        0.872,
+        0.0,
+        -0.8062
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.972,
+        0.46,
+        -0.7062
+      ],
+      "rotation": [
+        2.322,
+        4.479,
+        10.493
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.74,
+      "amplitude": 0.08,
+      "phase": 5.94,
+      "emissive_only": false,
+      "birth": 0.1527,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "kurotsuchi_quicklime_eruption_19",
+      "from": [
+        0.7923,
+        0.0,
+        -0.3899
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.8923,
+        0.74,
+        -0.2899
+      ],
+      "rotation": [
+        -2.727,
+        171.127,
+        0.964
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.77,
+      "amplitude": 0.08,
+      "phase": 6.27,
+      "emissive_only": false,
+      "birth": 0.1351,
+      "death": 1.0,
+      "fade_in": 0.0551,
+      "fade_out": 0.1453
+    },
+    {
+      "name": "kurotsuchi_quicklime_signature_0",
+      "from": [
+        2.1047,
+        0.3634,
+        -0.3107
+      ],
+      "size": [
+        0.1672,
+        0.3702,
+        0.1672
+      ],
+      "pivot": [
+        0.0,
+        0.3634,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        112.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.978,
+      "amplitude": 0.0,
+      "phase": -0.103,
+      "emissive_only": true,
+      "birth": 0.2048,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.155
+    },
+    {
+      "name": "kurotsuchi_quicklime_signature_1",
+      "from": [
+        0.8503,
+        1.0539,
+        1.9097
+      ],
+      "size": [
+        0.1654,
+        0.195,
+        0.1654
+      ],
+      "pivot": [
+        0.0,
+        1.0539,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        34.0,
+        -8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.179,
+      "amplitude": 0.0,
+      "phase": 1.133,
+      "emissive_only": true,
+      "birth": 0.2252,
+      "death": 1.0,
+      "fade_in": 0.0716,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "kurotsuchi_quicklime_signature_2",
+      "from": [
+        -1.9556,
+        0.6902,
+        1.0562
+      ],
+      "size": [
+        0.1189,
+        0.2089,
+        0.1189
+      ],
+      "pivot": [
+        0.0,
+        0.6902,
+        0.0
+      ],
+      "rotation": [
+        -22.0,
+        81.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.167,
+      "amplitude": 0.0,
+      "phase": 2.61,
+      "emissive_only": true,
+      "birth": 0.2152,
+      "death": 1.0,
+      "fade_in": 0.1099,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "kurotsuchi_quicklime_signature_3",
+      "from": [
+        -1.7169,
+        -0.26,
+        -1.5303
+      ],
+      "size": [
+        0.1415,
+        0.2851,
+        0.1415
+      ],
+      "pivot": [
+        0.0,
+        -0.26,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        49.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.812,
+      "amplitude": 0.0,
+      "phase": 3.867,
+      "emissive_only": true,
+      "birth": 0.2194,
+      "death": 1.0,
+      "fade_in": 0.0918,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "kurotsuchi_quicklime_signature_4",
+      "from": [
+        0.4245,
+        0.6909,
+        -2.2313
+      ],
+      "size": [
+        0.1861,
+        0.3097,
+        0.1861
+      ],
+      "pivot": [
+        0.0,
+        0.6909,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        154.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.822,
+      "amplitude": 0.0,
+      "phase": 4.95,
+      "emissive_only": true,
+      "birth": 0.2136,
+      "death": 1.0,
+      "fade_in": 0.0818,
+      "fade_out": 0.1375
+    }
+  ]
+}

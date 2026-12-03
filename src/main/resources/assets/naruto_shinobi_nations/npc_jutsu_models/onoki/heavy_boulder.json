@@ -1,0 +1,806 @@
+{
+  "format": 2,
+  "asset": "onoki_heavy_boulder",
+  "npc": "onoki",
+  "technique": "Heavy Boulder",
+  "kind": "AREA",
+  "theme": "EARTH",
+  "blueprint": "fractured_earth_mass",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/onoki.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "onoki_heavy_boulder_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        2.05,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -0.96,
+        22.252,
+        3.867
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0108,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.085
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_1",
+      "from": [
+        0.4727,
+        0.0,
+        0.0729
+      ],
+      "size": [
+        0.36,
+        1.69,
+        0.36
+      ],
+      "pivot": [
+        0.6527,
+        0.0,
+        0.2529
+      ],
+      "rotation": [
+        -17.152,
+        145.076,
+        2.762
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.026,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.1074
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_2",
+      "from": [
+        0.556,
+        0.0,
+        0.4874
+      ],
+      "size": [
+        0.44,
+        1.33,
+        0.44
+      ],
+      "pivot": [
+        0.776,
+        0.0,
+        0.7074
+      ],
+      "rotation": [
+        -14.904,
+        71.166,
+        2.644
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0147,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.0915
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_3",
+      "from": [
+        0.484,
+        0.0,
+        1.1132
+      ],
+      "size": [
+        0.28,
+        0.97,
+        0.28
+      ],
+      "pivot": [
+        0.624,
+        0.0,
+        1.2532
+      ],
+      "rotation": [
+        0.662,
+        102.891,
+        2.569
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_4",
+      "from": [
+        -0.1477,
+        0.0,
+        0.1685
+      ],
+      "size": [
+        0.36,
+        2.23,
+        0.36
+      ],
+      "pivot": [
+        0.0323,
+        0.0,
+        0.3485
+      ],
+      "rotation": [
+        16.609,
+        125.222,
+        -15.014
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0366,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_5",
+      "from": [
+        -0.4116,
+        0.0,
+        0.4533
+      ],
+      "size": [
+        0.44,
+        1.87,
+        0.44
+      ],
+      "pivot": [
+        -0.1916,
+        0.0,
+        0.6733
+      ],
+      "rotation": [
+        11.95,
+        69.81,
+        -5.535
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0537,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.0849
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_6",
+      "from": [
+        -0.7728,
+        0.0,
+        0.6979
+      ],
+      "size": [
+        0.28,
+        1.51,
+        0.28
+      ],
+      "pivot": [
+        -0.6328,
+        0.0,
+        0.8379
+      ],
+      "rotation": [
+        -2.032,
+        150.184,
+        16.911
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0503,
+      "death": 1.0,
+      "fade_in": 0.0744,
+      "fade_out": 0.1189
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_7",
+      "from": [
+        -1.3703,
+        0.0,
+        0.557
+      ],
+      "size": [
+        0.36,
+        1.15,
+        0.36
+      ],
+      "pivot": [
+        -1.1903,
+        0.0,
+        0.737
+      ],
+      "rotation": [
+        5.028,
+        168.606,
+        11.93
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0671,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.107
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_8",
+      "from": [
+        -0.564,
+        0.0,
+        -0.1557
+      ],
+      "size": [
+        0.44,
+        0.79,
+        0.44
+      ],
+      "pivot": [
+        -0.344,
+        0.0,
+        0.0643
+      ],
+      "rotation": [
+        -2.814,
+        54.906,
+        -16.086
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0772,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1382
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_9",
+      "from": [
+        -0.8281,
+        0.0,
+        -0.2686
+      ],
+      "size": [
+        0.28,
+        2.05,
+        0.28
+      ],
+      "pivot": [
+        -0.6881,
+        0.0,
+        -0.1286
+      ],
+      "rotation": [
+        10.145,
+        64.419,
+        7.655
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0828,
+      "death": 1.0,
+      "fade_in": 0.095,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_10",
+      "from": [
+        -1.0727,
+        0.0,
+        -0.7328
+      ],
+      "size": [
+        0.36,
+        1.69,
+        0.36
+      ],
+      "pivot": [
+        -0.8927,
+        0.0,
+        -0.5528
+      ],
+      "rotation": [
+        -7.527,
+        115.623,
+        -0.102
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0882,
+      "death": 1.0,
+      "fade_in": 0.0967,
+      "fade_out": 0.104
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_11",
+      "from": [
+        -1.0637,
+        0.0,
+        -1.3372
+      ],
+      "size": [
+        0.44,
+        1.33,
+        0.44
+      ],
+      "pivot": [
+        -0.8437,
+        0.0,
+        -1.1172
+      ],
+      "rotation": [
+        -11.353,
+        107.253,
+        12.954
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0971,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_12",
+      "from": [
+        -0.2358,
+        0.0,
+        -0.4766
+      ],
+      "size": [
+        0.28,
+        0.97,
+        0.28
+      ],
+      "pivot": [
+        -0.0958,
+        0.0,
+        -0.3366
+      ],
+      "rotation": [
+        -16.461,
+        151.245,
+        -11.517
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0946,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.0978
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_13",
+      "from": [
+        -0.1154,
+        0.0,
+        -0.877
+      ],
+      "size": [
+        0.36,
+        2.23,
+        0.36
+      ],
+      "pivot": [
+        0.0646,
+        0.0,
+        -0.697
+      ],
+      "rotation": [
+        12.06,
+        159.023,
+        -12.291
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.111,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.111
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_14",
+      "from": [
+        0.248,
+        0.0,
+        -1.1599
+      ],
+      "size": [
+        0.44,
+        1.87,
+        0.44
+      ],
+      "pivot": [
+        0.468,
+        0.0,
+        -0.9399
+      ],
+      "rotation": [
+        5.353,
+        38.113,
+        12.308
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0995,
+      "death": 1.0,
+      "fade_in": 0.1093,
+      "fade_out": 0.1441
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_15",
+      "from": [
+        0.8946,
+        0.0,
+        -1.0832
+      ],
+      "size": [
+        0.28,
+        1.51,
+        0.28
+      ],
+      "pivot": [
+        1.0346,
+        0.0,
+        -0.9432
+      ],
+      "rotation": [
+        3.751,
+        147.584,
+        -11.869
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1212,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.114
+    },
+    {
+      "name": "onoki_heavy_boulder_stone_16",
+      "from": [
+        0.1464,
+        0.0,
+        -0.3064
+      ],
+      "size": [
+        0.36,
+        1.15,
+        0.36
+      ],
+      "pivot": [
+        0.3264,
+        0.0,
+        -0.1264
+      ],
+      "rotation": [
+        -0.574,
+        96.35,
+        7.227
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1341,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1075
+    },
+    {
+      "name": "onoki_heavy_boulder_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0148,
+      "death": 1.0,
+      "fade_in": 0.0866,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "onoki_heavy_boulder_signature_0",
+      "from": [
+        1.4035,
+        0.3509,
+        0.1116
+      ],
+      "size": [
+        0.1675,
+        0.3786,
+        0.1675
+      ],
+      "pivot": [
+        0.0,
+        0.3509,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        115.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.257,
+      "amplitude": 0.0,
+      "phase": 0.131,
+      "emissive_only": true,
+      "birth": 0.1813,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.1071
+    },
+    {
+      "name": "onoki_heavy_boulder_signature_1",
+      "from": [
+        0.4944,
+        0.1362,
+        1.3099
+      ],
+      "size": [
+        0.154,
+        0.2468,
+        0.154
+      ],
+      "pivot": [
+        0.0,
+        0.1362,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        164.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.804,
+      "amplitude": 0.0,
+      "phase": 1.18,
+      "emissive_only": true,
+      "birth": 0.1958,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1588
+    },
+    {
+      "name": "onoki_heavy_boulder_signature_2",
+      "from": [
+        -1.0992,
+        -0.1327,
+        1.0219
+      ],
+      "size": [
+        0.1046,
+        0.1673,
+        0.1046
+      ],
+      "pivot": [
+        0.0,
+        -0.1327,
+        0.0
+      ],
+      "rotation": [
+        -2.0,
+        9.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.398,
+      "amplitude": 0.0,
+      "phase": 2.343,
+      "emissive_only": true,
+      "birth": 0.2164,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1375
+    },
+    {
+      "name": "onoki_heavy_boulder_signature_3",
+      "from": [
+        -1.3885,
+        0.466,
+        -0.7622
+      ],
+      "size": [
+        0.124,
+        0.2577,
+        0.124
+      ],
+      "pivot": [
+        0.0,
+        0.466,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        52.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.477,
+      "amplitude": 0.0,
+      "phase": 3.627,
+      "emissive_only": true,
+      "birth": 0.1951,
+      "death": 1.0,
+      "fade_in": 0.0832,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "onoki_heavy_boulder_signature_4",
+      "from": [
+        0.5955,
+        -0.1822,
+        -1.407
+      ],
+      "size": [
+        0.1118,
+        0.1837,
+        0.1118
+      ],
+      "pivot": [
+        0.0,
+        -0.1822,
+        0.0
+      ],
+      "rotation": [
+        15.0,
+        129.0,
+        11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.106,
+      "amplitude": 0.0,
+      "phase": 5.162,
+      "emissive_only": true,
+      "birth": 0.1959,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.1558
+    }
+  ]
+}

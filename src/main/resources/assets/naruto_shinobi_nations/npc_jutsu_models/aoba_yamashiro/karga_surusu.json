@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "aoba_yamashiro_karga_surusu",
+  "npc": "aoba_yamashiro",
+  "technique": "Karga Surusu",
+  "kind": "SUMMON",
+  "theme": "INSECT",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/aoba_yamashiro.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "aoba_yamashiro_karga_surusu_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0086,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.1533
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.0845,
+      "fade_out": 0.0851
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.051,
+      "death": 1.0,
+      "fade_in": 0.0562,
+      "fade_out": 0.14
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0594,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.0997
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0687,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.087
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0847,
+      "death": 1.0,
+      "fade_in": 0.0846,
+      "fade_out": 0.1097
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_signature_0",
+      "from": [
+        0.9263,
+        0.9717,
+        -0.0893
+      ],
+      "size": [
+        0.1472,
+        0.2544,
+        0.1472
+      ],
+      "pivot": [
+        0.0,
+        0.9717,
+        0.0
+      ],
+      "rotation": [
+        2.0,
+        17.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.876,
+      "amplitude": 0.0,
+      "phase": -0.016,
+      "emissive_only": true,
+      "birth": 0.184,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.0812
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_signature_1",
+      "from": [
+        -0.093,
+        0.1271,
+        0.906
+      ],
+      "size": [
+        0.188,
+        0.2639,
+        0.188
+      ],
+      "pivot": [
+        0.0,
+        0.1271,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        139.0,
+        25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.336,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.1979,
+      "death": 1.0,
+      "fade_in": 0.0632,
+      "fade_out": 0.1192
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_signature_2",
+      "from": [
+        -1.07,
+        0.2421,
+        -0.0116
+      ],
+      "size": [
+        0.1436,
+        0.2206,
+        0.1436
+      ],
+      "pivot": [
+        0.0,
+        0.2421,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        100.0,
+        -16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.619,
+      "amplitude": 0.0,
+      "phase": 3.081,
+      "emissive_only": true,
+      "birth": 0.186,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.121
+    },
+    {
+      "name": "aoba_yamashiro_karga_surusu_signature_3",
+      "from": [
+        -0.0305,
+        0.8342,
+        -1.0698
+      ],
+      "size": [
+        0.1412,
+        0.1609,
+        0.1412
+      ],
+      "pivot": [
+        0.0,
+        0.8342,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        165.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.357,
+      "amplitude": 0.0,
+      "phase": 4.753,
+      "emissive_only": true,
+      "birth": 0.1918,
+      "death": 1.0,
+      "fade_in": 0.0584,
+      "fade_out": 0.0958
+    }
+  ]
+}

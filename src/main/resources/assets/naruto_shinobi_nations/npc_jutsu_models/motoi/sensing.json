@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "motoi_sensing",
+  "npc": "motoi",
+  "technique": "Sensing",
+  "kind": "STATUS",
+  "theme": "LIGHTNING",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.994,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/motoi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "motoi_sensing_impact_trail_0",
+      "from": [
+        -0.0518,
+        -0.53,
+        0.0563
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -8.833,
+        -23.0,
+        -0.234
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0232,
+      "death": 1.0,
+      "fade_in": 0.1082,
+      "fade_out": 0.0825
+    },
+    {
+      "name": "motoi_sensing_impact_trail_1",
+      "from": [
+        -0.965,
+        -0.31,
+        0.0984
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        10.33,
+        -160.0,
+        10.947
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0259,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "motoi_sensing_impact_trail_2",
+      "from": [
+        -0.075,
+        -0.09,
+        -0.7772
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -11.904,
+        -297.0,
+        5.263
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0106,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "motoi_sensing_impact_trail_3",
+      "from": [
+        -0.1609,
+        0.13,
+        0.8036
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -0.198,
+        -74.0,
+        -16.184
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.0807,
+      "fade_out": 0.1439
+    },
+    {
+      "name": "motoi_sensing_impact_trail_4",
+      "from": [
+        -1.38,
+        0.35,
+        -0.6768
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -12.487,
+        -211.0,
+        21.872
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0264,
+      "death": 1.0,
+      "fade_in": 0.0571,
+      "fade_out": 0.1551
+    },
+    {
+      "name": "motoi_sensing_impact_trail_5",
+      "from": [
+        0.8516,
+        0.57,
+        -0.3703
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        10.442,
+        -348.0,
+        -9.139
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0293,
+      "death": 1.0,
+      "fade_in": 0.0988,
+      "fade_out": 0.0918
+    },
+    {
+      "name": "motoi_sensing_impact_trail_6",
+      "from": [
+        -1.2689,
+        0.79,
+        1.1123
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        11.255,
+        -125.0,
+        -5.929
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0372,
+      "death": 1.0,
+      "fade_in": 0.0989,
+      "fade_out": 0.0908
+    },
+    {
+      "name": "motoi_sensing_impact_trail_7",
+      "from": [
+        -0.651,
+        1.01,
+        -1.7438
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -0.481,
+        -262.0,
+        12.02
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0374,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "motoi_sensing_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0121,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.143
+    },
+    {
+      "name": "motoi_sensing_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1258,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "motoi_sensing_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1387,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "motoi_sensing_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1354,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.1155
+    },
+    {
+      "name": "motoi_sensing_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1573,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "motoi_sensing_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1477,
+      "death": 1.0,
+      "fade_in": 0.1026,
+      "fade_out": 0.1575
+    },
+    {
+      "name": "motoi_sensing_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1764,
+      "death": 1.0,
+      "fade_in": 0.0806,
+      "fade_out": 0.121
+    },
+    {
+      "name": "motoi_sensing_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.192,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1426
+    },
+    {
+      "name": "motoi_sensing_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1724,
+      "death": 1.0,
+      "fade_in": 0.0651,
+      "fade_out": 0.0835
+    },
+    {
+      "name": "motoi_sensing_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.175,
+      "death": 1.0,
+      "fade_in": 0.0552,
+      "fade_out": 0.1136
+    },
+    {
+      "name": "motoi_sensing_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1953,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.0923
+    },
+    {
+      "name": "motoi_sensing_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1773,
+      "death": 1.0,
+      "fade_in": 0.1039,
+      "fade_out": 0.1519
+    },
+    {
+      "name": "motoi_sensing_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2128,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1082
+    },
+    {
+      "name": "motoi_sensing_signature_0",
+      "from": [
+        0.9426,
+        0.1956,
+        -0.1707
+      ],
+      "size": [
+        0.1002,
+        0.1871,
+        0.1002
+      ],
+      "pivot": [
+        0.0,
+        0.1956,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        24.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.977,
+      "amplitude": 0.0,
+      "phase": -0.121,
+      "emissive_only": true,
+      "birth": 0.2023,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "motoi_sensing_signature_1",
+      "from": [
+        -0.5106,
+        0.5156,
+        0.826
+      ],
+      "size": [
+        0.1466,
+        0.3171,
+        0.1466
+      ],
+      "pivot": [
+        0.0,
+        0.5156,
+        0.0
+      ],
+      "rotation": [
+        -24.0,
+        2.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.478,
+      "amplitude": 0.0,
+      "phase": 2.023,
+      "emissive_only": true,
+      "birth": 0.2048,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.1061
+    },
+    {
+      "name": "motoi_sensing_signature_2",
+      "from": [
+        -0.4381,
+        1.0911,
+        -1.0253
+      ],
+      "size": [
+        0.177,
+        0.1996,
+        0.177
+      ],
+      "pivot": [
+        0.0,
+        1.0911,
+        0.0
+      ],
+      "rotation": [
+        -11.0,
+        85.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.683,
+      "amplitude": 0.0,
+      "phase": 4.355,
+      "emissive_only": true,
+      "birth": 0.2277,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.1167
+    }
+  ]
+}

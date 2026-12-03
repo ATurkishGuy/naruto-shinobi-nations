@@ -1,0 +1,772 @@
+{
+  "format": 2,
+  "asset": "gaara_sand_burial",
+  "npc": "gaara",
+  "technique": "Sand Burial",
+  "kind": "AREA",
+  "theme": "SAND",
+  "blueprint": "advancing_elemental_surge",
+  "scale": 0.789,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/gaara.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "gaara_sand_burial_surge_0",
+      "from": [
+        -3.96,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.4,
+        1.05,
+        0.96
+      ],
+      "pivot": [
+        -3.76,
+        0.525,
+        0.48
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0027,
+      "death": 1.0,
+      "fade_in": 0.0852,
+      "fade_out": 0.1517
+    },
+    {
+      "name": "gaara_sand_burial_surge_1",
+      "from": [
+        -3.49,
+        0.0,
+        0.1151
+      ],
+      "size": [
+        0.4,
+        1.2346,
+        0.96
+      ],
+      "pivot": [
+        -3.29,
+        0.6173,
+        0.5951
+      ],
+      "rotation": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.42,
+      "emissive_only": false,
+      "birth": 0.0143,
+      "death": 1.0,
+      "fade_in": 0.1004,
+      "fade_out": 0.1049
+    },
+    {
+      "name": "gaara_sand_burial_surge_2",
+      "from": [
+        -3.02,
+        0.0,
+        0.202
+      ],
+      "size": [
+        0.4,
+        1.3276,
+        0.96
+      ],
+      "pivot": [
+        -2.82,
+        0.6638,
+        0.682
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 0.84,
+      "emissive_only": false,
+      "birth": 0.0152,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.0816
+    },
+    {
+      "name": "gaara_sand_burial_surge_3",
+      "from": [
+        -2.55,
+        0.0,
+        0.2394
+      ],
+      "size": [
+        0.4,
+        1.2828,
+        0.96
+      ],
+      "pivot": [
+        -2.35,
+        0.6414,
+        0.7194
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0262,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "gaara_sand_burial_surge_4",
+      "from": [
+        -2.08,
+        0.0,
+        0.2182
+      ],
+      "size": [
+        0.4,
+        1.1224,
+        0.96
+      ],
+      "pivot": [
+        -1.88,
+        0.5612,
+        0.6982
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.0469,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1184
+    },
+    {
+      "name": "gaara_sand_burial_surge_5",
+      "from": [
+        -1.61,
+        0.0,
+        0.1436
+      ],
+      "size": [
+        0.4,
+        0.9261,
+        0.96
+      ],
+      "pivot": [
+        -1.41,
+        0.4631,
+        0.6236
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.1,
+      "emissive_only": false,
+      "birth": 0.0411,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.1505
+    },
+    {
+      "name": "gaara_sand_burial_surge_6",
+      "from": [
+        -1.14,
+        0.0,
+        0.0339
+      ],
+      "size": [
+        0.4,
+        0.7913,
+        0.96
+      ],
+      "pivot": [
+        -0.94,
+        0.3957,
+        0.5139
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.52,
+      "emissive_only": false,
+      "birth": 0.0612,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "gaara_sand_burial_surge_7",
+      "from": [
+        -0.67,
+        0.0,
+        -0.0842
+      ],
+      "size": [
+        0.4,
+        0.7849,
+        0.96
+      ],
+      "pivot": [
+        -0.47,
+        0.3925,
+        0.3958
+      ],
+      "rotation": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 2.94,
+      "emissive_only": false,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1509
+    },
+    {
+      "name": "gaara_sand_burial_surge_8",
+      "from": [
+        -0.2,
+        0.0,
+        -0.1816
+      ],
+      "size": [
+        0.4,
+        0.9101,
+        0.96
+      ],
+      "pivot": [
+        0.0,
+        0.4551,
+        0.2984
+      ],
+      "rotation": [
+        0.0,
+        32.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.36,
+      "emissive_only": false,
+      "birth": 0.0745,
+      "death": 1.0,
+      "fade_in": 0.0937,
+      "fade_out": 0.116
+    },
+    {
+      "name": "gaara_sand_burial_surge_9",
+      "from": [
+        0.27,
+        0.0,
+        -0.2346
+      ],
+      "size": [
+        0.4,
+        1.1048,
+        0.96
+      ],
+      "pivot": [
+        0.47,
+        0.5524,
+        0.2454
+      ],
+      "rotation": [
+        0.0,
+        36.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 3.78,
+      "emissive_only": false,
+      "birth": 0.0755,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "gaara_sand_burial_surge_10",
+      "from": [
+        0.74,
+        0.0,
+        -0.2301
+      ],
+      "size": [
+        0.4,
+        1.2722,
+        0.96
+      ],
+      "pivot": [
+        0.94,
+        0.6361,
+        0.2499
+      ],
+      "rotation": [
+        0.0,
+        40.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.0878,
+      "death": 1.0,
+      "fade_in": 0.0896,
+      "fade_out": 0.1325
+    },
+    {
+      "name": "gaara_sand_burial_surge_11",
+      "from": [
+        1.21,
+        0.0,
+        -0.1693
+      ],
+      "size": [
+        0.4,
+        1.3294,
+        0.96
+      ],
+      "pivot": [
+        1.41,
+        0.6647,
+        0.3107
+      ],
+      "rotation": [
+        0.0,
+        44.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.0811,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.0822
+    },
+    {
+      "name": "gaara_sand_burial_surge_12",
+      "from": [
+        1.68,
+        0.0,
+        -0.0671
+      ],
+      "size": [
+        0.4,
+        1.2479,
+        0.96
+      ],
+      "pivot": [
+        1.88,
+        0.624,
+        0.4129
+      ],
+      "rotation": [
+        0.0,
+        48.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.04,
+      "emissive_only": false,
+      "birth": 0.1096,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.0929
+    },
+    {
+      "name": "gaara_sand_burial_surge_13",
+      "from": [
+        2.15,
+        0.0,
+        0.0516
+      ],
+      "size": [
+        0.4,
+        1.0681,
+        0.96
+      ],
+      "pivot": [
+        2.35,
+        0.5341,
+        0.5316
+      ],
+      "rotation": [
+        0.0,
+        52.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.46,
+      "emissive_only": false,
+      "birth": 0.1043,
+      "death": 1.0,
+      "fade_in": 0.0554,
+      "fade_out": 0.133
+    },
+    {
+      "name": "gaara_sand_burial_surge_14",
+      "from": [
+        2.62,
+        0.0,
+        0.1577
+      ],
+      "size": [
+        0.4,
+        0.8794,
+        0.96
+      ],
+      "pivot": [
+        2.82,
+        0.4397,
+        0.6377
+      ],
+      "rotation": [
+        0.0,
+        56.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 5.88,
+      "emissive_only": false,
+      "birth": 0.1222,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.0917
+    },
+    {
+      "name": "gaara_sand_burial_surge_15",
+      "from": [
+        3.09,
+        0.0,
+        0.2251
+      ],
+      "size": [
+        0.4,
+        0.7753,
+        0.96
+      ],
+      "pivot": [
+        3.29,
+        0.3876,
+        0.7051
+      ],
+      "rotation": [
+        0.0,
+        60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.3,
+      "emissive_only": false,
+      "birth": 0.112,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.1063
+    },
+    {
+      "name": "gaara_sand_burial_surge_16",
+      "from": [
+        3.56,
+        0.0,
+        0.2374
+      ],
+      "size": [
+        0.4,
+        0.8076,
+        0.96
+      ],
+      "pivot": [
+        3.76,
+        0.4038,
+        0.7174
+      ],
+      "rotation": [
+        0.0,
+        64.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.6,
+      "amplitude": 0.14,
+      "phase": 6.72,
+      "emissive_only": false,
+      "birth": 0.1273,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "gaara_sand_burial_signature_0",
+      "from": [
+        2.1278,
+        -0.1271,
+        -0.1784
+      ],
+      "size": [
+        0.139,
+        0.2208,
+        0.139
+      ],
+      "pivot": [
+        0.0,
+        -0.1271,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        144.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.317,
+      "amplitude": 0.0,
+      "phase": -0.05,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1091
+    },
+    {
+      "name": "gaara_sand_burial_signature_1",
+      "from": [
+        0.9817,
+        -0.0189,
+        1.8923
+      ],
+      "size": [
+        0.101,
+        0.1599,
+        0.101
+      ],
+      "pivot": [
+        0.0,
+        -0.0189,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        81.0,
+        -11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.461,
+      "amplitude": 0.0,
+      "phase": 1.082,
+      "emissive_only": true,
+      "birth": 0.2056,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1357
+    },
+    {
+      "name": "gaara_sand_burial_signature_2",
+      "from": [
+        -2.0404,
+        -0.2033,
+        0.8976
+      ],
+      "size": [
+        0.119,
+        0.2185,
+        0.119
+      ],
+      "pivot": [
+        0.0,
+        -0.2033,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        159.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.075,
+      "amplitude": 0.0,
+      "phase": 2.691,
+      "emissive_only": true,
+      "birth": 0.2021,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.0921
+    },
+    {
+      "name": "gaara_sand_burial_signature_3",
+      "from": [
+        -1.92,
+        0.6616,
+        -1.264
+      ],
+      "size": [
+        0.1427,
+        0.2298,
+        0.1427
+      ],
+      "pivot": [
+        0.0,
+        0.6616,
+        0.0
+      ],
+      "rotation": [
+        -26.0,
+        76.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.728,
+      "amplitude": 0.0,
+      "phase": 3.715,
+      "emissive_only": true,
+      "birth": 0.2041,
+      "death": 1.0,
+      "fade_in": 0.0953,
+      "fade_out": 0.0997
+    },
+    {
+      "name": "gaara_sand_burial_signature_4",
+      "from": [
+        0.6995,
+        -0.1478,
+        -2.1375
+      ],
+      "size": [
+        0.1606,
+        0.3212,
+        0.1606
+      ],
+      "pivot": [
+        0.0,
+        -0.1478,
+        0.0
+      ],
+      "rotation": [
+        -35.0,
+        174.0,
+        4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.712,
+      "amplitude": 0.0,
+      "phase": 5.075,
+      "emissive_only": true,
+      "birth": 0.2334,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1009
+    }
+  ]
+}

@@ -1,0 +1,2098 @@
+{
+  "format": 2,
+  "asset": "darui_storm_combo",
+  "npc": "darui",
+  "technique": "Storm Combo",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "stacked_world_vortex",
+  "scale": 0.446,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/darui.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "darui_storm_combo_vortex_0_0",
+      "from": [
+        0.95,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1248
+    },
+    {
+      "name": "darui_storm_combo_vortex_0_1",
+      "from": [
+        0.6571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0102,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1227
+    },
+    {
+      "name": "darui_storm_combo_vortex_0_2",
+      "from": [
+        -0.05,
+        -0.05,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0086,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1307
+    },
+    {
+      "name": "darui_storm_combo_vortex_0_3",
+      "from": [
+        -0.7571,
+        -0.05,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.107,
+      "fade_out": 0.1321
+    },
+    {
+      "name": "darui_storm_combo_vortex_0_4",
+      "from": [
+        -1.05,
+        -0.05,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0266,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.0916
+    },
+    {
+      "name": "darui_storm_combo_vortex_0_5",
+      "from": [
+        -0.7571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0144,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.1312
+    },
+    {
+      "name": "darui_storm_combo_vortex_0_6",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "darui_storm_combo_vortex_0_7",
+      "from": [
+        0.6571,
+        -0.05,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0361,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.1525
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_0",
+      "from": [
+        1.7,
+        0.37,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.23,
+      "emissive_only": false,
+      "birth": 0.0253,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1233
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_1",
+      "from": [
+        1.1874,
+        0.37,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0213,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1176
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_2",
+      "from": [
+        -0.05,
+        0.37,
+        1.1452
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.57,
+      "emissive_only": false,
+      "birth": 0.0363,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1454
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_3",
+      "from": [
+        -1.2874,
+        0.37,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.74,
+      "emissive_only": false,
+      "birth": 0.0428,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.101
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_4",
+      "from": [
+        -1.8,
+        0.37,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": false,
+      "birth": 0.0396,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.12
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_5",
+      "from": [
+        -1.2874,
+        0.37,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.08,
+      "emissive_only": false,
+      "birth": 0.0381,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1435
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_6",
+      "from": [
+        -0.05,
+        0.37,
+        -2.3548
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0441,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1043
+    },
+    {
+      "name": "darui_storm_combo_vortex_1_7",
+      "from": [
+        1.1874,
+        0.37,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.35,
+      "amplitude": 0.0,
+      "phase": 1.42,
+      "emissive_only": false,
+      "birth": 0.0391,
+      "death": 1.0,
+      "fade_in": 0.1035,
+      "fade_out": 0.0939
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_0",
+      "from": [
+        2.249,
+        0.79,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.46,
+      "emissive_only": false,
+      "birth": 0.0401,
+      "death": 1.0,
+      "fade_in": 0.0699,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_1",
+      "from": [
+        1.5757,
+        0.79,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.63,
+      "emissive_only": false,
+      "birth": 0.0425,
+      "death": 1.0,
+      "fade_in": 0.0608,
+      "fade_out": 0.1264
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_2",
+      "from": [
+        -0.05,
+        0.79,
+        1.5045
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0339,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.0891
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_3",
+      "from": [
+        -1.6757,
+        0.79,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": false,
+      "birth": 0.0403,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_4",
+      "from": [
+        -2.349,
+        0.79,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": false,
+      "birth": 0.0479,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_5",
+      "from": [
+        -1.6757,
+        0.79,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": false,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0551,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_6",
+      "from": [
+        -0.05,
+        0.79,
+        -3.0935
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": false,
+      "birth": 0.0445,
+      "death": 1.0,
+      "fade_in": 0.0601,
+      "fade_out": 0.1463
+    },
+    {
+      "name": "darui_storm_combo_vortex_2_7",
+      "from": [
+        1.5757,
+        0.79,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        0.84,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0454,
+      "death": 1.0,
+      "fade_in": 0.0551,
+      "fade_out": 0.1151
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_0",
+      "from": [
+        2.45,
+        1.21,
+        -0.8639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.69,
+      "emissive_only": true,
+      "birth": 0.063,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1382
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_1",
+      "from": [
+        1.7178,
+        1.21,
+        0.9038
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 0.86,
+      "emissive_only": true,
+      "birth": 0.047,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.119
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_2",
+      "from": [
+        -0.05,
+        1.21,
+        1.6361
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.03,
+      "emissive_only": true,
+      "birth": 0.047,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.1058
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_3",
+      "from": [
+        -1.8178,
+        1.21,
+        0.9038
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.2,
+      "emissive_only": true,
+      "birth": 0.0529,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_4",
+      "from": [
+        -2.55,
+        1.21,
+        -0.8639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.37,
+      "emissive_only": true,
+      "birth": 0.046,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.1356
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_5",
+      "from": [
+        -1.8178,
+        1.21,
+        -2.6317
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.54,
+      "emissive_only": true,
+      "birth": 0.0601,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_6",
+      "from": [
+        -0.05,
+        1.21,
+        -3.3639
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.71,
+      "emissive_only": true,
+      "birth": 0.0705,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.1108
+    },
+    {
+      "name": "darui_storm_combo_vortex_3_7",
+      "from": [
+        1.7178,
+        1.21,
+        -2.6317
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.7279
+      ],
+      "pivot": [
+        0.0,
+        1.26,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.05,
+      "amplitude": 0.0,
+      "phase": 1.88,
+      "emissive_only": true,
+      "birth": 0.0569,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_0",
+      "from": [
+        2.249,
+        1.63,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 0.92,
+      "emissive_only": false,
+      "birth": 0.0766,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1126
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_1",
+      "from": [
+        1.5757,
+        1.63,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.09,
+      "emissive_only": false,
+      "birth": 0.0721,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_2",
+      "from": [
+        -0.05,
+        1.63,
+        1.5045
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0685,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.0959
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_3",
+      "from": [
+        -1.6757,
+        1.63,
+        0.8312
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.43,
+      "emissive_only": false,
+      "birth": 0.0591,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.0845
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_4",
+      "from": [
+        -2.349,
+        1.63,
+        -0.7945
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.6,
+      "emissive_only": false,
+      "birth": 0.0635,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.0909
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_5",
+      "from": [
+        -1.6757,
+        1.63,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.77,
+      "emissive_only": false,
+      "birth": 0.075,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_6",
+      "from": [
+        -0.05,
+        1.63,
+        -3.0935
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 1.94,
+      "emissive_only": false,
+      "birth": 0.0808,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1354
+    },
+    {
+      "name": "darui_storm_combo_vortex_4_7",
+      "from": [
+        1.5757,
+        1.63,
+        -2.4202
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.589
+      ],
+      "pivot": [
+        0.0,
+        1.68,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.4,
+      "amplitude": 0.0,
+      "phase": 2.11,
+      "emissive_only": false,
+      "birth": 0.0867,
+      "death": 1.0,
+      "fade_in": 0.0967,
+      "fade_out": 0.1526
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_0",
+      "from": [
+        1.7,
+        2.05,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.15,
+      "emissive_only": false,
+      "birth": 0.0806,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1044
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_1",
+      "from": [
+        1.1874,
+        2.05,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0689,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.0836
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_2",
+      "from": [
+        -0.05,
+        2.05,
+        1.1452
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.49,
+      "emissive_only": false,
+      "birth": 0.0751,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1006
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_3",
+      "from": [
+        -1.2874,
+        2.05,
+        0.6327
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.66,
+      "emissive_only": false,
+      "birth": 0.0951,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_4",
+      "from": [
+        -1.8,
+        2.05,
+        -0.6048
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 1.83,
+      "emissive_only": false,
+      "birth": 0.0883,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.1597
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_5",
+      "from": [
+        -1.2874,
+        2.05,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": false,
+      "birth": 0.0809,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1424
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_6",
+      "from": [
+        -0.05,
+        2.05,
+        -2.3548
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.17,
+      "emissive_only": false,
+      "birth": 0.0833,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1425
+    },
+    {
+      "name": "darui_storm_combo_vortex_5_7",
+      "from": [
+        1.1874,
+        2.05,
+        -1.8422
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.2095
+      ],
+      "pivot": [
+        0.0,
+        2.1,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.75,
+      "amplitude": 0.0,
+      "phase": 2.34,
+      "emissive_only": false,
+      "birth": 0.0908,
+      "death": 1.0,
+      "fade_in": 0.0976,
+      "fade_out": 0.0838
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_0",
+      "from": [
+        0.95,
+        2.47,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.38,
+      "emissive_only": true,
+      "birth": 0.0953,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_1",
+      "from": [
+        0.6571,
+        2.47,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.55,
+      "emissive_only": true,
+      "birth": 0.0866,
+      "death": 1.0,
+      "fade_in": 0.0663,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_2",
+      "from": [
+        -0.05,
+        2.47,
+        0.6544
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.72,
+      "emissive_only": true,
+      "birth": 0.0972,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_3",
+      "from": [
+        -0.7571,
+        2.47,
+        0.3615
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 1.89,
+      "emissive_only": true,
+      "birth": 0.0895,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1317
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_4",
+      "from": [
+        -1.05,
+        2.47,
+        -0.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.06,
+      "emissive_only": true,
+      "birth": 0.1001,
+      "death": 1.0,
+      "fade_in": 0.0974,
+      "fade_out": 0.1395
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_5",
+      "from": [
+        -0.7571,
+        2.47,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.23,
+      "emissive_only": true,
+      "birth": 0.1036,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_6",
+      "from": [
+        -0.05,
+        2.47,
+        -1.3456
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.4,
+      "emissive_only": true,
+      "birth": 0.1045,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1237
+    },
+    {
+      "name": "darui_storm_combo_vortex_6_7",
+      "from": [
+        0.6571,
+        2.47,
+        -1.0527
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6912
+      ],
+      "pivot": [
+        0.0,
+        2.52,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 4.1,
+      "amplitude": 0.0,
+      "phase": 2.57,
+      "emissive_only": true,
+      "birth": 0.101,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1323
+    },
+    {
+      "name": "darui_storm_combo_signature_0",
+      "from": [
+        2.1262,
+        -0.257,
+        -0.178
+      ],
+      "size": [
+        0.1423,
+        0.2517,
+        0.1423
+      ],
+      "pivot": [
+        0.0,
+        -0.257,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        44.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.461,
+      "amplitude": 0.0,
+      "phase": -0.049,
+      "emissive_only": true,
+      "birth": 0.194,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1484
+    },
+    {
+      "name": "darui_storm_combo_signature_1",
+      "from": [
+        0.8812,
+        0.5794,
+        1.9354
+      ],
+      "size": [
+        0.1106,
+        0.249,
+        0.1106
+      ],
+      "pivot": [
+        0.0,
+        0.5794,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        64.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.378,
+      "amplitude": 0.0,
+      "phase": 1.131,
+      "emissive_only": true,
+      "birth": 0.2291,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.1588
+    },
+    {
+      "name": "darui_storm_combo_signature_2",
+      "from": [
+        -1.9004,
+        0.8275,
+        1.1579
+      ],
+      "size": [
+        0.1708,
+        0.3099,
+        0.1708
+      ],
+      "pivot": [
+        0.0,
+        0.8275,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        8.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.241,
+      "amplitude": 0.0,
+      "phase": 2.541,
+      "emissive_only": true,
+      "birth": 0.2309,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1161
+    },
+    {
+      "name": "darui_storm_combo_signature_3",
+      "from": [
+        -1.685,
+        -0.2789,
+        -1.5034
+      ],
+      "size": [
+        0.0824,
+        0.1399,
+        0.0824
+      ],
+      "pivot": [
+        0.0,
+        -0.2789,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        150.0,
+        -10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.471,
+      "amplitude": 0.0,
+      "phase": 3.869,
+      "emissive_only": true,
+      "birth": 0.216,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1051
+    },
+    {
+      "name": "darui_storm_combo_signature_4",
+      "from": [
+        0.6819,
+        0.5965,
+        -2.1356
+      ],
+      "size": [
+        0.1339,
+        0.255,
+        0.1339
+      ],
+      "pivot": [
+        0.0,
+        0.5965,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        103.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.457,
+      "amplitude": 0.0,
+      "phase": 5.06,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.0806
+    }
+  ]
+}

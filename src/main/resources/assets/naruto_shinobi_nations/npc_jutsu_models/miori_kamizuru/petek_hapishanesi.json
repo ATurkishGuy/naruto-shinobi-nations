@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "miori_kamizuru_petek_hapishanesi",
+  "npc": "miori_kamizuru",
+  "technique": "Petek Hapishanesi",
+  "kind": "STATUS",
+  "theme": "WEAPON",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.977,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/miori_kamizuru.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_0",
+      "from": [
+        -0.0964,
+        -0.53,
+        -0.3351
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -12.724,
+        -324.0,
+        9.2
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0017,
+      "death": 1.0,
+      "fade_in": 0.0878,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_1",
+      "from": [
+        -0.5307,
+        -0.31,
+        0.4693
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -2.593,
+        -101.0,
+        -24.967
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.0836,
+      "fade_out": 0.0892
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_2",
+      "from": [
+        -0.8227,
+        -0.09,
+        -0.7445
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        11.162,
+        -238.0,
+        -13.764
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0666,
+      "fade_out": 0.1252
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_3",
+      "from": [
+        0.488,
+        0.13,
+        0.1433
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        13.221,
+        -15.0,
+        -4.671
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0198,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1525
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_4",
+      "from": [
+        -1.4089,
+        0.35,
+        0.4258
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        10.03,
+        -152.0,
+        -7.383
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0328,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_5",
+      "from": [
+        0.0032,
+        0.57,
+        -1.3292
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        11.925,
+        -289.0,
+        -9.2
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0244,
+      "death": 1.0,
+      "fade_in": 0.1012,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_6",
+      "from": [
+        0.182,
+        0.79,
+        1.252
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -3.194,
+        -66.0,
+        22.387
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0467,
+      "death": 1.0,
+      "fade_in": 0.0569,
+      "fade_out": 0.1171
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_impact_trail_7",
+      "from": [
+        -1.948,
+        1.01,
+        -0.7486
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -1.101,
+        -203.0,
+        -1.861
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0321,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0127,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1486
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1266,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1446,
+      "death": 1.0,
+      "fade_in": 0.0716,
+      "fade_out": 0.0975
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1449,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.136
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1659,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1345
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1776,
+      "death": 1.0,
+      "fade_in": 0.0591,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1537,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1361
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1568,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1806,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.0807
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1837,
+      "death": 1.0,
+      "fade_in": 0.0925,
+      "fade_out": 0.0939
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1863,
+      "death": 1.0,
+      "fade_in": 0.0896,
+      "fade_out": 0.1203
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2041,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1188
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.1932,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.1533
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_signature_0",
+      "from": [
+        0.9527,
+        0.4486,
+        -0.1328
+      ],
+      "size": [
+        0.0865,
+        0.207,
+        0.0865
+      ],
+      "pivot": [
+        0.0,
+        0.4486,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        136.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.745,
+      "amplitude": 0.0,
+      "phase": -0.09,
+      "emissive_only": true,
+      "birth": 0.2091,
+      "death": 1.0,
+      "fade_in": 0.0692,
+      "fade_out": 0.0902
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_signature_1",
+      "from": [
+        -0.589,
+        0.4231,
+        0.7914
+      ],
+      "size": [
+        0.1047,
+        0.1352,
+        0.1047
+      ],
+      "pivot": [
+        0.0,
+        0.4231,
+        0.0
+      ],
+      "rotation": [
+        21.0,
+        80.0,
+        -6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.752,
+      "amplitude": 0.0,
+      "phase": 2.137,
+      "emissive_only": true,
+      "birth": 0.2205,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.1497
+    },
+    {
+      "name": "miori_kamizuru_petek_hapishanesi_signature_2",
+      "from": [
+        -0.5834,
+        0.1413,
+        -0.9471
+      ],
+      "size": [
+        0.1639,
+        0.2819,
+        0.1639
+      ],
+      "pivot": [
+        0.0,
+        0.1413,
+        0.0
+      ],
+      "rotation": [
+        3.0,
+        150.0,
+        -21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.479,
+      "amplitude": 0.0,
+      "phase": 4.187,
+      "emissive_only": true,
+      "birth": 0.2246,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.098
+    }
+  ]
+}

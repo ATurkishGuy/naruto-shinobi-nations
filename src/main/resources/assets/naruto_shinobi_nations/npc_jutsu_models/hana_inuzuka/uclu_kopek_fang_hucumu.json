@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "hana_inuzuka_uclu_kopek_fang_hucumu",
+  "npc": "hana_inuzuka",
+  "technique": "Uclu Kopek Fang Hucumu",
+  "kind": "COMBO",
+  "theme": "CHAKRA",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.928,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/hana_inuzuka.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_0",
+      "from": [
+        -0.7477,
+        -0.53,
+        -0.3294
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        4.08,
+        -215.0,
+        -10.876
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0002,
+      "death": 1.0,
+      "fade_in": 0.1029,
+      "fade_out": 0.1014
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_1",
+      "from": [
+        0.1544,
+        -0.31,
+        -0.1807
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        11.461,
+        -352.0,
+        -22.502
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.018,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1557
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_2",
+      "from": [
+        -0.8983,
+        -0.09,
+        0.4906
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        2.687,
+        -129.0,
+        21.49
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0324,
+      "death": 1.0,
+      "fade_in": 0.1094,
+      "fade_out": 0.1083
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_3",
+      "from": [
+        -0.4856,
+        0.13,
+        -1.0377
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        4.821,
+        -266.0,
+        5.841
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0318,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.1197
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_4",
+      "from": [
+        0.3991,
+        0.35,
+        0.6638
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -13.895,
+        -43.0,
+        18.628
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0286,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_5",
+      "from": [
+        -1.72,
+        0.57,
+        -0.1
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        7.778,
+        -180.0,
+        -4.935
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0433,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_6",
+      "from": [
+        0.6624,
+        0.79,
+        -1.1094
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -4.707,
+        -317.0,
+        11.701
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0406,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.0813
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_impact_trail_7",
+      "from": [
+        -0.5358,
+        1.01,
+        1.556
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -6.376,
+        -94.0,
+        22.828
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0498,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1139
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0056,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.159
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1557,
+      "death": 1.0,
+      "fade_in": 0.0884,
+      "fade_out": 0.1199
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1417,
+      "death": 1.0,
+      "fade_in": 0.0569,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1739,
+      "death": 1.0,
+      "fade_in": 0.0946,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.151,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.139
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.176,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.11
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1677,
+      "death": 1.0,
+      "fade_in": 0.0954,
+      "fade_out": 0.1369
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1819,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1755,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.087
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1654,
+      "death": 1.0,
+      "fade_in": 0.1009,
+      "fade_out": 0.0842
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1768,
+      "death": 1.0,
+      "fade_in": 0.0825,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2034,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1324
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "SPIKE",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2,
+      "death": 1.0,
+      "fade_in": 0.1011,
+      "fade_out": 0.1306
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_signature_0",
+      "from": [
+        0.9356,
+        1.0211,
+        0.0585
+      ],
+      "size": [
+        0.1153,
+        0.1537,
+        0.1153
+      ],
+      "pivot": [
+        0.0,
+        1.0211,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        129.0,
+        -15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.624,
+      "amplitude": 0.0,
+      "phase": 0.116,
+      "emissive_only": true,
+      "birth": 0.1866,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_signature_1",
+      "from": [
+        -0.6717,
+        -0.2249,
+        0.7289
+      ],
+      "size": [
+        0.1389,
+        0.1883,
+        0.1389
+      ],
+      "pivot": [
+        0.0,
+        -0.2249,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        38.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.267,
+      "amplitude": 0.0,
+      "phase": 2.217,
+      "emissive_only": true,
+      "birth": 0.2265,
+      "death": 1.0,
+      "fade_in": 0.0923,
+      "fade_out": 0.11
+    },
+    {
+      "name": "hana_inuzuka_uclu_kopek_fang_hucumu_signature_2",
+      "from": [
+        -0.4563,
+        -0.0326,
+        -0.9699
+      ],
+      "size": [
+        0.1085,
+        0.1469,
+        0.1085
+      ],
+      "pivot": [
+        0.0,
+        -0.0326,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        130.0,
+        -22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.543,
+      "amplitude": 0.0,
+      "phase": 4.299,
+      "emissive_only": true,
+      "birth": 0.2032,
+      "death": 1.0,
+      "fade_in": 0.0886,
+      "fade_out": 0.1538
+    }
+  ]
+}

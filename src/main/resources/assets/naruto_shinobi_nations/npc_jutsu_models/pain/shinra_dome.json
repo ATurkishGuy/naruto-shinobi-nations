@@ -1,0 +1,1826 @@
+{
+  "format": 2,
+  "asset": "pain_shinra_dome",
+  "npc": "pain",
+  "technique": "Shinra Dome",
+  "kind": "BARRIER",
+  "theme": "SHADOW",
+  "blueprint": "hollow_volumetric_dome",
+  "scale": 0.861,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/pain.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "pain_shinra_dome_dome_0_0",
+      "from": [
+        2.53,
+        -0.06,
+        -0.895
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.009,
+      "death": 1.0,
+      "fade_in": 0.0714,
+      "fade_out": 0.1481
+    },
+    {
+      "name": "pain_shinra_dome_dome_0_1",
+      "from": [
+        1.7714,
+        -0.06,
+        0.9364
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0278,
+      "death": 1.0,
+      "fade_in": 0.1061,
+      "fade_out": 0.1152
+    },
+    {
+      "name": "pain_shinra_dome_dome_0_2",
+      "from": [
+        -0.06,
+        -0.06,
+        1.695
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0146,
+      "death": 1.0,
+      "fade_in": 0.058,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "pain_shinra_dome_dome_0_3",
+      "from": [
+        -1.8914,
+        -0.06,
+        0.9364
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0232,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.0882
+    },
+    {
+      "name": "pain_shinra_dome_dome_0_4",
+      "from": [
+        -2.65,
+        -0.06,
+        -0.895
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0201,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "pain_shinra_dome_dome_0_5",
+      "from": [
+        -1.8914,
+        -0.06,
+        -2.7264
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0209,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.1165
+    },
+    {
+      "name": "pain_shinra_dome_dome_0_6",
+      "from": [
+        -0.06,
+        -0.06,
+        -3.485
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.037,
+      "death": 1.0,
+      "fade_in": 0.069,
+      "fade_out": 0.0834
+    },
+    {
+      "name": "pain_shinra_dome_dome_0_7",
+      "from": [
+        1.7714,
+        -0.06,
+        -2.7264
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7901
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0314,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.142
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_0",
+      "from": [
+        2.4032,
+        0.51,
+        -0.8512
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0439,
+      "death": 1.0,
+      "fade_in": 0.1042,
+      "fade_out": 0.1178
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_1",
+      "from": [
+        1.6818,
+        0.51,
+        0.8905
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.039,
+      "death": 1.0,
+      "fade_in": 0.0635,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_2",
+      "from": [
+        -0.06,
+        0.51,
+        1.612
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0524,
+      "death": 1.0,
+      "fade_in": 0.0795,
+      "fade_out": 0.1583
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_3",
+      "from": [
+        -1.8018,
+        0.51,
+        0.8905
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0484,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_4",
+      "from": [
+        -2.5232,
+        0.51,
+        -0.8512
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0433,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.1126
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_5",
+      "from": [
+        -1.8018,
+        0.51,
+        -2.593
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0544,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.0904
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_6",
+      "from": [
+        -0.06,
+        0.51,
+        -3.3145
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0542,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1163
+    },
+    {
+      "name": "pain_shinra_dome_dome_1_7",
+      "from": [
+        1.6818,
+        0.51,
+        -2.593
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.7025
+      ],
+      "pivot": [
+        0.0,
+        0.57,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0485,
+      "death": 1.0,
+      "fade_in": 0.0665,
+      "fade_out": 0.0945
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_0",
+      "from": [
+        2.0354,
+        1.08,
+        -0.7241
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0699,
+      "death": 1.0,
+      "fade_in": 0.0618,
+      "fade_out": 0.1073
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_1",
+      "from": [
+        1.4216,
+        1.08,
+        0.7575
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0748,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1111
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_2",
+      "from": [
+        -0.06,
+        1.08,
+        1.3713
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0706,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_3",
+      "from": [
+        -1.5416,
+        1.08,
+        0.7575
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0731,
+      "death": 1.0,
+      "fade_in": 0.0773,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_4",
+      "from": [
+        -2.1554,
+        1.08,
+        -0.7241
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0619,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_5",
+      "from": [
+        -1.5416,
+        1.08,
+        -2.2057
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.0853,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_6",
+      "from": [
+        -0.06,
+        1.08,
+        -2.8195
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.0788,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.1298
+    },
+    {
+      "name": "pain_shinra_dome_dome_2_7",
+      "from": [
+        1.4216,
+        1.08,
+        -2.2057
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.4482
+      ],
+      "pivot": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.0835,
+      "death": 1.0,
+      "fade_in": 0.0959,
+      "fade_out": 0.1196
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_0",
+      "from": [
+        1.4624,
+        1.65,
+        -0.5261
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0957,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.1593
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_1",
+      "from": [
+        1.0165,
+        1.65,
+        0.5504
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.0765,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.1229
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_2",
+      "from": [
+        -0.06,
+        1.65,
+        0.9963
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.0873,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1562
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_3",
+      "from": [
+        -1.1365,
+        1.65,
+        0.5504
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.0924,
+      "death": 1.0,
+      "fade_in": 0.0578,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_4",
+      "from": [
+        -1.5824,
+        1.65,
+        -0.5261
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.0915,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.0902
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_5",
+      "from": [
+        -1.1365,
+        1.65,
+        -1.6026
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1046,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.1105
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_6",
+      "from": [
+        -0.06,
+        1.65,
+        -2.0485
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.093,
+      "death": 1.0,
+      "fade_in": 0.067,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "pain_shinra_dome_dome_3_7",
+      "from": [
+        1.0165,
+        1.65,
+        -1.6026
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0522
+      ],
+      "pivot": [
+        0.0,
+        1.71,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1041,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.1414
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_0",
+      "from": [
+        0.7404,
+        2.22,
+        -0.2766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1092,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.1316
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_1",
+      "from": [
+        0.5059,
+        2.22,
+        0.2894
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1161,
+      "death": 1.0,
+      "fade_in": 0.0816,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_2",
+      "from": [
+        -0.06,
+        2.22,
+        0.5238
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1152,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1379
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_3",
+      "from": [
+        -0.6259,
+        2.22,
+        0.2894
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1058,
+      "death": 1.0,
+      "fade_in": 0.0798,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_4",
+      "from": [
+        -0.8604,
+        2.22,
+        -0.2766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.122,
+      "death": 1.0,
+      "fade_in": 0.1062,
+      "fade_out": 0.138
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_5",
+      "from": [
+        -0.6259,
+        2.22,
+        -0.8425
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1274,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.1003
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_6",
+      "from": [
+        -0.06,
+        2.22,
+        -1.0769
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1213,
+      "death": 1.0,
+      "fade_in": 0.0804,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "pain_shinra_dome_dome_4_7",
+      "from": [
+        0.5059,
+        2.22,
+        -0.8425
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.5532
+      ],
+      "pivot": [
+        0.0,
+        2.28,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1197,
+      "death": 1.0,
+      "fade_in": 0.0859,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_0",
+      "from": [
+        0.18,
+        2.79,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1312,
+      "death": 1.0,
+      "fade_in": 0.0814,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_1",
+      "from": [
+        0.1097,
+        2.79,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1391,
+      "death": 1.0,
+      "fade_in": 0.1049,
+      "fade_out": 0.124
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_2",
+      "from": [
+        -0.06,
+        2.79,
+        0.1571
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.144,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_3",
+      "from": [
+        -0.2297,
+        2.79,
+        0.0868
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1326,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1592
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_4",
+      "from": [
+        -0.3,
+        2.79,
+        -0.0829
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1554,
+      "death": 1.0,
+      "fade_in": 0.0622,
+      "fade_out": 0.1084
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_5",
+      "from": [
+        -0.2297,
+        2.79,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1589,
+      "death": 1.0,
+      "fade_in": 0.0826,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_6",
+      "from": [
+        -0.06,
+        2.79,
+        -0.3229
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1443,
+      "death": 1.0,
+      "fade_in": 0.0754,
+      "fade_out": 0.0803
+    },
+    {
+      "name": "pain_shinra_dome_dome_5_7",
+      "from": [
+        0.1097,
+        2.79,
+        -0.2526
+      ],
+      "size": [
+        0.12,
+        0.12,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        2.85,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1437,
+      "death": 1.0,
+      "fade_in": 0.0898,
+      "fade_out": 0.155
+    },
+    {
+      "name": "pain_shinra_dome_signature_0",
+      "from": [
+        2.2126,
+        0.3533,
+        -0.2098
+      ],
+      "size": [
+        0.1679,
+        0.2944,
+        0.1679
+      ],
+      "pivot": [
+        0.0,
+        0.3533,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        96.0,
+        -13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.895,
+      "amplitude": 0.0,
+      "phase": -0.055,
+      "emissive_only": true,
+      "birth": 0.2245,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1386
+    },
+    {
+      "name": "pain_shinra_dome_signature_1",
+      "from": [
+        0.8076,
+        -0.2649,
+        2.0958
+      ],
+      "size": [
+        0.0834,
+        0.1211,
+        0.0834
+      ],
+      "pivot": [
+        0.0,
+        -0.2649,
+        0.0
+      ],
+      "rotation": [
+        -32.0,
+        111.0,
+        -24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.657,
+      "amplitude": 0.0,
+      "phase": 1.193,
+      "emissive_only": true,
+      "birth": 0.2032,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.1514
+    },
+    {
+      "name": "pain_shinra_dome_signature_2",
+      "from": [
+        -2.0439,
+        1.0582,
+        1.0913
+      ],
+      "size": [
+        0.0862,
+        0.1187,
+        0.0862
+      ],
+      "pivot": [
+        0.0,
+        1.0582,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        1.0,
+        32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.623,
+      "amplitude": 0.0,
+      "phase": 2.626,
+      "emissive_only": true,
+      "birth": 0.226,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "pain_shinra_dome_signature_3",
+      "from": [
+        -1.8015,
+        0.618,
+        -1.5196
+      ],
+      "size": [
+        0.0806,
+        0.1593,
+        0.0806
+      ],
+      "pivot": [
+        0.0,
+        0.618,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        153.0,
+        -17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.897,
+      "amplitude": 0.0,
+      "phase": 3.84,
+      "emissive_only": true,
+      "birth": 0.2269,
+      "death": 1.0,
+      "fade_in": 0.0653,
+      "fade_out": 0.1355
+    },
+    {
+      "name": "pain_shinra_dome_signature_4",
+      "from": [
+        0.778,
+        -0.0728,
+        -2.2229
+      ],
+      "size": [
+        0.19,
+        0.2708,
+        0.19
+      ],
+      "pivot": [
+        0.0,
+        -0.0728,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        74.0,
+        29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.867,
+      "amplitude": 0.0,
+      "phase": 5.102,
+      "emissive_only": true,
+      "birth": 0.2202,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.1416
+    }
+  ]
+}

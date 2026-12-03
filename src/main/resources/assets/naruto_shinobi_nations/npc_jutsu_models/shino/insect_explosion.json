@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "shino_insect_explosion",
+  "npc": "shino",
+  "technique": "Insect Explosion",
+  "kind": "AREA",
+  "theme": "INSECT",
+  "blueprint": "layered_world_domain",
+  "scale": 1.081,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shino.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "shino_insect_explosion_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0195,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.131
+    },
+    {
+      "name": "shino_insect_explosion_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0263,
+      "death": 1.0,
+      "fade_in": 0.0784,
+      "fade_out": 0.1081
+    },
+    {
+      "name": "shino_insect_explosion_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0291,
+      "death": 1.0,
+      "fade_in": 0.0933,
+      "fade_out": 0.1579
+    },
+    {
+      "name": "shino_insect_explosion_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0352,
+      "death": 1.0,
+      "fade_in": 0.0891,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "shino_insect_explosion_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.1297
+    },
+    {
+      "name": "shino_insect_explosion_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0355,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1069
+    },
+    {
+      "name": "shino_insect_explosion_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0547,
+      "death": 1.0,
+      "fade_in": 0.0851,
+      "fade_out": 0.1569
+    },
+    {
+      "name": "shino_insect_explosion_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0424,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "shino_insect_explosion_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0468,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1266
+    },
+    {
+      "name": "shino_insect_explosion_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0565,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "shino_insect_explosion_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0579,
+      "death": 1.0,
+      "fade_in": 0.06,
+      "fade_out": 0.11
+    },
+    {
+      "name": "shino_insect_explosion_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0718,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1563
+    },
+    {
+      "name": "shino_insect_explosion_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.46,
+        0.0
+      ],
+      "rotation": [
+        8.252,
+        85.079,
+        7.305
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0729,
+      "death": 1.0,
+      "fade_in": 0.0759,
+      "fade_out": 0.1138
+    },
+    {
+      "name": "shino_insect_explosion_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.74,
+        0.4075
+      ],
+      "rotation": [
+        -5.089,
+        114.626,
+        7.362
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0772,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1124
+    },
+    {
+      "name": "shino_insect_explosion_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.39,
+        1.0905
+      ],
+      "rotation": [
+        10.258,
+        126.839,
+        -0.473
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0892,
+      "death": 1.0,
+      "fade_in": 0.0956,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "shino_insect_explosion_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.67,
+        1.8658
+      ],
+      "rotation": [
+        5.475,
+        0.798,
+        -2.19
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0966,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.1433
+    },
+    {
+      "name": "shino_insect_explosion_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.32,
+        0.9694
+      ],
+      "rotation": [
+        6.175,
+        160.118,
+        10.457
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.1036,
+      "death": 1.0,
+      "fade_in": 0.0945,
+      "fade_out": 0.1311
+    },
+    {
+      "name": "shino_insect_explosion_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.6,
+        1.3366
+      ],
+      "rotation": [
+        -8.284,
+        122.352,
+        -11.31
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0983,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.1421
+    },
+    {
+      "name": "shino_insect_explosion_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.25,
+        1.3605
+      ],
+      "rotation": [
+        -8.588,
+        60.127,
+        2.633
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.1143,
+      "death": 1.0,
+      "fade_in": 0.0728,
+      "fade_out": 0.1394
+    },
+    {
+      "name": "shino_insect_explosion_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.53,
+        0.3344
+      ],
+      "rotation": [
+        7.113,
+        54.241,
+        3.801
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.1034,
+      "death": 1.0,
+      "fade_in": 0.0586,
+      "fade_out": 0.1239
+    },
+    {
+      "name": "shino_insect_explosion_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.18,
+        0.0
+      ],
+      "rotation": [
+        -9.398,
+        156.167,
+        0.415
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.1177,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1116
+    },
+    {
+      "name": "shino_insect_explosion_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.46,
+        -0.6998
+      ],
+      "rotation": [
+        -4.231,
+        4.77,
+        -3.048
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.1184,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.1238
+    },
+    {
+      "name": "shino_insect_explosion_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.74,
+        -0.5504
+      ],
+      "rotation": [
+        -3.858,
+        52.003,
+        6.492
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.134,
+      "death": 1.0,
+      "fade_in": 0.1018,
+      "fade_out": 0.1251
+    },
+    {
+      "name": "shino_insect_explosion_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.39,
+        -1.1602
+      ],
+      "rotation": [
+        -3.528,
+        27.348,
+        -8.218
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.1396,
+      "death": 1.0,
+      "fade_in": 0.0771,
+      "fade_out": 0.0956
+    },
+    {
+      "name": "shino_insect_explosion_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.67,
+        -1.7331
+      ],
+      "rotation": [
+        5.456,
+        49.074,
+        11.516
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.1346,
+      "death": 1.0,
+      "fade_in": 0.08,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "shino_insect_explosion_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.32,
+        -0.631
+      ],
+      "rotation": [
+        -8.928,
+        172.46,
+        9.546
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.1345,
+      "death": 1.0,
+      "fade_in": 0.0772,
+      "fade_out": 0.1308
+    },
+    {
+      "name": "shino_insect_explosion_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.6,
+        -0.8205
+      ],
+      "rotation": [
+        -0.55,
+        131.589,
+        2.429
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.1364,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1543
+    },
+    {
+      "name": "shino_insect_explosion_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.25,
+        -0.6267
+      ],
+      "rotation": [
+        -3.624,
+        93.386,
+        3.595
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1492,
+      "death": 1.0,
+      "fade_in": 0.0915,
+      "fade_out": 0.1258
+    },
+    {
+      "name": "shino_insect_explosion_signature_0",
+      "from": [
+        1.8188,
+        0.7529,
+        -0.1255
+      ],
+      "size": [
+        0.1614,
+        0.3678,
+        0.1614
+      ],
+      "pivot": [
+        0.0,
+        0.7529,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        172.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.356,
+      "amplitude": 0.0,
+      "phase": -0.024,
+      "emissive_only": true,
+      "birth": 0.2163,
+      "death": 1.0,
+      "fade_in": 0.1044,
+      "fade_out": 0.0953
+    },
+    {
+      "name": "shino_insect_explosion_signature_1",
+      "from": [
+        0.0871,
+        0.4949,
+        1.821
+      ],
+      "size": [
+        0.1446,
+        0.3346,
+        0.1446
+      ],
+      "pivot": [
+        0.0,
+        0.4949,
+        0.0
+      ],
+      "rotation": [
+        -21.0,
+        121.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.53,
+      "amplitude": 0.0,
+      "phase": 1.487,
+      "emissive_only": true,
+      "birth": 0.2151,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1202
+    },
+    {
+      "name": "shino_insect_explosion_signature_2",
+      "from": [
+        -1.9601,
+        0.8354,
+        0.1477
+      ],
+      "size": [
+        0.146,
+        0.2531,
+        0.146
+      ],
+      "pivot": [
+        0.0,
+        0.8354,
+        0.0
+      ],
+      "rotation": [
+        -19.0,
+        163.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.034,
+      "amplitude": 0.0,
+      "phase": 3.025,
+      "emissive_only": true,
+      "birth": 0.2201,
+      "death": 1.0,
+      "fade_in": 0.0821,
+      "fade_out": 0.1342
+    },
+    {
+      "name": "shino_insect_explosion_signature_3",
+      "from": [
+        -0.3334,
+        0.8599,
+        -1.9255
+      ],
+      "size": [
+        0.0943,
+        0.1895,
+        0.0943
+      ],
+      "pivot": [
+        0.0,
+        0.8599,
+        0.0
+      ],
+      "rotation": [
+        -27.0,
+        55.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.672,
+      "amplitude": 0.0,
+      "phase": 4.561,
+      "emissive_only": true,
+      "birth": 0.2239,
+      "death": 1.0,
+      "fade_in": 0.0775,
+      "fade_out": 0.1448
+    }
+  ]
+}

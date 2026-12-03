@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "tetsuma_sarutobi_ates_asa_cemberi",
+  "npc": "tetsuma_sarutobi",
+  "technique": "Ates Asa Cemberi",
+  "kind": "COMBO",
+  "theme": "FIRE",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.816,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/tetsuma_sarutobi.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_0",
+      "from": [
+        -0.3991,
+        -0.53,
+        0.2995
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -10.489,
+        -87.0,
+        0.662
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0016,
+      "death": 1.0,
+      "fade_in": 0.0557,
+      "fade_out": 0.1148
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_1",
+      "from": [
+        -0.8372,
+        -0.31,
+        -0.5029
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -12.54,
+        -224.0,
+        -11.6
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0151,
+      "death": 1.0,
+      "fade_in": 0.0874,
+      "fade_out": 0.1396
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_2",
+      "from": [
+        0.3399,
+        -0.09,
+        -0.0867
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        0.266,
+        -1.0,
+        9.237
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0197,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.1429
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_3",
+      "from": [
+        -1.1186,
+        0.13,
+        0.529
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        0.352,
+        -138.0,
+        -10.147
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0302,
+      "death": 1.0,
+      "fade_in": 0.1007,
+      "fade_out": 0.0828
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_4",
+      "from": [
+        -0.3224,
+        0.35,
+        -1.2157
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.274,
+        -275.0,
+        -14.047
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.138
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_5",
+      "from": [
+        0.3804,
+        0.57,
+        0.9244
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -13.485,
+        -52.0,
+        1.475
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.036,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_6",
+      "from": [
+        -1.8818,
+        0.79,
+        -0.3315
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        12.547,
+        -189.0,
+        15.085
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0268,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1444
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_impact_trail_7",
+      "from": [
+        0.9562,
+        1.01,
+        -1.0283
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        11.887,
+        -326.0,
+        -24.267
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0346,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1227
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.015,
+      "death": 1.0,
+      "fade_in": 0.0827,
+      "fade_out": 0.1527
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1333,
+      "death": 1.0,
+      "fade_in": 0.0661,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1407,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1193
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1485,
+      "death": 1.0,
+      "fade_in": 0.0897,
+      "fade_out": 0.1132
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1523,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1276
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1662,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.0875
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1624,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1289
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.181,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1117
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1748,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1552
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1867,
+      "death": 1.0,
+      "fade_in": 0.0989,
+      "fade_out": 0.1273
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.2062,
+      "death": 1.0,
+      "fade_in": 0.0805,
+      "fade_out": 0.1505
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1935,
+      "death": 1.0,
+      "fade_in": 0.0693,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2109,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.151
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_signature_0",
+      "from": [
+        0.8965,
+        0.257,
+        0.0607
+      ],
+      "size": [
+        0.1837,
+        0.2537,
+        0.1837
+      ],
+      "pivot": [
+        0.0,
+        0.257,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        112.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.946,
+      "amplitude": 0.0,
+      "phase": 0.153,
+      "emissive_only": true,
+      "birth": 0.2029,
+      "death": 1.0,
+      "fade_in": 0.0702,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_signature_1",
+      "from": [
+        -0.7137,
+        0.3577,
+        0.6955
+      ],
+      "size": [
+        0.1373,
+        0.28,
+        0.1373
+      ],
+      "pivot": [
+        0.0,
+        0.3577,
+        0.0
+      ],
+      "rotation": [
+        -23.0,
+        72.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.182,
+      "amplitude": 0.0,
+      "phase": 2.272,
+      "emissive_only": true,
+      "birth": 0.2234,
+      "death": 1.0,
+      "fade_in": 0.104,
+      "fade_out": 0.1249
+    },
+    {
+      "name": "tetsuma_sarutobi_ates_asa_cemberi_signature_2",
+      "from": [
+        -0.526,
+        0.6632,
+        -0.9663
+      ],
+      "size": [
+        0.1483,
+        0.2332,
+        0.1483
+      ],
+      "pivot": [
+        0.0,
+        0.6632,
+        0.0
+      ],
+      "rotation": [
+        20.0,
+        102.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.938,
+      "amplitude": 0.0,
+      "phase": 4.244,
+      "emissive_only": true,
+      "birth": 0.2138,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1354
+    }
+  ]
+}

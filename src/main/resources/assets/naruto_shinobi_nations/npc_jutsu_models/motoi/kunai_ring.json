@@ -1,0 +1,466 @@
+{
+  "format": 2,
+  "asset": "motoi_kunai_ring",
+  "npc": "motoi",
+  "technique": "Kunai Ring",
+  "kind": "PROJECTILE",
+  "theme": "WEAPON",
+  "blueprint": "weighted_kunai",
+  "scale": 0.353,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/motoi.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "motoi_kunai_ring_handle",
+      "from": [
+        -0.1,
+        -0.1,
+        -1.15
+      ],
+      "size": [
+        0.2,
+        0.2,
+        1.18
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.56
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1191,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1162
+    },
+    {
+      "name": "motoi_kunai_ring_blade",
+      "from": [
+        -0.26,
+        -0.06,
+        -0.02
+      ],
+      "size": [
+        0.52,
+        0.12,
+        1.5
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.73
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0995,
+      "death": 1.0,
+      "fade_in": 0.0938,
+      "fade_out": 0.0838
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_0",
+      "from": [
+        0.1505,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1179,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_1",
+      "from": [
+        0.0832,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": false,
+      "birth": 0.1248,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_2",
+      "from": [
+        -0.0795,
+        0.195,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        90.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": false,
+      "birth": 0.1308,
+      "death": 1.0,
+      "fade_in": 0.0676,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_3",
+      "from": [
+        -0.2421,
+        0.1276,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        135.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": false,
+      "birth": 0.1649,
+      "death": 1.0,
+      "fade_in": 0.0985,
+      "fade_out": 0.1034
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_4",
+      "from": [
+        -0.3095,
+        -0.035,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": false,
+      "birth": 0.1453,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.1569
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_5",
+      "from": [
+        -0.2421,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        225.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": false,
+      "birth": 0.1643,
+      "death": 1.0,
+      "fade_in": 0.1017,
+      "fade_out": 0.1478
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_6",
+      "from": [
+        -0.0795,
+        -0.265,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        270.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": false,
+      "birth": 0.1903,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.1558
+    },
+    {
+      "name": "motoi_kunai_ring_pommel_7",
+      "from": [
+        0.0832,
+        -0.1976,
+        -1.215
+      ],
+      "size": [
+        0.159,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -1.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        315.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": false,
+      "birth": 0.1721,
+      "death": 1.0,
+      "fade_in": 0.0831,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "motoi_kunai_ring_signature_0",
+      "from": [
+        0.9862,
+        0.9486,
+        -0.0424
+      ],
+      "size": [
+        0.1661,
+        0.2431,
+        0.1661
+      ],
+      "pivot": [
+        0.0,
+        0.9486,
+        0.0
+      ],
+      "rotation": [
+        18.0,
+        91.0,
+        23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.786,
+      "amplitude": 0.0,
+      "phase": 0.038,
+      "emissive_only": true,
+      "birth": 0.1742,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1175
+    },
+    {
+      "name": "motoi_kunai_ring_signature_1",
+      "from": [
+        -0.4506,
+        0.0225,
+        0.9271
+      ],
+      "size": [
+        0.1494,
+        0.2283,
+        0.1494
+      ],
+      "pivot": [
+        0.0,
+        0.0225,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        53.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.818,
+      "amplitude": 0.0,
+      "phase": 1.93,
+      "emissive_only": true,
+      "birth": 0.1877,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1253
+    },
+    {
+      "name": "motoi_kunai_ring_signature_2",
+      "from": [
+        -0.6646,
+        0.1077,
+        -0.9345
+      ],
+      "size": [
+        0.1102,
+        0.2548,
+        0.1102
+      ],
+      "pivot": [
+        0.0,
+        0.1077,
+        0.0
+      ],
+      "rotation": [
+        -10.0,
+        112.0,
+        -35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.834,
+      "amplitude": 0.0,
+      "phase": 4.106,
+      "emissive_only": true,
+      "birth": 0.1948,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1528
+    }
+  ]
+}

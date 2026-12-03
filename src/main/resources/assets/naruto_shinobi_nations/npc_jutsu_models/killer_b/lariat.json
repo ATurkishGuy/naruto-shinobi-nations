@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "killer_b_lariat",
+  "npc": "killer_b",
+  "technique": "Lariat",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.732,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/killer_b.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "killer_b_lariat_impact_trail_0",
+      "from": [
+        -0.2337,
+        -0.53,
+        -0.4152
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        9.699,
+        -308.0,
+        -10.895
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0021,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.0973
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_1",
+      "from": [
+        -0.4294,
+        -0.31,
+        0.4778
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        2.348,
+        -85.0,
+        21.536
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0238,
+      "death": 1.0,
+      "fade_in": 0.1081,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_2",
+      "from": [
+        -1.0448,
+        -0.09,
+        -0.6085
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        7.65,
+        -222.0,
+        7.746
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0155,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.1055
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_3",
+      "from": [
+        0.4599,
+        0.13,
+        -0.1164
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -2.198,
+        -359.0,
+        -5.802
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0181,
+      "death": 1.0,
+      "fade_in": 0.0744,
+      "fade_out": 0.1479
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_4",
+      "from": [
+        -1.2857,
+        0.35,
+        0.678
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -2.777,
+        -136.0,
+        -18.034
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0239,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_5",
+      "from": [
+        -0.412,
+        0.57,
+        -1.3982
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -14.324,
+        -273.0,
+        16.884
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0261,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.1581
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_6",
+      "from": [
+        0.4713,
+        0.79,
+        1.0337
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        7.812,
+        -50.0,
+        -16.531
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.043,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.0971
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_7",
+      "from": [
+        -2.1276,
+        1.01,
+        -0.3023
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -0.951,
+        -187.0,
+        -17.825
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.046,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_8",
+      "from": [
+        1.0086,
+        1.23,
+        -1.1815
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        11.127,
+        -324.0,
+        -16.803
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0493,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1566
+    },
+    {
+      "name": "killer_b_lariat_impact_trail_9",
+      "from": [
+        -0.8654,
+        1.45,
+        1.8829
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        -5.95,
+        -101.0,
+        -13.584
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0777,
+      "fade_out": 0.1003
+    },
+    {
+      "name": "killer_b_lariat_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0081,
+      "death": 1.0,
+      "fade_in": 0.0772,
+      "fade_out": 0.0918
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1527,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.0999
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1515,
+      "death": 1.0,
+      "fade_in": 0.0558,
+      "fade_out": 0.1133
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1388,
+      "death": 1.0,
+      "fade_in": 0.0561,
+      "fade_out": 0.098
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1504,
+      "death": 1.0,
+      "fade_in": 0.0723,
+      "fade_out": 0.0907
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1493,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.0835
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1632,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1848,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.1199
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1982,
+      "death": 1.0,
+      "fade_in": 0.09,
+      "fade_out": 0.1594
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1681,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.1284
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1928,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2133,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.151
+    },
+    {
+      "name": "killer_b_lariat_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2085,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.1073
+    },
+    {
+      "name": "killer_b_lariat_signature_0",
+      "from": [
+        0.9205,
+        -0.2615,
+        -0.1624
+      ],
+      "size": [
+        0.1514,
+        0.1668,
+        0.1514
+      ],
+      "pivot": [
+        0.0,
+        -0.2615,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        143.0,
+        27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.797,
+      "amplitude": 0.0,
+      "phase": -0.087,
+      "emissive_only": true,
+      "birth": 0.2072,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1376
+    },
+    {
+      "name": "killer_b_lariat_signature_1",
+      "from": [
+        0.0273,
+        0.4961,
+        0.9495
+      ],
+      "size": [
+        0.0954,
+        0.138,
+        0.0954
+      ],
+      "pivot": [
+        0.0,
+        0.4961,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        161.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.122,
+      "amplitude": 0.0,
+      "phase": 1.496,
+      "emissive_only": true,
+      "birth": 0.1948,
+      "death": 1.0,
+      "fade_in": 0.0809,
+      "fade_out": 0.1534
+    },
+    {
+      "name": "killer_b_lariat_signature_2",
+      "from": [
+        -1.0726,
+        -0.1752,
+        -0.0919
+      ],
+      "size": [
+        0.1456,
+        0.1934,
+        0.1456
+      ],
+      "pivot": [
+        0.0,
+        -0.1752,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        29.0,
+        35.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.846,
+      "amplitude": 0.0,
+      "phase": 3.161,
+      "emissive_only": true,
+      "birth": 0.2128,
+      "death": 1.0,
+      "fade_in": 0.0662,
+      "fade_out": 0.1344
+    },
+    {
+      "name": "killer_b_lariat_signature_3",
+      "from": [
+        -0.1019,
+        0.3737,
+        -1.0393
+      ],
+      "size": [
+        0.0823,
+        0.1289,
+        0.0823
+      ],
+      "pivot": [
+        0.0,
+        0.3737,
+        0.0
+      ],
+      "rotation": [
+        -16.0,
+        106.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.021,
+      "amplitude": 0.0,
+      "phase": 4.652,
+      "emissive_only": true,
+      "birth": 0.2317,
+      "death": 1.0,
+      "fade_in": 0.1041,
+      "fade_out": 0.1448
+    }
+  ]
+}

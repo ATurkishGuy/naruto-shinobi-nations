@@ -1,0 +1,87 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_core"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_core",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_core",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_core",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "north": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_frame_north"
+      }
+    },
+    {
+      "when": {
+        "south": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_frame_south"
+      }
+    },
+    {
+      "when": {
+        "west": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_frame_west"
+      }
+    },
+    {
+      "when": {
+        "east": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_frame_east"
+      }
+    },
+    {
+      "when": {
+        "down": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_frame_down"
+      }
+    },
+    {
+      "when": {
+        "up": "false"
+      },
+      "apply": {
+        "model": "naruto_shinobi_nations:block/village_depot_frame_up"
+      }
+    }
+  ]
+}

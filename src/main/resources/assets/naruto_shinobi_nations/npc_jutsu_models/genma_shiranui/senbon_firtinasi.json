@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "genma_shiranui_senbon_firtinasi",
+  "npc": "genma_shiranui",
+  "technique": "Senbon Firtinasi",
+  "kind": "COMBO",
+  "theme": "WEAPON",
+  "blueprint": "directional_arrow_needle",
+  "scale": 0.34,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/genma_shiranui.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "genma_shiranui_senbon_firtinasi_shaft",
+      "from": [
+        -0.055,
+        -0.055,
+        -1.65
+      ],
+      "size": [
+        0.11,
+        0.11,
+        3.45
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.075
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.012,
+      "death": 1.0,
+      "fade_in": 0.1063,
+      "fade_out": 0.132
+    },
+    {
+      "name": "genma_shiranui_senbon_firtinasi_point",
+      "from": [
+        -0.18,
+        -0.18,
+        1.73
+      ],
+      "size": [
+        0.36,
+        0.36,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.04
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        45.0
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0273,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1582
+    },
+    {
+      "name": "genma_shiranui_senbon_firtinasi_fletching_-1",
+      "from": [
+        -0.28,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        -0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0303,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.1439
+    },
+    {
+      "name": "genma_shiranui_senbon_firtinasi_fletching_1",
+      "from": [
+        0.05,
+        -0.04,
+        -1.55
+      ],
+      "size": [
+        0.23,
+        0.08,
+        0.66
+      ],
+      "pivot": [
+        0.165,
+        0.0,
+        -1.22
+      ],
+      "rotation": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0519,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "genma_shiranui_senbon_firtinasi_signature_0",
+      "from": [
+        0.9891,
+        0.6726,
+        -0.1615
+      ],
+      "size": [
+        0.1553,
+        0.212,
+        0.1553
+      ],
+      "pivot": [
+        0.0,
+        0.6726,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        60.0,
+        -30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.874,
+      "amplitude": 0.0,
+      "phase": -0.078,
+      "emissive_only": true,
+      "birth": 0.1809,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.1523
+    },
+    {
+      "name": "genma_shiranui_senbon_firtinasi_signature_1",
+      "from": [
+        -0.6742,
+        0.4037,
+        0.8205
+      ],
+      "size": [
+        0.0894,
+        0.1786,
+        0.0894
+      ],
+      "pivot": [
+        0.0,
+        0.4037,
+        0.0
+      ],
+      "rotation": [
+        6.0,
+        78.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.999,
+      "amplitude": 0.0,
+      "phase": 2.2,
+      "emissive_only": true,
+      "birth": 0.2045,
+      "death": 1.0,
+      "fade_in": 0.0716,
+      "fade_out": 0.1195
+    },
+    {
+      "name": "genma_shiranui_senbon_firtinasi_signature_2",
+      "from": [
+        -0.5021,
+        0.1334,
+        -1.0331
+      ],
+      "size": [
+        0.1182,
+        0.1381,
+        0.1182
+      ],
+      "pivot": [
+        0.0,
+        0.1334,
+        0.0
+      ],
+      "rotation": [
+        31.0,
+        29.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.051,
+      "amplitude": 0.0,
+      "phase": 4.286,
+      "emissive_only": true,
+      "birth": 0.1917,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.1312
+    }
+  ]
+}

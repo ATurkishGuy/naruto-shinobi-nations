@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "iwashi_tatami_hizli_tel_tuzagi",
+  "npc": "iwashi_tatami",
+  "technique": "Hizli Tel Tuzagi",
+  "kind": "TRAP",
+  "theme": "CHAKRA",
+  "blueprint": "layered_world_domain",
+  "scale": 0.934,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/iwashi_tatami.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0182,
+      "death": 1.0,
+      "fade_in": 0.0623,
+      "fade_out": 0.1386
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0249,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1327
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0149,
+      "death": 1.0,
+      "fade_in": 0.0614,
+      "fade_out": 0.1136
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0218,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1414
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.03,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0864
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0322,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0379,
+      "death": 1.0,
+      "fade_in": 0.0818,
+      "fade_out": 0.124
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0331,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1032
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0286,
+      "death": 1.0,
+      "fade_in": 0.0844,
+      "fade_out": 0.1464
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0423,
+      "death": 1.0,
+      "fade_in": 0.0721,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.0438,
+      "death": 1.0,
+      "fade_in": 0.0555,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.25,
+        0.0
+      ],
+      "rotation": [
+        -11.088,
+        149.588,
+        -5.212
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0557,
+      "death": 1.0,
+      "fade_in": 0.0892,
+      "fade_out": 0.0852
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.53,
+        0.4075
+      ],
+      "rotation": [
+        4.423,
+        170.799,
+        -6.486
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0539,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1325
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.18,
+        1.0905
+      ],
+      "rotation": [
+        9.596,
+        130.341,
+        -3.206
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0665,
+      "death": 1.0,
+      "fade_in": 0.0824,
+      "fade_out": 0.1214
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.46,
+        1.8658
+      ],
+      "rotation": [
+        6.137,
+        29.842,
+        -1.738
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0708,
+      "death": 1.0,
+      "fade_in": 0.0909,
+      "fade_out": 0.1432
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.74,
+        0.9694
+      ],
+      "rotation": [
+        -5.032,
+        98.694,
+        -4.02
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0501,
+      "death": 1.0,
+      "fade_in": 0.0695,
+      "fade_out": 0.1259
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.39,
+        1.3366
+      ],
+      "rotation": [
+        6.758,
+        16.625,
+        -8.255
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0718,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1353
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.67,
+        1.3605
+      ],
+      "rotation": [
+        5.514,
+        159.398,
+        -1.489
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.0627,
+      "death": 1.0,
+      "fade_in": 0.0628,
+      "fade_out": 0.1541
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.32,
+        0.3344
+      ],
+      "rotation": [
+        -10.878,
+        64.323,
+        -1.92
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.0748,
+      "death": 1.0,
+      "fade_in": 0.1077,
+      "fade_out": 0.1134
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.6,
+        0.0
+      ],
+      "rotation": [
+        2.471,
+        49.92,
+        0.64
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.0857,
+      "death": 1.0,
+      "fade_in": 0.0619,
+      "fade_out": 0.0822
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.25,
+        -0.6998
+      ],
+      "rotation": [
+        3.776,
+        14.223,
+        9.795
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.0696,
+      "death": 1.0,
+      "fade_in": 0.0617,
+      "fade_out": 0.0959
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.53,
+        -0.5504
+      ],
+      "rotation": [
+        -7.049,
+        72.784,
+        -6.563
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.0714,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.0866
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.18,
+        -1.1602
+      ],
+      "rotation": [
+        8.853,
+        84.078,
+        11.01
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.0932,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1286
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.46,
+        -1.7331
+      ],
+      "rotation": [
+        6.91,
+        89.976,
+        0.963
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.0793,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.0861
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.74,
+        -0.631
+      ],
+      "rotation": [
+        6.958,
+        162.941,
+        9.07
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.0852,
+      "death": 1.0,
+      "fade_in": 0.1022,
+      "fade_out": 0.122
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.39,
+        -0.8205
+      ],
+      "rotation": [
+        5.468,
+        110.325,
+        4.122
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.092,
+      "death": 1.0,
+      "fade_in": 0.1057,
+      "fade_out": 0.1555
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.67,
+        -0.6267
+      ],
+      "rotation": [
+        -4.126,
+        39.679,
+        10.781
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.1056,
+      "death": 1.0,
+      "fade_in": 0.075,
+      "fade_out": 0.1009
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_signature_0",
+      "from": [
+        1.8186,
+        0.6348,
+        0.0098
+      ],
+      "size": [
+        0.1586,
+        0.1855,
+        0.1586
+      ],
+      "pivot": [
+        0.0,
+        0.6348,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        7.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.057,
+      "amplitude": 0.0,
+      "phase": 0.047,
+      "emissive_only": true,
+      "birth": 0.2156,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.1094
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_signature_1",
+      "from": [
+        -0.1571,
+        0.0332,
+        1.8226
+      ],
+      "size": [
+        0.1513,
+        0.2226,
+        0.1513
+      ],
+      "pivot": [
+        0.0,
+        0.0332,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        0.0,
+        -9.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.879,
+      "amplitude": 0.0,
+      "phase": 1.614,
+      "emissive_only": true,
+      "birth": 0.2234,
+      "death": 1.0,
+      "fade_in": 0.0776,
+      "fade_out": 0.1086
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_signature_2",
+      "from": [
+        -1.9349,
+        -0.0725,
+        0.1285
+      ],
+      "size": [
+        0.0851,
+        0.1901,
+        0.0851
+      ],
+      "pivot": [
+        0.0,
+        -0.0725,
+        0.0
+      ],
+      "rotation": [
+        24.0,
+        66.0,
+        -4.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.697,
+      "amplitude": 0.0,
+      "phase": 3.051,
+      "emissive_only": true,
+      "birth": 0.2293,
+      "death": 1.0,
+      "fade_in": 0.0864,
+      "fade_out": 0.1093
+    },
+    {
+      "name": "iwashi_tatami_hizli_tel_tuzagi_signature_3",
+      "from": [
+        0.1287,
+        -0.3439,
+        -1.9557
+      ],
+      "size": [
+        0.1313,
+        0.2717,
+        0.1313
+      ],
+      "pivot": [
+        0.0,
+        -0.3439,
+        0.0
+      ],
+      "rotation": [
+        -30.0,
+        85.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.173,
+      "amplitude": 0.0,
+      "phase": 4.815,
+      "emissive_only": true,
+      "birth": 0.2076,
+      "death": 1.0,
+      "fade_in": 0.1023,
+      "fade_out": 0.1059
+    }
+  ]
+}

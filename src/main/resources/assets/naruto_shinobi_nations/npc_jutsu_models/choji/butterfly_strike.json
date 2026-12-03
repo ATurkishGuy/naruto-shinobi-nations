@@ -1,0 +1,806 @@
+{
+  "format": 2,
+  "asset": "choji_butterfly_strike",
+  "npc": "choji",
+  "technique": "Butterfly Strike",
+  "kind": "FORM",
+  "theme": "CHAKRA",
+  "blueprint": "articulated_chakra_bird",
+  "scale": 0.624,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/choji.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "choji_butterfly_strike_body",
+      "from": [
+        -0.42,
+        -0.18,
+        -0.72
+      ],
+      "size": [
+        0.84,
+        0.9,
+        1.55
+      ],
+      "pivot": [
+        0.0,
+        0.27,
+        0.055
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.8,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0084,
+      "death": 1.0,
+      "fade_in": 0.1001,
+      "fade_out": 0.1587
+    },
+    {
+      "name": "choji_butterfly_strike_head",
+      "from": [
+        -0.34,
+        0.42,
+        0.58
+      ],
+      "size": [
+        0.68,
+        0.64,
+        0.68
+      ],
+      "pivot": [
+        0.0,
+        0.74,
+        0.92
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0058,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1314
+    },
+    {
+      "name": "choji_butterfly_strike_beak",
+      "from": [
+        -0.18,
+        0.57,
+        1.2
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        1.2
+      ],
+      "rotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0334,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "choji_butterfly_strike_wing_-1_0",
+      "from": [
+        -2.15,
+        0.28,
+        -0.42
+      ],
+      "size": [
+        1.85,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -8.0,
+        12.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0294,
+      "death": 1.0,
+      "fade_in": 0.086,
+      "fade_out": 0.1058
+    },
+    {
+      "name": "choji_butterfly_strike_wing_-1_1",
+      "from": [
+        -2.1735,
+        0.245,
+        -0.42
+      ],
+      "size": [
+        1.6835,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -12.0,
+        15.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.15,
+      "emissive_only": false,
+      "birth": 0.0402,
+      "death": 1.0,
+      "fade_in": 0.071,
+      "fade_out": 0.1444
+    },
+    {
+      "name": "choji_butterfly_strike_wing_-1_2",
+      "from": [
+        -2.197,
+        0.21,
+        -0.42
+      ],
+      "size": [
+        1.517,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -16.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.3,
+      "emissive_only": false,
+      "birth": 0.041,
+      "death": 1.0,
+      "fade_in": 0.0635,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "choji_butterfly_strike_wing_-1_3",
+      "from": [
+        -2.2205,
+        0.175,
+        -0.42
+      ],
+      "size": [
+        1.3505,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -20.0,
+        21.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.45,
+      "emissive_only": false,
+      "birth": 0.0592,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "choji_butterfly_strike_wing_-1_4",
+      "from": [
+        -2.244,
+        0.14,
+        -0.42
+      ],
+      "size": [
+        1.184,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -24.0,
+        24.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0689,
+      "death": 1.0,
+      "fade_in": 0.1042,
+      "fade_out": 0.1381
+    },
+    {
+      "name": "choji_butterfly_strike_eye_-1",
+      "from": [
+        -0.25,
+        0.79,
+        1.17
+      ],
+      "size": [
+        0.07,
+        0.07,
+        0.05
+      ],
+      "pivot": [
+        -0.215,
+        0.825,
+        1.195
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0776,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.0887
+    },
+    {
+      "name": "choji_butterfly_strike_wing_1_0",
+      "from": [
+        0.3,
+        0.28,
+        -0.42
+      ],
+      "size": [
+        1.85,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        -12.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0688,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1472
+    },
+    {
+      "name": "choji_butterfly_strike_wing_1_1",
+      "from": [
+        0.49,
+        0.245,
+        -0.42
+      ],
+      "size": [
+        1.6835,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        -15.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.292,
+      "emissive_only": false,
+      "birth": 0.0907,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.0945
+    },
+    {
+      "name": "choji_butterfly_strike_wing_1_2",
+      "from": [
+        0.68,
+        0.21,
+        -0.42
+      ],
+      "size": [
+        1.517,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.442,
+      "emissive_only": false,
+      "birth": 0.0987,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.0821
+    },
+    {
+      "name": "choji_butterfly_strike_wing_1_3",
+      "from": [
+        0.87,
+        0.175,
+        -0.42
+      ],
+      "size": [
+        1.3505,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        -21.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.592,
+      "emissive_only": false,
+      "birth": 0.0936,
+      "death": 1.0,
+      "fade_in": 0.0815,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "choji_butterfly_strike_wing_1_4",
+      "from": [
+        1.06,
+        0.14,
+        -0.42
+      ],
+      "size": [
+        1.184,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        -24.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.742,
+      "emissive_only": false,
+      "birth": 0.103,
+      "death": 1.0,
+      "fade_in": 0.0935,
+      "fade_out": 0.1079
+    },
+    {
+      "name": "choji_butterfly_strike_eye_1",
+      "from": [
+        0.18,
+        0.79,
+        1.17
+      ],
+      "size": [
+        0.07,
+        0.07,
+        0.05
+      ],
+      "pivot": [
+        0.215,
+        0.825,
+        1.195
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.113,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.1126
+    },
+    {
+      "name": "choji_butterfly_strike_tail_feather_0",
+      "from": [
+        -0.35,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.1
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        -10.5,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.1237,
+      "death": 1.0,
+      "fade_in": 0.0838,
+      "fade_out": 0.1238
+    },
+    {
+      "name": "choji_butterfly_strike_tail_feather_1",
+      "from": [
+        -0.17,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.32
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        -3.5,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.1255,
+      "death": 1.0,
+      "fade_in": 0.1069,
+      "fade_out": 0.1098
+    },
+    {
+      "name": "choji_butterfly_strike_tail_feather_2",
+      "from": [
+        0.01,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.1
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        3.5,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.1388,
+      "death": 1.0,
+      "fade_in": 0.056,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "choji_butterfly_strike_tail_feather_3",
+      "from": [
+        0.19,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.32
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        10.5,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.1336,
+      "death": 1.0,
+      "fade_in": 0.0637,
+      "fade_out": 0.0893
+    },
+    {
+      "name": "choji_butterfly_strike_signature_0",
+      "from": [
+        1.3398,
+        -0.2083,
+        0.1377
+      ],
+      "size": [
+        0.0957,
+        0.2195,
+        0.0957
+      ],
+      "pivot": [
+        0.0,
+        -0.2083,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        80.0,
+        -19.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.999,
+      "amplitude": 0.0,
+      "phase": 0.133,
+      "emissive_only": true,
+      "birth": 0.1939,
+      "death": 1.0,
+      "fade_in": 0.0775,
+      "fade_out": 0.1245
+    },
+    {
+      "name": "choji_butterfly_strike_signature_1",
+      "from": [
+        -0.07,
+        0.0359,
+        1.3541
+      ],
+      "size": [
+        0.0913,
+        0.1531,
+        0.0913
+      ],
+      "pivot": [
+        0.0,
+        0.0359,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        130.0,
+        -2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.665,
+      "amplitude": 0.0,
+      "phase": 1.588,
+      "emissive_only": true,
+      "birth": 0.2145,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1183
+    },
+    {
+      "name": "choji_butterfly_strike_signature_2",
+      "from": [
+        -1.4401,
+        0.6532,
+        0.0798
+      ],
+      "size": [
+        0.0915,
+        0.14,
+        0.0915
+      ],
+      "pivot": [
+        0.0,
+        0.6532,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        39.0,
+        7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.249,
+      "amplitude": 0.0,
+      "phase": 3.052,
+      "emissive_only": true,
+      "birth": 0.195,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1285
+    },
+    {
+      "name": "choji_butterfly_strike_signature_3",
+      "from": [
+        0.0931,
+        0.2268,
+        -1.4397
+      ],
+      "size": [
+        0.0934,
+        0.1884,
+        0.0934
+      ],
+      "pivot": [
+        0.0,
+        0.2268,
+        0.0
+      ],
+      "rotation": [
+        -13.0,
+        61.0,
+        16.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.723,
+      "amplitude": 0.0,
+      "phase": 4.812,
+      "emissive_only": true,
+      "birth": 0.2319,
+      "death": 1.0,
+      "fade_in": 0.0796,
+      "fade_out": 0.1078
+    }
+  ]
+}

@@ -1,0 +1,1860 @@
+{
+  "format": 2,
+  "asset": "yukimaru_uc_kuyruk_rezonansi",
+  "npc": "yukimaru",
+  "technique": "Uc Kuyruk Rezonansi",
+  "kind": "BEAM",
+  "theme": "POISON",
+  "blueprint": "concentric_volumetric_beam",
+  "scale": 0.745,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/yukimaru.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_beam_core",
+      "from": [
+        -0.24,
+        -0.24,
+        0.0
+      ],
+      "size": [
+        0.48,
+        0.48,
+        5.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "EXTEND_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0115,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1004
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_0_0",
+      "from": [
+        0.2265,
+        -0.035,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0102,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_0_1",
+      "from": [
+        0.0165,
+        0.3287,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.027,
+      "death": 1.0,
+      "fade_in": 0.0672,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_0_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0235,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.0993
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_0_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0284,
+      "death": 1.0,
+      "fade_in": 0.0956,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_0_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0247,
+      "death": 1.0,
+      "fade_in": 0.092,
+      "fade_out": 0.1367
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_0_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        0.315
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.35
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0272,
+      "death": 1.0,
+      "fade_in": 0.1092,
+      "fade_out": 0.1228
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_1_0",
+      "from": [
+        0.2912,
+        -0.035,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.2,
+      "emissive_only": false,
+      "birth": 0.0265,
+      "death": 1.0,
+      "fade_in": 0.0918,
+      "fade_out": 0.1237
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_1_1",
+      "from": [
+        0.0212,
+        0.4327,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.37,
+      "emissive_only": false,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.0971,
+      "fade_out": 0.0832
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_1_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.54,
+      "emissive_only": false,
+      "birth": 0.026,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1012
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_1_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.71,
+      "emissive_only": false,
+      "birth": 0.0386,
+      "death": 1.0,
+      "fade_in": 0.0867,
+      "fade_out": 0.0801
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_1_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 0.88,
+      "emissive_only": false,
+      "birth": 0.0277,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.1425
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_1_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        0.965
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.25,
+      "amplitude": 0.0,
+      "phase": 1.05,
+      "emissive_only": false,
+      "birth": 0.0224,
+      "death": 1.0,
+      "fade_in": 0.1064,
+      "fade_out": 0.1208
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_2_0",
+      "from": [
+        0.2265,
+        -0.035,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.4,
+      "emissive_only": true,
+      "birth": 0.03,
+      "death": 1.0,
+      "fade_in": 0.07,
+      "fade_out": 0.1482
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_2_1",
+      "from": [
+        0.0165,
+        0.3287,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.57,
+      "emissive_only": true,
+      "birth": 0.0502,
+      "death": 1.0,
+      "fade_in": 0.0968,
+      "fade_out": 0.1358
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_2_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.74,
+      "emissive_only": true,
+      "birth": 0.0279,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.0994
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_2_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 0.91,
+      "emissive_only": true,
+      "birth": 0.051,
+      "death": 1.0,
+      "fade_in": 0.0733,
+      "fade_out": 0.1358
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_2_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 1.08,
+      "emissive_only": true,
+      "birth": 0.0417,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.1339
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_2_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        1.615
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.5,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": true,
+      "birth": 0.0478,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.0993
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_3_0",
+      "from": [
+        0.2912,
+        -0.035,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0367,
+      "death": 1.0,
+      "fade_in": 0.096,
+      "fade_out": 0.1397
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_3_1",
+      "from": [
+        0.0212,
+        0.4327,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.77,
+      "emissive_only": false,
+      "birth": 0.049,
+      "death": 1.0,
+      "fade_in": 0.077,
+      "fade_out": 0.1057
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_3_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 0.94,
+      "emissive_only": false,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.0924
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_3_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.11,
+      "emissive_only": false,
+      "birth": 0.064,
+      "death": 1.0,
+      "fade_in": 0.066,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_3_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.28,
+      "emissive_only": false,
+      "birth": 0.0437,
+      "death": 1.0,
+      "fade_in": 0.0906,
+      "fade_out": 0.1392
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_3_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        2.265
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 4.75,
+      "amplitude": 0.0,
+      "phase": 1.45,
+      "emissive_only": false,
+      "birth": 0.0612,
+      "death": 1.0,
+      "fade_in": 0.0904,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_4_0",
+      "from": [
+        0.2265,
+        -0.035,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0696,
+      "death": 1.0,
+      "fade_in": 0.0786,
+      "fade_out": 0.1202
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_4_1",
+      "from": [
+        0.0165,
+        0.3287,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.062,
+      "death": 1.0,
+      "fade_in": 0.0858,
+      "fade_out": 0.1083
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_4_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0704,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.1374
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_4_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0624,
+      "death": 1.0,
+      "fade_in": 0.075,
+      "fade_out": 0.0856
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_4_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0724,
+      "death": 1.0,
+      "fade_in": 0.0779,
+      "fade_out": 0.1207
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_4_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        2.915
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        2.95
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0584,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.0958
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_5_0",
+      "from": [
+        0.2912,
+        -0.035,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": false,
+      "birth": 0.0712,
+      "death": 1.0,
+      "fade_in": 0.0551,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_5_1",
+      "from": [
+        0.0212,
+        0.4327,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.17,
+      "emissive_only": false,
+      "birth": 0.068,
+      "death": 1.0,
+      "fade_in": 0.0767,
+      "fade_out": 0.1302
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_5_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.34,
+      "emissive_only": false,
+      "birth": 0.0623,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_5_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.51,
+      "emissive_only": false,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1504
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_5_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.68,
+      "emissive_only": false,
+      "birth": 0.0885,
+      "death": 1.0,
+      "fade_in": 0.0627,
+      "fade_out": 0.1474
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_5_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        3.565
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        3.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.25,
+      "amplitude": 0.0,
+      "phase": 1.85,
+      "emissive_only": false,
+      "birth": 0.07,
+      "death": 1.0,
+      "fade_in": 0.0765,
+      "fade_out": 0.1598
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_6_0",
+      "from": [
+        0.2265,
+        -0.035,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.2,
+      "emissive_only": true,
+      "birth": 0.0892,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.1523
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_6_1",
+      "from": [
+        0.0165,
+        0.3287,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.37,
+      "emissive_only": true,
+      "birth": 0.0952,
+      "death": 1.0,
+      "fade_in": 0.0573,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_6_2",
+      "from": [
+        -0.4035,
+        0.3287,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.54,
+      "emissive_only": true,
+      "birth": 0.0818,
+      "death": 1.0,
+      "fade_in": 0.0704,
+      "fade_out": 0.0985
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_6_3",
+      "from": [
+        -0.6135,
+        -0.035,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.71,
+      "emissive_only": true,
+      "birth": 0.0898,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.128
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_6_4",
+      "from": [
+        -0.4035,
+        -0.3987,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 1.88,
+      "emissive_only": true,
+      "birth": 0.084,
+      "death": 1.0,
+      "fade_in": 0.0883,
+      "fade_out": 0.1372
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_6_5",
+      "from": [
+        0.0165,
+        -0.3987,
+        4.215
+      ],
+      "size": [
+        0.387,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.5,
+      "amplitude": 0.0,
+      "phase": 2.05,
+      "emissive_only": true,
+      "birth": 0.0979,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.1179
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_7_0",
+      "from": [
+        0.2912,
+        -0.035,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": false,
+      "birth": 0.08,
+      "death": 1.0,
+      "fade_in": 0.0701,
+      "fade_out": 0.1268
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_7_1",
+      "from": [
+        0.0212,
+        0.4327,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": false,
+      "birth": 0.1026,
+      "death": 1.0,
+      "fade_in": 0.0734,
+      "fade_out": 0.138
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_7_2",
+      "from": [
+        -0.5188,
+        0.4327,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        120.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": false,
+      "birth": 0.0966,
+      "death": 1.0,
+      "fade_in": 0.0735,
+      "fade_out": 0.0994
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_7_3",
+      "from": [
+        -0.7888,
+        -0.035,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": false,
+      "birth": 0.1032,
+      "death": 1.0,
+      "fade_in": 0.0624,
+      "fade_out": 0.099
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_7_4",
+      "from": [
+        -0.5188,
+        -0.5027,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        240.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": false,
+      "birth": 0.1062,
+      "death": 1.0,
+      "fade_in": 0.1091,
+      "fade_out": 0.1427
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_focus_7_5",
+      "from": [
+        0.0212,
+        -0.5027,
+        4.865
+      ],
+      "size": [
+        0.4976,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        4.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        300.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": 5.75,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.0916,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.1364
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_impact_head",
+      "from": [
+        -0.48,
+        -0.48,
+        5.12
+      ],
+      "size": [
+        0.96,
+        0.96,
+        0.58
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        5.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "PULSE",
+      "speed": 2.5,
+      "amplitude": 0.12,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0173,
+      "death": 1.0,
+      "fade_in": 0.1078,
+      "fade_out": 0.1221
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_signature_0",
+      "from": [
+        0.8849,
+        0.6814,
+        -0.0119
+      ],
+      "size": [
+        0.165,
+        0.1824,
+        0.165
+      ],
+      "pivot": [
+        0.0,
+        0.6814,
+        0.0
+      ],
+      "rotation": [
+        13.0,
+        118.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.538,
+      "amplitude": 0.0,
+      "phase": 0.073,
+      "emissive_only": true,
+      "birth": 0.2148,
+      "death": 1.0,
+      "fade_in": 0.0976,
+      "fade_out": 0.0825
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_signature_1",
+      "from": [
+        0.0312,
+        0.5856,
+        0.8919
+      ],
+      "size": [
+        0.1451,
+        0.2264,
+        0.1451
+      ],
+      "pivot": [
+        0.0,
+        0.5856,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        93.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.266,
+      "amplitude": 0.0,
+      "phase": 1.464,
+      "emissive_only": true,
+      "birth": 0.2037,
+      "death": 1.0,
+      "fade_in": 0.0732,
+      "fade_out": 0.0824
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_signature_2",
+      "from": [
+        -1.0129,
+        0.249,
+        0.0773
+      ],
+      "size": [
+        0.1029,
+        0.115,
+        0.1029
+      ],
+      "pivot": [
+        0.0,
+        0.249,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        116.0,
+        17.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.95,
+      "amplitude": 0.0,
+      "phase": 3.008,
+      "emissive_only": true,
+      "birth": 0.2323,
+      "death": 1.0,
+      "fade_in": 0.0678,
+      "fade_out": 0.1164
+    },
+    {
+      "name": "yukimaru_uc_kuyruk_rezonansi_signature_3",
+      "from": [
+        0.0846,
+        -0.1255,
+        -1.0157
+      ],
+      "size": [
+        0.1119,
+        0.2169,
+        0.1119
+      ],
+      "pivot": [
+        0.0,
+        -0.1255,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        0.0,
+        13.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.198,
+      "amplitude": 0.0,
+      "phase": 4.858,
+      "emissive_only": true,
+      "birth": 0.2251,
+      "death": 1.0,
+      "fade_in": 0.1085,
+      "fade_out": 0.143
+    }
+  ]
+}

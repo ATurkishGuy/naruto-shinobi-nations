@@ -1,0 +1,1214 @@
+{
+  "format": 2,
+  "asset": "kuroha_tsukishiro_hilal_golge_kesmesi",
+  "npc": "kuroha_tsukishiro",
+  "technique": "Hilal Golge Kesmesi",
+  "kind": "PROJECTILE",
+  "theme": "SHADOW",
+  "blueprint": "layered_chakra_orb",
+  "scale": 0.706,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/kuroha_tsukishiro.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_core",
+      "from": [
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      "size": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 2.4,
+      "amplitude": 0.09,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0028,
+      "death": 1.0,
+      "fade_in": 0.0802,
+      "fade_out": 0.1432
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_0",
+      "from": [
+        0.71,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0168,
+      "death": 1.0,
+      "fade_in": 0.0679,
+      "fade_out": 0.1095
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_1",
+      "from": [
+        0.5668,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -36.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0121,
+      "death": 1.0,
+      "fade_in": 0.068,
+      "fade_out": 0.1341
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_2",
+      "from": [
+        0.1918,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -72.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0222,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_3",
+      "from": [
+        -0.2718,
+        -0.04,
+        0.5059
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -108.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0198,
+      "death": 1.0,
+      "fade_in": 0.1025,
+      "fade_out": 0.0921
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_4",
+      "from": [
+        -0.6468,
+        -0.04,
+        0.2335
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -144.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0175,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.1414
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_5",
+      "from": [
+        -0.79,
+        -0.04,
+        -0.2073
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.037,
+      "death": 1.0,
+      "fade_in": 0.0703,
+      "fade_out": 0.1404
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_6",
+      "from": [
+        -0.6468,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -216.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0312,
+      "death": 1.0,
+      "fade_in": 0.0559,
+      "fade_out": 0.0884
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_7",
+      "from": [
+        -0.2718,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -252.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0244,
+      "death": 1.0,
+      "fade_in": 0.0746,
+      "fade_out": 0.1161
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_8",
+      "from": [
+        0.1918,
+        -0.04,
+        -0.9206
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -288.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0373,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1039
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_equator_9",
+      "from": [
+        0.5668,
+        -0.04,
+        -0.6482
+      ],
+      "size": [
+        0.08,
+        0.08,
+        0.4147
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -324.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 5.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.038,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1315
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_0",
+      "from": [
+        0.5123,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.8,
+      "emissive_only": true,
+      "birth": 0.0351,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.1388
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_1",
+      "from": [
+        0.3771,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 0.97,
+      "emissive_only": true,
+      "birth": 0.0457,
+      "death": 1.0,
+      "fade_in": 0.0991,
+      "fade_out": 0.1024
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_2",
+      "from": [
+        0.0231,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        72.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.14,
+      "emissive_only": true,
+      "birth": 0.0535,
+      "death": 1.0,
+      "fade_in": 0.1038,
+      "fade_out": 0.1005
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_3",
+      "from": [
+        -0.4145,
+        0.6383,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        108.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.31,
+      "emissive_only": true,
+      "birth": 0.0565,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.1459
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_4",
+      "from": [
+        -0.7685,
+        0.3812,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        144.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.48,
+      "emissive_only": true,
+      "birth": 0.0519,
+      "death": 1.0,
+      "fade_in": 0.1076,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_5",
+      "from": [
+        -0.9037,
+        -0.035,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        180.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.65,
+      "emissive_only": true,
+      "birth": 0.0553,
+      "death": 1.0,
+      "fade_in": 0.0902,
+      "fade_out": 0.1368
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_6",
+      "from": [
+        -0.7685,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        216.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.82,
+      "emissive_only": true,
+      "birth": 0.0689,
+      "death": 1.0,
+      "fade_in": 0.1053,
+      "fade_out": 0.111
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_7",
+      "from": [
+        -0.4145,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        252.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 1.99,
+      "emissive_only": true,
+      "birth": 0.0534,
+      "death": 1.0,
+      "fade_in": 0.0657,
+      "fade_out": 0.1109
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_8",
+      "from": [
+        0.0231,
+        -0.7083,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        288.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.16,
+      "emissive_only": true,
+      "birth": 0.0767,
+      "death": 1.0,
+      "fade_in": 0.0868,
+      "fade_out": 0.1068
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_meridian_9",
+      "from": [
+        0.3771,
+        -0.4512,
+        -0.035
+      ],
+      "size": [
+        0.3915,
+        0.07,
+        0.07
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        324.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Z",
+      "speed": -4.0,
+      "amplitude": 0.0,
+      "phase": 2.33,
+      "emissive_only": true,
+      "birth": 0.0758,
+      "death": 1.0,
+      "fade_in": 0.0778,
+      "fade_out": 0.101
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_0",
+      "from": [
+        -0.03,
+        0.4775,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.4,
+      "emissive_only": true,
+      "birth": 0.0787,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_1",
+      "from": [
+        -0.03,
+        0.3515,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        36.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.57,
+      "emissive_only": true,
+      "birth": 0.0668,
+      "death": 1.0,
+      "fade_in": 0.0613,
+      "fade_out": 0.1327
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_2",
+      "from": [
+        -0.03,
+        0.0215,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        72.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.74,
+      "emissive_only": true,
+      "birth": 0.0867,
+      "death": 1.0,
+      "fade_in": 0.0877,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_3",
+      "from": [
+        -0.03,
+        -0.3864,
+        0.5977
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        108.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 1.91,
+      "emissive_only": true,
+      "birth": 0.0909,
+      "death": 1.0,
+      "fade_in": 0.0917,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_4",
+      "from": [
+        -0.03,
+        -0.7164,
+        0.3579
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        144.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.08,
+      "emissive_only": true,
+      "birth": 0.0867,
+      "death": 1.0,
+      "fade_in": 0.0828,
+      "fade_out": 0.146
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_5",
+      "from": [
+        -0.03,
+        -0.8425,
+        -0.03
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": true,
+      "birth": 0.0921,
+      "death": 1.0,
+      "fade_in": 0.1058,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_6",
+      "from": [
+        -0.03,
+        -0.7164,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        216.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.42,
+      "emissive_only": true,
+      "birth": 0.0794,
+      "death": 1.0,
+      "fade_in": 0.0926,
+      "fade_out": 0.0811
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_7",
+      "from": [
+        -0.03,
+        -0.3864,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        252.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.59,
+      "emissive_only": true,
+      "birth": 0.0904,
+      "death": 1.0,
+      "fade_in": 0.0986,
+      "fade_out": 0.1595
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_8",
+      "from": [
+        -0.03,
+        0.0215,
+        -0.6577
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        288.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.76,
+      "emissive_only": true,
+      "birth": 0.0917,
+      "death": 1.0,
+      "fade_in": 0.1037,
+      "fade_out": 0.0841
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_crossflow_9",
+      "from": [
+        -0.03,
+        0.3515,
+        -0.4179
+      ],
+      "size": [
+        0.06,
+        0.3649,
+        0.06
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        324.0,
+        0.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_X",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 2.93,
+      "emissive_only": true,
+      "birth": 0.1071,
+      "death": 1.0,
+      "fade_in": 0.0823,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_signature_0",
+      "from": [
+        0.9416,
+        0.5959,
+        -0.0845
+      ],
+      "size": [
+        0.1569,
+        0.2123,
+        0.1569
+      ],
+      "pivot": [
+        0.0,
+        0.5959,
+        0.0
+      ],
+      "rotation": [
+        -9.0,
+        82.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.32,
+      "amplitude": 0.0,
+      "phase": -0.006,
+      "emissive_only": true,
+      "birth": 0.2169,
+      "death": 1.0,
+      "fade_in": 0.0585,
+      "fade_out": 0.1272
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_signature_1",
+      "from": [
+        -0.1599,
+        1.0992,
+        0.9657
+      ],
+      "size": [
+        0.0963,
+        0.1429,
+        0.0963
+      ],
+      "pivot": [
+        0.0,
+        1.0992,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        24.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.862,
+      "amplitude": 0.0,
+      "phase": 1.681,
+      "emissive_only": true,
+      "birth": 0.1943,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.101
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_signature_2",
+      "from": [
+        -1.0967,
+        0.1336,
+        -0.2153
+      ],
+      "size": [
+        0.1702,
+        0.2408,
+        0.1702
+      ],
+      "pivot": [
+        0.0,
+        0.1336,
+        0.0
+      ],
+      "rotation": [
+        30.0,
+        123.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.679,
+      "amplitude": 0.0,
+      "phase": 3.27,
+      "emissive_only": true,
+      "birth": 0.2253,
+      "death": 1.0,
+      "fade_in": 0.0843,
+      "fade_out": 0.1446
+    },
+    {
+      "name": "kuroha_tsukishiro_hilal_golge_kesmesi_signature_3",
+      "from": [
+        -0.122,
+        0.3459,
+        -1.0644
+      ],
+      "size": [
+        0.0943,
+        0.147,
+        0.0943
+      ],
+      "pivot": [
+        0.0,
+        0.3459,
+        0.0
+      ],
+      "rotation": [
+        34.0,
+        96.0,
+        -25.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.525,
+      "amplitude": 0.0,
+      "phase": 4.639,
+      "emissive_only": true,
+      "birth": 0.2205,
+      "death": 1.0,
+      "fade_in": 0.0685,
+      "fade_out": 0.0953
+    }
+  ]
+}

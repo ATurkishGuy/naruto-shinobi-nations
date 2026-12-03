@@ -1,0 +1,1112 @@
+{
+  "format": 2,
+  "asset": "udon_ise_su_yapiskan_kuresi",
+  "npc": "udon_ise",
+  "technique": "Su Yapiskan Kuresi",
+  "kind": "TRAP",
+  "theme": "WATER",
+  "blueprint": "layered_world_domain",
+  "scale": 0.934,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/udon_ise.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_0",
+      "from": [
+        2.29,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.025,
+      "death": 1.0,
+      "fade_in": 0.0795,
+      "fade_out": 0.0825
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_1",
+      "from": [
+        1.9752,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.0089,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1513
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_2",
+      "from": [
+        1.115,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0167,
+      "death": 1.0,
+      "fade_in": 0.1014,
+      "fade_out": 0.1567
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_3",
+      "from": [
+        -0.06,
+        -0.06,
+        1.8086
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0192,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1274
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_4",
+      "from": [
+        -1.235,
+        -0.06,
+        1.4938
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0177,
+      "death": 1.0,
+      "fade_in": 0.079,
+      "fade_out": 0.1076
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_5",
+      "from": [
+        -2.0952,
+        -0.06,
+        0.6336
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.0371,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1018
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_6",
+      "from": [
+        -2.41,
+        -0.06,
+        -0.5414
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.0204,
+      "death": 1.0,
+      "fade_in": 0.0949,
+      "fade_out": 0.159
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_7",
+      "from": [
+        -2.0952,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.0409,
+      "death": 1.0,
+      "fade_in": 0.1031,
+      "fade_out": 0.0914
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_8",
+      "from": [
+        -1.235,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.0261,
+      "death": 1.0,
+      "fade_in": 0.0998,
+      "fade_out": 0.1141
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_9",
+      "from": [
+        -0.06,
+        -0.06,
+        -2.8914
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.0332,
+      "death": 1.0,
+      "fade_in": 0.0713,
+      "fade_out": 0.133
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_10",
+      "from": [
+        1.115,
+        -0.06,
+        -2.5766
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.0518,
+      "death": 1.0,
+      "fade_in": 0.1032,
+      "fade_out": 0.0995
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_domain_11",
+      "from": [
+        1.9752,
+        -0.06,
+        -1.7164
+      ],
+      "size": [
+        0.12,
+        0.12,
+        1.0828
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 3.5,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.044,
+      "death": 1.0,
+      "fade_in": 0.0965,
+      "fade_out": 0.1008
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_0",
+      "from": [
+        0.4875,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        0.5875,
+        0.53,
+        0.0
+      ],
+      "rotation": [
+        -0.483,
+        143.318,
+        -11.8
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.2,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0546,
+      "death": 1.0,
+      "fade_in": 0.0626,
+      "fade_out": 0.159
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_1",
+      "from": [
+        0.8838,
+        0.0,
+        0.3075
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        0.9838,
+        0.18,
+        0.4075
+      ],
+      "rotation": [
+        -8.027,
+        92.248,
+        3.671
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.23,
+      "amplitude": 0.08,
+      "phase": 0.33,
+      "emissive_only": false,
+      "birth": 0.0613,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.0874
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_2",
+      "from": [
+        0.9905,
+        0.0,
+        0.9905
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        1.0905,
+        0.46,
+        1.0905
+      ],
+      "rotation": [
+        -2.419,
+        72.781,
+        2.204
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.26,
+      "amplitude": 0.08,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0589,
+      "death": 1.0,
+      "fade_in": 0.0645,
+      "fade_out": 0.0859
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_3",
+      "from": [
+        0.6728,
+        0.0,
+        1.7658
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.7728,
+        0.74,
+        1.8658
+      ],
+      "rotation": [
+        8.198,
+        77.192,
+        -3.523
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.29,
+      "amplitude": 0.08,
+      "phase": 0.99,
+      "emissive_only": false,
+      "birth": 0.0604,
+      "death": 1.0,
+      "fade_in": 0.1088,
+      "fade_out": 0.0941
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_4",
+      "from": [
+        -0.1,
+        0.0,
+        0.8694
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.39,
+        0.9694
+      ],
+      "rotation": [
+        1.069,
+        43.02,
+        -7.861
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.32,
+      "amplitude": 0.08,
+      "phase": 1.32,
+      "emissive_only": false,
+      "birth": 0.0719,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_5",
+      "from": [
+        -0.6536,
+        0.0,
+        1.2366
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        -0.5536,
+        0.67,
+        1.3366
+      ],
+      "rotation": [
+        8.188,
+        116.068,
+        1.573
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.35,
+      "amplitude": 0.08,
+      "phase": 1.65,
+      "emissive_only": false,
+      "birth": 0.0552,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1503
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_6",
+      "from": [
+        -1.4605,
+        0.0,
+        1.2605
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        -1.3605,
+        0.32,
+        1.3605
+      ],
+      "rotation": [
+        -6.813,
+        179.978,
+        4.081
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.38,
+      "amplitude": 0.08,
+      "phase": 1.98,
+      "emissive_only": false,
+      "birth": 0.0691,
+      "death": 1.0,
+      "fade_in": 0.0853,
+      "fade_out": 0.0955
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_7",
+      "from": [
+        -0.9074,
+        0.0,
+        0.2344
+      ],
+      "size": [
+        0.2,
+        1.2,
+        0.2
+      ],
+      "pivot": [
+        -0.8074,
+        0.6,
+        0.3344
+      ],
+      "rotation": [
+        -7.8,
+        60.978,
+        0.615
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.41,
+      "amplitude": 0.08,
+      "phase": 2.31,
+      "emissive_only": false,
+      "birth": 0.0673,
+      "death": 1.0,
+      "fade_in": 0.0865,
+      "fade_out": 0.1363
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_8",
+      "from": [
+        -1.4512,
+        0.0,
+        -0.1
+      ],
+      "size": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "pivot": [
+        -1.3512,
+        0.25,
+        0.0
+      ],
+      "rotation": [
+        -4.613,
+        47.724,
+        4.539
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.44,
+      "amplitude": 0.08,
+      "phase": 2.64,
+      "emissive_only": false,
+      "birth": 0.063,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1275
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_9",
+      "from": [
+        -1.7894,
+        0.0,
+        -0.7998
+      ],
+      "size": [
+        0.2,
+        1.06,
+        0.2
+      ],
+      "pivot": [
+        -1.6894,
+        0.53,
+        -0.6998
+      ],
+      "rotation": [
+        -8.589,
+        14.372,
+        -2.945
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.47,
+      "amplitude": 0.08,
+      "phase": 2.97,
+      "emissive_only": false,
+      "birth": 0.0764,
+      "death": 1.0,
+      "fade_in": 0.0574,
+      "fade_out": 0.1304
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_10",
+      "from": [
+        -0.6504,
+        0.0,
+        -0.6504
+      ],
+      "size": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "pivot": [
+        -0.5504,
+        0.18,
+        -0.5504
+      ],
+      "rotation": [
+        4.138,
+        111.534,
+        -8.691
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.5,
+      "amplitude": 0.08,
+      "phase": 3.3,
+      "emissive_only": false,
+      "birth": 0.0895,
+      "death": 1.0,
+      "fade_in": 0.083,
+      "fade_out": 0.1029
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_11",
+      "from": [
+        -0.5806,
+        0.0,
+        -1.2602
+      ],
+      "size": [
+        0.2,
+        0.92,
+        0.2
+      ],
+      "pivot": [
+        -0.4806,
+        0.46,
+        -1.1602
+      ],
+      "rotation": [
+        -2.236,
+        135.041,
+        -10.556
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.53,
+      "amplitude": 0.08,
+      "phase": 3.63,
+      "emissive_only": false,
+      "birth": 0.0829,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.1475
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_12",
+      "from": [
+        -0.1,
+        0.0,
+        -1.8331
+      ],
+      "size": [
+        0.2,
+        1.48,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.74,
+        -1.7331
+      ],
+      "rotation": [
+        3.579,
+        24.789,
+        -3.065
+      ],
+      "tile": 0,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.56,
+      "amplitude": 0.08,
+      "phase": 3.96,
+      "emissive_only": false,
+      "birth": 0.0848,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.122
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_13",
+      "from": [
+        0.1614,
+        0.0,
+        -0.731
+      ],
+      "size": [
+        0.2,
+        0.78,
+        0.2
+      ],
+      "pivot": [
+        0.2614,
+        0.39,
+        -0.631
+      ],
+      "rotation": [
+        8.774,
+        101.022,
+        4.967
+      ],
+      "tile": 1,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.59,
+      "amplitude": 0.08,
+      "phase": 4.29,
+      "emissive_only": false,
+      "birth": 0.0948,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.1056
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_14",
+      "from": [
+        0.7205,
+        0.0,
+        -0.9205
+      ],
+      "size": [
+        0.2,
+        1.34,
+        0.2
+      ],
+      "pivot": [
+        0.8205,
+        0.67,
+        -0.8205
+      ],
+      "rotation": [
+        -5.91,
+        178.838,
+        -7.963
+      ],
+      "tile": 2,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.62,
+      "amplitude": 0.08,
+      "phase": 4.62,
+      "emissive_only": false,
+      "birth": 0.0953,
+      "death": 1.0,
+      "fade_in": 0.1054,
+      "fade_out": 0.112
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_eruption_15",
+      "from": [
+        1.413,
+        0.0,
+        -0.7267
+      ],
+      "size": [
+        0.2,
+        0.64,
+        0.2
+      ],
+      "pivot": [
+        1.513,
+        0.32,
+        -0.6267
+      ],
+      "rotation": [
+        6.508,
+        80.117,
+        4.747
+      ],
+      "tile": 3,
+      "primitive": "SPIKE",
+      "motion": "BOB_Y",
+      "speed": 1.65,
+      "amplitude": 0.08,
+      "phase": 4.95,
+      "emissive_only": false,
+      "birth": 0.0901,
+      "death": 1.0,
+      "fade_in": 0.1063,
+      "fade_out": 0.1448
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_signature_0",
+      "from": [
+        1.8115,
+        -0.0896,
+        -0.0213
+      ],
+      "size": [
+        0.1747,
+        0.2633,
+        0.1747
+      ],
+      "pivot": [
+        0.0,
+        -0.0896,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        39.0,
+        -7.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.175,
+      "amplitude": 0.0,
+      "phase": 0.035,
+      "emissive_only": true,
+      "birth": 0.2018,
+      "death": 1.0,
+      "fade_in": 0.0748,
+      "fade_out": 0.0827
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_signature_1",
+      "from": [
+        -0.3064,
+        1.0623,
+        1.8073
+      ],
+      "size": [
+        0.1582,
+        0.3347,
+        0.1582
+      ],
+      "pivot": [
+        0.0,
+        1.0623,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        53.0,
+        5.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.842,
+      "amplitude": 0.0,
+      "phase": 1.691,
+      "emissive_only": true,
+      "birth": 0.217,
+      "death": 1.0,
+      "fade_in": 0.089,
+      "fade_out": 0.1256
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_signature_2",
+      "from": [
+        -1.9815,
+        0.7054,
+        -0.1821
+      ],
+      "size": [
+        0.1681,
+        0.3019,
+        0.1681
+      ],
+      "pivot": [
+        0.0,
+        0.7054,
+        0.0
+      ],
+      "rotation": [
+        -6.0,
+        74.0,
+        1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.776,
+      "amplitude": 0.0,
+      "phase": 3.193,
+      "emissive_only": true,
+      "birth": 0.2088,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.0825
+    },
+    {
+      "name": "udon_ise_su_yapiskan_kuresi_signature_3",
+      "from": [
+        0.0853,
+        -0.3008,
+        -1.9567
+      ],
+      "size": [
+        0.1249,
+        0.2804,
+        0.1249
+      ],
+      "pivot": [
+        0.0,
+        -0.3008,
+        0.0
+      ],
+      "rotation": [
+        -34.0,
+        163.0,
+        -28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.856,
+      "amplitude": 0.0,
+      "phase": 4.79,
+      "emissive_only": true,
+      "birth": 0.2019,
+      "death": 1.0,
+      "fade_in": 0.0631,
+      "fade_out": 0.1363
+    }
+  ]
+}

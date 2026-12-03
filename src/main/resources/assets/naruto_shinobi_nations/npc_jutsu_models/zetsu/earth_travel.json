@@ -1,0 +1,636 @@
+{
+  "format": 2,
+  "asset": "zetsu_earth_travel",
+  "npc": "zetsu",
+  "technique": "Earth Travel",
+  "kind": "TELEPORT",
+  "theme": "EARTH",
+  "blueprint": "fractured_earth_mass",
+  "scale": 1.221,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/zetsu.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "zetsu_earth_travel_stone_0",
+      "from": [
+        0.21,
+        0.0,
+        -0.14
+      ],
+      "size": [
+        0.28,
+        0.67,
+        0.28
+      ],
+      "pivot": [
+        0.35,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        -16.751,
+        48.681,
+        -9.351
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0184,
+      "death": 1.0,
+      "fade_in": 0.0982,
+      "fade_out": 0.1156
+    },
+    {
+      "name": "zetsu_earth_travel_stone_1",
+      "from": [
+        0.4398,
+        0.0,
+        0.1453
+      ],
+      "size": [
+        0.36,
+        1.93,
+        0.36
+      ],
+      "pivot": [
+        0.6198,
+        0.0,
+        0.3253
+      ],
+      "rotation": [
+        -5.921,
+        13.185,
+        2.553
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0105,
+      "death": 1.0,
+      "fade_in": 0.062,
+      "fade_out": 0.1432
+    },
+    {
+      "name": "zetsu_earth_travel_stone_2",
+      "from": [
+        0.3765,
+        0.0,
+        0.6441
+      ],
+      "size": [
+        0.44,
+        1.57,
+        0.44
+      ],
+      "pivot": [
+        0.5965,
+        0.0,
+        0.8641
+      ],
+      "rotation": [
+        -1.561,
+        118.86,
+        -17.852
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0261,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.1345
+    },
+    {
+      "name": "zetsu_earth_travel_stone_3",
+      "from": [
+        0.0288,
+        0.0,
+        1.2498
+      ],
+      "size": [
+        0.28,
+        1.21,
+        0.28
+      ],
+      "pivot": [
+        0.1688,
+        0.0,
+        1.3898
+      ],
+      "rotation": [
+        -6.641,
+        91.756,
+        -15.403
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0392,
+      "death": 1.0,
+      "fade_in": 0.0698,
+      "fade_out": 0.0861
+    },
+    {
+      "name": "zetsu_earth_travel_stone_4",
+      "from": [
+        -0.3041,
+        0.0,
+        0.1473
+      ],
+      "size": [
+        0.36,
+        0.85,
+        0.36
+      ],
+      "pivot": [
+        -0.1241,
+        0.0,
+        0.3273
+      ],
+      "rotation": [
+        11.526,
+        64.987,
+        -14.53
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0434,
+      "death": 1.0,
+      "fade_in": 0.0621,
+      "fade_out": 0.1328
+    },
+    {
+      "name": "zetsu_earth_travel_stone_5",
+      "from": [
+        -0.744,
+        0.0,
+        0.2442
+      ],
+      "size": [
+        0.44,
+        2.11,
+        0.44
+      ],
+      "pivot": [
+        -0.524,
+        0.0,
+        0.4642
+      ],
+      "rotation": [
+        9.049,
+        129.889,
+        11.39
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0306,
+      "death": 1.0,
+      "fade_in": 0.0668,
+      "fade_out": 0.0909
+    },
+    {
+      "name": "zetsu_earth_travel_stone_6",
+      "from": [
+        -1.1595,
+        0.0,
+        0.1113
+      ],
+      "size": [
+        0.28,
+        1.75,
+        0.28
+      ],
+      "pivot": [
+        -1.0195,
+        0.0,
+        0.2513
+      ],
+      "rotation": [
+        8.982,
+        114.722,
+        -16.026
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0374,
+      "death": 1.0,
+      "fade_in": 0.0607,
+      "fade_out": 0.118
+    },
+    {
+      "name": "zetsu_earth_travel_stone_7",
+      "from": [
+        -1.5393,
+        0.0,
+        -0.515
+      ],
+      "size": [
+        0.36,
+        1.39,
+        0.36
+      ],
+      "pivot": [
+        -1.3593,
+        0.0,
+        -0.335
+      ],
+      "rotation": [
+        -17.398,
+        62.466,
+        11.753
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0411,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.1243
+    },
+    {
+      "name": "zetsu_earth_travel_stone_8",
+      "from": [
+        -0.482,
+        0.0,
+        -0.4521
+      ],
+      "size": [
+        0.44,
+        1.03,
+        0.44
+      ],
+      "pivot": [
+        -0.262,
+        0.0,
+        -0.2321
+      ],
+      "rotation": [
+        -4.411,
+        68.632,
+        -6.269
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0479,
+      "death": 1.0,
+      "fade_in": 0.0598,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "zetsu_earth_travel_stone_9",
+      "from": [
+        -0.3882,
+        0.0,
+        -0.7945
+      ],
+      "size": [
+        0.28,
+        0.67,
+        0.28
+      ],
+      "pivot": [
+        -0.2482,
+        0.0,
+        -0.6545
+      ],
+      "rotation": [
+        -17.167,
+        52.743,
+        15.579
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0574,
+      "death": 1.0,
+      "fade_in": 0.0992,
+      "fade_out": 0.1042
+    },
+    {
+      "name": "zetsu_earth_travel_stone_10",
+      "from": [
+        -0.0534,
+        0.0,
+        -1.2223
+      ],
+      "size": [
+        0.36,
+        1.93,
+        0.36
+      ],
+      "pivot": [
+        0.1266,
+        0.0,
+        -1.0423
+      ],
+      "rotation": [
+        -17.813,
+        147.138,
+        -8.528
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 2.9,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0801,
+      "death": 1.0,
+      "fade_in": 0.0987,
+      "fade_out": 0.1021
+    },
+    {
+      "name": "zetsu_earth_travel_stone_11",
+      "from": [
+        0.5753,
+        0.0,
+        -1.3722
+      ],
+      "size": [
+        0.44,
+        1.57,
+        0.44
+      ],
+      "pivot": [
+        0.7953,
+        0.0,
+        -1.1522
+      ],
+      "rotation": [
+        15.158,
+        159.524,
+        -0.452
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 3.3,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0845,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.139
+    },
+    {
+      "name": "zetsu_earth_travel_stone_12",
+      "from": [
+        0.1699,
+        0.0,
+        -0.3027
+      ],
+      "size": [
+        0.28,
+        1.21,
+        0.28
+      ],
+      "pivot": [
+        0.3099,
+        0.0,
+        -0.1627
+      ],
+      "rotation": [
+        11.598,
+        29.897,
+        13.423
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "GROW",
+      "speed": 2.5,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.077,
+      "death": 1.0,
+      "fade_in": 0.0764,
+      "fade_out": 0.1554
+    },
+    {
+      "name": "zetsu_earth_travel_fractured_core",
+      "from": [
+        -0.62,
+        0.12,
+        -0.62
+      ],
+      "size": [
+        1.24,
+        0.88,
+        1.24
+      ],
+      "pivot": [
+        0.0,
+        0.56,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        18.0,
+        5.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 1.0,
+      "amplitude": 0.025,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0185,
+      "death": 1.0,
+      "fade_in": 0.0953,
+      "fade_out": 0.093
+    },
+    {
+      "name": "zetsu_earth_travel_signature_0",
+      "from": [
+        1.4219,
+        0.7569,
+        -0.1695
+      ],
+      "size": [
+        0.1503,
+        0.3115,
+        0.1503
+      ],
+      "pivot": [
+        0.0,
+        0.7569,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        64.0,
+        -32.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.334,
+      "amplitude": 0.0,
+      "phase": -0.063,
+      "emissive_only": true,
+      "birth": 0.191,
+      "death": 1.0,
+      "fade_in": 0.0789,
+      "fade_out": 0.1458
+    },
+    {
+      "name": "zetsu_earth_travel_signature_1",
+      "from": [
+        -0.264,
+        -0.1377,
+        1.4172
+      ],
+      "size": [
+        0.1404,
+        0.2936,
+        0.1404
+      ],
+      "pivot": [
+        0.0,
+        -0.1377,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        142.0,
+        -1.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.974,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1851,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "zetsu_earth_travel_signature_2",
+      "from": [
+        -1.5264,
+        0.1464,
+        -0.3101
+      ],
+      "size": [
+        0.0986,
+        0.1575,
+        0.0986
+      ],
+      "pivot": [
+        0.0,
+        0.1464,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        151.0,
+        31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.927,
+      "amplitude": 0.0,
+      "phase": 3.316,
+      "emissive_only": true,
+      "birth": 0.2055,
+      "death": 1.0,
+      "fade_in": 0.0903,
+      "fade_out": 0.1121
+    },
+    {
+      "name": "zetsu_earth_travel_signature_3",
+      "from": [
+        0.216,
+        -0.1969,
+        -1.5219
+      ],
+      "size": [
+        0.0895,
+        0.1172,
+        0.0895
+      ],
+      "pivot": [
+        0.0,
+        -0.1969,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        117.0,
+        2.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.14,
+      "amplitude": 0.0,
+      "phase": 4.887,
+      "emissive_only": true,
+      "birth": 0.2324,
+      "death": 1.0,
+      "fade_in": 0.0654,
+      "fade_out": 0.08
+    }
+  ]
+}

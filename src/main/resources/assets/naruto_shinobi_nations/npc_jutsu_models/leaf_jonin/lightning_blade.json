@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "leaf_jonin_lightning_blade",
+  "npc": "leaf_jonin",
+  "technique": "Lightning Blade",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.783,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/leaf_jonin.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "leaf_jonin_lightning_blade_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0037,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.105
+    },
+    {
+      "name": "leaf_jonin_lightning_blade_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.015,
+      "death": 1.0,
+      "fade_in": 0.1065,
+      "fade_out": 0.1067
+    },
+    {
+      "name": "leaf_jonin_lightning_blade_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0473,
+      "death": 1.0,
+      "fade_in": 0.0818,
+      "fade_out": 0.1161
+    },
+    {
+      "name": "leaf_jonin_lightning_blade_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0637,
+      "death": 1.0,
+      "fade_in": 0.0922,
+      "fade_out": 0.1084
+    },
+    {
+      "name": "leaf_jonin_lightning_blade_signature_0",
+      "from": [
+        0.9926,
+        0.5251,
+        -0.0729
+      ],
+      "size": [
+        0.1547,
+        0.2799,
+        0.1547
+      ],
+      "pivot": [
+        0.0,
+        0.5251,
+        0.0
+      ],
+      "rotation": [
+        -33.0,
+        93.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.956,
+      "amplitude": 0.0,
+      "phase": 0.004,
+      "emissive_only": true,
+      "birth": 0.1806,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.1291
+    },
+    {
+      "name": "leaf_jonin_lightning_blade_signature_1",
+      "from": [
+        -0.5136,
+        0.9836,
+        0.8912
+      ],
+      "size": [
+        0.1848,
+        0.2987,
+        0.1848
+      ],
+      "pivot": [
+        0.0,
+        0.9836,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        103.0,
+        11.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.976,
+      "amplitude": 0.0,
+      "phase": 1.975,
+      "emissive_only": true,
+      "birth": 0.1931,
+      "death": 1.0,
+      "fade_in": 0.0862,
+      "fade_out": 0.114
+    },
+    {
+      "name": "leaf_jonin_lightning_blade_signature_2",
+      "from": [
+        -0.4508,
+        -0.1741,
+        -1.0624
+      ],
+      "size": [
+        0.1291,
+        0.2483,
+        0.1291
+      ],
+      "pivot": [
+        0.0,
+        -0.1741,
+        0.0
+      ],
+      "rotation": [
+        33.0,
+        98.0,
+        26.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.116,
+      "amplitude": 0.0,
+      "phase": 4.343,
+      "emissive_only": true,
+      "birth": 0.213,
+      "death": 1.0,
+      "fade_in": 0.1045,
+      "fade_out": 0.1363
+    }
+  ]
+}

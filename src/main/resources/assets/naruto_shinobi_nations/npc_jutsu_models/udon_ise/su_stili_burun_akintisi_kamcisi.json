@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "udon_ise_su_stili_burun_akintisi_kamcisi",
+  "npc": "udon_ise",
+  "technique": "Su Stili: Burun Akintisi Kamcisi",
+  "kind": "STATUS",
+  "theme": "WATER",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 1.004,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/udon_ise.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_0",
+      "from": [
+        -0.8025,
+        -0.53,
+        -0.2169
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        13.178,
+        -197.0,
+        -15.81
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0031,
+      "death": 1.0,
+      "fade_in": 0.0646,
+      "fade_out": 0.1167
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_1",
+      "from": [
+        0.1013,
+        -0.31,
+        -0.3543
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -9.008,
+        -334.0,
+        -9.986
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0139,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1037
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_2",
+      "from": [
+        -0.6924,
+        -0.09,
+        0.6095
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -13.388,
+        -111.0,
+        -12.183
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0198,
+      "death": 1.0,
+      "fade_in": 0.0931,
+      "fade_out": 0.1038
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_3",
+      "from": [
+        -0.7721,
+        0.13,
+        -0.9716
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        5.027,
+        -248.0,
+        17.719
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0331,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1401
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_4",
+      "from": [
+        0.5951,
+        0.35,
+        0.3733
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        1.526,
+        -25.0,
+        14.41
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0381,
+      "death": 1.0,
+      "fade_in": 0.0819,
+      "fade_out": 0.1186
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_5",
+      "from": [
+        -1.6564,
+        0.57,
+        0.3017
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -2.167,
+        -162.0,
+        -11.326
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0325,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1157
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_6",
+      "from": [
+        0.2975,
+        0.79,
+        -1.3944
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -3.499,
+        -299.0,
+        20.049
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0418,
+      "death": 1.0,
+      "fade_in": 0.1068,
+      "fade_out": 0.0832
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_impact_trail_7",
+      "from": [
+        -0.0184,
+        1.01,
+        1.5107
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -11.642,
+        -76.0,
+        15.704
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0392,
+      "death": 1.0,
+      "fade_in": 0.1067,
+      "fade_out": 0.1185
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0163,
+      "death": 1.0,
+      "fade_in": 0.094,
+      "fade_out": 0.1055
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1625,
+      "death": 1.0,
+      "fade_in": 0.091,
+      "fade_out": 0.0844
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.152,
+      "death": 1.0,
+      "fade_in": 0.0877,
+      "fade_out": 0.1443
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1453,
+      "death": 1.0,
+      "fade_in": 0.0611,
+      "fade_out": 0.1591
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1721,
+      "death": 1.0,
+      "fade_in": 0.1042,
+      "fade_out": 0.0822
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1498,
+      "death": 1.0,
+      "fade_in": 0.102,
+      "fade_out": 0.1372
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1684,
+      "death": 1.0,
+      "fade_in": 0.0808,
+      "fade_out": 0.1279
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1862,
+      "death": 1.0,
+      "fade_in": 0.0758,
+      "fade_out": 0.0971
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1865,
+      "death": 1.0,
+      "fade_in": 0.101,
+      "fade_out": 0.0925
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.203,
+      "death": 1.0,
+      "fade_in": 0.1096,
+      "fade_out": 0.1123
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1956,
+      "death": 1.0,
+      "fade_in": 0.0552,
+      "fade_out": 0.0886
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.1812,
+      "death": 1.0,
+      "fade_in": 0.0612,
+      "fade_out": 0.148
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2047,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.1026
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_signature_0",
+      "from": [
+        0.9405,
+        0.5265,
+        -0.074
+      ],
+      "size": [
+        0.1187,
+        0.2771,
+        0.1187
+      ],
+      "pivot": [
+        0.0,
+        0.5265,
+        0.0
+      ],
+      "rotation": [
+        -1.0,
+        124.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.621,
+      "amplitude": 0.0,
+      "phase": -0.015,
+      "emissive_only": true,
+      "birth": 0.1855,
+      "death": 1.0,
+      "fade_in": 0.0658,
+      "fade_out": 0.1142
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_signature_1",
+      "from": [
+        -0.4486,
+        0.3228,
+        0.8522
+      ],
+      "size": [
+        0.1514,
+        0.2053,
+        0.1514
+      ],
+      "pivot": [
+        0.0,
+        0.3228,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        128.0,
+        -3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.661,
+      "amplitude": 0.0,
+      "phase": 1.953,
+      "emissive_only": true,
+      "birth": 0.2009,
+      "death": 1.0,
+      "fade_in": 0.0978,
+      "fade_out": 0.1246
+    },
+    {
+      "name": "udon_ise_su_stili_burun_akintisi_kamcisi_signature_2",
+      "from": [
+        -0.5712,
+        0.7445,
+        -0.9598
+      ],
+      "size": [
+        0.1712,
+        0.2667,
+        0.1712
+      ],
+      "pivot": [
+        0.0,
+        0.7445,
+        0.0
+      ],
+      "rotation": [
+        28.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.935,
+      "amplitude": 0.0,
+      "phase": 4.205,
+      "emissive_only": true,
+      "birth": 0.2015,
+      "death": 1.0,
+      "fade_in": 0.0684,
+      "fade_out": 0.1111
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "format": 2,
+  "asset": "samui_precision_slash",
+  "npc": "samui",
+  "technique": "Precision Slash",
+  "kind": "COMBO",
+  "theme": "LIGHTNING",
+  "blueprint": "chakra_melee_weapon",
+  "scale": 0.783,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/samui.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "samui_precision_slash_grip",
+      "from": [
+        -0.13,
+        -0.13,
+        -1.25
+      ],
+      "size": [
+        0.26,
+        0.26,
+        1.05
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.725
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0213,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1204
+    },
+    {
+      "name": "samui_precision_slash_guard",
+      "from": [
+        -0.72,
+        -0.1,
+        -0.28
+      ],
+      "size": [
+        1.44,
+        0.2,
+        0.24
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -0.16
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0227,
+      "death": 1.0,
+      "fade_in": 0.108,
+      "fade_out": 0.1278
+    },
+    {
+      "name": "samui_precision_slash_blade",
+      "from": [
+        -0.22,
+        -0.07,
+        -0.12
+      ],
+      "size": [
+        0.44,
+        0.14,
+        2.7
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        1.23
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0523,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.1261
+    },
+    {
+      "name": "samui_precision_slash_edge",
+      "from": [
+        -0.28,
+        -0.03,
+        -0.06
+      ],
+      "size": [
+        0.08,
+        0.06,
+        2.592
+      ],
+      "pivot": [
+        -0.24,
+        0.0,
+        1.236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0582,
+      "death": 1.0,
+      "fade_in": 0.0911,
+      "fade_out": 0.1345
+    },
+    {
+      "name": "samui_precision_slash_signature_0",
+      "from": [
+        0.9857,
+        1.0844,
+        -0.1408
+      ],
+      "size": [
+        0.1654,
+        0.264,
+        0.1654
+      ],
+      "pivot": [
+        0.0,
+        1.0844,
+        0.0
+      ],
+      "rotation": [
+        14.0,
+        35.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.986,
+      "amplitude": 0.0,
+      "phase": -0.054,
+      "emissive_only": true,
+      "birth": 0.1811,
+      "death": 1.0,
+      "fade_in": 0.057,
+      "fade_out": 0.1565
+    },
+    {
+      "name": "samui_precision_slash_signature_1",
+      "from": [
+        -0.6839,
+        0.8823,
+        0.799
+      ],
+      "size": [
+        0.1861,
+        0.3967,
+        0.1861
+      ],
+      "pivot": [
+        0.0,
+        0.8823,
+        0.0
+      ],
+      "rotation": [
+        35.0,
+        15.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.132,
+      "amplitude": 0.0,
+      "phase": 2.156,
+      "emissive_only": true,
+      "birth": 0.1931,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.1135
+    },
+    {
+      "name": "samui_precision_slash_signature_2",
+      "from": [
+        -0.4728,
+        0.0228,
+        -1.0891
+      ],
+      "size": [
+        0.1799,
+        0.2157,
+        0.1799
+      ],
+      "pivot": [
+        0.0,
+        0.0228,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        5.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.638,
+      "amplitude": 0.0,
+      "phase": 4.347,
+      "emissive_only": true,
+      "birth": 0.2086,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.0944
+    }
+  ]
+}

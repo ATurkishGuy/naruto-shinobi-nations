@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "fu_yamanaka_zihin_kukla_degisimi",
+  "npc": "fu_yamanaka",
+  "technique": "Zihin Kukla Degisimi",
+  "kind": "STATUS",
+  "theme": "MIND",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.941,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/fu_yamanaka.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_0",
+      "from": [
+        -0.2573,
+        -0.53,
+        0.2654
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -13.248,
+        -66.0,
+        -18.721
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0134,
+      "death": 1.0,
+      "fade_in": 0.1042,
+      "fade_out": 0.1538
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_1",
+      "from": [
+        -0.9539,
+        -0.31,
+        -0.3266
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -1.675,
+        -203.0,
+        -6.735
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0253,
+      "death": 1.0,
+      "fade_in": 0.0918,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_2",
+      "from": [
+        0.2942,
+        -0.09,
+        -0.3599
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        13.629,
+        -340.0,
+        23.823
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0115,
+      "death": 1.0,
+      "fade_in": 0.0803,
+      "fade_out": 0.123
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_3",
+      "from": [
+        -0.8468,
+        0.13,
+        0.7375
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -1.441,
+        -117.0,
+        15.619
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.1098,
+      "fade_out": 0.1164
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_4",
+      "from": [
+        -0.7287,
+        0.35,
+        -1.1766
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -1.032,
+        -254.0,
+        21.893
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0183,
+      "death": 1.0,
+      "fade_in": 0.0718,
+      "fade_out": 0.1412
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_5",
+      "from": [
+        0.6943,
+        0.57,
+        0.5695
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -14.473,
+        -31.0,
+        5.815
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0209,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1351
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_6",
+      "from": [
+        -1.8677,
+        0.79,
+        0.2077
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -6.937,
+        -168.0,
+        -21.944
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0264,
+      "death": 1.0,
+      "fade_in": 0.0944,
+      "fade_out": 0.1012
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_impact_trail_7",
+      "from": [
+        0.5321,
+        1.01,
+        -1.4598
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        11.209,
+        -305.0,
+        -4.683
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0433,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.083
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0075,
+      "death": 1.0,
+      "fade_in": 0.1027,
+      "fade_out": 0.15
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.154,
+      "death": 1.0,
+      "fade_in": 0.0563,
+      "fade_out": 0.1447
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1391,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1217
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1701,
+      "death": 1.0,
+      "fade_in": 0.1051,
+      "fade_out": 0.0818
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1564,
+      "death": 1.0,
+      "fade_in": 0.0927,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1614,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.1347
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1551,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.0919
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1662,
+      "death": 1.0,
+      "fade_in": 0.0673,
+      "fade_out": 0.1252
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1667,
+      "death": 1.0,
+      "fade_in": 0.0989,
+      "fade_out": 0.128
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1662,
+      "death": 1.0,
+      "fade_in": 0.0722,
+      "fade_out": 0.0958
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1997,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.102
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.194,
+      "death": 1.0,
+      "fade_in": 0.0934,
+      "fade_out": 0.1552
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2025,
+      "death": 1.0,
+      "fade_in": 0.0566,
+      "fade_out": 0.0871
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_signature_0",
+      "from": [
+        0.9397,
+        -0.2113,
+        0.0943
+      ],
+      "size": [
+        0.0997,
+        0.1854,
+        0.0997
+      ],
+      "pivot": [
+        0.0,
+        -0.2113,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        127.0,
+        14.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.364,
+      "amplitude": 0.0,
+      "phase": 0.145,
+      "emissive_only": true,
+      "birth": 0.2191,
+      "death": 1.0,
+      "fade_in": 0.0568,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_signature_1",
+      "from": [
+        -0.6676,
+        0.0779,
+        0.7336
+      ],
+      "size": [
+        0.1254,
+        0.1786,
+        0.1254
+      ],
+      "pivot": [
+        0.0,
+        0.0779,
+        0.0
+      ],
+      "rotation": [
+        -5.0,
+        75.0,
+        24.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.707,
+      "amplitude": 0.0,
+      "phase": 2.22,
+      "emissive_only": true,
+      "birth": 0.2232,
+      "death": 1.0,
+      "fade_in": 0.074,
+      "fade_out": 0.1348
+    },
+    {
+      "name": "fu_yamanaka_zihin_kukla_degisimi_signature_2",
+      "from": [
+        -0.6049,
+        1.0247,
+        -0.9359
+      ],
+      "size": [
+        0.1659,
+        0.3368,
+        0.1659
+      ],
+      "pivot": [
+        0.0,
+        1.0247,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        140.0,
+        21.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.765,
+      "amplitude": 0.0,
+      "phase": 4.163,
+      "emissive_only": true,
+      "birth": 0.2044,
+      "death": 1.0,
+      "fade_in": 0.0622,
+      "fade_out": 0.085
+    }
+  ]
+}

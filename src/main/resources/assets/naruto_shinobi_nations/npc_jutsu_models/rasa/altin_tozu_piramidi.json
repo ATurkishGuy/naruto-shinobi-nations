@@ -1,0 +1,942 @@
+{
+  "format": 2,
+  "asset": "rasa_altin_tozu_piramidi",
+  "npc": "rasa",
+  "technique": "Altin Tozu Piramidi",
+  "kind": "STATUS",
+  "theme": "SAND",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.812,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/rasa.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_0",
+      "from": [
+        -0.68,
+        -0.53,
+        0.2464
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        -2.474,
+        -120.0,
+        7.421
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.015,
+      "death": 1.0,
+      "fade_in": 0.065,
+      "fade_out": 0.1351
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_1",
+      "from": [
+        -0.6105,
+        -0.31,
+        -0.6651
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -8.054,
+        -257.0,
+        -3.601
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0081,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.1028
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_2",
+      "from": [
+        0.1501,
+        -0.09,
+        0.325
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        13.788,
+        -34.0,
+        -12.135
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0254,
+      "death": 1.0,
+      "fade_in": 0.0595,
+      "fade_out": 0.1365
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_3",
+      "from": [
+        -1.4084,
+        0.13,
+        0.047
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -2.575,
+        -171.0,
+        -9.617
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0176,
+      "death": 1.0,
+      "fade_in": 0.0875,
+      "fade_out": 0.1309
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_4",
+      "from": [
+        0.2095,
+        0.35,
+        -0.9826
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        -5.056,
+        -308.0,
+        -22.729
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0338,
+      "death": 1.0,
+      "fade_in": 0.0871,
+      "fade_out": 0.1377
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_5",
+      "from": [
+        -0.3667,
+        0.57,
+        1.1951
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        -7.046,
+        -85.0,
+        -15.825
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0317,
+      "death": 1.0,
+      "fade_in": 0.0997,
+      "fade_out": 0.1096
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_6",
+      "from": [
+        -1.5799,
+        0.79,
+        -1.0903
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -3.669,
+        -222.0,
+        -13.767
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0793,
+      "fade_out": 0.1397
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_7",
+      "from": [
+        1.1797,
+        1.01,
+        -0.129
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        -1.105,
+        -359.0,
+        6.305
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0399,
+      "death": 1.0,
+      "fade_in": 0.0729,
+      "fade_out": 0.152
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_8",
+      "from": [
+        -1.8036,
+        1.23,
+        1.1782
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.31,
+        0.0
+      ],
+      "rotation": [
+        -11.918,
+        -136.0,
+        14.344
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.0,
+      "amplitude": 0.0,
+      "phase": 2.0,
+      "emissive_only": true,
+      "birth": 0.0326,
+      "death": 1.0,
+      "fade_in": 0.0697,
+      "fade_out": 0.1015
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_impact_trail_9",
+      "from": [
+        -0.3743,
+        1.45,
+        -2.1172
+      ],
+      "size": [
+        0.96,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.53,
+        0.0
+      ],
+      "rotation": [
+        8.498,
+        -273.0,
+        -1.374
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 3.15,
+      "amplitude": 0.0,
+      "phase": 2.25,
+      "emissive_only": false,
+      "birth": 0.037,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.1335
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.021,
+      "death": 1.0,
+      "fade_in": 0.085,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_0",
+      "from": [
+        1.35,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1498,
+      "death": 1.0,
+      "fade_in": 0.1083,
+      "fade_out": 0.0875
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_1",
+      "from": [
+        1.1624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1714,
+      "death": 1.0,
+      "fade_in": 0.0812,
+      "fade_out": 0.1495
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_2",
+      "from": [
+        0.65,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1569,
+      "death": 1.0,
+      "fade_in": 0.1056,
+      "fade_out": 0.1268
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        1.0775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1569,
+      "death": 1.0,
+      "fade_in": 0.0691,
+      "fade_out": 0.1525
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_4",
+      "from": [
+        -0.75,
+        -0.05,
+        0.8899
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1524,
+      "death": 1.0,
+      "fade_in": 0.0727,
+      "fade_out": 0.1493
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_5",
+      "from": [
+        -1.2624,
+        -0.05,
+        0.3775
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1881,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.0808
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_6",
+      "from": [
+        -1.45,
+        -0.05,
+        -0.3225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1791,
+      "death": 1.0,
+      "fade_in": 0.0736,
+      "fade_out": 0.086
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_7",
+      "from": [
+        -1.2624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1949,
+      "death": 1.0,
+      "fade_in": 0.0707,
+      "fade_out": 0.1452
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_8",
+      "from": [
+        -0.75,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.19,
+      "death": 1.0,
+      "fade_in": 0.0604,
+      "fade_out": 0.1415
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.7225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.205,
+      "death": 1.0,
+      "fade_in": 0.0564,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_10",
+      "from": [
+        0.65,
+        -0.05,
+        -1.535
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.2019,
+      "death": 1.0,
+      "fade_in": 0.0894,
+      "fade_out": 0.1089
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_shock_ring_11",
+      "from": [
+        1.1624,
+        -0.05,
+        -1.0225
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.6451
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.185,
+      "death": 1.0,
+      "fade_in": 0.0834,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_signature_0",
+      "from": [
+        0.9537,
+        0.8375,
+        0.0069
+      ],
+      "size": [
+        0.09,
+        0.1362,
+        0.09
+      ],
+      "pivot": [
+        0.0,
+        0.8375,
+        0.0
+      ],
+      "rotation": [
+        -7.0,
+        7.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.059,
+      "amplitude": 0.0,
+      "phase": 0.052,
+      "emissive_only": true,
+      "birth": 0.1957,
+      "death": 1.0,
+      "fade_in": 0.0928,
+      "fade_out": 0.1556
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_signature_1",
+      "from": [
+        -0.1446,
+        0.3682,
+        0.9368
+      ],
+      "size": [
+        0.1192,
+        0.1604,
+        0.1192
+      ],
+      "pivot": [
+        0.0,
+        0.3682,
+        0.0
+      ],
+      "rotation": [
+        29.0,
+        83.0,
+        -20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.225,
+      "amplitude": 0.0,
+      "phase": 1.656,
+      "emissive_only": true,
+      "birth": 0.215,
+      "death": 1.0,
+      "fade_in": 0.0973,
+      "fade_out": 0.1211
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_signature_2",
+      "from": [
+        -1.0673,
+        0.006,
+        0.0599
+      ],
+      "size": [
+        0.1533,
+        0.2318,
+        0.1533
+      ],
+      "pivot": [
+        0.0,
+        0.006,
+        0.0
+      ],
+      "rotation": [
+        -4.0,
+        139.0,
+        10.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.931,
+      "amplitude": 0.0,
+      "phase": 3.005,
+      "emissive_only": true,
+      "birth": 0.2299,
+      "death": 1.0,
+      "fade_in": 0.0749,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "rasa_altin_tozu_piramidi_signature_3",
+      "from": [
+        0.1248,
+        0.2256,
+        -1.0284
+      ],
+      "size": [
+        0.0849,
+        0.1171,
+        0.0849
+      ],
+      "pivot": [
+        0.0,
+        0.2256,
+        0.0
+      ],
+      "rotation": [
+        11.0,
+        16.0,
+        -31.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.255,
+      "amplitude": 0.0,
+      "phase": 4.88,
+      "emissive_only": true,
+      "birth": 0.2335,
+      "death": 1.0,
+      "fade_in": 0.0907,
+      "fade_out": 0.1512
+    }
+  ]
+}

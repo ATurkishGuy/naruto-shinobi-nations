@@ -1,0 +1,840 @@
+{
+  "format": 2,
+  "asset": "shikaku_nara_golge_ag_alani",
+  "npc": "shikaku_nara",
+  "technique": "Golge Ag Alani",
+  "kind": "STATUS",
+  "theme": "SHADOW",
+  "blueprint": "multi_axis_impact_combo",
+  "scale": 0.887,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/shikaku_nara.png",
+  "concept_band": 0,
+  "parts": [
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_0",
+      "from": [
+        -0.3643,
+        -0.53,
+        0.2961
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.45,
+        0.0
+      ],
+      "rotation": [
+        11.308,
+        -82.0,
+        0.322
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.8,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0212,
+      "death": 1.0,
+      "fade_in": 0.0962,
+      "fade_out": 0.1442
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_1",
+      "from": [
+        -0.8707,
+        -0.31,
+        -0.465
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.23,
+        0.0
+      ],
+      "rotation": [
+        -8.714,
+        -219.0,
+        -2.073
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 1.95,
+      "amplitude": 0.0,
+      "phase": 0.25,
+      "emissive_only": false,
+      "birth": 0.0115,
+      "death": 1.0,
+      "fade_in": 0.0912,
+      "fade_out": 0.0986
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_2",
+      "from": [
+        0.3381,
+        -0.09,
+        -0.153
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        -0.01,
+        0.0
+      ],
+      "rotation": [
+        -10.403,
+        -356.0,
+        22.26
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.1,
+      "amplitude": 0.0,
+      "phase": 0.5,
+      "emissive_only": true,
+      "birth": 0.0092,
+      "death": 1.0,
+      "fade_in": 0.0899,
+      "fade_out": 0.0988
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_3",
+      "from": [
+        -1.0611,
+        0.13,
+        0.5875
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.21,
+        0.0
+      ],
+      "rotation": [
+        -6.813,
+        -133.0,
+        -16.641
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.25,
+      "amplitude": 0.0,
+      "phase": 0.75,
+      "emissive_only": false,
+      "birth": 0.0287,
+      "death": 1.0,
+      "fade_in": 0.0597,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_4",
+      "from": [
+        -0.42,
+        0.35,
+        -1.22
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.43,
+        0.0
+      ],
+      "rotation": [
+        8.919,
+        -270.0,
+        -15.39
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.4,
+      "amplitude": 0.0,
+      "phase": 1.0,
+      "emissive_only": true,
+      "birth": 0.0258,
+      "death": 1.0,
+      "fade_in": 0.0761,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_5",
+      "from": [
+        0.4666,
+        0.57,
+        0.8508
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        0.0
+      ],
+      "rotation": [
+        6.177,
+        -47.0,
+        20.519
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.55,
+      "amplitude": 0.0,
+      "phase": 1.25,
+      "emissive_only": false,
+      "birth": 0.0392,
+      "death": 1.0,
+      "fade_in": 0.0881,
+      "fade_out": 0.1473
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_6",
+      "from": [
+        -1.8964,
+        0.79,
+        -0.2032
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        0.87,
+        0.0
+      ],
+      "rotation": [
+        -11.03,
+        -184.0,
+        23.629
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.7,
+      "amplitude": 0.0,
+      "phase": 1.5,
+      "emissive_only": true,
+      "birth": 0.0479,
+      "death": 1.0,
+      "fade_in": 0.0939,
+      "fade_out": 0.082
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_impact_trail_7",
+      "from": [
+        0.8701,
+        1.01,
+        -1.1447
+      ],
+      "size": [
+        0.84,
+        0.16,
+        0.2
+      ],
+      "pivot": [
+        0.0,
+        1.09,
+        0.0
+      ],
+      "rotation": [
+        10.84,
+        -321.0,
+        -4.569
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SPIN_Y",
+      "speed": 2.85,
+      "amplitude": 0.0,
+      "phase": 1.75,
+      "emissive_only": false,
+      "birth": 0.0433,
+      "death": 1.0,
+      "fade_in": 0.0753,
+      "fade_out": 0.1321
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_contact_core",
+      "from": [
+        -0.42,
+        -0.42,
+        -0.42
+      ],
+      "size": [
+        0.84,
+        0.84,
+        0.84
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "ORB",
+      "motion": "PULSE",
+      "speed": 3.0,
+      "amplitude": 0.16,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0046,
+      "death": 1.0,
+      "fade_in": 0.0856,
+      "fade_out": 0.1486
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_0",
+      "from": [
+        1.15,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.1389,
+      "death": 1.0,
+      "fade_in": 0.0929,
+      "fade_out": 0.1495
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_1",
+      "from": [
+        0.9892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1465,
+      "death": 1.0,
+      "fade_in": 0.0596,
+      "fade_out": 0.134
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_2",
+      "from": [
+        0.55,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -60.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.1364,
+      "death": 1.0,
+      "fade_in": 0.0783,
+      "fade_out": 0.1103
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_3",
+      "from": [
+        -0.05,
+        -0.05,
+        0.9235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.1467,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.1523
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_4",
+      "from": [
+        -0.65,
+        -0.05,
+        0.7628
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -120.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.1608,
+      "death": 1.0,
+      "fade_in": 0.1084,
+      "fade_out": 0.0926
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_5",
+      "from": [
+        -1.0892,
+        -0.05,
+        0.3235
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -150.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1658,
+      "death": 1.0,
+      "fade_in": 0.0688,
+      "fade_out": 0.1501
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_6",
+      "from": [
+        -1.25,
+        -0.05,
+        -0.2765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1636,
+      "death": 1.0,
+      "fade_in": 0.0984,
+      "fade_out": 0.116
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_7",
+      "from": [
+        -1.0892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -210.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1986,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.0876
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_8",
+      "from": [
+        -0.65,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -240.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.36,
+      "emissive_only": true,
+      "birth": 0.1752,
+      "death": 1.0,
+      "fade_in": 0.1019,
+      "fade_out": 0.1306
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_9",
+      "from": [
+        -0.05,
+        -0.05,
+        -1.4765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.53,
+      "emissive_only": true,
+      "birth": 0.1958,
+      "death": 1.0,
+      "fade_in": 0.0876,
+      "fade_out": 0.0835
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_10",
+      "from": [
+        0.55,
+        -0.05,
+        -1.3157
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -300.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.7,
+      "emissive_only": true,
+      "birth": 0.194,
+      "death": 1.0,
+      "fade_in": 0.0602,
+      "fade_out": 0.0803
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_shock_ring_11",
+      "from": [
+        0.9892,
+        -0.05,
+        -0.8765
+      ],
+      "size": [
+        0.1,
+        0.1,
+        0.5529
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -330.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "GROW",
+      "speed": 4.0,
+      "amplitude": 0.0,
+      "phase": 1.87,
+      "emissive_only": true,
+      "birth": 0.2113,
+      "death": 1.0,
+      "fade_in": 0.0664,
+      "fade_out": 0.1528
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_signature_0",
+      "from": [
+        0.9178,
+        -0.2389,
+        -0.1748
+      ],
+      "size": [
+        0.1548,
+        0.2686,
+        0.1548
+      ],
+      "pivot": [
+        0.0,
+        -0.2389,
+        0.0
+      ],
+      "rotation": [
+        -29.0,
+        19.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.894,
+      "amplitude": 0.0,
+      "phase": -0.098,
+      "emissive_only": true,
+      "birth": 0.2173,
+      "death": 1.0,
+      "fade_in": 0.072,
+      "fade_out": 0.0853
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_signature_1",
+      "from": [
+        -0.4393,
+        0.2391,
+        0.8468
+      ],
+      "size": [
+        0.1806,
+        0.2868,
+        0.1806
+      ],
+      "pivot": [
+        0.0,
+        0.2391,
+        0.0
+      ],
+      "rotation": [
+        12.0,
+        162.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.769,
+      "amplitude": 0.0,
+      "phase": 1.927,
+      "emissive_only": true,
+      "birth": 0.2083,
+      "death": 1.0,
+      "fade_in": 0.0689,
+      "fade_out": 0.1236
+    },
+    {
+      "name": "shikaku_nara_golge_ag_alani_signature_2",
+      "from": [
+        -0.6826,
+        1.0863,
+        -0.8938
+      ],
+      "size": [
+        0.178,
+        0.2388,
+        0.178
+      ],
+      "pivot": [
+        0.0,
+        1.0863,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        9.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 2.135,
+      "amplitude": 0.0,
+      "phase": 4.077,
+      "emissive_only": true,
+      "birth": 0.2232,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.139
+    }
+  ]
+}

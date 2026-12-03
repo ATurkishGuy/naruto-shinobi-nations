@@ -1,0 +1,2132 @@
+{
+  "format": 2,
+  "asset": "chiyo_cross_wire",
+  "npc": "chiyo",
+  "technique": "Cross Wire",
+  "kind": "STATUS",
+  "theme": "POISON",
+  "blueprint": "animated_binding_tendrils",
+  "scale": 0.699,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/chiyo.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "chiyo_cross_wire_strand_0_0",
+      "from": [
+        1.48,
+        0.0,
+        -0.07
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.55,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0115,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.123
+    },
+    {
+      "name": "chiyo_cross_wire_strand_0_1",
+      "from": [
+        1.1838,
+        0.52,
+        0.1323
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.2538,
+        0.52,
+        0.2023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 0.22,
+      "emissive_only": false,
+      "birth": 0.0222,
+      "death": 1.0,
+      "fade_in": 0.0756,
+      "fade_out": 0.1568
+    },
+    {
+      "name": "chiyo_cross_wire_strand_0_2",
+      "from": [
+        0.8697,
+        1.04,
+        0.2414
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.9397,
+        1.04,
+        0.3114
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 0.44,
+      "emissive_only": false,
+      "birth": 0.0273,
+      "death": 1.0,
+      "fade_in": 0.0667,
+      "fade_out": 0.1332
+    },
+    {
+      "name": "chiyo_cross_wire_strand_0_3",
+      "from": [
+        0.5598,
+        1.56,
+        0.2579
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.6298,
+        1.56,
+        0.3279
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 0.66,
+      "emissive_only": false,
+      "birth": 0.0174,
+      "death": 1.0,
+      "fade_in": 0.098,
+      "fade_out": 0.147
+    },
+    {
+      "name": "chiyo_cross_wire_strand_0_4",
+      "from": [
+        0.2749,
+        2.08,
+        0.1868
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.3449,
+        2.08,
+        0.2568
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        -18.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 0.88,
+      "emissive_only": false,
+      "birth": 0.0205,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.0833
+    },
+    {
+      "name": "chiyo_cross_wire_strand_1_0",
+      "from": [
+        1.184,
+        0.0,
+        0.8411
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.254,
+        0.0,
+        0.9111
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0211,
+      "death": 1.0,
+      "fade_in": 0.0869,
+      "fade_out": 0.1508
+    },
+    {
+      "name": "chiyo_cross_wire_strand_1_1",
+      "from": [
+        0.8254,
+        0.52,
+        0.8306
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.8954,
+        0.52,
+        0.9006
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 0.82,
+      "emissive_only": false,
+      "birth": 0.0102,
+      "death": 1.0,
+      "fade_in": 0.0709,
+      "fade_out": 0.0912
+    },
+    {
+      "name": "chiyo_cross_wire_strand_1_2",
+      "from": [
+        0.5072,
+        1.04,
+        0.7343
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.5772,
+        1.04,
+        0.8043
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.04,
+      "emissive_only": false,
+      "birth": 0.019,
+      "death": 1.0,
+      "fade_in": 0.1025,
+      "fade_out": 0.1366
+    },
+    {
+      "name": "chiyo_cross_wire_strand_1_3",
+      "from": [
+        0.2468,
+        1.56,
+        0.5654
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.3168,
+        1.56,
+        0.6354
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.26,
+      "emissive_only": false,
+      "birth": 0.0315,
+      "death": 1.0,
+      "fade_in": 0.0887,
+      "fade_out": 0.1146
+    },
+    {
+      "name": "chiyo_cross_wire_strand_1_4",
+      "from": [
+        0.0581,
+        2.08,
+        0.3405
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.1281,
+        2.08,
+        0.4105
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.48,
+      "emissive_only": false,
+      "birth": 0.0221,
+      "death": 1.0,
+      "fade_in": 0.0924,
+      "fade_out": 0.0954
+    },
+    {
+      "name": "chiyo_cross_wire_strand_2_0",
+      "from": [
+        0.409,
+        0.0,
+        1.4041
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.479,
+        0.0,
+        1.4741
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.032,
+      "death": 1.0,
+      "fade_in": 0.1,
+      "fade_out": 0.1064
+    },
+    {
+      "name": "chiyo_cross_wire_strand_2_1",
+      "from": [
+        0.125,
+        0.52,
+        1.1849
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.195,
+        0.52,
+        1.2549
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.42,
+      "emissive_only": false,
+      "birth": 0.0359,
+      "death": 1.0,
+      "fade_in": 0.1079,
+      "fade_out": 0.1403
+    },
+    {
+      "name": "chiyo_cross_wire_strand_2_2",
+      "from": [
+        -0.0758,
+        1.04,
+        0.92
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.0058,
+        1.04,
+        0.99
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.64,
+      "emissive_only": false,
+      "birth": 0.0352,
+      "death": 1.0,
+      "fade_in": 0.0638,
+      "fade_out": 0.1422
+    },
+    {
+      "name": "chiyo_cross_wire_strand_2_3",
+      "from": [
+        -0.1872,
+        1.56,
+        0.6303
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.1172,
+        1.56,
+        0.7003
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.86,
+      "emissive_only": false,
+      "birth": 0.0256,
+      "death": 1.0,
+      "fade_in": 0.0957,
+      "fade_out": 0.0973
+    },
+    {
+      "name": "chiyo_cross_wire_strand_2_4",
+      "from": [
+        -0.2076,
+        2.08,
+        0.3374
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.1376,
+        2.08,
+        0.4074
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.08,
+      "emissive_only": false,
+      "birth": 0.0443,
+      "death": 1.0,
+      "fade_in": 0.1036,
+      "fade_out": 0.122
+    },
+    {
+      "name": "chiyo_cross_wire_strand_3_0",
+      "from": [
+        -0.549,
+        0.0,
+        1.4041
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.479,
+        0.0,
+        1.4741
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 1.8,
+      "emissive_only": false,
+      "birth": 0.0474,
+      "death": 1.0,
+      "fade_in": 0.0565,
+      "fade_out": 0.1573
+    },
+    {
+      "name": "chiyo_cross_wire_strand_3_1",
+      "from": [
+        -0.6499,
+        0.52,
+        1.0599
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.5799,
+        0.52,
+        1.1299
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.02,
+      "emissive_only": false,
+      "birth": 0.0305,
+      "death": 1.0,
+      "fade_in": 0.0893,
+      "fade_out": 0.0934
+    },
+    {
+      "name": "chiyo_cross_wire_strand_3_2",
+      "from": [
+        -0.6566,
+        1.04,
+        0.7275
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.5866,
+        1.04,
+        0.7975
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.24,
+      "emissive_only": false,
+      "birth": 0.0447,
+      "death": 1.0,
+      "fade_in": 0.1071,
+      "fade_out": 0.1073
+    },
+    {
+      "name": "chiyo_cross_wire_strand_3_3",
+      "from": [
+        -0.5764,
+        1.56,
+        0.4276
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.5064,
+        1.56,
+        0.4976
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.46,
+      "emissive_only": false,
+      "birth": 0.0378,
+      "death": 1.0,
+      "fade_in": 0.0955,
+      "fade_out": 0.1483
+    },
+    {
+      "name": "chiyo_cross_wire_strand_3_4",
+      "from": [
+        -0.4208,
+        2.08,
+        0.1787
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.3508,
+        2.08,
+        0.2487
+      ],
+      "rotation": [
+        17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.68,
+      "emissive_only": false,
+      "birth": 0.0467,
+      "death": 1.0,
+      "fade_in": 0.0583,
+      "fade_out": 0.1596
+    },
+    {
+      "name": "chiyo_cross_wire_strand_4_0",
+      "from": [
+        -1.324,
+        0.0,
+        0.8411
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.254,
+        0.0,
+        0.9111
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.4,
+      "emissive_only": false,
+      "birth": 0.0485,
+      "death": 1.0,
+      "fade_in": 0.0717,
+      "fade_out": 0.1129
+    },
+    {
+      "name": "chiyo_cross_wire_strand_4_1",
+      "from": [
+        -1.2033,
+        0.52,
+        0.5033
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.1333,
+        0.52,
+        0.5733
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.62,
+      "emissive_only": false,
+      "birth": 0.0542,
+      "death": 1.0,
+      "fade_in": 0.1073,
+      "fade_out": 0.1539
+    },
+    {
+      "name": "chiyo_cross_wire_strand_4_2",
+      "from": [
+        -1.0133,
+        1.04,
+        0.2304
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.9433,
+        1.04,
+        0.3004
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 2.84,
+      "emissive_only": false,
+      "birth": 0.0466,
+      "death": 1.0,
+      "fade_in": 0.081,
+      "fade_out": 0.1131
+    },
+    {
+      "name": "chiyo_cross_wire_strand_4_3",
+      "from": [
+        -0.7722,
+        1.56,
+        0.0349
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.7022,
+        1.56,
+        0.1049
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.06,
+      "emissive_only": false,
+      "birth": 0.0426,
+      "death": 1.0,
+      "fade_in": 0.1042,
+      "fade_out": 0.0933
+    },
+    {
+      "name": "chiyo_cross_wire_strand_4_4",
+      "from": [
+        -0.5,
+        2.08,
+        -0.075
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.43,
+        2.08,
+        -0.005
+      ],
+      "rotation": [
+        10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.28,
+      "emissive_only": false,
+      "birth": 0.0424,
+      "death": 1.0,
+      "fade_in": 0.0639,
+      "fade_out": 0.0949
+    },
+    {
+      "name": "chiyo_cross_wire_strand_5_0",
+      "from": [
+        -1.62,
+        0.0,
+        -0.07
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.55,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.0,
+      "emissive_only": false,
+      "birth": 0.0505,
+      "death": 1.0,
+      "fade_in": 0.0947,
+      "fade_out": 0.1113
+    },
+    {
+      "name": "chiyo_cross_wire_strand_5_1",
+      "from": [
+        -1.3238,
+        0.52,
+        -0.2723
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.2538,
+        0.52,
+        -0.2023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.22,
+      "emissive_only": false,
+      "birth": 0.0438,
+      "death": 1.0,
+      "fade_in": 0.088,
+      "fade_out": 0.1312
+    },
+    {
+      "name": "chiyo_cross_wire_strand_5_2",
+      "from": [
+        -1.0097,
+        1.04,
+        -0.3814
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.9397,
+        1.04,
+        -0.3114
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.44,
+      "emissive_only": false,
+      "birth": 0.066,
+      "death": 1.0,
+      "fade_in": 0.0606,
+      "fade_out": 0.121
+    },
+    {
+      "name": "chiyo_cross_wire_strand_5_3",
+      "from": [
+        -0.6998,
+        1.56,
+        -0.3979
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.6298,
+        1.56,
+        -0.3279
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.66,
+      "emissive_only": false,
+      "birth": 0.0627,
+      "death": 1.0,
+      "fade_in": 0.0921,
+      "fade_out": 0.1514
+    },
+    {
+      "name": "chiyo_cross_wire_strand_5_4",
+      "from": [
+        -0.4149,
+        2.08,
+        -0.3268
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.3449,
+        2.08,
+        -0.2568
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        18.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.88,
+      "emissive_only": false,
+      "birth": 0.0674,
+      "death": 1.0,
+      "fade_in": 0.097,
+      "fade_out": 0.1429
+    },
+    {
+      "name": "chiyo_cross_wire_strand_6_0",
+      "from": [
+        -1.324,
+        0.0,
+        -0.9811
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -1.254,
+        0.0,
+        -0.9111
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.6,
+      "emissive_only": false,
+      "birth": 0.0714,
+      "death": 1.0,
+      "fade_in": 0.0863,
+      "fade_out": 0.1185
+    },
+    {
+      "name": "chiyo_cross_wire_strand_6_1",
+      "from": [
+        -0.9654,
+        0.52,
+        -0.9706
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.8954,
+        0.52,
+        -0.9006
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 3.82,
+      "emissive_only": false,
+      "birth": 0.0708,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.122
+    },
+    {
+      "name": "chiyo_cross_wire_strand_6_2",
+      "from": [
+        -0.6472,
+        1.04,
+        -0.8743
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.5772,
+        1.04,
+        -0.8043
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.04,
+      "emissive_only": false,
+      "birth": 0.063,
+      "death": 1.0,
+      "fade_in": 0.0766,
+      "fade_out": 0.0958
+    },
+    {
+      "name": "chiyo_cross_wire_strand_6_3",
+      "from": [
+        -0.3868,
+        1.56,
+        -0.7054
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.3168,
+        1.56,
+        -0.6354
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.26,
+      "emissive_only": false,
+      "birth": 0.0642,
+      "death": 1.0,
+      "fade_in": 0.0587,
+      "fade_out": 0.1331
+    },
+    {
+      "name": "chiyo_cross_wire_strand_6_4",
+      "from": [
+        -0.1981,
+        2.08,
+        -0.4805
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.1281,
+        2.08,
+        -0.4105
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        14.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.48,
+      "emissive_only": false,
+      "birth": 0.0752,
+      "death": 1.0,
+      "fade_in": 0.1034,
+      "fade_out": 0.1584
+    },
+    {
+      "name": "chiyo_cross_wire_strand_7_0",
+      "from": [
+        -0.549,
+        0.0,
+        -1.5441
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.479,
+        0.0,
+        -1.4741
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.2,
+      "emissive_only": false,
+      "birth": 0.0576,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.128
+    },
+    {
+      "name": "chiyo_cross_wire_strand_7_1",
+      "from": [
+        -0.265,
+        0.52,
+        -1.3249
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        -0.195,
+        0.52,
+        -1.2549
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.42,
+      "emissive_only": false,
+      "birth": 0.0775,
+      "death": 1.0,
+      "fade_in": 0.0849,
+      "fade_out": 0.1131
+    },
+    {
+      "name": "chiyo_cross_wire_strand_7_2",
+      "from": [
+        -0.0642,
+        1.04,
+        -1.06
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.0058,
+        1.04,
+        -0.99
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.64,
+      "emissive_only": false,
+      "birth": 0.0804,
+      "death": 1.0,
+      "fade_in": 0.0932,
+      "fade_out": 0.1532
+    },
+    {
+      "name": "chiyo_cross_wire_strand_7_3",
+      "from": [
+        0.0472,
+        1.56,
+        -0.7703
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.1172,
+        1.56,
+        -0.7003
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.86,
+      "emissive_only": false,
+      "birth": 0.0625,
+      "death": 1.0,
+      "fade_in": 0.0676,
+      "fade_out": 0.101
+    },
+    {
+      "name": "chiyo_cross_wire_strand_7_4",
+      "from": [
+        0.0676,
+        2.08,
+        -0.4774
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.1376,
+        2.08,
+        -0.4074
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        5.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.08,
+      "emissive_only": false,
+      "birth": 0.0739,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1099
+    },
+    {
+      "name": "chiyo_cross_wire_strand_8_0",
+      "from": [
+        0.409,
+        0.0,
+        -1.5441
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.479,
+        0.0,
+        -1.4741
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 4.8,
+      "emissive_only": false,
+      "birth": 0.085,
+      "death": 1.0,
+      "fade_in": 0.0616,
+      "fade_out": 0.1489
+    },
+    {
+      "name": "chiyo_cross_wire_strand_8_1",
+      "from": [
+        0.5099,
+        0.52,
+        -1.1999
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.5799,
+        0.52,
+        -1.1299
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.02,
+      "emissive_only": false,
+      "birth": 0.0707,
+      "death": 1.0,
+      "fade_in": 0.0732,
+      "fade_out": 0.1453
+    },
+    {
+      "name": "chiyo_cross_wire_strand_8_2",
+      "from": [
+        0.5166,
+        1.04,
+        -0.8675
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.5866,
+        1.04,
+        -0.7975
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.24,
+      "emissive_only": false,
+      "birth": 0.0695,
+      "death": 1.0,
+      "fade_in": 0.0813,
+      "fade_out": 0.1361
+    },
+    {
+      "name": "chiyo_cross_wire_strand_8_3",
+      "from": [
+        0.4364,
+        1.56,
+        -0.5676
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.5064,
+        1.56,
+        -0.4976
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.46,
+      "emissive_only": false,
+      "birth": 0.0887,
+      "death": 1.0,
+      "fade_in": 0.059,
+      "fade_out": 0.159
+    },
+    {
+      "name": "chiyo_cross_wire_strand_8_4",
+      "from": [
+        0.2808,
+        2.08,
+        -0.3187
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.3508,
+        2.08,
+        -0.2487
+      ],
+      "rotation": [
+        -17.119,
+        0.0,
+        -5.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.68,
+      "emissive_only": false,
+      "birth": 0.0786,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1259
+    },
+    {
+      "name": "chiyo_cross_wire_strand_9_0",
+      "from": [
+        1.184,
+        0.0,
+        -0.9811
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.254,
+        0.0,
+        -0.9111
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.4,
+      "emissive_only": false,
+      "birth": 0.0882,
+      "death": 1.0,
+      "fade_in": 0.0657,
+      "fade_out": 0.1516
+    },
+    {
+      "name": "chiyo_cross_wire_strand_9_1",
+      "from": [
+        1.0633,
+        0.52,
+        -0.6433
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        1.1333,
+        0.52,
+        -0.5733
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.62,
+      "emissive_only": false,
+      "birth": 0.0828,
+      "death": 1.0,
+      "fade_in": 0.1059,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "chiyo_cross_wire_strand_9_2",
+      "from": [
+        0.8733,
+        1.04,
+        -0.3704
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.9433,
+        1.04,
+        -0.3004
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 5.84,
+      "emissive_only": false,
+      "birth": 0.0794,
+      "death": 1.0,
+      "fade_in": 0.084,
+      "fade_out": 0.0863
+    },
+    {
+      "name": "chiyo_cross_wire_strand_9_3",
+      "from": [
+        0.6322,
+        1.56,
+        -0.1749
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.7022,
+        1.56,
+        -0.1049
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 6.06,
+      "emissive_only": false,
+      "birth": 0.1014,
+      "death": 1.0,
+      "fade_in": 0.0634,
+      "fade_out": 0.1576
+    },
+    {
+      "name": "chiyo_cross_wire_strand_9_4",
+      "from": [
+        0.36,
+        2.08,
+        -0.065
+      ],
+      "size": [
+        0.14,
+        0.64,
+        0.14
+      ],
+      "pivot": [
+        0.43,
+        2.08,
+        0.005
+      ],
+      "rotation": [
+        -10.58,
+        0.0,
+        -14.562
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 12.0,
+      "phase": 6.28,
+      "emissive_only": false,
+      "birth": 0.1017,
+      "death": 1.0,
+      "fade_in": 0.0621,
+      "fade_out": 0.0967
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_0",
+      "from": [
+        1.65,
+        0.0,
+        -0.5875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0828,
+      "death": 1.0,
+      "fade_in": 0.0706,
+      "fade_out": 0.1438
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_1",
+      "from": [
+        1.1521,
+        0.0,
+        0.6146
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -45.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.17,
+      "emissive_only": true,
+      "birth": 0.1012,
+      "death": 1.0,
+      "fade_in": 0.0855,
+      "fade_out": 0.1416
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_2",
+      "from": [
+        -0.05,
+        0.0,
+        1.1125
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.34,
+      "emissive_only": true,
+      "birth": 0.0873,
+      "death": 1.0,
+      "fade_in": 0.103,
+      "fade_out": 0.1507
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_3",
+      "from": [
+        -1.2521,
+        0.0,
+        0.6146
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -135.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.51,
+      "emissive_only": true,
+      "birth": 0.0901,
+      "death": 1.0,
+      "fade_in": 0.0842,
+      "fade_out": 0.1275
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_4",
+      "from": [
+        -1.75,
+        0.0,
+        -0.5875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -180.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.68,
+      "emissive_only": true,
+      "birth": 0.0996,
+      "death": 1.0,
+      "fade_in": 0.0751,
+      "fade_out": 0.1408
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_5",
+      "from": [
+        -1.2521,
+        0.0,
+        -1.7896
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -225.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 0.85,
+      "emissive_only": true,
+      "birth": 0.1051,
+      "death": 1.0,
+      "fade_in": 0.0977,
+      "fade_out": 0.1498
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_6",
+      "from": [
+        -0.05,
+        0.0,
+        -2.2875
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -270.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 1.02,
+      "emissive_only": true,
+      "birth": 0.1095,
+      "death": 1.0,
+      "fade_in": 0.0839,
+      "fade_out": 0.116
+    },
+    {
+      "name": "chiyo_cross_wire_seal_base_7",
+      "from": [
+        1.1521,
+        0.0,
+        -1.7896
+      ],
+      "size": [
+        0.1,
+        0.1,
+        1.175
+      ],
+      "pivot": [
+        0.0,
+        0.05,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -315.0,
+        0.0
+      ],
+      "tile": 4,
+      "primitive": "CYLINDER",
+      "motion": "PULSE",
+      "speed": 1.8,
+      "amplitude": 0.05,
+      "phase": 1.19,
+      "emissive_only": true,
+      "birth": 0.1083,
+      "death": 1.0,
+      "fade_in": 0.0952,
+      "fade_out": 0.1325
+    },
+    {
+      "name": "chiyo_cross_wire_signature_0",
+      "from": [
+        1.3883,
+        0.8209,
+        -0.2257
+      ],
+      "size": [
+        0.1024,
+        0.1966,
+        0.1024
+      ],
+      "pivot": [
+        0.0,
+        0.8209,
+        0.0
+      ],
+      "rotation": [
+        -3.0,
+        55.0,
+        3.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.161,
+      "amplitude": 0.0,
+      "phase": -0.121,
+      "emissive_only": true,
+      "birth": 0.224,
+      "death": 1.0,
+      "fade_in": 0.0708,
+      "fade_out": 0.1305
+    },
+    {
+      "name": "chiyo_cross_wire_signature_1",
+      "from": [
+        -0.0587,
+        -0.0592,
+        1.3605
+      ],
+      "size": [
+        0.1783,
+        0.3383,
+        0.1783
+      ],
+      "pivot": [
+        0.0,
+        -0.0592,
+        0.0
+      ],
+      "rotation": [
+        -14.0,
+        88.0,
+        -23.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.895,
+      "amplitude": 0.0,
+      "phase": 1.55,
+      "emissive_only": true,
+      "birth": 0.1961,
+      "death": 1.0,
+      "fade_in": 0.0605,
+      "fade_out": 0.0903
+    },
+    {
+      "name": "chiyo_cross_wire_signature_2",
+      "from": [
+        -1.5251,
+        0.143,
+        0.0227
+      ],
+      "size": [
+        0.1573,
+        0.2912,
+        0.1573
+      ],
+      "pivot": [
+        0.0,
+        0.143,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        99.0,
+        28.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.794,
+      "amplitude": 0.0,
+      "phase": 3.072,
+      "emissive_only": true,
+      "birth": 0.2112,
+      "death": 1.0,
+      "fade_in": 0.106,
+      "fade_out": 0.0901
+    },
+    {
+      "name": "chiyo_cross_wire_signature_3",
+      "from": [
+        -0.236,
+        -0.2075,
+        -1.4961
+      ],
+      "size": [
+        0.1143,
+        0.1699,
+        0.1143
+      ],
+      "pivot": [
+        0.0,
+        -0.2075,
+        0.0
+      ],
+      "rotation": [
+        17.0,
+        86.0,
+        30.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.866,
+      "amplitude": 0.0,
+      "phase": 4.589,
+      "emissive_only": true,
+      "birth": 0.2305,
+      "death": 1.0,
+      "fade_in": 0.0943,
+      "fade_out": 0.1397
+    }
+  ]
+}

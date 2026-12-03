@@ -1,0 +1,806 @@
+{
+  "format": 2,
+  "asset": "sai_ink_bird",
+  "npc": "sai",
+  "technique": "Ink Bird",
+  "kind": "PROJECTILE",
+  "theme": "SHADOW",
+  "blueprint": "articulated_chakra_bird",
+  "scale": 0.345,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/sai.png",
+  "concept_band": 1,
+  "parts": [
+    {
+      "name": "sai_ink_bird_body",
+      "from": [
+        -0.42,
+        -0.18,
+        -0.72
+      ],
+      "size": [
+        0.84,
+        0.9,
+        1.55
+      ],
+      "pivot": [
+        0.0,
+        0.27,
+        0.055
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.8,
+      "amplitude": 0.08,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0163,
+      "death": 1.0,
+      "fade_in": 0.0747,
+      "fade_out": 0.1445
+    },
+    {
+      "name": "sai_ink_bird_head",
+      "from": [
+        -0.34,
+        0.42,
+        0.58
+      ],
+      "size": [
+        0.68,
+        0.64,
+        0.68
+      ],
+      "pivot": [
+        0.0,
+        0.74,
+        0.92
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.4,
+      "amplitude": 6.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0106,
+      "death": 1.0,
+      "fade_in": 0.0575,
+      "fade_out": 0.1302
+    },
+    {
+      "name": "sai_ink_bird_beak",
+      "from": [
+        -0.18,
+        0.57,
+        1.2
+      ],
+      "size": [
+        0.36,
+        0.24,
+        0.62
+      ],
+      "pivot": [
+        0.0,
+        0.65,
+        1.2
+      ],
+      "rotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0259,
+      "death": 1.0,
+      "fade_in": 0.0572,
+      "fade_out": 0.1529
+    },
+    {
+      "name": "sai_ink_bird_wing_-1_0",
+      "from": [
+        -2.15,
+        0.28,
+        -0.42
+      ],
+      "size": [
+        1.85,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -8.0,
+        12.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0174,
+      "death": 1.0,
+      "fade_in": 0.1005,
+      "fade_out": 0.1153
+    },
+    {
+      "name": "sai_ink_bird_wing_-1_1",
+      "from": [
+        -2.1735,
+        0.245,
+        -0.42
+      ],
+      "size": [
+        1.6835,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -12.0,
+        15.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.15,
+      "emissive_only": false,
+      "birth": 0.0267,
+      "death": 1.0,
+      "fade_in": 0.099,
+      "fade_out": 0.1263
+    },
+    {
+      "name": "sai_ink_bird_wing_-1_2",
+      "from": [
+        -2.197,
+        0.21,
+        -0.42
+      ],
+      "size": [
+        1.517,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -16.0,
+        18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.3,
+      "emissive_only": false,
+      "birth": 0.0296,
+      "death": 1.0,
+      "fade_in": 0.1048,
+      "fade_out": 0.082
+    },
+    {
+      "name": "sai_ink_bird_wing_-1_3",
+      "from": [
+        -2.2205,
+        0.175,
+        -0.42
+      ],
+      "size": [
+        1.3505,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -20.0,
+        21.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.45,
+      "emissive_only": false,
+      "birth": 0.0265,
+      "death": 1.0,
+      "fade_in": 0.0677,
+      "fade_out": 0.127
+    },
+    {
+      "name": "sai_ink_bird_wing_-1_4",
+      "from": [
+        -2.244,
+        0.14,
+        -0.42
+      ],
+      "size": [
+        1.184,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        -0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        -24.0,
+        24.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 0.6,
+      "emissive_only": false,
+      "birth": 0.0516,
+      "death": 1.0,
+      "fade_in": 0.0794,
+      "fade_out": 0.1016
+    },
+    {
+      "name": "sai_ink_bird_eye_-1",
+      "from": [
+        -0.25,
+        0.79,
+        1.17
+      ],
+      "size": [
+        0.07,
+        0.07,
+        0.05
+      ],
+      "pivot": [
+        -0.215,
+        0.825,
+        1.195
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0592,
+      "death": 1.0,
+      "fade_in": 0.0594,
+      "fade_out": 0.119
+    },
+    {
+      "name": "sai_ink_bird_wing_1_0",
+      "from": [
+        0.3,
+        0.28,
+        -0.42
+      ],
+      "size": [
+        1.85,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        8.0,
+        -12.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.058,
+      "death": 1.0,
+      "fade_in": 0.0817,
+      "fade_out": 0.0952
+    },
+    {
+      "name": "sai_ink_bird_wing_1_1",
+      "from": [
+        0.49,
+        0.245,
+        -0.42
+      ],
+      "size": [
+        1.6835,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        12.0,
+        -15.0
+      ],
+      "tile": 2,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.292,
+      "emissive_only": false,
+      "birth": 0.06,
+      "death": 1.0,
+      "fade_in": 0.1066,
+      "fade_out": 0.109
+    },
+    {
+      "name": "sai_ink_bird_wing_1_2",
+      "from": [
+        0.68,
+        0.21,
+        -0.42
+      ],
+      "size": [
+        1.517,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        16.0,
+        -18.0
+      ],
+      "tile": 3,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.442,
+      "emissive_only": false,
+      "birth": 0.0513,
+      "death": 1.0,
+      "fade_in": 0.0762,
+      "fade_out": 0.0905
+    },
+    {
+      "name": "sai_ink_bird_wing_1_3",
+      "from": [
+        0.87,
+        0.175,
+        -0.42
+      ],
+      "size": [
+        1.3505,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        20.0,
+        -21.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.592,
+      "emissive_only": false,
+      "birth": 0.0593,
+      "death": 1.0,
+      "fade_in": 0.087,
+      "fade_out": 0.1423
+    },
+    {
+      "name": "sai_ink_bird_wing_1_4",
+      "from": [
+        1.06,
+        0.14,
+        -0.42
+      ],
+      "size": [
+        1.184,
+        0.12,
+        0.42
+      ],
+      "pivot": [
+        0.31,
+        0.4,
+        -0.2
+      ],
+      "rotation": [
+        0.0,
+        24.0,
+        -24.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Z",
+      "speed": 2.5,
+      "amplitude": 18.0,
+      "phase": 3.742,
+      "emissive_only": false,
+      "birth": 0.0739,
+      "death": 1.0,
+      "fade_in": 0.0579,
+      "fade_out": 0.1494
+    },
+    {
+      "name": "sai_ink_bird_eye_1",
+      "from": [
+        0.18,
+        0.79,
+        1.17
+      ],
+      "size": [
+        0.07,
+        0.07,
+        0.05
+      ],
+      "pivot": [
+        0.215,
+        0.825,
+        1.195
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "STATIC",
+      "speed": 1.0,
+      "amplitude": 0.0,
+      "phase": 0.0,
+      "emissive_only": true,
+      "birth": 0.0846,
+      "death": 1.0,
+      "fade_in": 0.0936,
+      "fade_out": 0.1554
+    },
+    {
+      "name": "sai_ink_bird_tail_feather_0",
+      "from": [
+        -0.35,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.1
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        -10.5,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0806,
+      "death": 1.0,
+      "fade_in": 0.0916,
+      "fade_out": 0.1088
+    },
+    {
+      "name": "sai_ink_bird_tail_feather_1",
+      "from": [
+        -0.17,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.32
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        -3.5,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.4,
+      "emissive_only": false,
+      "birth": 0.0703,
+      "death": 1.0,
+      "fade_in": 0.0669,
+      "fade_out": 0.1313
+    },
+    {
+      "name": "sai_ink_bird_tail_feather_2",
+      "from": [
+        0.01,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.1
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        3.5,
+        0.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 0.8,
+      "emissive_only": false,
+      "birth": 0.0983,
+      "death": 1.0,
+      "fade_in": 0.0895,
+      "fade_out": 0.1181
+    },
+    {
+      "name": "sai_ink_bird_tail_feather_3",
+      "from": [
+        0.19,
+        0.04,
+        -1.48
+      ],
+      "size": [
+        0.16,
+        0.12,
+        1.32
+      ],
+      "pivot": [
+        0.0,
+        0.2,
+        -0.65
+      ],
+      "rotation": [
+        -8.0,
+        10.5,
+        0.0
+      ],
+      "tile": 3,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_Y",
+      "speed": 1.6,
+      "amplitude": 8.0,
+      "phase": 1.2,
+      "emissive_only": false,
+      "birth": 0.0783,
+      "death": 1.0,
+      "fade_in": 0.0603,
+      "fade_out": 0.1138
+    },
+    {
+      "name": "sai_ink_bird_signature_0",
+      "from": [
+        1.3476,
+        0.8998,
+        -0.178
+      ],
+      "size": [
+        0.0923,
+        0.1851,
+        0.0923
+      ],
+      "pivot": [
+        0.0,
+        0.8998,
+        0.0
+      ],
+      "rotation": [
+        -18.0,
+        46.0,
+        -29.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.156,
+      "amplitude": 0.0,
+      "phase": -0.094,
+      "emissive_only": true,
+      "birth": 0.2174,
+      "death": 1.0,
+      "fade_in": 0.0649,
+      "fade_out": 0.0879
+    },
+    {
+      "name": "sai_ink_bird_signature_1",
+      "from": [
+        0.1093,
+        0.7608,
+        1.3054
+      ],
+      "size": [
+        0.163,
+        0.2171,
+        0.163
+      ],
+      "pivot": [
+        0.0,
+        0.7608,
+        0.0
+      ],
+      "rotation": [
+        26.0,
+        28.0,
+        34.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 0.89,
+      "amplitude": 0.0,
+      "phase": 1.434,
+      "emissive_only": true,
+      "birth": 0.2123,
+      "death": 1.0,
+      "fade_in": 0.0951,
+      "fade_out": 0.0899
+    },
+    {
+      "name": "sai_ink_bird_signature_2",
+      "from": [
+        -1.4367,
+        0.2325,
+        0.152
+      ],
+      "size": [
+        0.1031,
+        0.1423,
+        0.1031
+      ],
+      "pivot": [
+        0.0,
+        0.2325,
+        0.0
+      ],
+      "rotation": [
+        -20.0,
+        86.0,
+        20.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.262,
+      "amplitude": 0.0,
+      "phase": 2.996,
+      "emissive_only": true,
+      "birth": 0.2008,
+      "death": 1.0,
+      "fade_in": 0.1018,
+      "fade_out": 0.1205
+    },
+    {
+      "name": "sai_ink_bird_signature_3",
+      "from": [
+        -0.2909,
+        0.4089,
+        -1.4698
+      ],
+      "size": [
+        0.17,
+        0.3019,
+        0.17
+      ],
+      "pivot": [
+        0.0,
+        0.4089,
+        0.0
+      ],
+      "rotation": [
+        27.0,
+        104.0,
+        15.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.667,
+      "amplitude": 0.0,
+      "phase": 4.565,
+      "emissive_only": true,
+      "birth": 0.2158,
+      "death": 1.0,
+      "fade_in": 0.0582,
+      "fade_out": 0.1429
+    }
+  ]
+}

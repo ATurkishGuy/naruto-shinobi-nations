@@ -1,0 +1,364 @@
+{
+  "format": 2,
+  "asset": "ibiki_morino_demir_bakire_cagrisi",
+  "npc": "ibiki_morino",
+  "technique": "Demir Bakire Cagrisi",
+  "kind": "SUMMON",
+  "theme": "CHAKRA",
+  "blueprint": "articulated_summoned_figures",
+  "scale": 1.45,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "concept_reference": "art_sources/npc_jutsu_concept_sheets/ibiki_morino.png",
+  "concept_band": 2,
+  "parts": [
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_body_0",
+      "from": [
+        -0.28,
+        0.05,
+        -0.18
+      ],
+      "size": [
+        0.56,
+        0.92,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        0.51,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 0,
+      "primitive": "CUBE",
+      "motion": "BOB_Y",
+      "speed": 1.4,
+      "amplitude": 0.05,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0051,
+      "death": 1.0,
+      "fade_in": 0.0835,
+      "fade_out": 0.1387
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_head_0",
+      "from": [
+        -0.23,
+        0.98,
+        -0.18
+      ],
+      "size": [
+        0.46,
+        0.46,
+        0.36
+      ],
+      "pivot": [
+        0.0,
+        1.21,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CUBE",
+      "motion": "SWAY_Y",
+      "speed": 1.2,
+      "amplitude": 5.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0063,
+      "death": 1.0,
+      "fade_in": 0.1015,
+      "fade_out": 0.0853
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_arm_0_-1",
+      "from": [
+        -0.34,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        8.0,
+        0.0,
+        8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0464,
+      "death": 1.0,
+      "fade_in": 0.0829,
+      "fade_out": 0.1086
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_leg_0_-1",
+      "from": [
+        -0.15,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        -0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0615,
+      "death": 1.0,
+      "fade_in": 0.0785,
+      "fade_out": 0.1107
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_arm_0_1",
+      "from": [
+        0.2,
+        0.12,
+        -0.12
+      ],
+      "size": [
+        0.14,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.32,
+        0.82,
+        0.0
+      ],
+      "rotation": [
+        -8.0,
+        0.0,
+        -8.0
+      ],
+      "tile": 2,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 16.0,
+      "phase": 3.142,
+      "emissive_only": false,
+      "birth": 0.0656,
+      "death": 1.0,
+      "fade_in": 0.0792,
+      "fade_out": 0.1576
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_leg_0_1",
+      "from": [
+        0.02,
+        -0.72,
+        -0.12
+      ],
+      "size": [
+        0.13,
+        0.78,
+        0.24
+      ],
+      "pivot": [
+        0.14,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tile": 1,
+      "primitive": "CYLINDER",
+      "motion": "SWAY_X",
+      "speed": 1.8,
+      "amplitude": 13.0,
+      "phase": 0.0,
+      "emissive_only": false,
+      "birth": 0.0867,
+      "death": 1.0,
+      "fade_in": 0.0788,
+      "fade_out": 0.0983
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_signature_0",
+      "from": [
+        0.9113,
+        -0.2865,
+        -0.0705
+      ],
+      "size": [
+        0.177,
+        0.4057,
+        0.177
+      ],
+      "pivot": [
+        0.0,
+        -0.2865,
+        0.0
+      ],
+      "rotation": [
+        -25.0,
+        60.0,
+        -27.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.876,
+      "amplitude": 0.0,
+      "phase": 0.018,
+      "emissive_only": true,
+      "birth": 0.1583,
+      "death": 1.0,
+      "fade_in": 0.0919,
+      "fade_out": 0.1019
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_signature_1",
+      "from": [
+        -0.1367,
+        -0.2703,
+        0.9229
+      ],
+      "size": [
+        0.1505,
+        0.3444,
+        0.1505
+      ],
+      "pivot": [
+        0.0,
+        -0.2703,
+        0.0
+      ],
+      "rotation": [
+        25.0,
+        25.0,
+        22.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.189,
+      "amplitude": 0.0,
+      "phase": 1.632,
+      "emissive_only": true,
+      "birth": 0.192,
+      "death": 1.0,
+      "fade_in": 0.0569,
+      "fade_out": 0.1282
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_signature_2",
+      "from": [
+        -1.0538,
+        -0.2034,
+        -0.1939
+      ],
+      "size": [
+        0.125,
+        0.2994,
+        0.125
+      ],
+      "pivot": [
+        0.0,
+        -0.2034,
+        0.0
+      ],
+      "rotation": [
+        5.0,
+        77.0,
+        12.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.948,
+      "amplitude": 0.0,
+      "phase": 3.273,
+      "emissive_only": true,
+      "birth": 0.1954,
+      "death": 1.0,
+      "fade_in": 0.082,
+      "fade_out": 0.1176
+    },
+    {
+      "name": "ibiki_morino_demir_bakire_cagrisi_signature_3",
+      "from": [
+        0.0891,
+        0.3998,
+        -1.0593
+      ],
+      "size": [
+        0.145,
+        0.246,
+        0.145
+      ],
+      "pivot": [
+        0.0,
+        0.3998,
+        0.0
+      ],
+      "rotation": [
+        -31.0,
+        12.0,
+        6.0
+      ],
+      "tile": 3,
+      "primitive": "ORB",
+      "motion": "ORBIT_Y",
+      "speed": 1.018,
+      "amplitude": 0.0,
+      "phase": 4.875,
+      "emissive_only": true,
+      "birth": 0.2191,
+      "death": 1.0,
+      "fade_in": 0.0782,
+      "fade_out": 0.1414
+    }
+  ]
+}
