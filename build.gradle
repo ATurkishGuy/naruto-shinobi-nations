@@ -1,0 +1,180 @@
+plugins {
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+    id 'org.spongepowered.mixin' version '0.7.38'
+}
+
+evaluationDependsOn(':sewish-parody-addon')
+evaluationDependsOn(':story-addon')
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = 'naruto_shinobi_nations'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            client = true
+            property 'forge.logging.console.level', 'info'
+            jvmArgs '-Xmx3G'
+            mods {
+                naruto_shinobi_nations { source sourceSets.main }
+                sewish_parody_addon { source project(':sewish-parody-addon').sourceSets.main }
+                naruto_shinobi_nations_story { source project(':story-addon').sourceSets.main }
+            }
+        }
+        client {
+            workingDirectory project.file(project.findProperty('visualTestDir') ?: 'run')
+        }
+        client2 {
+            parent minecraft.runs.client
+            workingDirectory project.file(project.findProperty('visualTestDir2') ?: 'run2')
+            args '--username', 'FPTest2', '--uuid', '11111111-2222-3333-4444-000000000002'
+        }
+        // multiplayer smoke tests only: a dedicated server in a throwaway folder, never the player's run folders
+        if (project.hasProperty('serverTestDir')) {
+            server {
+                client = false
+                workingDirectory project.file(project.property('serverTestDir'))
+                args '--nogui'
+            }
+        }
+        if (project.hasProperty('landTestDir')) {
+            gameTestServer {
+                client = false
+                workingDirectory project.file(project.property('landTestDir'))
+                property 'forge.enabledGameTestNamespaces', 'forge,naruto_shinobi_nations,naruto_shinobi_nations_story'
+            }
+        }
+    }
+}
+
+tasks.matching { it.name in ['prepareRunClient', 'prepareRunClient2', 'prepareRunGameTestServer', 'prepareRunServer'] }.configureEach {
+    dependsOn ':sewish-parody-addon:classes', ':story-addon:classes'
+}
+
+tasks.matching { it.name == 'runClient' }.configureEach {
+    args '--username', 'FPTest1', '--uuid', '11111111-2222-3333-4444-000000000001'
+}
+
+// -PquickPlay=host:port joins that server straight from the title screen, for multiplayer smoke tests
+if (project.hasProperty('quickPlay')) {
+    tasks.matching { it.name in ['runClient', 'runClient2'] }.configureEach {
+        args '--quickPlayMultiplayer', project.property('quickPlay')
+    }
+}
+// -PquickPlayWorld=<save folder> opens that singleplayer world straight away (a LAN host for smoke tests)
+if (project.hasProperty('quickPlayWorld')) {
+    tasks.matching { it.name == 'runClient' }.configureEach {
+        args '--quickPlaySingleplayer', project.property('quickPlayWorld')
+    }
+}
+
+tasks.register('landRegressionTest', JavaExec) {
+    group = 'verification'
+    description = 'Checks land selection, purchase validation, pricing and compact GUI layout.'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'org.narutoshinobinations.mod.VillageLandRegressionTest'
+}
+tasks.named('check').configure { dependsOn 'landRegressionTest' }
+
+tasks.register('lightUpdateRegressionTest', JavaExec) {
+    group = 'verification'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'org.narutoshinobinations.mod.LightUpdateRegressionTest'
+}
+tasks.named('check').configure { dependsOn 'lightUpdateRegressionTest' }
+
+tasks.register('avatarRegressionTest', JavaExec) {
+    group = 'verification'
+    dependsOn tasks.named('testClasses')
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'org.narutoshinobinations.mod.AvatarRulesRegressionTest'
+}
+tasks.named('check').configure { dependsOn 'avatarRegressionTest' }
+
+tasks.matching { it.name == 'prepareRunGameTestServer' }.configureEach {
+    doLast {
+        copy {
+            from 'src/test/resources/gameteststructures'
+            into project.file(project.property('landTestDir')).toPath().resolve('gameteststructures').toFile()
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+mixin {
+    add sourceSets.main, "naruto_shinobi_nations.refmap.json"
+    config "naruto_shinobi_nations.mixins.json"
+}
+
+repositories {
+    flatDir { dir 'libs/dev' }
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content {
+            includeGroup 'software.bernie.geckolib'
+            includeGroup 'com.eliotlash.mclib'
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    implementation fg.deobf("software.bernie.geckolib:geckolib-forge-1.20.1:4.8.4")
+    implementation "com.eliotlash.mclib:mclib:20"
+    annotationProcessor "org.spongepowered:mixin:0.8.5:processor"
+    // Dev-only helper mods (JEI, Xaero, Jade) are not in the repository; drop their jars into libs/dev to use them in runClient.
+    if (file('libs/dev').exists()) {
+        runtimeOnly fg.deobf('local:jei-1.20.1-forge:15.20.0.132')
+        runtimeOnly fg.deobf('local:xaerominimap-forge-1.20.1:26.1.0')
+        runtimeOnly fg.deobf('local:xaeroworldmap-forge-1.20.1:1.41.2')
+        runtimeOnly fg.deobf('local:Jade-1.20.1-Forge:11.13.3')
+    }
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: minecraft_version_range,
+            forge_version: forge_version, forge_version_range: forge_version_range,
+            loader_version_range: loader_version_range,
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license, mod_version: mod_version,
+            mod_authors: mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title': mod_id,
+                'Specification-Vendor': mod_authors,
+                'Specification-Version': '1',
+                'Implementation-Title': project.name,
+                'Implementation-Version': project.jar.archiveVersion,
+                'Implementation-Vendor': mod_authors,
+                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xlint:-removal'   // 1.20.1 Forge APIs marked for removal in later versions; harmless here, they only filled the log red
+}
