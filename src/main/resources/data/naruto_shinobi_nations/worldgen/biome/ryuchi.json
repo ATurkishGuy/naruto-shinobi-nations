@@ -1,0 +1,67 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.6,
+  "downfall": 0.2,
+  "effects": {
+    "music": {
+      "sound": "naruto_shinobi_nations:music.sage_snake",
+      "min_delay": 1200,
+      "max_delay": 3600,
+      "replace_current_music": true
+    },
+    "sky_color": 2760250,
+    "fog_color": 4931420,
+    "water_color": 6195770,
+    "water_fog_color": 3033626,
+    "grass_color": 6974040,
+    "foliage_color": 5921354,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "ambient_sound": "minecraft:ambient.basalt_deltas.loop"
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:canyon",
+      "minecraft:cave_extra_underground"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "naruto_shinobi_nations:ryuchi_top",
+      "naruto_shinobi_nations:ryuchi_stone",
+      "naruto_shinobi_nations:ryuchi_mire_pool"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "naruto_shinobi_nations:ryuchi_skeleton",
+      "naruto_shinobi_nations:ryuchi_shed_skin",
+      "naruto_shinobi_nations:ryuchi_moss_patch",
+      "naruto_shinobi_nations:ryuchi_eyes",
+      "naruto_shinobi_nations:nature_stone"
+    ],
+    []
+  ]
+}

@@ -1,0 +1,57 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+version = '1.1.0'
+group = 'org.narutoshinobinations.story'
+
+base {
+    archivesName = 'naruto_shinobi_nations_story'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: rootProject.mapping_channel, version: rootProject.mapping_version
+}
+
+repositories {
+    maven {
+        name = 'GeckoLib'
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content {
+            includeGroup 'software.bernie.geckolib'
+            includeGroup 'com.eliotlash.mclib'
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${rootProject.minecraft_version}-${rootProject.forge_version}"
+    compileOnly files(rootProject.sourceSets.main.output)
+    implementation fg.deobf('software.bernie.geckolib:geckolib-forge-1.20.1:4.8.4')
+    implementation 'com.eliotlash.mclib:mclib:20'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xlint:-removal'   // harmless 1.20.1 removal warnings, kept out of the log
+}
+
+tasks.named('compileJava').configure {
+    dependsOn rootProject.tasks.named('classes')
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title': 'naruto_shinobi_nations_story',
+                'Specification-Vendor': 'Said',
+                'Specification-Version': '1',
+                'Implementation-Title': project.name,
+                'Implementation-Version': project.jar.archiveVersion,
+                'Implementation-Vendor': 'Said'
+        ])
+    }
+    finalizedBy 'reobfJar'
+}

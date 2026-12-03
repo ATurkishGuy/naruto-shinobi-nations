@@ -1,0 +1,23 @@
+{
+  "parent": "naruto_shinobi_nations:alchemy/first_pill",
+  "display": {
+    "icon": {
+      "item": "naruto_shinobi_nations:mutagen"
+    },
+    "title": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.mutation.title"
+    },
+    "description": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.mutation.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

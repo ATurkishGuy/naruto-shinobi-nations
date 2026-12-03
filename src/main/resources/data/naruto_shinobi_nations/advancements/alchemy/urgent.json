@@ -1,0 +1,23 @@
+{
+  "parent": "naruto_shinobi_nations:alchemy/order",
+  "display": {
+    "icon": {
+      "item": "naruto_shinobi_nations:antidote"
+    },
+    "title": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.urgent.title"
+    },
+    "description": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.urgent.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

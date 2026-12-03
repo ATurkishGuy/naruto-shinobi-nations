@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "naruto_shinobi_nations:three_color_pill"
+    },
+    "title": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.perfect.title"
+    },
+    "description": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.perfect.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "naruto_shinobi_nations:alchemy/balance"
+}

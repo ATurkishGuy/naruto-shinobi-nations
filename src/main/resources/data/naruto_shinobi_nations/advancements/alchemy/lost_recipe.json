@@ -1,0 +1,23 @@
+{
+  "parent": "naruto_shinobi_nations:alchemy/first_pill",
+  "display": {
+    "icon": {
+      "item": "naruto_shinobi_nations:lost_recipe_fragment"
+    },
+    "title": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.lost_recipe.title"
+    },
+    "description": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.lost_recipe.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

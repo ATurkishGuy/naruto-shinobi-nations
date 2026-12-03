@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:writable_book"
+    },
+    "title": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.server_first.title"
+    },
+    "description": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.server_first.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "naruto_shinobi_nations:alchemy/first_pill"
+}

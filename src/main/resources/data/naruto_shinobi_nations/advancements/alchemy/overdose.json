@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "title": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.overdose.title"
+    },
+    "description": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.overdose.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "naruto_shinobi_nations:alchemy/first_pill"
+}

@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.narutoshinobinations.mod.mixin",
+  "plugin": "org.narutoshinobinations.mod.mixin.NarutoShinobiNationsMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "naruto_shinobi_nations.refmap.json",
+  "mixins": ["RangedAttributeAccess", "NpcCombatLandingMixin", "JuubiOrbLivingAccess", "JuubiOrbInventoryMixin", "WorldDimensionsAccess", "WorldDimensionsCompleteMixin"],
+  "client": [
+    "client.PlayerAnimationMixin",
+    "client.JumpKneeModelPartMixin",
+    "client.JumpKneeArmorMixin",
+    "client.SwordWristMixin",
+    "client.HandSealArmRenderMixin",
+    "client.ClientPacketListenerMixin",
+    "client.JuubiOrbKeyboardMixin",
+    "client.CameraMixin",
+    "client.MouseHandlerMixin",
+    "client.LivingEntityRendererMixin",
+    "client.LevelRendererMixin",
+    "client.EmbeddiumWorldRendererMixin",
+    "client.BlockEntityRenderDispatcherMixin",
+    "client.MinecraftGlowMixin",
+    "client.BodySwapSkinMixin",
+    "client.SkinOverrideMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

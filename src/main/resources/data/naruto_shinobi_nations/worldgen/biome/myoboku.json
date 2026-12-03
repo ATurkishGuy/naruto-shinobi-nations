@@ -1,0 +1,70 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.8,
+  "downfall": 0.8,
+  "effects": {
+    "music": {
+      "sound": "naruto_shinobi_nations:music.sage_toad",
+      "min_delay": 1200,
+      "max_delay": 3600,
+      "replace_current_music": true
+    },
+    "sky_color": 12117705,
+    "fog_color": 14215328,
+    "water_color": 13146682,
+    "water_fog_color": 9069600,
+    "grass_color": 8375098,
+    "foliage_color": 8375098,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "monster": [],
+    "creature": [
+      {
+        "type": "minecraft:frog",
+        "weight": 12,
+        "minCount": 2,
+        "maxCount": 5
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "naruto_shinobi_nations:myoboku_stone",
+      "naruto_shinobi_nations:myoboku_oil_pool"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "naruto_shinobi_nations:myoboku_pillar",
+      "naruto_shinobi_nations:myoboku_statues",
+      "minecraft:patch_grass_forest",
+      "minecraft:flower_default",
+      "naruto_shinobi_nations:nature_stone"
+    ],
+    []
+  ]
+}

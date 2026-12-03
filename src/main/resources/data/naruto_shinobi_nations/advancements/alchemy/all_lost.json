@@ -1,0 +1,23 @@
+{
+  "parent": "naruto_shinobi_nations:alchemy/lost_recipe",
+  "display": {
+    "icon": {
+      "item": "naruto_shinobi_nations:rebirth_pill"
+    },
+    "title": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.all_lost.title"
+    },
+    "description": {
+      "translate": "advancements.naruto_shinobi_nations.alchemy.all_lost.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

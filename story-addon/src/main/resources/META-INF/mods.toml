@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="naruto_shinobi_nations_story"
+version="1.1.0"
+displayName="Naruto Shinobi Nations Story"
+authors="Said"
+description='''The story "Unutulan Shinobi" (The Forgotten Shinobi) for Naruto: Shinobi Nations: a shinobi wakes with no memory and a seal on their arm. Our own story, characters and music.'''
+
+[[dependencies.naruto_shinobi_nations_story]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.naruto_shinobi_nations_story]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.naruto_shinobi_nations_story]]
+modId="naruto_shinobi_nations"
+mandatory=true
+versionRange="[1.6.0,)"
+ordering="AFTER"
+side="BOTH"
