@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="sewish_parody_addon"
+version="1.0.0"
+displayName="Sewish Parody Clan Addon"
+authors="Said"
+description='''A completely fictional institutional-satire clan expansion for Naruto: Shinobi Nations.'''
+
+[[dependencies.sewish_parody_addon]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sewish_parody_addon]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sewish_parody_addon]]
+modId="naruto_shinobi_nations"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="BOTH"
