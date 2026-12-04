@@ -68,10 +68,7 @@ public final class StoryPlaces {
     static BlockPos pos(ServerPlayer player, String place) {
         ServerLevel level = level(player, place);
         if (level == null) return null;
-        if (place.equals("here")) {   // a few steps before the player
-            float yaw = player.getYRot() * ((float) Math.PI / 180F);
-            return StoryManager.World.surface(level, (int) (player.getX() - Math.sin(yaw) * 3), (int) (player.getZ() + Math.cos(yaw) * 3));
-        }
+        if (place.equals("here")) return before(player);
         if (place.startsWith("y_")) {
             int[] at = YANKI_AT.get(place);
             if (at == null) return null;
@@ -95,7 +92,7 @@ public final class StoryPlaces {
                 case "records" -> spot(level, w, place, frag, 24, 24, StoryPlaces::recordHut);
                 case "mio" -> {
                     ShinobiMapZones.Zone zone = StoryManager.zone(ShinobiVillage.fromKey(p[0]));
-                    yield zone == null ? null : StoryManager.World.surface(level, zone.horizontalCenter().getX(), zone.horizontalCenter().getZ());
+                    yield zone == null ? null : street(level, w, "heart_" + p[0], zone.horizontalCenter().getX(), zone.horizontalCenter().getZ());
                 }
                 default -> null;
             };
@@ -119,17 +116,23 @@ public final class StoryPlaces {
                     default -> cave.offset(3, 0, -10);
                 };
             }
-            case "camp", "camp_tent" -> {
+            case "camp", "camp_tent", "camp_child" -> {   // before the leaders' tent, mother and child side by side
                 BlockPos camp = w.camp(level);
-                yield place.equals("camp") ? camp : StoryManager.World.surface(level, camp.getX(), camp.getZ() - 7);
+                yield place.equals("camp") ? camp : StoryManager.World.surface(level, camp.getX() + (place.equals("camp_child") ? 1 : 0), camp.getZ() - 4);
             }
-            case "field" -> spot(level, w, place, w.camp(level), 70, 10, StoryPlaces::redPlain);   // the Red Plain, east of the shelter
+            case "field" -> {   // the Red Plain, east of the shelter: a plain, never a mountainside
+                BlockPos known = w.spots.get(place);
+                if (known != null) yield known;
+                BlockPos camp = w.camp(level), flat = StoryManager.World.clearing(level, camp.getX() + 70, camp.getZ() + 10, 16, camp);
+                yield flat == null ? spot(level, w, place, camp, 70, 10, StoryPlaces::redPlain) : spot(level, w, place, flat, 0, 0, StoryPlaces::redPlain);
+            }
             case "field_grave" -> spot(level, w, place, pos(player, "field"), -14, -12, StoryPlaces::massGrave);
             case "home" -> {   // the player's village (or the first one they walked to)
                 ShinobiVillage v = PlayerNinjaProgressData.village(player);
                 if (v == null) v = ShinobiVillage.fromKey(StoryManager.data(player).getString("Target"));
-                ShinobiMapZones.Zone zone = StoryManager.zone(v == null ? ShinobiVillage.LEAF : v);
-                yield StoryManager.World.surface(level, zone.horizontalCenter().getX(), zone.horizontalCenter().getZ());
+                if (v == null) v = ShinobiVillage.LEAF;
+                ShinobiMapZones.Zone zone = StoryManager.zone(v);
+                yield street(level, w, "heart_" + v.key(), zone.horizontalCenter().getX(), zone.horizontalCenter().getZ());
             }
             case "summit" -> StoryManager.World.get(player.getServer()).crossroads;   // the White Road's summit
             case "rec" -> {   // where the recruit being sought was last seen (StoryRecruits.start)
@@ -147,12 +150,62 @@ public final class StoryPlaces {
                     if (zone == null) yield null;
                     int n = vp.length > 2 ? Integer.parseInt(vp[2]) : 0;
                     double a = n * 2.1D;
-                    yield StoryManager.World.surface(level, zone.horizontalCenter().getX() + (int) (Math.cos(a) * (10 + n * 6)),
+                    BlockPos at = street(level, w, place, zone.horizontalCenter().getX() + (int) (Math.cos(a) * (10 + n * 6)),
                             zone.horizontalCenter().getZ() + (int) (Math.sin(a) * (10 + n * 6)));
+                    if (place.equals("vil_sand_1") && w.places.add("sand_well")) {   // the task "sand_well" is kept beside it
+                        well(level, at);
+                        w.setDirty();
+                    }
+                    yield at;
                 }
                 yield null;
             }
         };
+    }
+
+    /** A few steps before the player, on the floor the player stands on and in plain sight (never the roof or tree overhead). */
+    static BlockPos before(ServerPlayer player) {
+        ServerLevel level = player.serverLevel();
+        for (int turn : new int[]{0, 30, -30, 60, -60, 90, -90, 135, -135, 180}) {
+            double yaw = Math.toRadians(player.getYRot() + turn);
+            for (int dy : new int[]{0, 1, -1, 2, -2, 3, -3}) {
+                BlockPos at = BlockPos.containing(player.getX() - Math.sin(yaw) * 3, player.getY() + dy, player.getZ() + Math.cos(yaw) * 3);
+                if (level.getBlockState(at.below()).getCollisionShape(level, at.below()).isEmpty()
+                        || !level.getBlockState(at).getCollisionShape(level, at).isEmpty()
+                        || !level.getBlockState(at.above()).getCollisionShape(level, at.above()).isEmpty()) continue;
+                if (level.clip(new net.minecraft.world.level.ClipContext(player.getEyePosition(), net.minecraft.world.phys.Vec3.atCenterOf(at.above()),
+                        net.minecraft.world.level.ClipContext.Block.COLLIDER, net.minecraft.world.level.ClipContext.Fluid.NONE, player)).getType()
+                        == net.minecraft.world.phys.HitResult.Type.MISS) return at;
+            }
+        }
+        return player.blockPosition();
+    }
+
+    /** The street nearest to a point in a village: low, flat and dry, never a roof. Found once. */
+    static BlockPos street(ServerLevel level, StoryManager.World w, String name, int cx, int cz) {
+        BlockPos known = w.spots.get(name);
+        if (known != null) return known;
+        int reach = 48, size = reach * 2 + 7;   // the Mist's centre is one huge building
+        int[][] height = new int[size][size];
+        for (int x = 0; x < size; x++) for (int z = 0; z < size; z++) height[x][z] = StoryManager.World.surface(level, cx + x - size / 2, cz + z - size / 2).getY();
+        BlockPos best = StoryManager.World.surface(level, cx, cz);
+        double bestScore = Double.MAX_VALUE;
+        for (int x = 3; x < size - 3; x++) for (int z = 3; z < size - 3; z++) {
+            int y = height[x][z];
+            double score = y * 3 + Math.hypot(x - size / 2, z - size / 2);   // a roof is worse than a walk
+            if (score >= bestScore) continue;
+            boolean flat = true;
+            for (int dx = -3; flat && dx <= 3; dx++) for (int dz = -3; flat && dz <= 3; dz++) {
+                flat = Math.abs(height[x + dx][z + dz] - y) <= 1
+                        && level.getFluidState(new BlockPos(cx + x + dx - size / 2, height[x + dx][z + dz] - 1, cz + z + dz - size / 2)).isEmpty();
+            }
+            if (!flat) continue;
+            bestScore = score;
+            best = new BlockPos(cx + x - size / 2, y, cz + z - size / 2);
+        }
+        w.spots.put(name, best);
+        w.setDirty();
+        return best;
     }
 
     /** A spot at an offset from a shrine, on the ground, outside the walls; built once with its builder. */
@@ -235,6 +288,38 @@ public final class StoryPlaces {
         set(l, at.offset(-1, 0, -1), Blocks.SPRUCE_FENCE.defaultBlockState());
         set(l, at.offset(-1, 1, -1), Blocks.LANTERN.defaultBlockState());
         set(l, at.offset(1, 0, 1), Blocks.BARREL.defaultBlockState());
+    }
+
+    /** The Sand's old well, on the evenest ground a few steps from a spot: a ring of stone, a pulley under a roof, water jars. */
+    private static void well(ServerLevel l, BlockPos near) {
+        BlockPos best = null;
+        int bestScore = Integer.MAX_VALUE;
+        for (int r = 4; r <= 8; r++) for (int i = 0; i < 12; i++) {
+            BlockPos c = StoryManager.World.surface(l, near.getX() + (int) Math.round(Math.cos(i * Math.PI / 6) * r), near.getZ() + (int) Math.round(Math.sin(i * Math.PI / 6) * r));
+            int low = c.getY(), high = c.getY();
+            for (int dx = -1; dx <= 2; dx++) for (int dz = -1; dz <= 1; dz++) {
+                int y = StoryManager.World.surface(l, c.getX() + dx, c.getZ() + dz).getY();
+                low = Math.min(low, y);
+                high = Math.max(high, y);
+            }
+            int score = (high - low) * 4 + Math.abs(high - near.getY());
+            if (score < bestScore) {
+                bestScore = score;
+                best = c.atY(high);
+            }
+        }
+        for (int dx = -1; dx <= 2; dx++) for (int dz = -1; dz <= 1; dz++) {
+            for (int dy = 1; dy <= 8 && l.getBlockState(best.offset(dx, -dy, dz)).canBeReplaced(); dy++) set(l, best.offset(dx, -dy, dz), Blocks.SANDSTONE.defaultBlockState());
+        }
+        box(l, best, -1, 0, -1, 1, 0, 1, Blocks.STONE_BRICKS.defaultBlockState());
+        set(l, best, Blocks.WATER.defaultBlockState());
+        for (int dx = -1; dx <= 1; dx += 2) box(l, best, dx, 1, 0, dx, 2, 0, Blocks.SPRUCE_FENCE.defaultBlockState());
+        box(l, best, -1, 3, -1, 1, 3, 1, Blocks.SPRUCE_SLAB.defaultBlockState());
+        set(l, best.above(2), Blocks.GRINDSTONE.defaultBlockState().setValue(net.minecraft.world.level.block.GrindstoneBlock.FACE,
+                net.minecraft.world.level.block.state.properties.AttachFace.CEILING));   // the pulley
+        set(l, best.above(), Blocks.CHAIN.defaultBlockState());
+        set(l, best.offset(2, 0, 0), Blocks.DECORATED_POT.defaultBlockState());   // the Stone's two water jars
+        set(l, best.offset(2, 0, 1), Blocks.DECORATED_POT.defaultBlockState());
     }
 
     private static void recordHut(ServerLevel l, BlockPos at) {

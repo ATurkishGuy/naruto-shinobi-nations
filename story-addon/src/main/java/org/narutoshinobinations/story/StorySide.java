@@ -140,8 +140,13 @@ public final class StorySide {
         if (!player.getInventory().add(stack)) player.drop(stack, false);
     }
 
-    /** "side:start|c", "side:next|c" (StoryManager.run). */
+    /** "side:start|c", "side:next|c", "side:kenta" (the boy on the Red Plain) (StoryManager.run). */
     static void run(ServerPlayer player, String arg) {
+        if (arg.equals("kenta")) {
+            ShinobiVillage home = PlayerNinjaProgressData.village(player);
+            StoryQuest.run(player, "npc", "kenta|" + genin(home == null ? ShinobiVillage.LEAF : home).name() + "|here|who.pupil|still|");
+            return;
+        }
         String[] a = arg.split("\\|");
         Chain c = a.length > 1 ? get(a[1]) : null;
         if (c == null) return;
@@ -202,7 +207,7 @@ public final class StorySide {
         }
         CompoundTag pupil = tag(player, "pupil");
         ShinobiVillage home = PlayerNinjaProgressData.village(player);
-        if (!pupil.getBoolean("Born") && home != null && home == VillageBoundaryManager.villageAt(player.serverLevel(), player.blockPosition())) bringPupil(player, home);
+        if (!pupil.getBoolean("Born") && StoryManager.flag(player, "kenta_saved") && calm(player) && home != null && home == VillageBoundaryManager.villageAt(player.serverLevel(), player.blockPosition())) bringPupil(player, home);
     }
 
     /** Free play, a finished story, or the story past chapter 2. */
@@ -211,27 +216,36 @@ public final class StorySide {
                 || StoryPanel.chapter(StoryManager.stage(player)) >= 3;
     }
 
-    /** "Master!": a genin of his village runs up the first time he walks into it. */
-    private static void bringPupil(ServerPlayer player, ShinobiVillage home) {
-        ServerLevel level = player.serverLevel();
-        NarutoNpcEntity kid = ModEntities.NARUTO_NPC.get().create(level);
-        if (kid == null) return;
-        NarutoNpcVariant variant = switch (home) {
+    private static NarutoNpcVariant genin(ShinobiVillage home) {
+        return switch (home) {
             case SAND -> NarutoNpcVariant.SAND_GENIN;
             case MIST -> NarutoNpcVariant.MIST_GENIN;
             case CLOUD -> NarutoNpcVariant.CLOUD_GENIN;
             case STONE -> NarutoNpcVariant.STONE_GENIN;
             default -> NarutoNpcVariant.LEAF_GENIN;
         };
-        kid.setVariant(variant);
-        double ang = player.getYRot() * Math.PI / 180.0D;
-        BlockPos at = StoryManager.World.surface(level, (int) (player.getX() - Math.sin(ang) * 4), (int) (player.getZ() + Math.cos(ang) * 4));
+    }
+
+    /** No task of the story under way (waiting for a night is a pause): the pupil does not cut into a quest. */
+    static boolean calm(ServerPlayer player) {
+        String goal = StoryManager.data(player).getString(StoryQuest.GOAL);
+        return goal.isEmpty() || goal.startsWith("nextnight|");
+    }
+
+    /** The boy saved on the Red Plain (ch3_kenta) finds him at home, the first time he is there with nothing pressing to do. */
+    private static void bringPupil(ServerPlayer player, ShinobiVillage home) {
+        ServerLevel level = player.serverLevel();
+        NarutoNpcEntity kid = ModEntities.NARUTO_NPC.get().create(level);
+        if (kid == null) return;
+        kid.setVariant(genin(home));
+        BlockPos at = StoryPlaces.before(player);
         kid.moveTo(at.getX() + 0.5D, at.getY(), at.getZ() + 0.5D, player.getYRot() + 180.0F, 0.0F);
         kid.finalizeSpawn(level, level.getCurrentDifficultyAt(at), MobSpawnType.EVENT, null, null);
         kid.markManualSpawn();
         kid.setCustomName(Component.literal("Kenta"));
         kid.getPersistentData().putUUID(PUPIL, player.getUUID());
         level.addFreshEntity(kid);
+        kid.holdTalk(player, 1200);
         tag(player, "pupil").putBoolean("Born", true);
         StoryManager.play(player, "side_pupil_intro");
     }

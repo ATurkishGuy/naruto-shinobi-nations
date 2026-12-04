@@ -24,6 +24,7 @@ public final class StorySelfTestClient {
         DevSelfTestClient.ADDON_MODES.put("ruin", StorySelfTestClient::ruinStep);
         DevSelfTestClient.ADDON_MODES.put("romance", StorySelfTestClient::romanceStep);
         DevSelfTestClient.ADDON_MODES.put("rquests", StorySelfTestClient::questStep);
+        DevSelfTestClient.ADDON_MODES.put("places", StorySelfTestClient::placesStep);
         DevSelfTestClient.ADDON_MODES.put("ruin_sand", (st, mc, sv) -> {
             StorySelfTest.ruinVillage = org.narutoshinobinations.mod.ShinobiVillage.SAND;
             return ruinStep(st, mc, sv);
@@ -32,6 +33,33 @@ public final class StorySelfTestClient {
             StorySelfTest.ruinVillage = org.narutoshinobinations.mod.ShinobiVillage.STONE;
             return ruinStep(st, mc, sv);
         });
+    }
+
+    /** Mode "places": the mine camp, the Red Plain and the Sand's well as a player finds them; the pupil only at a calm moment. */
+    private static int placesStep(int stage, Minecraft mc, MinecraftServer server) {
+        mc.setScreen(null);
+        switch (stage) {
+            case 1000 -> { server.execute(() -> StorySelfTest.romance(server)); DevSelfTestClient.waitTicks(200); }
+            case 1001 -> {
+                server.execute(() -> {
+                    StorySelfTest.npc(server, "emi|MEIHA_SUZUKAZE|camp_tent|who.emi|still|");
+                    StorySelfTest.npc(server, "nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|");
+                    StorySelfTest.npc(server, "ut_sand_well|SAND_CHUNIN|vil_sand_1|who.ut@sand_chunin@sand_well|still|");
+                    StorySelfTest.view(server, "camp", 0, 5, 18);
+                });
+                DevSelfTestClient.waitTicks(200);
+            }
+            case 1002 -> { DevSelfTestClient.shot("places_camp"); server.execute(() -> { StorySelfTest.count(server, "emi"); StorySelfTest.view(server, "camp", 0, 0, 3); }); DevSelfTestClient.waitTicks(60); }
+            case 1003 -> { DevSelfTestClient.shot("places_camp_near"); server.execute(() -> StorySelfTest.view(server, "field", 0, 6, 18)); DevSelfTestClient.waitTicks(200); }
+            case 1004 -> { DevSelfTestClient.shot("places_field"); server.execute(() -> { StorySelfTest.view(server, "field", 0, 0, 5); StorySelfTest.play(server, "ch3_kenta"); }); DevSelfTestClient.waitTicks(60); }
+            case 1005 -> { DevSelfTestClient.shot("places_kenta"); server.execute(() -> { StorySelfTest.count(server, "kenta"); StorySelfTest.answer(server, "ch3_kenta", ""); StorySelfTest.scene(server, "after the rescue"); StorySelfTest.view(server, "vil_sand_1", 10, 8, 10); }); DevSelfTestClient.waitTicks(300); }
+            case 1006 -> { DevSelfTestClient.shot("places_well"); server.execute(() -> { StorySelfTest.count(server, "ut_sand_well"); StorySelfTest.view(server, "vil_mist_2", 0, 8, 10); }); DevSelfTestClient.waitTicks(200); }
+            case 1007 -> { DevSelfTestClient.shot("places_mist"); server.execute(() -> { StorySelfTest.streets(server); StorySelfTest.pupil(server, "reach|field|18|ch3_field"); }); DevSelfTestClient.waitTicks(200); }
+            case 1008 -> { server.execute(() -> { StorySelfTest.scene(server, "on a quest"); StorySelfTest.pupil(server, ""); }); DevSelfTestClient.waitTicks(100); }
+            case 1009 -> { server.execute(() -> StorySelfTest.scene(server, "calm")); DevSelfTestClient.shot("places_pupil"); DevSelfTestClient.waitTicks(20); }
+            default -> { return 140; }
+        }
+        return stage + 1;
     }
 
     /** Mode "rquests": Konan's rain meeting (not before the rain, then in it) and Sakura's journey to a land in bloom. */

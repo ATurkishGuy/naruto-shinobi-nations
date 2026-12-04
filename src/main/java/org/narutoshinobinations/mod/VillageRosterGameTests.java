@@ -245,6 +245,10 @@ public final class VillageRosterGameTests {
         boolean moving = npc.getNavigation().moveTo(goal.getX() + 0.5, goal.getY(), goal.getZ() + 0.5, 1.0);
         String diag = " moving=" + moving + " path=" + npc.getNavigation().getPath() + " target=" + npc.getNavigation().getTargetPos() + " done=" + npc.getNavigation().isDone();
         double before = Math.sqrt(npc.distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(goal)));
+        npc.setNoAi(true);
+        for (int i = 0; i < 8; i++) npc.tickStuckRecoveryForTest();
+        h.assertTrue(Math.abs(before - Math.sqrt(npc.distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(goal)))) < 0.01, "Made to stand still: it stays");
+        npc.setNoAi(false);
         for (int i = 0; i < 8; i++) npc.tickStuckRecoveryForTest();   // 8 seconds of checks with no progress
         double after = Math.sqrt(npc.distanceToSqr(net.minecraft.world.phys.Vec3.atCenterOf(goal)));
         h.assertTrue(after < before - 10, "Past the wall, well on its way: " + before + " -> " + after + diag);

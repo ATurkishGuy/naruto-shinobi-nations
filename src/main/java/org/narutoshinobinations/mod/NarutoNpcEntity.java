@@ -1610,7 +1610,7 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
     }
 
     private void tickStuckRecovery() {
-        if (!(level() instanceof ServerLevel serverLevel)) return;
+        if (!(level() instanceof ServerLevel serverLevel) || isNoAi()) return;   // one made to stand still is not stuck
         if (stuckTeleportCooldown > 0) stuckTeleportCooldown = Math.max(0, stuckTeleportCooldown - 20);
         // where it is trying to get to: its path's end, or its target; a path that gave up at a wall still counts
         long now = serverLevel.getGameTime();
@@ -1977,7 +1977,7 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
     }
 
     private void tickTravelBlink() {
-        if (!(level() instanceof ServerLevel level) || travelGoal == null) return;
+        if (!(level() instanceof ServerLevel level) || travelGoal == null || isNoAi()) return;
         long now = level.getGameTime();
         if (now - travelNoted > 60 || isSleeping()) {
             travelGoal = null; // no longer going there

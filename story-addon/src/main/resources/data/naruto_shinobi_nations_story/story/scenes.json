@@ -2301,7 +2301,7 @@
   "next": "",
   "do": [
    "npc:emi|MEIHA_SUZUKAZE|camp_tent|who.emi|still|",
-   "npc:nanami|MOEGI_KAZAMATSURI|camp_tent|who.nanami|still|"
+   "npc:nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|"
   ],
   "after": [
    "talk:emi|ch3_emi",
@@ -2593,11 +2593,44 @@
   "do": [],
   "after": [
    "wave:looter|ROGUE_NINJA|3|2||who.looter",
-   "goal:clear|looter|ch3_kenji",
+   "goal:clear|looter|ch3_kenta",
    "objective:fight"
   ],
   "mode": "normal",
   "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_kenta": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3_kenta.1",
+    "cut": false
+   },
+   {
+    "who": "pupil",
+    "key": "story.ch3_kenta.2",
+    "cut": false
+   },
+   {
+    "who": "pupil",
+    "key": "story.ch3_kenta.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "side:kenta",
+   "flag:kenta_saved"
+  ],
+  "after": [
+   "gone:kenta",
+   "play:ch3_kenji"
+  ],
+  "mode": "normal",
+  "music": "grief",
   "timer": 0,
   "default": ""
  },
@@ -4379,7 +4412,7 @@
      "light:1",
      "flag:letter_given",
      "npc:emi|MEIHA_SUZUKAZE|camp_tent|who.emi|still|",
-     "npc:nanami|MOEGI_KAZAMATSURI|camp_tent|who.nanami|still|",
+     "npc:nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|",
      "goal:reach|camp_tent|5|ch4_emi",
      "objective:ch4_emi"
     ],

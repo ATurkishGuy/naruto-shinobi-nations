@@ -211,7 +211,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "Gods... I'll see to the wounded. You look around, %name%. Someone may need you."),
         L(W, "Şu çadırın önündeki kadına bak. Kızıyla birlikte yolu gözlüyor. Git, konuş onunla.",
           "Look at the woman in front of that tent. She and her daughter are watching the road. Go, talk to her."),
-    ], music="grief", do=["npc:emi|MEIHA_SUZUKAZE|camp_tent|who.emi|still|", "npc:nanami|MOEGI_KAZAMATSURI|camp_tent|who.nanami|still|"],
+    ], music="grief", do=["npc:emi|MEIHA_SUZUKAZE|camp_tent|who.emi|still|", "npc:nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|"],
         after=["talk:emi|ch3_emi", "goal:reach|camp_tent|4|ch3_emi", "objective:ch3_emi"])
     scene("ch3_emi", [
         L("emi", "Bir haber mi getirdin? ...Hayır. Kimse haber getirmiyor zaten.", "Have you brought news? ...No. No one ever brings news."),
@@ -246,7 +246,14 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(N, "Ovanın kenarındaki büyük toprak yığınında birileri kazıyor. Ölülerin dişlerindeki altını, parmaklarındaki yüzükleri arıyorlar.",
           "Someone is digging in the great mound of earth at the plain's edge. They're after the gold in the dead's teeth, the rings on their fingers."),
         L("looter", "Ölüler kimseye bir şey vermez! Biz alalım bari! Kes sesini ve git!", "The dead give nothing to anyone! We may as well take it! Shut up and go!"),
-    ], music="tension", after=["wave:looter|ROGUE_NINJA|3|2||who.looter", "goal:clear|looter|ch3_kenji", "objective:fight"])
+    ], music="tension", after=["wave:looter|ROGUE_NINJA|3|2||who.looter", "goal:clear|looter|ch3_kenta", "objective:fight"])
+    scene("ch3_kenta", [   # the boy who asks to be taught later, at home (StorySide): he has a reason to
+        L(N, "Yağmacıların kazdığı çukurun yanında elleri bağlı bir çocuk oturuyor. Alnında genin bandı var. İplerini çözüyorsun.",
+          "By the pit the looters dug sits a boy with his hands tied. He wears a genin's headband. You undo the ropes."),
+        L("pupil", "Teşekkür ederim... Ben Kenta. Abim bu yığında yatıyor. Mezarını kazmasınlar diye tek başıma geldim. Üçüne birden gücüm yetmedi.",
+          "Thank you... I'm Kenta. My brother lies in this mound. I came alone so they wouldn't dig up his grave. I was no match for three."),
+        L("pupil", "Köye dönmem lazım, annem merak eder. Bunu hiç unutmayacağım.", "I have to get back to the village, my mother will worry. I'll never forget this."),
+    ], music="grief", do=["side:kenta", "flag:kenta_saved"], after=["gone:kenta", "play:ch3_kenji"])
     scene("ch3_kenji", [
         L(N, "Yağmacılar kaçıyor. Toprak yığınının arkasından küreğine dayanmış yaşlı bir adam çıkıyor.",
           "The looters flee. From behind the mound an old man comes out, leaning on his shovel."),
@@ -616,7 +623,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "What will you do? Will you take it? Will she take this letter from the hand of the man who killed her husband?"),
     ], music="grief", choices=[
         C("deliver", "Mektubu Emi'ye götür.", "Take the letter to Emi.", remember=True,
-          do=["light:1", "flag:letter_given", "npc:emi|MEIHA_SUZUKAZE|camp_tent|who.emi|still|", "npc:nanami|MOEGI_KAZAMATSURI|camp_tent|who.nanami|still|",
+          do=["light:1", "flag:letter_given", "npc:emi|MEIHA_SUZUKAZE|camp_tent|who.emi|still|", "npc:nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|",
               "goal:reach|camp_tent|5|ch4_emi", "objective:ch4_emi"]),
         C("keep", "Mektubu yeniden masaya, kendi mektubunun yanına bırak.", "Lay the letter back on the table, beside your own.", next="ch4_keep", do=["shadow:1", "flag:letter_kept"], remember=True),
     ])

@@ -4,6 +4,7 @@ import org.narutoshinobinations.mod.*;
 
 import com.mojang.authlib.GameProfile;
 import java.util.UUID;
+import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.world.phys.Vec3;
@@ -310,6 +311,20 @@ public final class StoryGameTests {
     }
 
     @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void theyComeInTheRoomNotOnTheRoof(GameTestHelper h) {
+        for (int x = 0; x <= 8; x++) for (int z = 0; z <= 8; z++) {
+            h.setBlock(new BlockPos(x, 1, z), net.minecraft.world.level.block.Blocks.STONE);
+            for (int y = 2; y <= 4; y++) h.setBlock(new BlockPos(x, y, z), net.minecraft.world.level.block.Blocks.AIR);
+            h.setBlock(new BlockPos(x, 5, z), net.minecraft.world.level.block.Blocks.STONE);
+        }
+        FakePlayer player = player(h, "Cati");
+        player.moveTo(h.absoluteVec(new net.minecraft.world.phys.Vec3(4.5, 2, 4.5)));
+        BlockPos at = StoryPlaces.before(player);
+        h.assertTrue(at.getY() == player.blockPosition().getY() && !at.equals(player.blockPosition()), "On the player's own floor: " + at);
+        h.succeed();
+    }
+
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
     public static void aWaitCountsOnlyAtItsPlace(GameTestHelper h) {
         FakePlayer player = player(h, "Bekle");
         StoryManager.data(player).putInt("Mode", StoryManager.STORY);
@@ -321,6 +336,19 @@ public final class StoryGameTests {
         h.assertTrue(StoryManager.data(player).getInt("GoalStep") == 10, "A wait with no place counts anywhere (as before)");
         h.succeed();
     }
+
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void thePupilWaitsForACalmMoment(GameTestHelper h) {
+        FakePlayer player = player(h, "Sakin");
+        StoryManager.data(player).putString(StoryQuest.GOAL, "reach|field|18|ch3_field");
+        h.assertTrue(!StorySide.calm(player), "On the way to the Red Plain: not now");
+        StoryManager.data(player).putString(StoryQuest.GOAL, "nextnight|ch5_night");
+        h.assertTrue(StorySide.calm(player), "Waiting for the night: time for him");
+        StoryManager.data(player).remove(StoryQuest.GOAL);
+        h.assertTrue(StorySide.calm(player), "No task: time for him");
+        h.succeed();
+    }
+
     @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
     public static void whoRefusedCanBeBoughtWithRyo(GameTestHelper h) {
         FakePlayer player = player(h, "Ryo");

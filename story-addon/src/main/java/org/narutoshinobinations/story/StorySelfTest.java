@@ -554,6 +554,51 @@ public final class StorySelfTest {
         say(player, "romance: ch5, goal " + StoryQuest.target(player));
     }
 
+    /** Mode "places": stands off a story place, looking at it. */
+    public static void view(MinecraftServer server, String place, int dx, int dy, int dz) {
+        ServerPlayer player = p(server);
+        StoryManager.data(player).remove("Scene");
+        StoryPlaces.teleport(player, place);
+        BlockPos at = StoryPlaces.pos(player, place);
+        player.getAbilities().mayfly = player.getAbilities().flying = true;
+        player.onUpdateAbilities();
+        float yaw = (float) Math.toDegrees(Math.atan2(dx, -dz));
+        player.teleportTo(player.serverLevel(), at.getX() + dx + 0.5, at.getY() + dy, at.getZ() + dz + 0.5, yaw, (float) Math.toDegrees(Math.atan2(dy, Math.hypot(dx, dz))));
+        say(player, "view " + place + " " + at);
+    }
+
+    /** A scene's own npc action, from wherever the player is (the one waiting may be a village away). */
+    public static void npc(MinecraftServer server, String arg) {
+        StoryQuest.run(p(server), "npc", arg);
+    }
+
+    public static void count(MinecraftServer server, String tag) {
+        say(p(server), "npc " + tag + " near: " + StoryManager.tagged(p(server), tag, 64).stream().map(n -> n.blockPosition().toShortString()).toList());
+    }
+
+    /** Every village's task spots, with the roof or ground height over the point they were looked for from. */
+    public static void streets(MinecraftServer server) {
+        for (ShinobiVillage v : ShinobiVillage.values()) for (int n = 1; n <= 3; n++) {
+            BlockPos at = StoryPlaces.pos(p(server), "vil_" + v.key() + "_" + n);
+            if (at != null) say(p(server), "street vil_" + v.key() + "_" + n + " " + at.toShortString() + ", village centre height "
+                    + StoryManager.World.surface(StoryPlaces.level(p(server), "home"), StoryManager.zone(v).horizontalCenter().getX(), StoryManager.zone(v).horizontalCenter().getZ()).getY());
+        }
+    }
+
+    /** At home with this goal ("" none): does the pupil come? */
+    public static void pupil(MinecraftServer server, String goal) {
+        ServerPlayer player = p(server);
+        PlayerNinjaProgressData.setVillage(player, ShinobiVillage.LEAF);
+        StoryManager.data(player).remove("Scene");
+        if (goal.isEmpty()) StoryManager.data(player).remove(StoryQuest.GOAL);
+        else StoryManager.data(player).putString(StoryQuest.GOAL, goal);
+        StoryPlaces.teleport(player, "home");
+    }
+
+    public static void scene(MinecraftServer server, String what) {
+        say(p(server), what + ": scene '" + StoryManager.data(p(server)).getString("Scene") + "', pupil born " + StorySide.tag(p(server), "pupil").getBoolean("Born"));
+    }
+
     /** Sakura, his girlfriend, three steps before him. */
     public static void sakura(MinecraftServer server) {
         ServerPlayer player = p(server);

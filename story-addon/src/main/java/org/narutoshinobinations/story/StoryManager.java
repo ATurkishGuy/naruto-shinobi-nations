@@ -970,19 +970,25 @@ public final class StoryManager {
         /** The Seven Shadows' camp: an old mine camp north of the cave, built the first time it is needed. */
         BlockPos camp(ServerLevel level) {
             if (camp != null) return camp;
-            BlockPos spot = null;
-            for (int r = 0; r < 40 && spot == null; r++) {   // rings outward from a point north of the cave
-                for (int i = 0; i < Math.max(1, r * 6) && spot == null; i++) {
-                    double a = Math.PI * 2 * i / Math.max(1, r * 6);
-                    int x = cave.getX() + (int) (Math.cos(a) * r * 16), z = cave.getZ() - 260 + (int) (Math.sin(a) * r * 16);
-                    if (campFits(level, x, z)) spot = surface(level, x, z);
-                }
-            }
+            BlockPos spot = clearing(level, cave.getX(), cave.getZ() - 260, 40, null);
             if (spot == null) spot = surface(level, cave.getX(), cave.getZ() - 60);   // nowhere ideal: near the cave, on its dry land
             buildCamp(level, spot);
             camp = spot;
             setDirty();
             return camp;
+        }
+
+        /** The flat clearing nearest to a point, in rings outward (not within 45 blocks of "apart"); null when there is none. */
+        static BlockPos clearing(ServerLevel level, int cx, int cz, int rings, BlockPos apart) {
+            for (int r = 0; r < rings; r++) {
+                for (int i = 0; i < Math.max(1, r * 6); i++) {
+                    double a = Math.PI * 2 * i / Math.max(1, r * 6);
+                    int x = cx + (int) (Math.cos(a) * r * 16), z = cz + (int) (Math.sin(a) * r * 16);
+                    if (apart != null && Math.hypot(x - apart.getX(), z - apart.getZ()) < 45) continue;
+                    if (campFits(level, x, z)) return surface(level, x, z);
+                }
+            }
+            return null;
         }
 
         /** A camp needs a dry, nearly flat clearing about thirty blocks across, away from villages and water. */
@@ -1000,33 +1006,31 @@ public final class StoryManager {
             return true;
         }
 
-        /** Each piece stands on the ground right under it; any gap below is filled with earth, so nothing floats. */
-        private static BlockPos ground(ServerLevel level, BlockPos near) {
-            BlockPos top = surface(level, near.getX(), near.getZ());
-            for (int y = 1; y <= 6 && level.getBlockState(top.below(y)).canBeReplaced(); y++) level.setBlock(top.below(y), Blocks.DIRT.defaultBlockState(), 2);
-            return top;
-        }
-
+        /** The camp on trodden earth levelled to c, so the tents stand straight and no tall grass hides them. */
         private static void buildCamp(ServerLevel level, BlockPos c) {
-            for (int[] t : new int[][]{{-6, -7}, {6, -7}, {-7, 4}, {7, 4}, {0, -7}}) {   // tents of grey wool, the middle one the leaders'
-                for (int dx = -2; dx <= 2; dx++) for (int dz = -2; dz <= 2; dz++) {
-                    BlockPos at = ground(level, c.offset(t[0] + dx, 0, t[1] + dz));
-                    level.setBlock(at.below(), Blocks.COARSE_DIRT.defaultBlockState(), 2);
-                    int h = 2 - Math.abs(dx);
-                    for (int dy = 0; dy <= h; dy++) {
-                        boolean shell = dy == h || Math.abs(dz) == 2;
-                        level.setBlock(at.above(dy), shell && !(dz == 2 && dx == 0) ? Blocks.GRAY_WOOL.defaultBlockState() : Blocks.AIR.defaultBlockState(), 2);
-                    }
+            BlockState air = Blocks.AIR.defaultBlockState();
+            for (int dx = -13; dx <= 13; dx++) for (int dz = -12; dz <= 12; dz++) {
+                for (int dy = 0; dy <= 12; dy++) if (!level.getBlockState(c.offset(dx, dy, dz)).isAir()) level.setBlock(c.offset(dx, dy, dz), air, 2);
+                level.setBlock(c.offset(dx, -1, dz), (level.random.nextInt(4) == 0 ? Blocks.GRAVEL : Blocks.COARSE_DIRT).defaultBlockState(), 2);
+                for (int dy = 2; dy <= 8 && level.getBlockState(c.offset(dx, -dy, dz)).canBeReplaced(); dy++) level.setBlock(c.offset(dx, -dy, dz), Blocks.DIRT.defaultBlockState(), 2);
+            }
+            for (int[] t : new int[][]{{-9, -8}, {9, -8}, {-9, 4}, {9, 4}, {0, -8}}) {   // tents of grey wool open to the south, the middle one the leaders'
+                for (int dx = -3; dx <= 3; dx++) for (int dz = -2; dz <= 2; dz++) {
+                    int h = 3 - Math.abs(dx);
+                    for (int dy = dz == -2 ? 0 : h; dy <= h; dy++) level.setBlock(c.offset(t[0] + dx, dy, t[1] + dz), Blocks.GRAY_WOOL.defaultBlockState(), 2);
                 }
             }
-            level.setBlock(ground(level, c.offset(0, 0, -7)), Blocks.CARTOGRAPHY_TABLE.defaultBlockState(), 2);   // the map of the five lights
-            level.setBlock(ground(level, c), Blocks.CAMPFIRE.defaultBlockState().setValue(net.minecraft.world.level.block.CampfireBlock.LIT, false), 2);
-            for (int i = 0; i < 6; i++) {
-                double a = Math.PI * 2 * i / 6;
-                level.setBlock(ground(level, c.offset((int) (Math.cos(a) * 11), 0, (int) (Math.sin(a) * 11))), Blocks.RAIL.defaultBlockState(), 2);
+            level.setBlock(c.offset(0, 0, -9), Blocks.CARTOGRAPHY_TABLE.defaultBlockState(), 2);   // the map of the five lights
+            for (int x : new int[]{0, -9, 9}) {   // dead fires
+                level.setBlock(c.offset(x, 0, x == 0 ? 0 : -3), Blocks.CAMPFIRE.defaultBlockState().setValue(net.minecraft.world.level.block.CampfireBlock.LIT, false), 2);
             }
-            level.setBlock(ground(level, c.offset(10, 0, -2)), Blocks.CHEST.defaultBlockState(), 2);
-            level.setBlock(ground(level, c.offset(-10, 0, 2)), Blocks.IRON_ORE.defaultBlockState(), 2);
+            for (int dx = -13; dx <= 13; dx++) {   // the mine's old track, pieces of it gone
+                if (Math.floorMod(dx, 6) != 0) level.setBlock(c.offset(dx, 0, 9), Blocks.RAIL.defaultBlockState().setValue(
+                        net.minecraft.world.level.block.RailBlock.SHAPE, net.minecraft.world.level.block.state.properties.RailShape.EAST_WEST), 2);
+            }
+            level.setBlock(c.offset(12, 0, -2), Blocks.CHEST.defaultBlockState(), 2);
+            for (int dy = 0; dy <= 1; dy++) level.setBlock(c.offset(-12, dy, 11), Blocks.IRON_ORE.defaultBlockState(), 2);
+            level.setBlock(c.offset(-11, 0, 11), Blocks.IRON_ORE.defaultBlockState(), 2);
         }
 
         /** Where each village's piece lies: outside its walls, toward the place its Kage names. */
