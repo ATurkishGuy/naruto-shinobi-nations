@@ -19,6 +19,7 @@ public final class StorySelfTestClient {
     @SubscribeEvent
     public static void setup(FMLClientSetupEvent event) {
         DevSelfTestClient.ADDON_MODES.put("story", StorySelfTestClient::step);
+        DevSelfTestClient.ADDON_MODES.put("playthrough", StorySelfTestClient::playthroughStep);
         DevSelfTestClient.ADDON_MODES.put("story5", StorySelfTestClient::step5);
         DevSelfTestClient.ADDON_MODES.put("ruin", StorySelfTestClient::ruinStep);
         DevSelfTestClient.ADDON_MODES.put("romance", StorySelfTestClient::romanceStep);
@@ -203,6 +204,63 @@ public final class StorySelfTestClient {
         }
     }
 
+    private static int playthroughShots;
+    private static int playthroughTraceTick;
+    private static volatile boolean playthroughEnded;
+    private static boolean playthroughActive;
+
+    /** The full continuous story run: the existing chapters 0-4 sequence, then chapters 5-6 on the same character. */
+    private static int playthroughStep(int stage, Minecraft mc, MinecraftServer server) {
+        playthroughActive = true;
+        if (stage == 1000) server.execute(() -> StorySelfTest.preparePlaythrough(server));
+        server.execute(() -> {
+            StorySelfTest.tracePlaythrough(server);
+            playthroughEnded = StorySelfTest.isPlaythroughEnded(server);
+        });
+        if (StorySelfTest.consumePlaythroughTraceChanged()) DevSelfTestClient.shot(String.format(java.util.Locale.ROOT, "play_%03d", playthroughShots++));
+        if (playthroughEnded) {
+            mc.setScreen(null);
+            return 140;
+        }
+        if (stage == 1300) {
+            if (playthroughEnded) return 140;
+            server.execute(() -> {
+                StorySelfTest.tracePlaythrough(server);
+                if (!StorySelfTest.isPlaythroughEnded(server)) {
+                    if (StorySelfTest.isPlaythroughWhiteRoad(server)) StorySelfTest.playthroughWhiteRoadStep(server);
+                    else if (!StorySelfTest.playthroughAutoStep(server)) server.overworld().setDayTime(server.overworld().getDayTime() + 1000);
+                }
+                StorySelfTest.tracePlaythrough(server);
+                playthroughEnded = StorySelfTest.isPlaythroughEnded(server);
+            });
+            DevSelfTestClient.waitTicks(80);
+            if (StorySelfTest.consumePlaythroughTraceChanged()) DevSelfTestClient.shot(String.format(java.util.Locale.ROOT, "play_%03d", playthroughShots++));
+            return 1300;
+        }
+        if (stage >= 1201) {
+            mc.setScreen(null);
+            server.execute(() -> {
+                if (!StorySelfTest.isPlaythroughEnded(server)) {
+                    if (StorySelfTest.isPlaythroughWhiteRoad(server)) StorySelfTest.playthroughWhiteRoadStep(server);
+                    else if (!StorySelfTest.playthroughAutoStep(server)) server.overworld().setDayTime(server.overworld().getDayTime() + 1000);
+                }
+                StorySelfTest.tracePlaythrough(server);
+                playthroughEnded = StorySelfTest.isPlaythroughEnded(server);
+            });
+            DevSelfTestClient.waitTicks(80);
+            if (StorySelfTest.consumePlaythroughTraceChanged()) DevSelfTestClient.shot(String.format(java.util.Locale.ROOT, "play_%03d", playthroughShots++));
+            return 1300;
+        }
+        int next = step(stage, mc, server);
+        if (next == 140 && stage >= 1100) {
+            mc.setScreen(null);
+            server.execute(() -> StorySelfTest.continuePlaythrough(server));
+            DevSelfTestClient.waitTicks(100);
+            return 1201; // first capture of chapter 5; the existing first step resets the story and is intentionally skipped
+        }
+        return next;
+    }
+
     /** One step of chapters 3-4: a picture (taken first, if named), what the server does, and how long to wait after. */
     private record Step(String shot, java.util.function.Consumer<MinecraftServer> act, int ticks) {
     }
@@ -249,6 +307,17 @@ public final class StorySelfTestClient {
             s(null, sv -> StorySelfTest.answerAny(sv, ""), 40),
             s("story_ch3_watcher", sv -> StorySelfTest.strike(sv, "watcher_f"), 40),
             s("story_ch3_kneel", sv -> StorySelfTest.answerAny(sv, "go"), 30),
+            s(null, sv -> StorySelfTest.go(sv, "field"), 100),
+            s("story_ch3_field", sv -> StorySelfTest.answerAny(sv, ""), 40),
+            s("story_ch3_field_fight", sv -> StorySelfTest.strike(sv, "looter"), 60),
+            s("story_ch3_kenji", sv -> StorySelfTest.answerAny(sv, ""), 40),
+            s(null, sv -> StorySelfTest.time(sv, 15000), 60),
+            s("story_ch3_shiro", sv -> StorySelfTest.answerAny(sv, ""), 40),
+            s("story_ch3_shiro_fight", sv -> StorySelfTest.strike(sv, "shiro"), 60),
+            s(null, sv -> StorySelfTest.go(sv, "camp_tent"), 100),
+            s("story_ch3_return", sv -> StorySelfTest.answerAny(sv, ""), 50),
+            s(null, sv -> StorySelfTest.answerAny(sv, ""), 40),
+            s(null, sv -> StorySelfTest.answerAny(sv, ""), 40),
             // chapter 4: the cave's room, the mirror, Yankı
             s(null, sv -> StorySelfTest.answerAny(sv, ""), 20),
             s(null, sv -> StorySelfTest.go(sv, "cave_room"), 80),
@@ -316,7 +385,9 @@ public final class StorySelfTestClient {
         if ("story_y1_morning".equals(step.shot())) mc.options.setCameraType(net.minecraft.client.CameraType.THIRD_PERSON_FRONT);   // the old face
         if ("story_y1_sayo".equals(step.shot())) mc.options.setCameraType(net.minecraft.client.CameraType.FIRST_PERSON);
         mc.setScreen(null);
-        server.execute(() -> step.act().accept(server));
+        server.execute(() -> {
+            if (!playthroughActive || !StorySelfTest.playthroughAutoStep(server)) step.act().accept(server);
+        });
         DevSelfTestClient.waitTicks(step.ticks());
         return stage + 1;
     }
@@ -453,7 +524,9 @@ public final class StorySelfTestClient {
         Step5 step = RUIN[i];
         if (step.shot() != null) DevSelfTestClient.shot(StorySelfTest.ruinVillage.key() + "_" + step.shot());
         mc.setScreen(null);
-        server.execute(() -> step.act().accept(server));
+        server.execute(() -> {
+            if (!playthroughActive || !StorySelfTest.playthroughAutoStep(server)) step.act().accept(server);
+        });
         DevSelfTestClient.waitTicks(step.ticks());
         return stage + 1;
     }
@@ -471,11 +544,18 @@ public final class StorySelfTestClient {
         if (step.cam() != null) mc.options.setCameraType(step.cam());
         if (!step.keep()) mc.setScreen(null);
         if (step.act() == PANEL) {
-            StoryPanelScreen.send("open");
+            if (playthroughActive) server.execute(() -> {
+                if (StorySelfTest.isPlaythroughWhiteRoad(server)) StorySelfTest.playthroughWhiteRoadStep(server);
+                else StoryPanelScreen.send("open");
+            });
+            else StoryPanelScreen.send("open");
             DevSelfTestClient.waitTicks(step.ticks());
             return stage + 1;
         }
-        server.execute(() -> step.act().accept(server));
+        server.execute(() -> {
+            if (playthroughActive && StorySelfTest.isPlaythroughWhiteRoad(server)) StorySelfTest.playthroughWhiteRoadStep(server);
+            else if (!playthroughActive || !StorySelfTest.playthroughAutoStep(server)) step.act().accept(server);
+        });
         DevSelfTestClient.waitTicks(step.ticks());
         return stage + 1;
     }

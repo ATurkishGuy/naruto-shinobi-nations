@@ -179,6 +179,7 @@ public final class StorySide {
 
     static void tick(ServerPlayer player) {
         if (!StoryManager.data(player).getString("Scene").isEmpty() || !ShinobiDimensions.isShinobiWorld(player.level())) return;
+        if (!settled(player)) return;   // errands and the pupil wait until the story has given him a place (not on the road to Konoha)
         for (Chain c : ALL) {   // a marked place reached: the find is done where he stands
             CompoundTag t = tag(player, c.id);
             int q = t.getInt("Q");
@@ -202,6 +203,12 @@ public final class StorySide {
         CompoundTag pupil = tag(player, "pupil");
         ShinobiVillage home = PlayerNinjaProgressData.village(player);
         if (!pupil.getBoolean("Born") && home != null && home == VillageBoundaryManager.villageAt(player.serverLevel(), player.blockPosition())) bringPupil(player, home);
+    }
+
+    /** Free play, a finished story, or the story past chapter 2. */
+    static boolean settled(ServerPlayer player) {
+        return StoryManager.mode(player) != StoryManager.STORY || !StoryManager.data(player).getString("Ended").isEmpty()
+                || StoryPanel.chapter(StoryManager.stage(player)) >= 3;
     }
 
     /** "Master!": a genin of his village runs up the first time he walks into it. */

@@ -93,8 +93,15 @@ public final class DevSelfTestClient {
                     mc.createWorldOpenFlows().loadLevel(mc.screen, world);
                     return;
                 }
-                Path saves = dir().resolve("saves"), from = saves.resolve(world), to = saves.resolve(COPY);
-                DevSelfTest.say("copying world '" + world + "' to '" + COPY + "'");
+                Path saves = dir().resolve("saves"), from = saves.resolve(world);
+                String copyName = lines.size() > 1 && lines.get(1).trim().equalsIgnoreCase("playthrough")
+                        ? "NSN Story Playthrough " + java.time.LocalDateTime.now().format(java.time.format.DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss"))
+                        : COPY;
+                Path to = saves.resolve(copyName);
+                DevSelfTest.say("copying world '" + world + "' to '" + copyName + "'");
+                if (Files.exists(to) && lines.size() > 1 && lines.get(1).trim().equalsIgnoreCase("playthrough")) {
+                    throw new IOException("refusing to overwrite existing playthrough world '" + copyName + "'");
+                }
                 if (Files.exists(to)) try (Stream<Path> old = Files.walk(to)) {
                     old.sorted(Comparator.reverseOrder()).forEach(p -> p.toFile().delete());
                 }
@@ -115,7 +122,7 @@ public final class DevSelfTestClient {
                     DevSelfTest.say("the copy forgot its player: a new character joins");
                 }
                 stage = 0;
-                mc.createWorldOpenFlows().loadLevel(mc.screen, COPY);
+                mc.createWorldOpenFlows().loadLevel(mc.screen, copyName);
                 return;
             }
             if (mc.player == null || mc.level == null) return;

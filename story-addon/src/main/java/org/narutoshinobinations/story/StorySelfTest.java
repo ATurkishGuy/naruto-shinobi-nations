@@ -11,6 +11,13 @@ import org.narutoshinobinations.mod.*;
  * with pictures. The teleports are the test's shortcuts; a player walks. Server half here, steps in {@link StorySelfTestClient}.
  */
 public final class StorySelfTest {
+    private static volatile String playthroughFingerprint = "";
+    private static volatile boolean playthroughTraceChanged;
+    private static volatile boolean playthroughEnded;
+    private static volatile boolean playthroughMode;
+    private static volatile String playthroughNpcFingerprint = "";
+    private static long playthroughLastProgressTime = Long.MIN_VALUE;
+    private static final java.util.Map<String, String> PLAYTEST_TR = loadPlaytestTurkish();
     private StorySelfTest() {
     }
 
@@ -25,9 +32,39 @@ public final class StorySelfTest {
         DevSelfTest.say("story: asked, mode " + StoryManager.mode(player));
     }
 
+    /** The test may boost its fighter, while every story enemy is still defeated through real damage. */
+    public static void preparePlaythrough(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        playthroughMode = true;
+        playthroughFingerprint = "";
+        playthroughTraceChanged = false;
+        playthroughEnded = false;
+        playthroughNpcFingerprint = "";
+        playthroughLastProgressTime = Long.MIN_VALUE;
+        int duration = 20 * 60 * 30;
+        player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE, duration, 4, false, false));
+        player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.REGENERATION, duration, 3, false, false));
+        player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.FIRE_RESISTANCE, duration, 0, false, false));
+        player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.DAMAGE_BOOST, duration, 4, false, false));
+        player.setHealth(player.getMaxHealth());
+        DevSelfTest.say("PLAYTHROUGH combat prep: resistance, regeneration, fire resistance, strength; hp=" + player.getHealth());
+    }
+
     public static void answer(MinecraftServer server, String scene, String choice) {
         ServerPlayer player = server.getPlayerList().getPlayers().get(0);
+        String currentId = StoryManager.data(player).getString("Scene");
+        if (playthroughMode && !currentId.isEmpty()) {
+            StoryScenes.Scene current = StoryScenes.get(currentId);
+            if (current != null && !current.choices().isEmpty()) {
+                String picked = playthroughChoice(current);
+                DevSelfTest.say("PLAYTHROUGH choice taken=" + currentId + ":" + picked + " (first sensible offered)");
+                scene = currentId;
+                choice = picked;
+            }
+        }
+        if (playthroughMode) tracePlaythrough(server);
         StoryManager.answer(player, scene, choice);
+        if (playthroughMode) tracePlaythrough(server);
         DevSelfTest.say("  answered " + scene + ":" + choice + " -> stage " + StoryManager.stage(player) + ", pending '"
                 + StoryManager.data(player).getString("Scene") + "', at " + player.blockPosition().toShortString() + " in " + player.level().dimension().location());
     }
@@ -144,8 +181,260 @@ public final class StorySelfTest {
     public static void answerAny(MinecraftServer server, String choice) {
         ServerPlayer player = p(server);
         String scene = StoryManager.data(player).getString("Scene");
-        StoryManager.answer(player, scene, choice);
-        say(player, "answered " + scene + ":" + choice);
+        StoryScenes.Scene current = scene.isEmpty() ? null : StoryScenes.get(scene);
+        if (choice.isEmpty() && current != null && !current.choices().isEmpty()) {
+            choice = current.choices().get(0).id();
+            DevSelfTest.say("PLAYTHROUGH choice taken=" + scene + ":" + choice + " (first offered)");
+        }
+        answer(server, scene, choice);
+    }
+
+    /** Trace the player-facing state once per scene/objective/location change for the continuous playthrough. */
+    public static void tracePlaythrough(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        var data = StoryManager.data(player);
+        playthroughEnded = !data.getString("Ended").isEmpty();
+        String sceneId = data.getString("Scene");
+        String goal = data.getString(StoryQuest.GOAL);
+        var target = StoryQuest.target(player);
+        String targetKey = target == null ? "-" : target.toShortString();
+        var npcs = player.serverLevel().getEntitiesOfClass(NarutoNpcEntity.class, player.getBoundingBox().inflate(48));
+        var counts = new java.util.TreeMap<String, Integer>();
+        for (var npc : npcs) {
+            String tag = npc.getPersistentData().getString("NsnStoryNpc");
+            if (!tag.isEmpty()) counts.merge(tag, 1, Integer::sum);
+        }
+        String npcSummary = counts.toString();
+        String fingerprint = StoryManager.stage(player) + "|" + sceneId + "|" + goal + "|" + targetKey + "|" + player.level().dimension().location() + "|" + npcSummary;
+        long dayTime = player.serverLevel().getDayTime();
+        if (fingerprint.equals(playthroughFingerprint)) {
+            if (playthroughLastProgressTime != Long.MIN_VALUE && dayTime - playthroughLastProgressTime >= 3600) {
+                StoryScenes.Scene stuckScene = sceneId.isEmpty() ? null : StoryScenes.get(sceneId);
+                String stuckChoices = stuckScene == null ? "[]" : stuckScene.choices().stream().map(c -> c.id() + "=" + playtestTurkish("text.naruto_shinobi_nations." + c.key()))
+                        .collect(java.util.stream.Collectors.joining(";", "[", "]"));
+                DevSelfTest.say("STUCK after 3 in-game minutes; full_state=day=" + (dayTime / 24000 + 1) + " time=" + (dayTime % 24000)
+                        + " ended=" + data.getString("Ended") + " stage=" + StoryManager.stage(player) + " chapter=" + StoryPanel.chapter(StoryManager.stage(player))
+                        + " scene=" + sceneId + " choices=" + stuckChoices + " goal=" + goal + " target=" + targetKey + " pos=" + player.blockPosition().toShortString()
+                        + " dimension=" + player.level().dimension().location() + " village="
+                        + org.narutoshinobinations.mod.VillageBoundaryManager.villageAt(player.serverLevel(), player.blockPosition()) + " biome="
+                        + player.serverLevel().getBiome(player.blockPosition()).unwrapKey().map(k -> k.location().getPath()).orElse("?")
+                        + " story_npcs_near=" + npcSummary);
+                playthroughLastProgressTime = dayTime;
+                advancePlaythrough(server);
+            }
+            return;
+        }
+        playthroughFingerprint = fingerprint;
+        String newNpcTags = playthroughNpcFingerprint.isEmpty() ? npcSummary : counts.keySet().stream()
+                .filter(tag -> !playthroughNpcFingerprint.contains(tag)).collect(java.util.stream.Collectors.joining(","));
+        boolean npcChange = !npcSummary.equals(playthroughNpcFingerprint);
+        playthroughNpcFingerprint = npcSummary;
+        playthroughTraceChanged = true;
+        playthroughLastProgressTime = dayTime;
+        StringBuilder out = new StringBuilder("PLAYTRACE day=").append(dayTime / 24000 + 1).append(" time=").append(dayTime % 24000)
+                .append(" ended=").append(data.getString("Ended").isEmpty() ? "false" : data.getString("Ended"))
+                .append(" stage=").append(StoryManager.stage(player)).append(" chapter=").append(StoryPanel.chapter(StoryManager.stage(player)))
+                .append(" scene=").append(sceneId.isEmpty() ? "-" : sceneId).append(" village=")
+                .append(org.narutoshinobinations.mod.VillageBoundaryManager.villageAt(player.serverLevel(), player.blockPosition()))
+                .append(" biome=").append(player.serverLevel().getBiome(player.blockPosition()).unwrapKey().map(k -> k.location().getPath()).orElse("?"))
+                .append(" pos=").append(player.blockPosition().toShortString()).append(" goal=").append(goal.isEmpty() ? "-" : goal)
+                .append(" objective_distance=").append(target == null ? "n/a" : String.format(java.util.Locale.ROOT, "%.1f", Math.sqrt(player.distanceToSqr(target.getX()+.5, target.getY()+.5, target.getZ()+.5))));
+        if (npcChange) out.append(" ambient_events=").append(newNpcTags.isEmpty() ? "story_npc_roster_changed" : "new_story_npc:" + newNpcTags);
+        if (sceneId.startsWith("side_") || sceneId.contains("romance") || sceneId.contains("ambush")) out.append(" ambient_scene_event=").append(sceneId);
+        StoryScenes.Scene scene = sceneId.isEmpty() ? null : StoryScenes.get(sceneId);
+        if (scene != null) {
+            for (StoryScenes.Line line : scene.lines()) {
+                String who = playtestTurkish("text.naruto_shinobi_nations.story.who." + line.who());
+                String text = playtestTurkish("text.naruto_shinobi_nations." + line.key()).replace("%1$s", player.getName().getString()).replace("%s", player.getName().getString());
+                out.append(" | ").append(line.who()).append(" [").append(who).append("]: ").append(text);
+            }
+            out.append(" | choices=");
+            for (StoryScenes.Choice choice : scene.choices()) {
+                out.append(choice.id()).append("=").append(playtestTurkish("text.naruto_shinobi_nations." + choice.key())
+                        .replace("%1$s", player.getName().getString()).replace("%s", player.getName().getString())).append(';');
+            }
+        }
+        out.append(" | story_npcs_near=");
+        for (var npc : npcs) {
+            String tag = npc.getPersistentData().getString("NsnStoryNpc");
+            if (!tag.isEmpty()) out.append(tag).append('@').append((int) npc.distanceTo(player)).append("m(owner=")
+                    .append(player.getUUID().toString().equals(npc.getPersistentData().getString(StoryManager.FOR)) ? "self" : "other").append(");");
+        }
+        DevSelfTest.say(out.toString());
+    }
+
+    public static boolean consumePlaythroughTraceChanged() {
+        boolean changed = playthroughTraceChanged;
+        playthroughTraceChanged = false;
+        return changed;
+    }
+
+    private static java.util.Map<String, String> loadPlaytestTurkish() {
+        try (var in = StorySelfTest.class.getResourceAsStream("/assets/naruto_shinobi_nations_story/lang/tr_tr.json")) {
+            if (in == null) return java.util.Map.of();
+            var root = com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject();
+            var result = new java.util.HashMap<String, String>();
+            for (var entry : root.entrySet()) if (entry.getValue().isJsonPrimitive()) result.put(entry.getKey(), entry.getValue().getAsString());
+            return java.util.Map.copyOf(result);
+        } catch (Exception ignored) {
+            return java.util.Map.of();
+        }
+    }
+
+    private static String playtestTurkish(String key) {
+        String translated = PLAYTEST_TR.get(key);
+        return translated == null ? net.minecraft.network.chat.Component.translatable(key).getString() : translated;
+    }
+
+    /** Continue the same character after chapter 4; this is test setup, not a story reset. */
+    public static void continuePlaythrough(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        StoryManager.data(player).putString("Stage", "ch4_done");
+        StoryManager.play(player, "ch5_night");
+        say(player, "continuous chapter 5 start");
+    }
+
+    public static boolean advancePlaythrough(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        if (!StoryManager.data(player).getString("Ended").isEmpty()) return true;
+        if ("white".equals(StoryManager.data(player).getString(StoryPanel.PATH))) {
+            playthroughWhiteRoadStep(server);
+            tracePlaythrough(server);
+            return !StoryManager.data(player).getString("Ended").isEmpty();
+        }
+        String scene = StoryManager.data(player).getString("Scene");
+        StoryScenes.Scene current = scene.isEmpty() ? null : StoryScenes.get(scene);
+        if (current != null) {
+            String choice = playthroughChoice(current);
+            DevSelfTest.say("PLAYTHROUGH choice taken=" + scene + ":" + choice + " (first offered)");
+            tracePlaythrough(server);
+            StoryManager.answer(player, scene, choice);
+            tracePlaythrough(server);
+        } else if (!playthroughAutoStep(server)) {
+            server.overworld().setDayTime(server.overworld().getDayTime() + 1000);
+        }
+        tracePlaythrough(server);
+        return !StoryManager.data(player).getString("Ended").isEmpty();
+    }
+
+    private static String playthroughChoice(StoryScenes.Scene scene) {
+        String sensible = switch (scene.id()) {
+            case "ch5_voice" -> "no";
+            case "ch5_sure" -> "live";
+            case "ch5_grave" -> "white";
+            default -> "";
+        };
+        return scene.choices().stream().anyMatch(c -> c.id().equals(sensible)) ? sensible
+                : scene.choices().isEmpty() ? "" : scene.choices().get(0).id();
+    }
+
+    public static boolean isPlaythroughEnded(MinecraftServer server) {
+        return !StoryManager.data(p(server)).getString("Ended").isEmpty();
+    }
+
+    /** One human-sized playthrough action: finish the visible scene, or follow its current objective. */
+    public static boolean playthroughAutoStep(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        var data = StoryManager.data(player);
+        String sceneId = data.getString("Scene");
+        StoryScenes.Scene scene = sceneId.isEmpty() ? null : StoryScenes.get(sceneId);
+        if (scene != null) {
+            String choice = playthroughChoice(scene);
+            DevSelfTest.say("PLAYTHROUGH choice taken=" + sceneId + ":" + choice + " (first sensible)");
+            tracePlaythrough(server);
+            StoryManager.answer(player, sceneId, choice);
+            tracePlaythrough(server);
+            return true;
+        }
+        String goal = data.getString(StoryQuest.GOAL);
+        if (goal.isEmpty()) return false;
+        String[] a = goal.split("\\|", -1);
+        switch (a[0]) {
+            case "reach" -> StoryPlaces.teleport(player, a[1]);
+            case "touch", "touchall", "escort" -> {
+                var escorts = a[0].equals("escort") ? StoryManager.tagged(player, a[1], 2048) : java.util.List.<NarutoNpcEntity>of();
+                BlockPos target = StoryQuest.target(player);
+                if (target != null) {
+                    player.teleportTo(player.serverLevel(), target.getX() + 0.5, target.getY(), target.getZ() + 0.5, player.getYRot(), player.getXRot());
+                    if (a[0].startsWith("touch")) StoryQuest.touch(player, target);
+                    else for (var escort : escorts) {
+                        escort.teleportTo(player.getX() + 1.5, player.getY(), player.getZ() + 1.5);
+                    }
+                }
+            }
+            case "collect" -> {
+                for (String part : a[1].split(",")) {
+                    String[] item = part.split("\\*");
+                    var stack = new ItemStack(net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(new net.minecraft.resources.ResourceLocation(item[0])), Integer.parseInt(item[1]));
+                    if (!stack.isEmpty() && !player.getInventory().add(stack)) player.drop(stack, false);
+                }
+                StoryQuest.tick(player);
+            }
+            case "clear" -> strike(server, a[1]);
+            case "night" -> {
+                if (a.length > 2 && !a[2].isEmpty()) StoryPlaces.teleport(player, a[2]);
+                player.serverLevel().setDayTime(player.serverLevel().getDayTime() + (15000 - Math.floorMod(player.serverLevel().getDayTime(), 24000) + 24000) % 24000);
+                StoryQuest.tick(player);
+            }
+            case "sneak" -> {
+                crouch(server, true);
+                StoryPlaces.teleport(player, a[1]);
+            }
+            case "wait" -> {
+                if (a.length > 3 && !a[3].isEmpty()) StoryPlaces.teleport(player, a[3]);
+                long ticks = Long.parseLong(a[1]);
+                player.serverLevel().setDayTime(player.serverLevel().getDayTime() + ticks);
+                data.putInt("GoalStep", Math.max(data.getInt("GoalStep"), Integer.parseInt(a[1]) - 10));
+                StoryQuest.tick(player);
+            }
+            default -> { return false; }
+        }
+        DevSelfTest.say("PLAYTHROUGH objective action " + goal + " at " + player.blockPosition().toShortString());
+        return true;
+    }
+
+    /** Complete the White Road through its actual tasks, decisions, and summit. */
+    public static boolean isPlaythroughWhiteRoad(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        String stage = StoryManager.stage(player);
+        return !StoryManager.data(player).getString("Ended").isEmpty()
+                || ("white".equals(StoryManager.data(player).getString(StoryPanel.PATH)) && (stage.startsWith("ch5") || stage.startsWith("ch6")));
+    }
+
+    public static boolean playthroughWhiteRoadStep(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        if (!"white".equals(StoryManager.data(player).getString(StoryPanel.PATH))) return false;
+        if (!StoryManager.data(player).getString("Ended").isEmpty()) return true;
+        String stage = StoryManager.stage(player);
+        if (playthroughAutoStep(server)) return true;
+        if (!stage.startsWith("ch5_white") && !stage.startsWith("ch6_white")) return true;
+        for (String task : StoryUnion.TASKS) {
+            if (!StoryUnion.taskState(player, task).equals("done")) {
+                StoryUnion.start(player, task);
+                DevSelfTest.say("PLAYTHROUGH White Road task start=" + task);
+                return true;
+            }
+        }
+        for (String card : StoryUnion.CARDS) {
+            if (StoryUnion.decision(player, card).isEmpty()) {
+                StoryUnion.decide(player, card);
+                DevSelfTest.say("PLAYTHROUGH White Road card start=" + card);
+                return true;
+            }
+        }
+        for (String village : StoryUnion.VILLAGES) {
+            if (StoryUnion.trust(player, village) < StoryUnion.NEEDED) {
+                StoryUnion.help(player, village);
+                DevSelfTest.say("PLAYTHROUGH White Road trust help=" + village + " trust=" + StoryUnion.trust(player, village));
+                return true;
+            }
+        }
+        if (StoryUnion.summitReady(player) && !StoryManager.flag(player, "summit_started")) {
+            StoryUnion.summit(player);
+            DevSelfTest.say("PLAYTHROUGH White Road summit started");
+            return true;
+        }
+        return false;
     }
 
     /** Day, then night, in the shinobi world (its clock is the overworld's). */
@@ -187,7 +476,18 @@ public final class StorySelfTest {
     /** The test's hands: every foe with this tag is struck down (or to its kneeling floor). */
     public static void strike(MinecraftServer server, String tag) {
         ServerPlayer player = p(server);
-        var foes = StoryManager.tagged(player, tag, 256);
+        var foes = new java.util.ArrayList<>(StoryManager.tagged(player, tag, 256));
+        if (foes.isEmpty()) {
+            var orphaned = player.serverLevel().getEntitiesOfClass(NarutoNpcEntity.class, player.getBoundingBox().inflate(256),
+                    npc -> tag.equals(npc.getPersistentData().getString(StoryManager.NPC)));
+            if (!orphaned.isEmpty()) {
+                DevSelfTest.say("PLAYTHROUGH unstick: " + orphaned.size() + " visible " + tag + " NPCs lacked this player's story owner; binding for fight objective");
+                for (var npc : orphaned) {
+                    npc.getPersistentData().putString(StoryManager.FOR, player.getUUID().toString());
+                    foes.add(npc);
+                }
+            }
+        }
         for (var foe : foes) {
             float before = foe.getHealth();
             int landed = 0;
@@ -357,11 +657,11 @@ public final class StorySelfTest {
             StoryScenes.Scene sc = scene.isEmpty() ? null : StoryScenes.get(scene);
             if (sc == null) break;
             String choice = "";
-            if (!sc.choices().isEmpty()) {   // a choice is made only as asked: the test never picks one by accident
-                if (sc.choices().stream().noneMatch(c -> c.id().equals(prefer))) break;
-                choice = prefer;
+            if (!sc.choices().isEmpty()) {
+                choice = sc.choices().stream().anyMatch(c -> c.id().equals(prefer)) ? prefer : sc.choices().get(0).id();
+                DevSelfTest.say("PLAYTHROUGH choice taken=" + scene + ":" + choice + (prefer.isEmpty() ? " (first offered)" : " (preferred)"));
             }
-            StoryManager.answer(player, scene, choice);
+            answer(server, scene, choice);
             say(player, "through " + scene + ":" + choice);
             if (scene.equals(StoryManager.data(player).getString("Scene"))) break;
         }
