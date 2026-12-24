@@ -516,6 +516,7 @@ public class PlayerSkillData {
         long value = (long) BASE_MAX_CHAKRA
                 + (long) data.getInt(SkillType.NINJUTSU.key()) * (5 + 2 * trusted)
                 + clanChakraBonus(player);
+        if (PlayerShinobiData.hasClan(player, ShinobiClan.OUTSUSUKI)) value *= 2;   // a god's chakra (OTSUTSUKI_PLAN.md 0.2)
         return (int) Math.min(Integer.MAX_VALUE, Math.max(0L, value));
     }
 

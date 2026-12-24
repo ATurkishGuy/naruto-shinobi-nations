@@ -47,11 +47,6 @@ public final class AmaterasuFireBlock extends Block {
                 if (!ShinobiTerrainProtection.canDamage(level, side)) continue;
                 level.destroyBlock(side, false);
                 AmaterasuManager.placeFire(level, side, owner);
-                level.sendParticles(
-                        net.minecraft.core.particles.ParticleTypes.LARGE_SMOKE,
-                        side.getX() + 0.5D, side.getY() + 0.5D, side.getZ() + 0.5D,
-                        5, 0.25D, 0.25D, 0.25D, 0.01D
-                );
                 break;
             }
         }
@@ -68,6 +63,7 @@ public final class AmaterasuFireBlock extends Block {
             return;
         }
         living.setSecondsOnFire(10);
+        AmaterasuManager.show(living, 200);
         if (living.tickCount % 10 == 0) {
             living.hurt(level.damageSources().inFire(), 2.0F);
         }

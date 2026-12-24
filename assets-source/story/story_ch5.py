@@ -59,7 +59,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(W, "Bunlar senin suçun.", "This is your fault."),
         L(W, "Ölenlerin hepsi. Bekleyenlerin hepsi. Kapıya bakan bütün o kadınlar, bütün o çocuklar.",
           "Every one of the dead. Every one of those still waiting. All those women watching the door, all those children."),
-        L(N, "Ses değişiyor. Artık bir fısıltı değil. Bir kız çocuğunun sesi. Tanıdığın bir ses.",
+        L(N, "Ses değişiyor. Artık bir fısıltı değil. Genç bir kızın sesi. Tanıdığın bir ses.",
           "The voice changes. It is no whisper now. A girl's voice. A voice you know."),
         L(AK, "Hâlâ anlamadın mı, baba?", "You still don't understand, Dad?"),
         L(AK, "Ben Akari'yim. Senin kızın. O hücrede seni bekledim. Her gün kapıya baktım. Gelmedin.",
@@ -107,15 +107,16 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
     scene("ch5_no", [
         L(Y, "Hayır.", "No."),
         L(N, "Ses ilk kez susuyor. Mağarada yalnız kendi nefesini duyuyorsun.", "For the first time the voice falls silent. In the cave you hear only your own breath."),
-        L(Y, "Ölmek kolay olurdu. Ama onlar için hiçbir şey değişmezdi. Emi yine kapıya bakardı.",
-          "Dying would be easy. But nothing would change for them. Emi would still be watching the door."),
+        L(Y, "Ölmek kolay olurdu. Ama onlar için hiçbir şey değişmezdi. Yolu gözleyenler yine yolu gözlerdi.",
+          "Dying would be easy. But nothing would change for them. Those who watch the road would still be watching it."),
         L(AK, "Yaşa o zaman. Her gün. Ben de her gün burada olacağım, kulağının dibinde. Unutmana izin vermeyeceğim.",
           "Live, then. Every day. And every day I'll be here, right by your ear. I won't let you forget."),
-        L(N, "Ellerin titremeyi bırakıyor. Hatırladıkça eski gücün de geri geliyor: mühürler, yaralar sarmayı bilen eller, yumruklar.",
+        L(N, "Ellerin titremeyi bırakıyor. Hatırladıkça eski gücün de geri geliyor: mühürler, yara sarmayı bilen eller, yumruklar.",
           "Your hands stop shaking. As you remember, your old strength returns too: the seals, hands that know how to close a wound, the fists."),
         L(N, "Devrik masanın yanında uzun süre oturuyorsun. Sonra ayağa kalkıyorsun. Ayakların seni bir yere götürüyor.",
           "You sit by the overturned table for a long time. Then you stand. Your feet are taking you somewhere."),
-    ], music="grief", do=["mood:", "sound:breath", "flag:voice_refused", "memory_gift"], after=["bgm:grief", "goal:reach|field_grave|8|ch5_grave", "objective:ch5_grave"])
+    ], music="grief", do=["mood:", "sound:breath", "flag:voice_refused", "memory_gift"], after=["bgm:grief", "goal:reach|field_grave|8|ch5_grave", "objective:ch5_grave",
+                          "if:flag:lanterns_lit>goal:reach|field_grave|40|ch5_road"])
 
     # ---------------------------------------------------------------- the mass grave: the road
     scene("ch5_grave", [
@@ -187,8 +188,8 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         "ch5_smash2": ("Ayna. (Aynaya sağ tıkla.)", "The mirror. (Right-click the mirror.)"),
         "ch5_smash3": ("Çiçekler. (Saksıya sağ tıkla.)", "The flowers. (Right-click the pot.)"),
         "ch5_grave": ("Ayakların seni Kızıl Ova'daki toplu mezara götürüyor (%s blok, %s).", "Your feet take you to the mass grave on the Red Plain (%s blocks, %s)."),
-        "ch5_red": ("Teşkilatını kur: Hikaye panelini (U) aç, Teşkilat sayfasından birinin izini sür.", "Build your organisation: open the story panel (U) and go after someone from the Organisation page."),
-        "ch5_white": ("Beş köyün güvenini kazan: Hikaye panelini (U) aç, Ak Yol sayfasından bir görev seç.", "Win the five villages' trust: open the story panel (U) and pick a task on the White Road page."),
+        "ch5_red": ("Teşkilatını kur: görev günlüğünden (I) ya da hikaye panelinden (U) birinin izini sür.", "Build your organisation: go after someone from the quest journal (I) or the story panel (U)."),
+        "ch5_white": ("Beş köyün güvenini kazan: görev günlüğünden (I) ya da hikaye panelinden (U) bir görev seç.", "Win the five villages' trust: pick a task from the quest journal (I) or the story panel (U)."),
         "end_silence": ("Hikaye bitti.", "The story is over."),
     })
     EXTRA.update({

@@ -2,7 +2,7 @@
 TEXT = {
     'meet': [
         ('Adımların yağmurun sesini bölmüyor. Çoğu kişi bu sessizlikte yürüyemez.', 'Your footsteps do not break the rain. Few people know how to walk so quietly.'),
-        ("Ben Konan, Amegakure'nin kâğıt meleği derler. Yüzünde savaşın gölgesi var ama bakışların duru.", "I am Konan, known as Amegakure's paper angel. You carry war's shadow, yet your gaze is clear."),
+        ("Ben Konan. Bana Amegakure'nin kâğıt meleği derler. Yüzünde savaşın gölgesi var ama bakışların duru.", "I am Konan, known as Amegakure's paper angel. You carry war's shadow, yet your gaze is clear."),
         ('Buralarda fırtına kolay dinmez, yabancı. Seni bu yağmura getiren ne?', 'Storms do not pass easily here, stranger. What brings you into this rain?'),
     ],
     'meet_c_warm': ('Sadece huzurlu bir sığınak arıyordum, Konan.', 'I was only looking for a quiet shelter, Konan.'),
@@ -113,13 +113,13 @@ TEXT = {
 # her own three quests (user, 3 Dec 2026: "each romance its own, true to her anime self"; StoryRomance.ALL steps); the quest journal
 JOURNAL = {
     'j1_title': ('Evin Sesi', 'The Sound of Home'),
-    'j1_story': ("Yağmur Konan'a hem Amegakure'deki evini hem de kaybettiği dostlarını hatırlatır. Bu kez yağmuru %name% ile dinlemek ister.", 'Rain reminds Konan of her home in Amegakure and the friends she lost. This time, she wants to listen with %name%.'),
+    'j1_story': ("Yağmur Konan'a hem Amegakure'deki evini hem de kaybettiği dostlarını hatırlatıyor. Bu kez yağmuru %name% ile dinlemek istiyor.", 'Rain reminds Konan of her home in Amegakure and the friends she lost. This time, she wants to listen with %name%.'),
     'j1_goal': ('Yağmur yağarken Konan ile konuş.', 'Talk to Konan while it rains.'),
     'j2_title': ('Anma Çiçekleri', 'Flowers of Remembrance'),
-    'j2_story': ("Konan, Yahiko ile Nagato'nun anısına kâğıttan çiçekler katlamak ister. İlk çiçeği bu kez %name% ile katlayacaktır.", 'Konan wants to fold paper flowers in memory of Yahiko and Nagato. This time, she will fold the first flower with %name%.'),
+    'j2_story': ("Konan, Yahiko ile Nagato'nun anısına kâğıttan çiçekler katlamak istiyor. İlk çiçeği bu kez %name% ile katlayacak.", 'Konan wants to fold paper flowers in memory of Yahiko and Nagato. This time, she will fold the first flower with %name%.'),
     'j2_goal': ("Konan'a 16 yaprak kâğıt getir.", 'Bring Konan 16 sheets of paper.'),
     'j3_title': ('Mezar Başında', 'At the Graveside'),
-    'j3_story': ("Dört adam Nagato'nun gözlerini almak için mezarını açmaya gelir. Konan, mezarı korumak için %name% ile omuz omuza savaşır.", "Four men come to dig up Nagato's grave for his eyes. Konan fights beside %name% to protect it."),
+    'j3_story': ("Dört adam Nagato'nun gözlerini almak için mezarını açmaya geliyor. Konan, mezarı korumak için %name% ile omuz omuza savaşıyor.", "Four men come to dig up Nagato's grave for his eyes. Konan fights beside %name% to protect it."),
     'j3_goal': ("Konan'la birlikte saldıran 4 adamı yen.", 'Defeat all 4 attackers alongside Konan.'),
 }
 NEW = {

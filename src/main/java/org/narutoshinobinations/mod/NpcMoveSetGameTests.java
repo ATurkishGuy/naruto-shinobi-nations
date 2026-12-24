@@ -247,15 +247,16 @@ public final class NpcMoveSetGameTests {
         h.runAfterDelay(21, () -> {
             h.assertTrue(army.size() == 12 && army.armedCount() == 0,
                     "all twelve screened clones should be alive and unarmed, was " + army.size());
-            a.target.setPos(a.point(0, 0, 5));
+            a.target.setPos(a.point(2, 0, 0));   // within six blocks of the owner's ring and of the wall: some clone always has it in reach
         });
         h.runAfterDelay(24, () -> {
-            h.assertTrue(army.armedCount() > 0 && army.armedCount() <= 3, "army exceeded the permit limit");
+            h.assertTrue(army.armedCount() > 0 && army.armedCount() <= 3, "one to three clones should be armed, was " + army.armedCount() + " of " + army.size());
             var clones = h.getLevel().getEntitiesOfClass(NarutoNpcEntity.class,
                     new AABB(a.npc.position(), a.npc.position()).inflate(9, 2, 9), NarutoNpcEntity::isShadowClone);
             NarutoNpcEntity clone = clones.get(0);
+            int standing = army.size();   // an armed one may have kicked and gone by itself since the last count
             clone.hurt(h.getLevel().damageSources().mobAttack(a.target), 1);
-            h.assertTrue(clone.isRemoved() && army.size() == 11, "clone did not poof on the first hit");
+            h.assertTrue(clone.isRemoved() && army.size() == standing - 1, "clone did not poof on the first hit: " + clone.getRemovalReason() + ", " + standing + " then " + army.size());
             a.npc.setTarget(null);
             h.assertTrue(army.size() == 0 && army.armedCount() == 0, "army survived encounter closure");
             a.finish();

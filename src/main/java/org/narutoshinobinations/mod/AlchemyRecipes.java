@@ -123,7 +123,7 @@ public final class AlchemyRecipes {
     }
 
     public static boolean isKekkei(Recipe recipe) {
-        return recipe.key().equals("sharingan_serum") || recipe.key().equals("mokuton_serum") || recipe.key().equals("rinnegan_serum");
+        return recipe.key().equals("sharingan_serum") || recipe.key().equals("mokuton_serum") || recipe.key().equals("rinnegan_serum") || recipe.key().equals("mangekyou_serum");
     }
 
     /** The game time of the mix under way (blood goes off with time); 0: as drawn. Set by mix, server thread only. */
@@ -199,6 +199,9 @@ public final class AlchemyRecipes {
             new Recipe("rinnegan_serum", List.of(essenceOf(ShinobiClan.UCHIHA), legendBlood(ShinobiClan.UCHIHA), legendBlood(ShinobiClan.SENJU), CATALYST, SYRINGE),
                     m -> kekkei(m, AlchemyItems.SerumKind.RINNEGAN, ShinobiClan.UCHIHA),
                     () -> AlchemyItems.DnaSerumItem.of(AlchemyItems.SerumKind.RINNEGAN, ShinobiClan.UCHIHA, 90)),
+            new Recipe("mangekyou_serum", List.of(essenceOf(ShinobiClan.UCHIHA), legendBlood(ShinobiClan.UCHIHA), new Ing(stack -> stack.is(ModItems.MUTAGEN.get()), ModItems.MUTAGEN.get().getDescription(), () -> new ItemStack(ModItems.MUTAGEN.get())), item(Items.ENDER_EYE), CATALYST),
+                    m -> kekkei(m, AlchemyItems.SerumKind.MANGEKYOU, ShinobiClan.UCHIHA),
+                    () -> AlchemyItems.DnaSerumItem.of(AlchemyItems.SerumKind.MANGEKYOU, ShinobiClan.UCHIHA, 90)),
             legend(AlchemyLegends.Legend.REBIRTH, List.of(item(Items.GOLDEN_APPLE), item(Items.GHAST_TEAR), BLOOD, herb(AlchemyHerbs.Herb.CHAKRA_CRYSTAL), CATALYST)),
             legend(AlchemyLegends.Legend.FORGETTING, List.of(herb(AlchemyHerbs.Herb.MOONFLOWER), herb(AlchemyHerbs.Herb.SHADOW_MUSHROOM), item(Items.INK_SAC), WATER, SALT)),
             legend(AlchemyLegends.Legend.SIX_PATHS, List.of(herb(AlchemyHerbs.Herb.CHAKRA_CRYSTAL), item(Items.ENDER_EYE), item(Items.BLAZE_POWDER), item(Items.PRISMARINE_CRYSTALS), CATALYST)),

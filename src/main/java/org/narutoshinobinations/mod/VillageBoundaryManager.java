@@ -8,6 +8,8 @@ import net.minecraft.server.level.ServerPlayer;
 public final class VillageBoundaryManager {
     private static final long WARNING_COOLDOWN_TICKS = 20L * 60L;
     private static final int WARNING_DISTANCE = 10;
+    /** Player persistent flag an add-on sets (the story): a guest walks into any village without being attacked as a trespasser. */
+    public static final String GUEST = "NsnVillageGuest";
 
     private VillageBoundaryManager() { }
 
@@ -29,7 +31,7 @@ public final class VillageBoundaryManager {
         }
         PlayerNinjaProgressData.setTrespassVillage(player, inside != null && inside != suppressed ? inside : null);
 
-        if (inside != null) return;
+        if (inside != null || player.getPersistentData().getBoolean(GUEST)) return;   // no threats to a guest
         long now = player.serverLevel().getGameTime();
         ShinobiVillage former = PlayerNinjaProgressData.formerVillage(player);
         for (ShinobiVillage village : ShinobiVillage.values()) {
@@ -57,7 +59,7 @@ public final class VillageBoundaryManager {
         if (npcVillage == null || VillageUnion.leads(player)) return false;
         ShinobiVillage former = PlayerNinjaProgressData.formerVillage(player);
         if (former == npcVillage && PlayerNinjaProgressData.village(player) != npcVillage) return true;
-        return PlayerNinjaProgressData.village(player) == null
+        return PlayerNinjaProgressData.village(player) == null && !player.getPersistentData().getBoolean(GUEST)
                 && PlayerNinjaProgressData.trespassVillage(player) == npcVillage;
     }
 

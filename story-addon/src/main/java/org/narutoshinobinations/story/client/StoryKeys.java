@@ -10,6 +10,7 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import org.lwjgl.glfw.GLFW;
+import org.narutoshinobinations.mod.ModText;
 import org.narutoshinobinations.story.StoryMod;
 
 /** U opens the story panel (L is vanilla's advancements), I the quest journal (K stays Susanoo's); both can be rebound in Controls. */
@@ -18,6 +19,8 @@ public final class StoryKeys {
             InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_U, "key.categories.naruto_shinobi_nations_story");
     public static final KeyMapping JOURNAL = new KeyMapping("key.naruto_shinobi_nations_story.journal", KeyConflictContext.IN_GAME,
             InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_I, "key.categories.naruto_shinobi_nations_story");
+    public static final KeyMapping WAY = new KeyMapping("key.naruto_shinobi_nations_story.way", KeyConflictContext.IN_GAME,
+            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_F7, "key.categories.naruto_shinobi_nations_story");
 
     private StoryKeys() {
     }
@@ -31,6 +34,7 @@ public final class StoryKeys {
         public static void keys(RegisterKeyMappingsEvent event) {
             event.register(PANEL);
             event.register(JOURNAL);
+            event.register(WAY);
         }
     }
 
@@ -47,6 +51,13 @@ public final class StoryKeys {
             }
             while (JOURNAL.consumeClick()) {
                 if (Minecraft.getInstance().screen == null && Minecraft.getInstance().player != null) StoryJournalScreen.request();
+            }
+            Minecraft mc = Minecraft.getInstance();
+            while (WAY.consumeClick()) {
+                if (mc.screen == null && mc.player != null) {
+                    StoryWay.enabled = !StoryWay.enabled;
+                    mc.player.displayClientMessage(ModText.text(StoryWay.enabled ? "story.way.on" : "story.way.off"), true);
+                }
             }
         }
     }

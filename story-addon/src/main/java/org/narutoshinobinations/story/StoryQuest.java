@@ -1,5 +1,6 @@
 package org.narutoshinobinations.story;
 
+import java.util.List;
 import java.util.UUID;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
@@ -29,7 +30,20 @@ public final class StoryQuest {
     static final String GOAL = "Goal", FLOOR = "NsnStoryFloor", FLOOR_SCENE = "NsnStoryFloorScene", GENTLE = "NsnStoryGentle",
             TALK = "NsnStoryTalk", HIT = "NsnStoryHit";
 
+    /** The scene whose actions are running: a tale's scene ("tale_<id>_...") keeps its goals in the tale's own slot. */
+    static String acting = "";
+
     private StoryQuest() {
+    }
+
+    /** Where goals, objectives and wave spots are kept: the main story's data, or the speaking tale's. */
+    static CompoundTag slot(ServerPlayer player) {
+        return slot(player, acting);
+    }
+
+    private static CompoundTag slot(ServerPlayer player, String scene) {
+        String tale = StoryTale.of(scene);
+        return tale.isEmpty() ? StoryManager.data(player) : StoryTale.tag(player, tale);
     }
 
     // ---------------------------------------------------------------- actions
@@ -40,13 +54,19 @@ public final class StoryQuest {
         CompoundTag data = StoryManager.data(player);
         switch (name) {
             case "goal" -> {
-                data.putString(GOAL, arg);
-                data.putInt("GoalStep", 0);
+                CompoundTag slot = slot(player);
+                slot.putString(GOAL, arg);
+                // The Leaf morning goal follows a night attack even if the last robber survived until dawn.
+                boolean nightSeen = a[0].equals("day") && (!isDay(player) || data.getString("Scene").equals("wit_leaf_wait"));
+                slot.putInt("GoalStep", nightSeen ? 1 : 0);
                 StoryPlaces.prepare(player, arg);
             }
-            case "nogoal" -> data.remove(GOAL);
+            case "nogoal" -> slot(player).remove(GOAL);
             case "npc" -> npc(player, a);
-            case "wave" -> wave(player, a);
+            case "wave" -> {
+                if (a[0].equals("summit_foe")) StoryUnion.rise(player);
+                wave(player, a);
+            }
             case "gone" -> StoryManager.tagged(player, a[0], 160).forEach(Entity::discard);
             case "follow" -> StoryManager.tagged(player, a[0], 96).forEach(n -> {
                 n.setNoAi(false);
@@ -55,12 +75,23 @@ public final class StoryQuest {
             case "talk" -> StoryManager.tagged(player, a[0], 96).forEach(n -> n.getPersistentData().putString(TALK, a.length > 1 ? a[1] : ""));
             case "branch" -> StoryManager.play(player, StoryManager.allowed(player, a[0]) ? a[1] : a[2]);
             case "play" -> StoryManager.play(player, a[0]);
+            case "if" -> {   // if:condition>action
+                int cut = arg.indexOf('>');
+                if (StoryManager.allowed(player, arg.substring(0, cut))) StoryManager.run(player, arg.substring(cut + 1));
+            }
+            case "build" -> StoryPlaces.pos(player, a[0]);   // a place that only has to be there to be seen
+            case "look" -> StoryManager.tagged(player, a[0], 160).stream().findFirst().ifPresent(n -> player.lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, n.getEyePosition()));   // the player's eyes go to them
+            case "lanterns" -> StoryPlaces.lanterns(player, Integer.parseInt(a[0]));   // the interlude: the first n posts lit, for good
             case "item" -> {
                 Item item = BuiltInRegistries.ITEM.get(new ResourceLocation(a[0]));
                 give(player, new ItemStack(item, a.length > 1 ? Integer.parseInt(a[1]) : 1));
             }
             case "tp" -> StoryPlaces.teleport(player, a[0]);
             case "yanki" -> yanki(player, a[0].equals("on"));
+            case "memory" -> memory(player, a[0]);
+            case "memory_back" -> {
+                if (data.getBoolean("MemVisit")) back(player);
+            }
             case "face" -> {
                 data.putInt("Face", Integer.parseInt(a[0]));
                 StoryManager.seal(player);
@@ -101,8 +132,8 @@ public final class StoryQuest {
                 n.setNoAi(false);
                 n.setInvulnerable(false);
                 n.setTarget(player);
-                data.putLong("WaveAt", player.blockPosition().asLong());   // the fight is here now, not where an old wave was
-                data.putString("WaveDim", player.level().dimension().location().toString());
+                slot(player).putLong("WaveAt", player.blockPosition().asLong());   // the fight is here now, not where an old wave was
+                slot(player).putString("WaveDim", player.level().dimension().location().toString());
             });
             case "vplay" -> {   // vplay:prefix|suffix: the scene of the player's village (or the first one they walked to)
                 ShinobiVillage v = PlayerNinjaProgressData.village(player);
@@ -212,8 +243,8 @@ public final class StoryQuest {
      */
     private static void wave(ServerPlayer player, String[] a) {
         ServerLevel level = player.serverLevel();
-        StoryManager.data(player).putLong("WaveAt", player.blockPosition().asLong());
-        StoryManager.data(player).putString("WaveDim", level.dimension().location().toString());
+        slot(player).putLong("WaveAt", player.blockPosition().asLong());
+        slot(player).putString("WaveDim", level.dimension().location().toString());
         int count = Integer.parseInt(a[2]);
         int chapter = Integer.parseInt(a[3]);
         String kind = a.length > 4 ? a[4] : "";
@@ -247,6 +278,16 @@ public final class StoryQuest {
             level.addFreshEntity(npc);
             npc.setTarget(player);
         }
+        if (!duelScene(a).isEmpty()) {   // over when the foe kneels (hurt); until then a goal that can bring a lost foe back
+            slot(player).putString(GOAL, "duel|" + String.join("|", a));
+            slot(player).putInt("GoalStep", 0);
+        }
+    }
+
+    /** The scene a wave ends with when its foe kneels ("" for a fight to the end). */
+    private static String duelScene(String[] wave) {
+        String kind = wave.length > 4 ? wave[4] : "";
+        return kind.startsWith("floor:") ? kind.substring(6) : kind.equals("spar") && wave.length > 6 ? wave[6] : "";
     }
 
     // ---------------------------------------------------------------- the past (Yankı)
@@ -265,59 +306,166 @@ public final class StoryQuest {
             data.putInt("Face", 1);
             data.remove("Mood");
             data.remove("YankiAt");
-            for (var e : new net.minecraft.world.effect.MobEffect[]{MobEffects.DAMAGE_BOOST, MobEffects.DAMAGE_RESISTANCE, MobEffects.MOVEMENT_SPEED, MobEffects.HEALTH_BOOST}) {
-                player.removeEffect(e);
-            }
-            ServerLevel back = player.getServer().getLevel(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.DIMENSION,
-                    new ResourceLocation(data.getString("ReturnDim").isEmpty() ? "naruto_shinobi_nations:shinobi_world" : data.getString("ReturnDim"))));
-            if (back == null) back = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
-            BlockPos to = data.contains("ReturnPos") ? BlockPos.of(data.getLong("ReturnPos")) : StoryManager.World.get(player.getServer()).cave;
-            player.teleportTo(back, to.getX() + 0.5D, to.getY(), to.getZ() + 0.5D, player.getYRot(), 20.0F);
-            StoryManager.seal(player);
-            StoryManager.music(player);
+            weaken(player);
+            back(player);
         }
     }
 
-    /** Twenty years ago they were far stronger than now: the player feels it in their hands. */
-    private static void power(ServerPlayer player) {
-        int ticks = 20 * 60 * 2;
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, ticks, 2, false, false, true));
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, ticks, 1, false, false, true));
-        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, ticks, 0, false, false, true));
-        player.addEffect(new MobEffectInstance(MobEffects.HEALTH_BOOST, ticks, 4, false, false, true));
+    /** A light's memory is lived where it happened: in Yankı, facing what the memory is about, until frag_end's after. */
+    private static void memory(ServerPlayer player, String key) {
+        int[] look = StoryPlaces.MEMORY_LOOK.get(key);
+        if (look == null) return;
+        CompoundTag data = StoryManager.data(player);
+        if (!StoryPlaces.isYanki(player.level())) {
+            data.putString("ReturnDim", player.level().dimension().location().toString());
+            data.putLong("ReturnPos", player.blockPosition().asLong());
+        }
+        data.putBoolean("MemVisit", true);
+        StoryPlaces.teleport(player, "y_mem_" + key);
+        float yaw = (float) Math.toDegrees(Math.atan2(-(look[0] + 0.5D - player.getX()), look[1] + 0.5D - player.getZ()));
+        player.teleportTo(player.serverLevel(), player.getX(), player.getY(), player.getZ(), yaw, 10.0F);
     }
+
+    /** Back from Yankı to where the player left the world. */
+    private static void back(ServerPlayer player) {
+        CompoundTag data = StoryManager.data(player);
+        data.remove("MemVisit");
+        data.remove("YankiAt");   // out of the memory: the next death wakes the player in the world, not in here
+        ServerLevel back = player.getServer().getLevel(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.DIMENSION,
+                new ResourceLocation(data.getString("ReturnDim").isEmpty() ? "naruto_shinobi_nations:shinobi_world" : data.getString("ReturnDim"))));
+        if (back == null) back = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
+        BlockPos to = data.contains("ReturnPos") ? BlockPos.of(data.getLong("ReturnPos")) : StoryManager.World.get(player.getServer()).cave;
+        player.teleportTo(back, to.getX() + 0.5D, to.getY(), to.getZ() + 0.5D, player.getYRot(), 20.0F);
+        StoryManager.seal(player);
+        StoryManager.music(player);
+    }
+
+    /** Twenty years ago they were far stronger than now: the player feels it in their hands. */
+    static void power(ServerPlayer player) {
+        POWER.forEach((effect, level) -> player.addEffect(new MobEffectInstance(effect, POWER_TICKS, level, false, false, true)));
+    }
+
+    /** Takes back only what {@link #power} gave; the player's own potions stay, also those hidden under it. */
+    static void weaken(ServerPlayer player) {
+        POWER.forEach((effect, level) -> {
+            MobEffectInstance now = player.getEffect(effect);
+            if (now == null || now.getAmplifier() != level || now.getDuration() > POWER_TICKS) return;
+            CompoundTag own = now.save(new CompoundTag()).getCompound("HiddenEffect");
+            player.removeEffect(effect);
+            MobEffectInstance under = own.isEmpty() ? null : MobEffectInstance.load(own);
+            if (under != null) player.addEffect(under);
+        });
+    }
+
+    private static final int POWER_TICKS = 20 * 60 * 2;
+    private static final java.util.Map<net.minecraft.world.effect.MobEffect, Integer> POWER = java.util.Map.of(
+            MobEffects.DAMAGE_BOOST, 2, MobEffects.DAMAGE_RESISTANCE, 1, MobEffects.MOVEMENT_SPEED, 0, MobEffects.HEALTH_BOOST, 4);
 
     // ---------------------------------------------------------------- goals
 
     /** Checked every half second, wherever the player is. */
     static void tick(ServerPlayer player) {
         CompoundTag data = StoryManager.data(player);
+        switch (memoryRescue(data, StoryPlaces.isYanki(player.level()))) {
+            case "home" -> yanki(player, false);
+            case "inside" -> {
+                StoryPlaces.teleport(player, data.getString("YankiAt"));
+                yanki(player, true);
+            }
+            default -> {
+            }
+        }
         if (StoryPlaces.isYanki(player.level())) {
-            if (player.tickCount % 400 == 0) power(player);
+            if (data.getBoolean("MemVisit") && data.getString("Scene").isEmpty()) {   // a light's memory left some other way: home
+                back(player);
+                return;
+            }
+            if (player.tickCount % 400 == 0 && data.getInt("Face") == 2) power(player);   // the past's strength: Yankı's chapters, not a light's memory
             StoryPlaces.fog(player);
         }
         collapse(player, data);
+        watch(player, data);
+        lostDuel(player, data);
+        for (CompoundTag tale : StoryTale.slots(player)) watch(player, tale);
+    }
+
+    /**
+     * "home": kept in Yankı by a light's memory that is long over (saves from before 23 Dec 2026). "inside": chapter 4's past
+     * left by another door (Flying Raijin, Kamui, the admin panel): its goals are only in there. "" nothing to mend.
+     */
+    static String memoryRescue(CompoundTag data, boolean inYanki) {
+        String at = data.getString("YankiAt");
+        if (at.isEmpty() || data.getBoolean("MemVisit")) return "";
+        if (at.startsWith("y_mem_")) {
+            if (inYanki) return "home";
+            data.remove("YankiAt");
+            return "";
+        }
+        return inYanki ? "" : "inside";
+    }
+
+    /** One goal watched: the main story's or a tale's (each in its own slot). */
+    private static void watch(ServerPlayer player, CompoundTag data) {
         String goal = data.getString(GOAL);
-        if (goal.isEmpty() || !data.getString("Scene").isEmpty()) return;
+        if (goal.isEmpty() || !StoryManager.data(player).getString("Scene").isEmpty()) return;
         String[] a = goal.split("\\|", -1);
         String done = switch (a[0]) {
             case "reach" -> near(player, a[1], Double.parseDouble(a[2])) ? a[3] : "";
             case "nextnight" -> {   // the next night: some daylight first
                 long time = player.level().getDayTime() % 24000L;
                 if (time < 12000L) data.putInt("GoalStep", 1);
-                yield data.getInt("GoalStep") == 1 && time > 13500L && time < 23000L ? a[1] : "";
+                yield frozen(player) || data.getInt("GoalStep") == 1 && time > 13500L && time < 23000L ? a[1] : "";
             }
             case "night" -> {
                 long time = player.level().getDayTime() % 24000L;
-                boolean night = time > 13000L && time < 23000L;
+                boolean night = time > 13000L && time < 23000L || frozen(player);
                 boolean there = a.length < 4 || a[2].isEmpty() || near(player, a[2], Double.parseDouble(a[3]));
                 if (night && !there) away(player);
                 yield night && there ? a[1] : "";
             }
-            case "clear" -> foughtHere(player, data) && StoryManager.tagged(player, a[1], 512).stream().noneMatch(Entity::isAlive) ? a[2] : "";
+            case "day" -> {
+                boolean day = isDay(player);
+                if (!day) data.putInt("GoalStep", 1);
+                boolean there = near(player, a[2], Double.parseDouble(a[3]));
+                if (!there) away(player);
+                yield there && (frozen(player) || day && data.getInt("GoalStep") == 1) ? a[1] : "";
+            }
+            case "lead" -> {
+                BlockPos to = StoryPlaces.pos(player, a[2]);
+                for (NarutoNpcEntity guide : StoryManager.tagged(player, a[1], 96)) {
+                    guide.setNoAi(false);
+                    if (to == null) continue;
+                    if (guide.distanceTo(player) > 24) {   // stuck behind a tower or a cliff: catch up beside him
+                        guide.getNavigation().stop();
+                        guide.teleportTo(player.getX() + 1.5D, player.getY(), player.getZ() + 1.5D);
+                    } else if (guide.distanceTo(player) > 10) {   // the player fell behind: wait and look back
+                        guide.getNavigation().stop();
+                        guide.getLookControl().setLookAt(player, 30.0F, 30.0F);
+                    } else if (guide.distanceToSqr(to.getX() + 0.5D, to.getY(), to.getZ() + 0.5D) > 9.0D) {
+                        guide.getNavigation().moveTo(to.getX() + 0.5D, to.getY(), to.getZ() + 0.5D, 0.85D);
+                    }
+                }
+                yield near(player, a[2], Double.parseDouble(a[3])) ? a[4] : "";
+            }
+            case "clear" -> pullStragglers(player, a[1]) && foughtHere(player, data) && StoryManager.tagged(player, a[1], 512).stream().noneMatch(Entity::isAlive) ? a[2] : "";
+            case "duel" -> {   // duel|<the wave>: a foe who was lost (despawned, /kill, another world) comes again; one who never can is passed over
+                pullStragglers(player, a[1]);
+                if (player.tickCount % 100 != 0 || !foughtHere(player, data, 48) || StoryManager.tagged(player, a[1], 512).stream().anyMatch(Entity::isAlive)) yield "";
+                String[] wave = java.util.Arrays.copyOfRange(a, 1, a.length);
+                wave(player, wave);
+                yield StoryManager.tagged(player, a[1], 512).isEmpty() ? duelScene(wave) : "";
+            }
             case "collect" -> collect(player, a[1]) ? a[2] : "";
-            case "escort" -> near(player, a[2], Double.parseDouble(a[3])) && StoryManager.tagged(player, a[1], 12).stream().anyMatch(Entity::isAlive) ? a[4] : "";
-            case "sneak" -> sneak(player, a);
+            case "escort" -> {
+                List<NarutoNpcEntity> them = StoryManager.tagged(player, a[1], 160);
+                for (NarutoNpcEntity n : them) if (n.isAlive() && n.distanceTo(player) > 24) {   // stuck behind a wall or a cliff
+                    n.getNavigation().stop();
+                    n.teleportTo(player.getX() + 1.5D, player.getY(), player.getZ() + 1.5D);
+                }
+                boolean with = them.isEmpty() || them.stream().anyMatch(n -> n.isAlive() && n.distanceTo(player) <= 12);   // gone for good: go on
+                yield near(player, a[2], Double.parseDouble(a[3])) && with ? a[4] : "";
+            }
+            case "sneak" -> sneak(player, data, a);
             case "meet" -> StoryRecruits.arrive(player, a[1]) ? "rec_" + a[1] + "_meet" : "";   // the Red Road: the recruit, in person
             case "wait" -> {   // wait|ticks|scene[|place|radius]: the time counts only at the place
                 if (a.length > 4 && !a[3].isEmpty() && !near(player, a[3], Double.parseDouble(a[4]))) {
@@ -330,7 +478,36 @@ public final class StoryQuest {
             }
             default -> "";   // touch and touchall are done by right-clicks (StoryManager.interact)
         };
-        if (!done.isEmpty()) finish(player, done);
+        if (!done.isEmpty()) finish(player, data, done);
+    }
+
+    /** A duel begun before duels were goals (23 Dec 2026), its foe gone since: the scene that calls him plays again. */
+    private static void lostDuel(ServerPlayer player, CompoundTag data) {
+        if (player.tickCount % 100 != 0 || !data.getString(GOAL).isEmpty() || !data.getString("Scene").isEmpty()) return;
+        String objective = data.getString("Objective"), stage = data.getString("Stage");
+        String who = stage.equals("ch3") && objective.equals("fight") ? "shiro" : objective.equals("y_spar") ? "akari" : "";
+        if (who.isEmpty() || StoryManager.tagged(player, who, 512).stream().anyMatch(n -> n.isAlive() && n.getPersistentData().contains(FLOOR))) return;
+        StoryManager.play(player, who.equals("shiro") ? "ch3_shiro" : "y1_morning");
+    }
+
+    /** Wave foes over 48 blocks off (stuck in a wall, lost on a cliff) are put back near the player. Always true. */
+    private static boolean pullStragglers(ServerPlayer player, String tag) {
+        if (player.tickCount % 100 != 0) return true;
+        for (NarutoNpcEntity n : StoryManager.tagged(player, tag, 512)) {
+            if (!n.isAlive() || n.distanceTo(player) <= 48) continue;
+            BlockPos p = StoryManager.World.surface(player.serverLevel(), player.getBlockX() + 8, player.getBlockZ() + 8);
+            n.teleportTo(p.getX() + 0.5D, p.getY(), p.getZ() + 0.5D);
+        }
+        return true;
+    }
+
+    /** A world whose clock stands still (doDaylightCycle off): no goal may wait for an hour that never comes. */
+    static boolean frozen(ServerPlayer player) {
+        return !player.level().getGameRules().getBoolean(net.minecraft.world.level.GameRules.RULE_DAYLIGHT);
+    }
+
+    static boolean isDay(ServerPlayer player) {
+        return Math.floorMod(player.level().getDayTime(), 24000L) <= 12000L;
     }
 
     /** Gone from the task's place: a word now and then (the time stands still until they are back). */
@@ -340,21 +517,33 @@ public final class StoryQuest {
 
     /** Near where the last wave came (same world, 160 blocks): only there can a fight be over. */
     private static boolean foughtHere(ServerPlayer player, CompoundTag data) {
+        return foughtHere(player, data, 160);
+    }
+
+    private static boolean foughtHere(ServerPlayer player, CompoundTag data, int range) {
         if (!data.contains("WaveAt")) return true;
         return player.level().dimension().location().toString().equals(data.getString("WaveDim"))
-                && player.blockPosition().distSqr(BlockPos.of(data.getLong("WaveAt"))) < 160 * 160;
+                && player.blockPosition().distSqr(BlockPos.of(data.getLong("WaveAt"))) < range * range;
     }
 
     static void finish(ServerPlayer player, String scene) {
-        StoryManager.data(player).remove(GOAL);
-        StoryManager.data(player).remove("WaveAt");   // a stale fight spot must not hold the next "clear" goal
-        StoryManager.data(player).remove("WaveDim");
+        finish(player, StoryManager.data(player), scene);
+    }
+
+    private static void finish(ServerPlayer player, CompoundTag slot, String scene) {
+        slot.remove(GOAL);
+        slot.remove("WaveAt");   // a stale fight spot must not hold the next "clear" goal
+        slot.remove("WaveDim");
         StoryManager.play(player, scene);
     }
 
     private static boolean near(ServerPlayer player, String place, double radius) {
         BlockPos at = StoryPlaces.pos(player, place);
-        if (at == null || !StoryPlaces.sameLevel(player, place) || Math.abs(player.getY() - at.getY()) > radius + 8) return false;
+        if (at == null || !StoryPlaces.sameLevel(player, place)) return false;
+        double dy = player.getY() - at.getY();
+        // an open-sky spot counts from a cliff or roof above it too (the Stone's canyons); a cave room stays strict
+        boolean above = dy > 0 && dy < 64 && player.level().canSeeSky(at.above());
+        if (Math.abs(dy) > radius + 8 && !above) return false;
         double dx = player.getX() - at.getX() - 0.5D, dz = player.getZ() - at.getZ() - 0.5D;
         return dx * dx + dz * dz < radius * radius;
     }
@@ -376,12 +565,12 @@ public final class StoryQuest {
     }
 
     /** sneak|place|radius|guard tag|scene|caught scene: reach the place without a guard seeing you stand near. */
-    private static String sneak(ServerPlayer player, String[] a) {
+    private static String sneak(ServerPlayer player, CompoundTag slot, String[] a) {
         if (near(player, a[1], Double.parseDouble(a[2]))) return a[4];
         if (player.isCrouching() || player.isShiftKeyDown()) return "";
         for (NarutoNpcEntity guard : StoryManager.tagged(player, a[3], 7)) {
             if (guard.hasLineOfSight(player)) {
-                StoryManager.data(player).remove(GOAL);
+                slot.remove(GOAL);
                 return a[5];
             }
         }
@@ -390,14 +579,19 @@ public final class StoryQuest {
 
     /** A right-click on a block: touch|place|scene, or touchall|prefix|count|scene (each place once, in any order). */
     static boolean touch(ServerPlayer player, BlockPos clicked) {
-        CompoundTag data = StoryManager.data(player);
+        if (touch(player, StoryManager.data(player), clicked)) return true;
+        for (CompoundTag tale : StoryTale.slots(player)) if (touch(player, tale, clicked)) return true;
+        return false;
+    }
+
+    private static boolean touch(ServerPlayer player, CompoundTag data, BlockPos clicked) {
         String goal = data.getString(GOAL);
-        if (goal.isEmpty() || !data.getString("Scene").isEmpty()) return false;
+        if (goal.isEmpty() || !StoryManager.data(player).getString("Scene").isEmpty()) return false;
         String[] a = goal.split("\\|", -1);
         if (a[0].equals("touch")) {
             BlockPos at = StoryPlaces.pos(player, a[1]);
             if (at != null && StoryPlaces.sameLevel(player, a[1]) && at.distSqr(clicked) <= 9.0D) {
-                finish(player, a[2]);
+                finish(player, data, a[2]);
                 return true;
             }
         } else if (a[0].equals("touchall")) {
@@ -411,7 +605,8 @@ public final class StoryQuest {
                     int found = Integer.bitCount(step);
                     player.playNotifySound(SoundEvents.AMETHYST_BLOCK_CHIME, SoundSource.PLAYERS, 0.8F, 0.8F + found * 0.15F);
                     player.displayClientMessage(ModText.text("story.found", found, count).withStyle(ChatFormatting.GOLD), true);
-                    if (found >= count) finish(player, a[3]);
+                    if (a[1].equals("vigil_l")) StoryPlaces.light(player.serverLevel(), at);
+                    if (found >= count) finish(player, data, a[3]);
                     return true;
                 }
             }
@@ -463,23 +658,33 @@ public final class StoryQuest {
         if (scene.isEmpty() || owner.isEmpty()) return;
         ServerPlayer player = npc.getServer().getPlayerList().getPlayer(UUID.fromString(owner));
         if (player != null) {
-            StoryManager.data(player).remove(GOAL);
+            slot(player, scene).remove(GOAL);
+            for (NarutoNpcEntity twin : StoryManager.tagged(player, npc.getPersistentData().getString(StoryManager.NPC), 512)) {
+                if (twin != npc && twin.getPersistentData().contains(FLOOR)) twin.discard();   // the lost one who came back after all
+            }
             StoryManager.play(player, scene);
         }
     }
 
     /** Where the current goal leads, if anywhere in this level (the journal, the map, the seal's warmth). */
     static BlockPos target(ServerPlayer player) {
-        String goal = StoryManager.data(player).getString(GOAL);
+        return target(player, StoryManager.data(player));
+    }
+
+    static BlockPos target(ServerPlayer player, CompoundTag slot) {
+        String goal = slot.getString(GOAL);
         if (goal.isEmpty()) return null;
         String[] a = goal.split("\\|", -1);
+        if (a[0].equals("clear") || a[0].equals("duel")) {   // back to the fight after waking somewhere else
+            return slot.contains("WaveAt") && player.level().dimension().location().toString().equals(slot.getString("WaveDim")) ? BlockPos.of(slot.getLong("WaveAt")) : null;
+        }
         String place = switch (a[0]) {
             case "reach", "touch" -> a[1];
             case "meet" -> "rec";
-            case "touchall" -> nextTouch(player, a);
-            case "escort" -> a[2];
+            case "touchall" -> nextTouch(slot, a);
+            case "escort", "lead" -> a[2];
             case "sneak" -> a[1];
-            case "night" -> a.length > 2 ? a[2] : "";
+            case "night", "day" -> a.length > 2 ? a[2] : "";
             case "wait" -> a.length > 3 ? a[3] : "";
             default -> "";
         };
@@ -487,8 +692,8 @@ public final class StoryQuest {
         return StoryPlaces.pos(player, place);
     }
 
-    private static String nextTouch(ServerPlayer player, String[] a) {
-        int step = StoryManager.data(player).getInt("GoalStep");
+    private static String nextTouch(CompoundTag slot, String[] a) {
+        int step = slot.getInt("GoalStep");
         for (int i = 1; i <= Integer.parseInt(a[2]); i++) if ((step & (1 << i)) == 0) return a[1] + i;
         return "";
     }

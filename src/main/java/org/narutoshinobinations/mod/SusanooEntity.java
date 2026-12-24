@@ -24,6 +24,8 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
     private final software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache cache = software.bernie.geckolib.util.GeckoLibUtil.createInstanceCache(this);
     private static final EntityDataAccessor<Integer> ACTION=SynchedEntityData.defineId(SusanooEntity.class,EntityDataSerializers.INT);
     private static final EntityDataAccessor<Long> ACTION_START=SynchedEntityData.defineId(SusanooEntity.class,EntityDataSerializers.LONG);
+    /** Another player's abilities never reach this client. */
+    private static final EntityDataAccessor<Boolean> FLYING=SynchedEntityData.defineId(SusanooEntity.class,EntityDataSerializers.BOOLEAN);
     private static final EntityDataAccessor<Long> IMPACT_AT=SynchedEntityData.defineId(SusanooEntity.class,EntityDataSerializers.LONG);
     private static final String OWNER_KEY = "Owner";
     private static final EntityDataAccessor<Byte> STAGE = SynchedEntityData.defineId(
@@ -32,12 +34,17 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
             SusanooEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> SHIELD_FLASH = SynchedEntityData.defineId(
             SusanooEntity.class, EntityDataSerializers.INT);
-    // Texture variant: obito / sasuke / madara / itachi (prefix of MangekyouType.key()).
+    // Whose it is: the prefix of MangekyouType.key(); colour and weapons in SusanooLook.
     private static final EntityDataAccessor<String> VARIANT = SynchedEntityData.defineId(
             SusanooEntity.class, EntityDataSerializers.STRING);
 
+    /** Kagutsuchi on his weapons (SusanooManager.flames). */
+    private static final EntityDataAccessor<Boolean> BURNING = SynchedEntityData.defineId(
+            SusanooEntity.class, EntityDataSerializers.BOOLEAN);
+
     @Nullable
     private UUID ownerUuid;
+    private final Body[] body = {new Body(this)};
     private boolean previouslyFlying;
     private int landingUntil;
 
@@ -45,6 +52,8 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
         super(type, level);
         noPhysics = true;
         setNoGravity(true);
+        setId(ENTITY_COUNTER.getAndAdd(2) + 1);
+        refreshDimensions();   // stage 1 is what the client starts from: no change of data tells it
     }
 
     public static SusanooEntity create(ServerLevel level, ServerPlayer owner, int stage) {
@@ -53,7 +62,9 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
         susanoo.entityData.set(OWNER_ENTITY_ID, owner.getId());
         susanoo.setStage(stage);
         MangekyouType type = PlayerMangekyouData.getType(owner);
-        if (type != null) {
+        if (KinshikiForm.kind(owner) == KinshikiForm.INDRA) {
+            susanoo.entityData.set(VARIANT, "indra");
+        } else if (type != null) {
             susanoo.entityData.set(VARIANT, type.key().split("_")[0]);
         }
         susanoo.snapToOwner(owner);
@@ -106,7 +117,21 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
         entityData.define(ACTION,0);
         entityData.define(ACTION_START,0L);
         entityData.define(IMPACT_AT,-1L);
+        entityData.define(FLYING,false);
         entityData.define(VARIANT, "sasuke");
+        entityData.define(BURNING, false);
+    }
+
+    void setVariant(String user) {
+        entityData.set(VARIANT, user);
+    }
+
+    void setBurning(boolean burning) {
+        entityData.set(BURNING, burning);
+    }
+
+    public boolean burning() {
+        return entityData.get(BURNING);
     }
 
     public String variant() {
@@ -125,6 +150,7 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
             return;
         }
         snapToOwner(owner);
+        if(!level().isClientSide&&owner instanceof ServerPlayer p)entityData.set(FLYING,stage()==6&&p.getAbilities().flying);
         boolean flying=avatarFlying();if(previouslyFlying&&!flying)landingUntil=tickCount+8;previouslyFlying=flying;
     }
 
@@ -150,38 +176,97 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
     /** How far the owner is lifted inside each stage's rig (client render + camera, server aim). */
     public static float playerVisualOffset(int stage) {
         return switch (stage) {
-            case 1 -> 1.15F;
-            case 2 -> 2.44F;
-            case 3 -> 4.44F;
-            case 4 -> 5.29F;
-            case 5 -> 9.79F;
-            default -> 22.96F;
+            case 1 -> 0;
+            case 2 -> 2.3F;
+            case 3 -> 3.1F;
+            case 4 -> 3.9F;
+            case 5 -> 11.4F;
+            default -> 77;   // behind the jewel of the brow
         };
     }
 
     @Override
     public EntityDimensions getDimensions(Pose pose) {
-        return switch (stage()) {
-            case 1 -> EntityDimensions.scalable(3.0F, 3.6F);
-            case 2 -> EntityDimensions.scalable(5.5F, 7.5F);
-            case 3 -> EntityDimensions.scalable(6.5F, 9.5F);
-            case 4 -> EntityDimensions.scalable(7.5F, 11.0F);
-            case 5 -> EntityDimensions.scalable(9.0F, 13.0F);
-            default -> EntityDimensions.scalable(24.0F, 29.0F);
-        };
+        return EntityDimensions.scalable(WIDTH[stage()], HEIGHT[stage()]);
+    }
+
+    /** Blocks, by stage; install.py of the model counts with the same heights. */
+    static final float[] WIDTH = {0, 3.4F, 6, 7, 8, 9, 26}, HEIGHT = {0, 4, 8, 10.5F, 12.5F, 20, 84};
+    /** The eyes of the two that are looked out of: a share of the height, up and ahead. */
+    public static final double EYE = .873, EYE_AHEAD = .09;
+
+    /**
+     * The same box once more as a part: the game looks for an entity only near its feet, so what flies at the chest of a giant
+     * would pass through; parts are looked for everywhere.
+     */
+    private static final class Body extends net.minecraftforge.entity.PartEntity<SusanooEntity> {
+        Body(SusanooEntity of) {
+            super(of);
+            noPhysics = true;
+        }
+
+        @Override
+        protected void defineSynchedData() {
+        }
+
+        @Override
+        protected void readAdditionalSaveData(CompoundTag tag) {
+        }
+
+        @Override
+        protected void addAdditionalSaveData(CompoundTag tag) {
+        }
+
+        @Override
+        public EntityDimensions getDimensions(Pose pose) {
+            return getParent().getDimensions(pose);
+        }
+
+        @Override
+        public boolean isPickable() {
+            return !getParent().isRemoved();
+        }
+
+        @Override
+        public boolean is(Entity other) {
+            return this == other || getParent() == other;
+        }
+
+        @Override
+        public boolean hurt(DamageSource source, float amount) {
+            return getParent().hurt(source, amount);
+        }
+    }
+
+    @Override
+    public boolean isMultipartEntity() {
+        return true;
+    }
+
+    @Override
+    public net.minecraftforge.entity.PartEntity<?>[] getParts() {
+        return body;
+    }
+
+    @Override
+    public void setId(int id) {
+        super.setId(id);
+        body[0].setId(id + 1);
     }
 
     private void snapToOwner(Entity owner) {
         setPos(owner.getX(), owner.getY(), owner.getZ());
         setYRot(owner.getYRot());
         yRotO = getYRot();
+        if (body[0].getBbHeight() != getBbHeight()) body[0].refreshDimensions();
+        body[0].setPos(getX(), getY(), getZ());
     }
 
     public void setAvatarAction(int action,long start,long impactAt){entityData.set(ACTION,action);entityData.set(ACTION_START,start);entityData.set(IMPACT_AT,impactAt);}
     @Override public long avatarImpactAt(){return entityData.get(IMPACT_AT);}
     @Override public int avatarAction(){return entityData.get(ACTION);}
     @Override public long avatarActionStart(){return entityData.get(ACTION_START);}
-    @Override public boolean avatarFlying(){return stage()==6&&owner() instanceof net.minecraft.world.entity.player.Player p&&p.getAbilities().flying;}
+    @Override public boolean avatarFlying(){return entityData.get(FLYING);}
     // Position delta, not velocity: other players' velocity is not synced to this client.
     @Override public boolean avatarMoving(){Entity p=owner();if(p==null)return false;double dx=p.getX()-p.xo,dz=p.getZ()-p.zo;return dx*dx+dz*dz>.0004;}
     public boolean avatarSprinting(){return owner() instanceof net.minecraft.world.entity.player.Player p&&p.isSprinting();}

@@ -227,7 +227,7 @@ public class PlayerJutsuData {
                 : selected;
     }
 
-    private static String getSelectedSlotKey(ServerPlayer player) {
+    static String getSelectedSlotKey(ServerPlayer player) {
         int selectedSlot = getSelectedSlot(player);
         return selectedSlot < getUnlockedSlotCount(player) ? getSlots(player).get(selectedSlot) : "";
     }

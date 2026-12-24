@@ -129,34 +129,43 @@ public final class StoryMapScreen extends Screen {
         super.render(g, mouseX, mouseY, partialTick);
     }
 
+    static int markColor(String kind) {
+        return switch (kind) {
+            case "cave", "cross" -> 0xFF2A1A0E;
+            case "heart" -> 0xFFD0306A;
+            case "done" -> 0x902A1A0E;
+            default -> 0xFFB01818;
+        };
+    }
+
     /** Ink marks: a ringed dot for the cave, a cross-post for the crossroads, a circle for the village, a red "?" for a Kage, a beating red X for a fragment, a faded crossed ring for one found. */
     private void mark(GuiGraphics g, String kind, int x, int y) {
-        int ink = 0xFF2A1A0E, red = 0xFFB01818;
+        int color = markColor(kind);
         switch (kind) {
             case "cave" -> {
-                ring(g, x, y, 4, ink);
-                g.fill(x - 1, y - 1, x + 2, y + 2, ink);
+                ring(g, x, y, 4, color);
+                g.fill(x - 1, y - 1, x + 2, y + 2, color);
             }
             case "cross" -> {
-                g.fill(x - 4, y, x + 5, y + 1, ink);
-                g.fill(x, y - 4, x + 1, y + 5, ink);
+                g.fill(x - 4, y, x + 5, y + 1, color);
+                g.fill(x, y - 4, x + 1, y + 5, color);
             }
             case "village" -> {
-                ring(g, x, y, 6, red);
-                ring(g, x, y, 5, red);
+                ring(g, x, y, 6, color);
+                ring(g, x, y, 5, color);
             }
-            case "kage" -> g.drawString(font, "?", x - 2, y - 4, red, false);
-            case "heart" -> g.drawString(font, "♥", x - 3, y - 4, 0xFFD0306A, false);   // the one the journal is following
+            case "kage" -> g.drawString(font, "?", x - 2, y - 4, color, false);
+            case "heart" -> g.drawString(font, "♥", x - 3, y - 4, color, false);   // the one the journal is following
             case "frag", "goal" -> {
                 int r = 3 + (tick / 6) % 2;   // it beats, faintly
                 for (int i = -r; i <= r; i++) {
-                    g.fill(x + i, y + i, x + i + 2, y + i + 1, red);
-                    g.fill(x + i, y - i, x + i + 2, y - i + 1, red);
+                    g.fill(x + i, y + i, x + i + 2, y + i + 1, color);
+                    g.fill(x + i, y - i, x + i + 2, y - i + 1, color);
                 }
             }
             case "done" -> {
-                ring(g, x, y, 4, 0x902A1A0E);
-                for (int i = -2; i <= 2; i++) g.fill(x + i, y + i, x + i + 1, y + i + 1, 0x902A1A0E);
+                ring(g, x, y, 4, color);
+                for (int i = -2; i <= 2; i++) g.fill(x + i, y + i, x + i + 1, y + i + 1, color);
             }
             default -> {
             }

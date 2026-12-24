@@ -35,8 +35,8 @@ RAID = {
                 "This is where they brought me. That cell is behind that hill. Do you remember? No. You never came.")],
         fall=[("narrator", "Hapishanenin kapıları eriyor. İçeride kimse yok. Uzun zamandır yok.",
                "The prison's doors melt. There is no one inside. There hasn't been for a long time."),
-              ("akari_ghost", "Geç kaldın, baba. Her zamanki gibi. Tam bir yıl ve bir gün.",
-               "You're late, Dad. As always. A year and a day too late."),
+              ("akari_ghost", "Geç kaldın, baba. Her zamanki gibi. Aylarca geç.",
+               "You're late, Dad. As always. Months too late."),
               ("akari_ghost", "O hücrede her gece senin ninnini mırıldandım. Unutmamak için. ...Şimdi unutmak istiyorum, duydun mu?",
                "In that cell I hummed your lullaby every night. So I wouldn't forget. ...Now I want to forget, do you hear me?")]),
     "cloud": dict(
@@ -73,7 +73,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(N, "Bil ki: bu yol bu dünyayı kalıcı olarak değiştirir. Yıkılan köylerin tüccarları, görevleri ve işçileri bir daha gelmez. Öldürdüğün tekil ninjalar, hikaye bittikten sonra bile geri dönmez.",
           "Know this: this road changes this world for good. A ruined village's merchants, missions and workers never return. The unique shinobi you kill never come back, even after the story ends."),
     ], music="war", choices=[
-        C("yes", "\"Biliyorum. Savaş.\"", "\"I know. War.\"", next="war_field", do=["war_start", "shadow:3"], remember=True),
+        C("yes", "\"Biliyorum. Savaş.\"", "\"I know. War.\"", do=["war_start", "shadow:3", "branch:flag:lanterns_lit|war_lanterns|war_field"], remember=True),
         C("wait", "\"Dur. Henüz değil.\"", "\"Wait. Not yet.\""),
     ])
     scene("war_field", [
@@ -101,7 +101,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(AK, "Kapandı mı? Söyle. Kapandı mı delik?", "Did it close? Tell me. Did the hole close?"),
         L(Y, "...", "..."),
         L(AK, "Kapanmadı. Hiç kapanmayacak. Ben buradayım.", "It didn't. It never will. I'm here."),
-        L(AK, "...Benimki de kapanmadı, baba. Hâlâ küçük bir kızım. Hâlâ kapıya bakıyorum.", "...Mine didn't close either, Dad. I'm still a little girl. I'm still watching the door."),
+        L(AK, "...Benimki de kapanmadı, baba. Ben hâlâ on altı yaşındayım. Hâlâ kapıya bakıyorum.", "...Mine didn't close either, Dad. I'm still sixteen. I'm still watching the door."),
     ], music="grief", after=["war_won", "bgm:war"])
 
     for key, words in RAID.items():

@@ -84,6 +84,8 @@ public class ClientForgeEvents {
         ClientChakraWalkData.clear();
         ClientBijuuData.clear();
         BijuuPlayerVisualRenderer.clear();
+        org.narutoshinobinations.mod.KinshikiForm.clearClient();
+        KinshikiFormRenderer.clear();
         ClientDisguiseData.clear();
         ClientKamuiIntangibilityData.clear();
         ClientMangekyouBlindnessData.clear();
@@ -491,6 +493,13 @@ public class ClientForgeEvents {
         Minecraft minecraft = Minecraft.getInstance();
         // The Wood Human pilot stays visible on the nose; Susanoo 5-6 armor encloses its owner.
         if(AvatarViewState.transformed(event.getEntity())&&!(event.getEntity().getVehicle() instanceof WoodHumanEntity)){event.setCanceled(true);return;}
+        if (event.getEntity() instanceof net.minecraft.client.player.AbstractClientPlayer kin
+                && org.narutoshinobinations.mod.KinshikiForm.kind(kin) != org.narutoshinobinations.mod.KinshikiForm.NONE
+                && KinshikiFormRenderer.render(kin, event.getPartialTick(), event.getPoseStack(), event.getMultiBufferSource(), event.getPackedLight())) {
+            if (KinshikiFormRenderer.compare) return;   // self-test: the normal player drawn beside him
+            event.setCanceled(true);   // drawn as Kinshiki
+            return;
+        }
         ClientDisguiseData.State disguise = ClientDisguiseData.get(event.getEntity().getId());
         if (!renderingDisguise && disguise != null && minecraft.level != null) {
             if (disguise.mode() == 1) {

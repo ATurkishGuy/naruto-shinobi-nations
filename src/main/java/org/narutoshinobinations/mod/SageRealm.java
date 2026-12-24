@@ -809,7 +809,7 @@ public final class SageRealm {
     /** The land's shrine, built the first time anyone arrives: a stone court, four lit pillars, the seal, the lectern, a Nature Stone. */
     static BlockPos shrine(ServerLevel realm, Land land) {
         Data data = Data.get(realm.getServer());
-        if (data.shrines.contains(land.key())) return BlockPos.of(data.shrines.getLong(land.key()));
+        if (data.shrines.contains(land.key())) return trainingPool(realm, land, BlockPos.of(data.shrines.getLong(land.key())));
         BlockPos spot = dryGround(realm, land, shrineSpot(land));
         realm.getChunk(spot.getX() >> 4, spot.getZ() >> 4);
         int y = Math.max(realm.getSeaLevel() + 1, realm.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, spot.getX(), spot.getZ()));
@@ -835,6 +835,21 @@ public final class SageRealm {
         realm.setBlock(c.offset(0, 0, 5), block(Kind.NATURE_STONE).defaultBlockState(), 2);
         data.shrines.putLong(land.key(), c.asLong());
         data.setDirty();
+        return trainingPool(realm, land, c);
+    }
+
+    /** The first lesson's pool (Sacred Oil, a Healing Spring) sunk into the court, so a student never hunts the land for one;
+     * shrines built before 10 Dec get it on the next visit. The snakes' crystals already crown the shrine's pillars. */
+    /** The land's shrine centre, null before anyone went there (self-test mode "sagereal"). */
+    public static BlockPos shrineOf(MinecraftServer server, Land land) {
+        Data data = Data.get(server);
+        return data.shrines.contains(land.key()) ? BlockPos.of(data.shrines.getLong(land.key())) : null;
+    }
+
+    static BlockPos trainingPool(ServerLevel realm, Land land, BlockPos c) {
+        Kind kind = switch (land) { case TOAD -> Kind.SACRED_OIL; case SLUG -> Kind.HEALING_SPRING; case SNAKE -> null; };
+        if (kind == null || !realm.isLoaded(c) || realm.getBlockState(c.offset(4, -1, 2)).is(block(kind))) return c;
+        for (int dx = 3; dx <= 5; dx++) for (int dz = 1; dz <= 3; dz++) realm.setBlock(c.offset(dx, -1, dz), block(kind).defaultBlockState(), 2);
         return c;
     }
 

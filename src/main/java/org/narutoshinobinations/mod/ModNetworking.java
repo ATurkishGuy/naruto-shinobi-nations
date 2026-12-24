@@ -9,7 +9,7 @@ import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.network.simple.SimpleChannel;
 
 public class ModNetworking {
-    private static final String PROTOCOL_VERSION = "86";
+    private static final String PROTOCOL_VERSION = "97";
 
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             Objects.requireNonNull(ResourceLocation.tryBuild(NarutoShinobiNationsMod.MOD_ID, "main")),
@@ -34,6 +34,15 @@ public class ModNetworking {
         CHANNEL.messageBuilder(MeleeCombo.Visual.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(MeleeCombo.Visual::encode).decoder(MeleeCombo.Visual::decode)
                 .consumerMainThread(MeleeCombo.Visual::handle).add();
+        CHANNEL.messageBuilder(KinshikiCombo.Swing.class, packetId++, NetworkDirection.PLAY_TO_SERVER)
+                .encoder(KinshikiCombo.Swing::encode).decoder(KinshikiCombo.Swing::decode)
+                .consumerMainThread(KinshikiCombo.Swing::handle).add();
+        CHANNEL.messageBuilder(KinshikiForm.Sync.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(KinshikiForm.Sync::encode).decoder(KinshikiForm.Sync::decode)
+                .consumerMainThread(KinshikiForm.Sync::handle).add();
+        CHANNEL.messageBuilder(KinshikiCombo.Visual.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(KinshikiCombo.Visual::encode).decoder(KinshikiCombo.Visual::decode)
+                .consumerMainThread(KinshikiCombo.Visual::handle).add();
         CHANNEL.messageBuilder(MeleeCombo.Streak.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(MeleeCombo.Streak::encode).decoder(MeleeCombo.Streak::decode)
                 .consumerMainThread(MeleeCombo.Streak::handle).add();
@@ -577,7 +586,7 @@ public class ModNetworking {
                 PlayerNinjaProgressData.rank(player).key(),
                 PlayerNinjaProgressData.naturalNormalMobSpawnsEnabled(player),
                 PlayerNinjaProgressData.village(player) == null ? "" : PlayerNinjaProgressData.village(player).key()
-        ));
+        ).lineage(OtsutsukiLineage.of(player) == null ? "" : OtsutsukiLineage.of(player).key()).eyeByLoss(MangekyouLoss.on(player.level())));
     }
 
     public static void syncBugs(ServerPlayer player, int bugs, int capacity) {

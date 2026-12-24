@@ -46,4 +46,10 @@ public final class BijuuRenderer extends GeoEntityRenderer<BijuuEntity> {
         super.render(entity, yaw, partialTick, pose, buffer, light);
         pose.popPose();
     }
+
+    @Override
+    public void renderCubesOfBone(PoseStack pose, software.bernie.geckolib.cache.object.GeoBone bone, com.mojang.blaze3d.vertex.VertexConsumer buffer,
+                                  int light, int overlay, float red, float green, float blue, float alpha) {
+        if (!BakedCubes.draw(pose, bone, buffer, light, overlay, red, green, blue, alpha)) super.renderCubesOfBone(pose, bone, buffer, light, overlay, red, green, blue, alpha);
+    }
 }

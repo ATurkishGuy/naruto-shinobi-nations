@@ -1,7 +1,7 @@
 """Romance dialogue: ino (written by Gemini 4 Hydrogen, checked by Claude, 2 Dec 2026)."""
 TEXT = {
     'meet': [
-        ('Dur bakalım... Dükkânın önünden öyle dalgın geçtin ki çakranı duymadan edemedim.', "Hold on... You walked past the shop so lost in thought that I couldn't help noticing your chakra."),
+        ('Dur bakalım... Dükkânın önünden öyle dalgın geçtin ki çakranı fark etmeden edemedim.', "Hold on... You walked past the shop so lost in thought that I couldn't help noticing your chakra."),
         ("Ben Ino Yamanaka. Konoha'nın en iyi çiçekçisi ve biraz da zihin ustası sayılırım.", "I'm Ino Yamanaka. Konoha's best florist, and something of a mind-arts specialist."),
         ('Yüzün yabancı, ama bakışların eski bir savaşı taşıyor. Hangi çiçeği arıyorsun, yabancı?', 'Your face is unfamiliar, yet your eyes carry an old war. Which flower are you looking for, stranger?'),
     ],
@@ -12,9 +12,9 @@ TEXT = {
     'meet_r_play': ('Hah, açık sözlüsün demek! Bakalım sözlerin kadar kalbin de cesur mu, %name%.', "Hah, bold and honest! Let's see if your heart is as brave as your lines, %name%."),
     'meet_r_cold': ("Pekâlâ, aceleci bey. Ama bu soğuk duvarların arkasını bir Yamanaka'dan saklamak zordur.", "Alright then, Mr. Hurry. Though hiding behind cold walls from a Yamanaka isn't easy."),
     'greet_met': ('Hey %name%! Tam zamanında geldin, yeni demetleri yeni ayırıyordum.', 'Hey, %name%! Right on time—I was just sorting out the fresh stems.'),
-    'greet_dating': ('Sonunda göründün, %name%. Seni düşünürken elindeki buketi neredeyse yanlış bağlayacaktım.', 'There you are, %name%. I was thinking about you and nearly tied the wrong ribbon.'),
+    'greet_dating': ('Sonunda göründün, %name%. Seni düşünürken elimdeki buketi neredeyse yanlış bağlayacaktım.', 'There you are, %name%. I was thinking about you and nearly tied the wrong ribbon.'),
     'greet_married': ('Hoş geldin hayatım. Bugün omuzların biraz yorgun görünüyor, gel biraz nefes al.', 'Welcome home, love. Your shoulders look a little heavy today—come take a breath.'),
-    'greet_cold': ('Yine mi sen? Havayı boşa ağırlaştırıyorsun, lütfen çiçeklerin önünden çekil.', "You again? You're souring the air—please step away from the flowers."),
+    'greet_cold': ('Yine mi sen? Çiçeklerin önünden çekil lütfen, bugün hiç havamda değilim.', "You again? Step away from the flowers, please. I'm not in the mood today."),
     'chat_a': [
         ('Dükkândaki her çiçeğin bir dili vardır. Mor soğan çiçeği sonsuz sabrı anlatır mesela.', 'Every flower in this shop has a language. Allium, for instance, speaks of endless patience.'),
         ('İnsanlar duygularını söyleyemediğinde bana gelir; ben de onların yerine doğru buketi seçerim.', "When people can't put feelings into words, they come to me to pick the right bouquet."),
@@ -65,7 +65,7 @@ TEXT = {
     'dark_c_kill': ('Sırtını dönmeden önce onu durdur.', 'Strike before she turns away.'),
     'dark_c_leave': ('Elini indir ve gitmesine izin ver.', 'Lower your hand and let her go.'),
     'dark_kill': [
-        ('Geri adım atmıyorsun; çeliğin rüzgârı bile uyarmadan anında karnından geçiyor.', "You don't hesitate; your blade cuts cleanly through her stomach before the wind can warn her."),
+        ('Geri adım atmıyorsun. Çelik, tek bir ses bile çıkarmadan karnına saplanıyor.', "You don't step back. Without a sound, the steel sinks into her stomach."),
         ("Ino'nun nefesi bir anda kesiliyor, dizlerinin bağı çözülüp taşların üstüne yığılıyor.", "Ino's breath catches at once, her knees give out, and she collapses onto the stone."),
     ],
     'dark_kill_last': ('Keşke... çakranı hiç... okumasaydım...', "I wish... I'd never... read your chakra..."),
@@ -77,18 +77,18 @@ TEXT = {
     'gift_like': ('Aa, ne ince bir düşünce! Tazeliğine bakılırsa bunu özenle seçmişsin.', 'Oh, how thoughtful! Judging by how fresh it is, you picked this with care.'),
     'gift_neutral': ('Teşekkürler %name%, bazen en sade hediyeler bile günü güzelleştirir.', 'Thanks, %name%—sometimes even the simplest gift brightens up the day.'),
     'gift_dislike': ('Iyy, ciddi misin? Bir çiçekçiye bunu getirmek hiç yakışmadı, geri al şunu.', 'Ew, are you serious? Bringing this to a florist is just wrong—take it back.'),
-    'gift_bouquet': ('Sekiz farklı çiçek... Bütün dilleriyle aynı şeyi söylüyorlar. Bunu ömrümce saklayacağım!', "Eight different blooms... In every language, they're saying the same thing. I'll treasure this forever!"),
+    'gift_bouquet': ('Sekiz farklı çiçek... Hepsi çiçek dilinde aynı şeyi söylüyor. Bunu ömrümce saklayacağım!', "Eight different blooms... In the language of flowers they all say the same thing. I'll treasure this forever!"),
     'gift_wait': ('Bugünlük hediyeni aldım zaten, %name%. Yarın yine gel, acelemiz yok.', "You already gave me something today, %name%. Come back tomorrow—there's no rush."),
     'follow': ('Tabii! Çiçeklere bir göz kulak olan çıkar, ben de senin yanında yürürüm.', 'Of course! Someone can watch the shop while I walk beside you.'),
     'stay': ('Tamam, dükkânın oralarda bekliyorum. Kendine dikkat et, çabuk dön.', "Alright, I'll wait around the shop. Take care of yourself and come back soon."),
     'hurt': ('Ne yapıyorsun sen?! Aklını mı kaçırdın, dur!', "What do you think you're doing?! Have you lost your mind—stop!"),
     'q1_ask': [
         ('Tam zamanında geldin, %name%! Bana 3 Kum Gülü getirir misin? Dükkâna özel bir sipariş geldi.', "Perfect timing, %name%! Can you bring me 3 Sand Roses? I've got a special order at the shop."),
-        ('Bir kadın, aylardır görevde olan kardeşine “Burada seni bekleyen biri var” demek istiyor. Kum Gülü tam ona göre.', "A woman wants to tell her brother, who's been away on a mission for months, that someone's waiting for him. Sand Roses are perfect."),
+        ('Bir kadın, aylardır görevde olan kardeşine \"Burada seni bekleyen biri var\" demek istiyor. Kum Gülü tam ona göre.', "A woman wants to tell her brother, who's been away on a mission for months, that someone's waiting for him. Sand Roses are perfect."),
     ],
     'q1_done': [
         ('Üçü de sapasağlam! Hadi, kurdeleyi tut. Bu buketi birlikte bağlayacağız.', "All three in perfect shape! Here, hold the ribbon. We're tying this bouquet together."),
-        ('Kum Gülü, “En zor günlerde bile dayan” der. Kartına da “Dönünce çay hazır” yazalım. Kardeşi gerisini anlar.', "A Sand Rose says, “Hang in there, even on the worst days.” On the card we'll write, “Tea when you get back.” He'll get it."),
+        ('Kum Gülü, \"En zor günlerde bile dayan\" der. Kartına da \"Dönünce çay hazır\" yazalım. Kardeşi gerisini anlar.', "A Sand Rose says, \"Hang in there, even on the worst days.\" On the card we'll write, \"Tea when you get back.\" He'll get it."),
         ('Sen de bir gün uzun bir göreve çıkarsan çayın benden, %name%. Hadi, kurdeleyi ver de yüzüme öyle bakma!', "If you ever go on a long mission, tea's on me, %name%. Now hand me that ribbon and quit looking at me like that!"),
     ],
     'q2_ask': [

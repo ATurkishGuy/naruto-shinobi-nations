@@ -1,7 +1,7 @@
 """Romance dialogue: temari (written by Gemini 4 Hydrogen, checked by Claude, 2 Dec 2026)."""
 TEXT = {
     'meet': [
-        ('Bir dakika, yabancı. Rüzgâr bile senin adımlarını saklayamıyor; burada ne işin var?', "Hold on, stranger. Even the wind can't hide your footsteps—what brings you here?"),
+        ('Bir dakika, mühürlü yolcu. Rüzgâr bile senin adımlarını saklayamıyor; burada ne işin var?', "Hold on, sealed traveller. Even the wind can't hide your footsteps—what brings you here?"),
         ("Ben Kum Köyü'nden Temari. Yelpazemi açmadan önce kim olduğunu söylesen iyi olur.", "I'm Temari of the Sand. Better tell me who you are before I open my fan."),
         ('Yüzünde eski savaşların izi var ama köy arması yok. İlginç bir adamsın.', "You've got old wars written on your face, yet no village crest. Interesting."),
     ],
@@ -16,7 +16,7 @@ TEXT = {
     'greet_married': ('Hoş geldin, %name%. Bugün yorgun görünüyorsun; önce biraz nefes al, sonra konuşuruz.', "Welcome back, %name%. You look worn out today—catch your breath first, then we'll talk."),
     'greet_cold': ('Yine mi sen? İşin yoksa gölge etme, rüzgârımı kesiyorsun.', "You again? If you've got nothing to say, step aside—you're blocking my breeze."),
     'chat_a': [
-        ('Gaara artık Kazekage, Kankuro da kukla işlerinden başını kaldırmıyor. Bazen onları hâlâ kollayasım geliyor.', "Gaara's the Kazekage now, and Kankuro's buried in his puppets. Sometimes I still catch myself looking out for them."),
+        ('Gaara artık Kazekage, Kankurō da kukla işlerinden başını kaldırmıyor. Bazen onları hâlâ kollayasım geliyor.', "Gaara's the Kazekage now, and Kankurō's buried in his puppets. Sometimes I still catch myself looking out for them."),
         ('Alışkanlık işte; ablalık kolay kolay bitmiyor. Ama artık sırtımı yaslayabileceğim birileri var.', "Old habits die hard—being the older sister never really ends. Still, it's nice having someone I can lean on."),
     ],
     'chat_b': [
@@ -44,7 +44,7 @@ TEXT = {
     'propose_you': ('Hayatımın geri kalanını seninle geçirmek istiyorum, Temari. Benimle evlenir misin?', 'I want to spend the rest of my life with you, Temari. Will you marry me?'),
     'propose': [
         ('Bekle... Bu ciddi, değil mi? Şu an elim ayağım dolandı, bunu bana nasıl yaparsın!', "Wait... You're serious, aren't you? You actually got me flustered—how dare you!"),
-        ('Kankuro duyunca kesin dilime düşecek, Gaara da sessizce gülümseyecektir. Ama umurumda değil.', "Kankuro's never going to let me hear the end of it, and Gaara will give that quiet smile. I don't care."),
+        ('Kankurō duyunca kesin dilime düşecek, Gaara da sessizce gülümseyecektir. Ama umurumda değil.', "Kankurō's never going to let me hear the end of it, and Gaara will give that quiet smile. I don't care."),
         ('Evet, %name%. Seninle bir yuva kurmaya varım. Elimi bir daha bırakma.', "Yes, %name%. I'll build a home with you. Don't let go of my hand."),
     ],
     'wedding': [
@@ -54,13 +54,13 @@ TEXT = {
     ],
     'dark_stay': [
         ('Köylerin yandığını duydum, %name%. Bu nasıl bir yol böyle? Midem bulanıyor, elim yelpazeye gidiyor!', 'I heard the villages are burning, %name%. What kind of path is this? It makes me sick, and my hand is on my fan!'),
-        ('Ama... sana bu kadar bağlanmışken sana kılıç çekemiyorum. Aklımı kaçırmış olmalıyım.', "Yet... after caring for you this much, I can't bring myself to strike you down. I must be losing my mind."),
-        ("Yanında kalacağım. Ama tek bir şartım var: Gaara ve Kankuro'ya dokunursan seni kendi ellerimle durdururum!", "I'll stay by your side. On one condition: lay a finger on Gaara or Kankuro, and I'll stop you myself!"),
+        ('Ama... sana bu kadar bağlanmışken sana yelpazemi kaldıramıyorum. Aklımı kaçırmış olmalıyım.', "Yet... after caring for you this much, I can't raise my fan against you. I must be losing my mind."),
+        ("Yanında kalacağım. Ama tek bir şartım var: Gaara ve Kankurō'ya dokunursan seni kendi ellerimle durdururum!", "I'll stay by your side. On one condition: lay a finger on Gaara or Kankurō, and I'll stop you myself!"),
     ],
     'dark_reject': [
         ('Beş köye savaş açtığını, masumların evlerini yaktığını öğrendim. Bunu senden hiç beklemezdim!', 'I learned you declared war on the five villages and burned innocent homes. I never expected this from you!'),
         ('Sana saygı duymuştum, hatta kalbimi açmıştım. Meğer gölgenin içinde bambaşka bir canavar saklıymış.', 'I respected you—I even opened my heart to you. Turns out a monster was hiding behind that face.'),
-        ('Yolumuz buraya kadarmış! Bir daha karşıma çıkarsan bu yelpaze seni küle çevirecek!', 'This is where our road ends! Cross my path again, and this fan will blow you to dust!'),
+        ('Yolumuz buraya kadarmış! Bir daha karşıma çıkarsan bu yelpaze seni toza çevirecek!', 'This is where our road ends! Cross my path again, and this fan will blow you to dust!'),
     ],
     'dark_c_kill': ('Konuşmasına fırsat verme, kılıcını çek.', "Don't let her speak—draw your blade."),
     'dark_c_leave': ('Elini indir, gitmesine izin ver.', 'Lower your hand and let her go.'),
@@ -68,7 +68,7 @@ TEXT = {
         ("Göz açıp kapayana dek ileri atılıyorsun; soğuk çelik Temari'nin karnını yarıp geçiyor.", "Before she can blink, you lunge forward; cold steel pierces straight through Temari's stomach."),
         ('Yelpazesi elinden kayıp yere düşüyor, nefesi kesilen Temari dizlerinin üstüne çöküyor.', 'Her fan slips from her grip to the ground, and Temari collapses onto her knees, breathless.'),
     ],
-    'dark_kill_last': ('Kankuro... Gaara... benden sonra... sakın durmayın...', "Kankuro... Gaara... after I'm gone... don't ever stop..."),
+    'dark_kill_last': ('Kankurō... Gaara... benden sonra... sakın durmayın...', "Kankurō... Gaara... after I'm gone... don't ever stop..."),
     'dark_leave': [
         ('Buna pişman olacaksın. Bir dahaki karşılaşmamızda acımayacağım!', "You'll regret letting me walk away. Next time we meet, I won't hold back!"),
         ('Temari arkasını dönüp fırtına gibi uzaklaşıyor; rüzgâr ardında yalnızca toz bırakıyor.', 'Temari turns and strides away like a storm, leaving only swirling dust behind.'),
@@ -101,10 +101,10 @@ TEXT = {
     ],
     'q3_ask': [
         ("%name%, Suna'nın çölüne gidiyoruz. Önden yürü, ben peşindeyim. Kuma varınca dur da konuşalım.", "%name%, we're going to the desert around Suna. Lead the way. I'll follow. Stop when we reach the sand so we can talk."),
-        ('Gaara Kazekage oldu diye öğün atlamayı bırakmadı. Kankuro da kuklasına dalınca kendini unutuyor. Özledim şu ikisini.', "Being Kazekage never stopped Gaara from skipping meals. Kankuro forgets to eat when he's working on a puppet. I miss those two."),
+        ('Gaara Kazekage oldu diye öğün atlamayı bırakmadı. Kankurō da kuklasına dalınca kendini unutuyor. Özledim şu ikisini.', "Being Kazekage never stopped Gaara from skipping meals. Kankurō forgets to eat when he's working on a puppet. I miss those two."),
     ],
     'q3_done': [
-        ('İşte bu rüzgârı özlemişim. Kankuro küçükken ağzı kumla dolana kadar konuşurdu. Gaara hâlâ ona gülerken yüzünü çeviriyor.', 'I missed this wind. As a kid, Kankuro would talk till his mouth filled with sand. Gaara still turns away when he laughs at him.'),
+        ('İşte bu rüzgârı özlemişim. Kankurō küçükken ağzı kumla dolana kadar konuşurdu. Gaara hâlâ ona gülerken yüzünü çeviriyor.', 'I missed this wind. As a kid, Kankurō would talk till his mouth filled with sand. Gaara still turns away when he laughs at him.'),
         ('Al, bir yudum su iç. Bana bak, matarayı geri vermeden önce bir yudum daha al.', 'Here, drink some water. And look at me. Take another sip before you hand that back.'),
         ('İyi ki geldin, %name%. Biraz daha kal. Şu rüzgârı beraber dinleyelim.', "I'm glad you came, %name%. Stay a little longer. Let's listen to the wind."),
     ],
@@ -112,13 +112,13 @@ TEXT = {
 # her own three quests (user, 3 Dec 2026: "each romance its own, true to her anime self"; StoryRomance.ALL steps); the quest journal
 JOURNAL = {
     'j1_title': ('Kervan Yolunda', 'On the Caravan Road'),
-    'j1_story': ('Dört kaçak ninja kervana saldırır. Temari, yolcuları korurken %name% baskı altında nasıl davranacak, görmek ister.', 'Four rogue ninja attack a caravan. As Temari protects the travelers, she wants to see how %name% handles the pressure.'),
+    'j1_story': ('Dört kaçak ninja kervana saldırıyor. Temari, yolcuları korurken %name% baskı altında nasıl davranacak, görmek istiyor.', 'Four rogue ninja attack a caravan. As Temari protects the travelers, she wants to see how %name% handles the pressure.'),
     'j1_goal': ('Kervana saldıran 4 kaçak ninjayı yen.', 'Defeat the 4 rogue ninja attacking the caravan.'),
     'j2_title': ('Üçüncü Ay', 'The Third Moon'),
-    'j2_story': ("Kervan çatışmasından sonra Temari'nin dev yelpazesi elinde dönmeye başlar. Temari, sapını Rüzgar Otu ile yeniden sarmak ister.", "After the caravan fight, Temari's giant fan twists in her grip. She plans to rewrap its handle with Wind Grass."),
+    'j2_story': ("Kervan çatışmasından sonra Temari'nin dev yelpazesi elinde dönmeye başlıyor. Temari, sapını Rüzgar Otu ile yeniden sarmak istiyor.", "After the caravan fight, Temari's giant fan twists in her grip. She plans to rewrap its handle with Wind Grass."),
     'j2_goal': ("Temari'ye 4 Rüzgar Otu getir.", 'Bring Temari 4 sprigs of Wind Grass.'),
     'j3_title': ('Eve Dönen Rüzgâr', 'The Wind Back Home'),
-    'j3_story': ("Temari kardeşlerini özler ve %name% ile Suna'nın çölüne gitmek ister.", 'Temari misses her younger brothers and asks %name% to go with her to the desert around Suna.'),
+    'j3_story': ("Temari kardeşlerini özlüyor ve %name% ile Suna'nın çölüne gitmek istiyor.", 'Temari misses her younger brothers and asks %name% to go with her to the desert around Suna.'),
     'j3_goal': ("Temari'yle bir çöle git ve orada onunla konuş.", 'Take Temari to a desert and talk to her there.'),
 }
 NEW = {

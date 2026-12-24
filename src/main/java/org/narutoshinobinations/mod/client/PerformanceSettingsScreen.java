@@ -29,10 +29,13 @@ public class PerformanceSettingsScreen extends Screen {
             new Setting("nativity_speed_percent", "nativity_speed", 25, 400, 100, 200),
             new Setting("aburame_insects_percent", "aburame_insects", 5, 500, 100, 150),
             new Setting("aburame_insect_size_percent", "aburame_size", 50, 500, 100, 0),
+            new Setting(PerformanceSettings.KAGUYA_RADIUS, "kaguya_radius", 32, 288, 288, 0),
             new Setting(PerformanceSettings.JUMP_HEAL_DAYS, "jump_heal", 1, 90, 1, 0));
     private Button save;
     private Button chibakuToggle;
     private Button jumpToggle;
+    private Button cutToggle;
+    private Button lossToggle;
     private int x, y, panelWidth, panelHeight;
 
     /** One numeric row: label on the left, [-] [value] [+] on the right. */
@@ -77,7 +80,7 @@ public class PerformanceSettingsScreen extends Screen {
     }
 
     private int rowY(int index) {
-        return y + (index == settings.size() - 1 ? 73 : 104 + index * Mth.clamp((panelHeight - 146) / 5, 18, 30));
+        return y + (index == settings.size() - 1 ? 73 : 104 + index * Mth.clamp((panelHeight - 146) / 6, 18, 30));
     }
 
     @Override
@@ -119,6 +122,13 @@ public class PerformanceSettingsScreen extends Screen {
                 b -> send("chibaku_physical", chibakuPhysical() ? "0" : "1")));
         jumpToggle = addRenderableWidget(new AdminPanelScreen.AccentButton(right - 161, y + 73, 66, 20, jumpLabel(),
                 b -> send(PerformanceSettings.JUMP_SCARS, jumpEnabled() ? "0" : "1")));
+        int half = Math.min(150, (panelWidth - 150) / 2);
+        cutToggle = addRenderableWidget(new AdminPanelScreen.AccentButton(right - half * 2 - 4, y + 7, half, 18, flagLabel(PerformanceSettings.MOUNTAIN_CUT, "mountain_cut"),
+                b -> send(PerformanceSettings.MOUNTAIN_CUT, flag(PerformanceSettings.MOUNTAIN_CUT) ? "0" : "1")));
+        cutToggle.setTooltip(Tooltip.create(text("mountain_cut.hint")));
+        lossToggle = addRenderableWidget(new AdminPanelScreen.AccentButton(right - half, y + 7, half, 18, flagLabel(PerformanceSettings.MANGEKYOU_LOSS, "mangekyou_loss"),
+                b -> send(PerformanceSettings.MANGEKYOU_LOSS, flag(PerformanceSettings.MANGEKYOU_LOSS) ? "0" : "1")));
+        lossToggle.setTooltip(Tooltip.create(text("mangekyou_loss.hint")));
         save = addRenderableWidget(new AdminPanelScreen.AccentButton(x + panelWidth / 2 - 50, y + panelHeight - 30, 100, 22, text("save"), b -> apply()));
         addRenderableWidget(new AdminPanelScreen.AccentButton(x + 12, y + panelHeight - 30, 150, 22, text("reset"), b -> {
             settings.forEach(s -> s.dirty = false);
@@ -127,6 +137,15 @@ public class PerformanceSettingsScreen extends Screen {
         addRenderableWidget(new AdminPanelScreen.AccentButton(x + panelWidth - 92, y + panelHeight - 30, 80, 22,
                 Component.translatable("gui.back"), b -> onClose()));
         updateSave();
+    }
+
+    private static boolean flag(String key) {
+        CompoundTag perf = ClientAdminPanelData.performance();
+        return (perf.contains(key) ? perf.getInt(key) : PerformanceSettings.SPECS.get(key).fallback()) == 1;
+    }
+
+    private static Component flagLabel(String key, String lang) {
+        return text(lang).copy().append(": ").append(Component.translatable(flag(key) ? "options.on" : "options.off"));
     }
 
     private static boolean chibakuPhysical() {
@@ -173,6 +192,8 @@ public class PerformanceSettingsScreen extends Screen {
         settings.forEach(s -> s.read(perf));
         if (chibakuToggle != null) chibakuToggle.setMessage(chibakuLabel());
         if (jumpToggle != null) jumpToggle.setMessage(jumpLabel());
+        if (cutToggle != null) cutToggle.setMessage(flagLabel(PerformanceSettings.MOUNTAIN_CUT, "mountain_cut"));
+        if (lossToggle != null) lossToggle.setMessage(flagLabel(PerformanceSettings.MANGEKYOU_LOSS, "mangekyou_loss"));
         updateSave();
     }
 

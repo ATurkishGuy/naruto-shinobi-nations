@@ -9,8 +9,7 @@ import software.bernie.geckolib.model.GeoModel;
 public final class BijuuGeoModel extends GeoModel<BijuuEntity> {
     @Override public ResourceLocation getModelResource(BijuuEntity entity) {
         if (entity.usesPartialForm()) {
-            // Juubi's partial-form textures use the same 512x512 UV layout as its full
-            // geometry. Dedicated juubi_f/juubi_s geometry files never existed, so asking
+            // Juubi's partial forms wear its full geometry and texture (juubi_f/_s.png are the player's cloak). Dedicated juubi_f/juubi_s geometry files never existed, so asking
             // GeckoLib for them crashed the client before Stage 4 could be reached.
             if (entity.bijuuType() == BijuuType.JUUBI) {
                 return ResourceLocation.fromNamespaceAndPath(NarutoShinobiNationsMod.MOD_ID,
@@ -24,7 +23,7 @@ public final class BijuuGeoModel extends GeoModel<BijuuEntity> {
                 "geo/bijuu/" + entity.bijuuType().key() + ".geo.json");
     }
     @Override public ResourceLocation getTextureResource(BijuuEntity entity) {
-        if (entity.usesPartialForm()) {
+        if (entity.usesPartialForm() && entity.bijuuType() != BijuuType.JUUBI) {
             String suffix = entity.formStage() <= 2 ? "_f" : "_s";
             return ResourceLocation.fromNamespaceAndPath(NarutoShinobiNationsMod.MOD_ID,
                     "textures/entity/bijuu/forms/" + entity.bijuuType().key() + suffix + ".png");

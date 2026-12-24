@@ -611,6 +611,7 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
 
     @Override
     protected void pickUpItem(net.minecraft.world.entity.item.ItemEntity item) {
+        if (returnToOwner(item)) return;
         ItemStack stack = item.getItem();
         int before = stack.getCount();
         ItemStack rest = bag.addItem(stack.copy());
@@ -620,6 +621,38 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
         if (rest.isEmpty()) item.discard();
         else item.setItem(rest);
     }
+    /** What a dead player dropped (tagged by DeathDrops) is not loot: an NPC carries it back to its owner, never into its bag. */
+    private boolean returnToOwner(net.minecraft.world.entity.item.ItemEntity item) {
+        if (!item.getPersistentData().hasUUID(DeathDrops.OWNER) || getServer() == null) return false;
+        ServerPlayer owner = getServer().getPlayerList().getPlayer(item.getPersistentData().getUUID(DeathDrops.OWNER));
+        if (owner == null || !owner.isAlive()) return true;   // leave it on the ground for them
+        ItemStack stack = item.getItem().copy();
+        int before = stack.getCount();
+        owner.getInventory().add(stack);
+        if (stack.getCount() == before) return true;   // their bag is full: it stays where it fell
+        onItemPickup(item);
+        take(item, before - stack.getCount());
+        if (stack.isEmpty()) item.discard();
+        else item.setItem(stack);
+        return true;
+    }
+
+    /** Marks the things a player drops on death with the player, so NPCs hand them back (user, 6 Dec: Hana took the dead player's things). */
+    @net.minecraftforge.fml.common.Mod.EventBusSubscriber(modid = NarutoShinobiNationsMod.MOD_ID)
+    public static final class DeathDrops {
+        static final String OWNER = "nsn_death_owner";
+
+        private DeathDrops() {
+        }
+
+        @net.minecraftforge.eventbus.api.SubscribeEvent
+        public static void drops(net.minecraftforge.event.entity.living.LivingDropsEvent event) {
+            if (event.getEntity() instanceof ServerPlayer player) {
+                for (net.minecraft.world.entity.item.ItemEntity drop : event.getDrops()) drop.getPersistentData().putUUID(OWNER, player.getUUID());
+            }
+        }
+    }
+
     public ShinobiOrder getShinobiOrder() { return shinobiOrder; }
     boolean hasActiveShinobiOrder() { return commanderUuid != null && shinobiOrder != ShinobiOrder.NONE; }
 
@@ -1795,8 +1828,8 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
         ShinobiMapZones.Zone zone = ShinobiMapZones.forFaction(getVariant().faction());
         if (zone == null) return;
         BlockPos center = zone.horizontalCenter();
-        if (blockPosition().distSqr(center) < 25600.0D) return;
-        BlockPos safe = serverLevel.getHeightmapPos(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, center);
+        if (blockPosition().distSqr(center.atY(getBlockY())) < 25600.0D) return;   // center sits at y 0: measure across the ground only
+        BlockPos safe = GiftCaravans.ground(serverLevel, center);   // loads the chunk first: an unloaded one reads as the world's floor (y -64)
         teleportTo(safe.getX() + 0.5D, safe.getY(), safe.getZ() + 0.5D);
         setTarget(null);
         getNavigation().stop();

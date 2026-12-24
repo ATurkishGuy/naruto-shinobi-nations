@@ -44,7 +44,13 @@ public class ClanJutsuScrollItem extends Item {
             return InteractionResultHolder.success(stack);
         }
 
-        JutsuType nextJutsu = PlayerJutsuUnlockData.nextLocked(serverPlayer, jutsus);
+        boolean otsutsuki = clan == ShinobiClan.OUTSUSUKI;
+        if (otsutsuki) {   // the line's arts (OtsutsukiArts), unlocked the same way
+            OtsutsukiArts.scroll(serverPlayer);
+            return InteractionResultHolder.success(stack);
+        }
+        OtsutsukiLineage line = otsutsuki ? OtsutsukiLineage.of(serverPlayer) : null;
+        JutsuType nextJutsu = PlayerJutsuUnlockData.nextLocked(serverPlayer, line != null ? line.jutsus() : jutsus);
 
         if (nextJutsu == null) {
             serverPlayer.displayClientMessage(ModText.text("message.clan_all_unlocked", clan.displayComponent()), true);
@@ -131,6 +137,10 @@ public class ClanJutsuScrollItem extends Item {
     }
 
     private static void unlockKekkeiForCost(ServerPlayer player, KekkeiGenkai kekkeiGenkai, int cost) {
+        if (kekkeiGenkai == KekkeiGenkai.MANGEKYOU_SHARINGAN && MangekyouLoss.on(player.level())) {
+            player.displayClientMessage(ModText.text("message.mangekyou.only_by_loss"), true);
+            return;
+        }
         if (!JutsuSkillGate.checkEyeUnlock(player, kekkeiGenkai, true)) {
             return;
         }
@@ -170,7 +180,9 @@ public class ClanJutsuScrollItem extends Item {
     public void appendHoverText(ItemStack stack, Level level, List<Component> tooltip, TooltipFlag flag) {
         tooltip.add(ModText.text("tooltip.scroll.clan_unlock_next").withStyle(ChatFormatting.GRAY));
         tooltip.add(ModText.text("tooltip.requires.clan", clan.displayComponent()).withStyle(ChatFormatting.GOLD));
-        if (clan == ShinobiClan.UCHIHA) {
+        if (clan == ShinobiClan.OUTSUSUKI) {
+            OtsutsukiArts.scrollTooltip(tooltip);
+        } else if (clan == ShinobiClan.UCHIHA) {
             ScrollTooltipHelper.addUchihaNextUnlockCost(tooltip, jutsus);
         } else {
             ScrollTooltipHelper.addNextUnlockCost(tooltip, jutsus);

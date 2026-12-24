@@ -2,7 +2,7 @@
 TEXT = {
     'meet': [
         ('Bir dakika, şu yaraların taze görünüyor. Kaşlarını çatma, sadece pansuman kontrolü yapıyorum.', "Hold on, those wounds look fresh. Don't frown, I'm just checking the bandages."),
-        ("Ben Shizune, Konoha'dan şifacı ninjayım. Tsunade-sama'nın yanındaki bütün evraklardan da ben sorumluyum.", "I'm Shizune, a medical-nin from the Leaf. I also handle all the paperwork Tsunade-sama leaves behind."),
+        ("Ben Shizune, Konoha'dan şifacı ninjayım. Tsunade-sama'nın yanındaki bütün evraktan da ben sorumluyum.", "I'm Shizune, a medical-nin from the Leaf. I also handle all the paperwork Tsunade-sama leaves behind."),
         ('Yüzün yabancı ama savaş yorgunluğunu tanırım. Kendini fazla zorlama, olur mu?', "Your face is unfamiliar, though I know war fatigue when I see it. Don't push yourself too hard, alright?"),
     ],
     'meet_c_warm': ('Merak etme, iyiyim. İlgilendiğin için teşekkürler, Shizune.', "Don't worry, I'm fine. Thank you for looking out for me, Shizune."),
@@ -37,7 +37,7 @@ TEXT = {
     ],
     'confess_you': ('Shizune, senin yanında huzur buluyorum. Hayatımı seninle paylaşmak istiyorum... Benimle çıkar mısın?', "Shizune, I find peace when I'm with you. I want to share my life with you... Will you go out with me?"),
     'confess': [
-        ('%name%... Bunu benden duyacağını hiç sanmazdım, hep işlerin arasında kaybolup giderdim.', "%name%... I never thought I'd hear those words, always buried under work as I am."),
+        ('%name%... Bunu senden duyacağımı hiç sanmazdım, hep işlerin arasında kaybolup giderdim.', "%name%... I never thought I'd hear those words, always buried under work as I am."),
         ('Ama sen geldiğinden beri ilk kez yarını sadece görev listesi olarak görmüyorum.', "Yet since you came along, for the first time I don't see tomorrow as just a list of duties."),
         ('Evet, isterim. Hem de bütün kalbimle.', 'Yes, I would love to. With all my heart.'),
     ],
@@ -48,8 +48,8 @@ TEXT = {
         ('Evet! Seninle evlenirim, seni asla yalnız bırakmam.', "Yes! I'll marry you, and I'll never leave you alone."),
     ],
     'wedding': [
-        ("Konoha'nın arka şifa bahçesinde, şifalı otların kokusu ve asılı fenerlerin ışığı altında sade bir tören kurulur.", "In the Leaf's quiet herb garden, beneath hanging lanterns and the scent of healing herbs, a small ceremony is held."),
-        ('Tonton kurdeleli sepetinden merakla bakar; birkaç eski dostun alkışı akşam rüzgârına karışır.', 'Tonton peers curiously from a ribboned basket, while the applause of a few close friends mingles with the evening breeze.'),
+        ("Konoha'nın arka şifa bahçesinde, şifalı otların kokusu ve asılı fenerlerin ışığı altında sade bir tören yapılıyor.", "In the Leaf's quiet herb garden, beneath hanging lanterns and the scent of healing herbs, a small ceremony is held."),
+        ('Tonton kurdeleli sepetinden merakla bakıyor; birkaç eski dostun alkışı akşam rüzgârına karışıyor.', 'Tonton peers curiously from a ribboned basket, while the applause of a few close friends mingles with the evening breeze.'),
         ('İyi günde de yaralı günde de elini tutacağıma, kalbini her zaman iyileştireceğime söz veriyorum, %name%.', 'In good days and wounded ones alike, I vow to hold your hand and always mend your heart, %name%.'),
     ],
     'dark_stay': [
@@ -113,13 +113,13 @@ TEXT = {
 # her own three quests (user, 3 Dec 2026: "each romance its own, true to her anime self"; StoryRomance.ALL steps); the quest journal
 JOURNAL = {
     'j1_title': ('Havuç Krizi', 'The Carrot Crisis'),
-    'j1_story': ("Tsunade-sama raporları Shizune'ye bırakmıştır. Tonton havuç dışında ağzına lokma koymayınca Shizune, %name%'den yardım ister.", 'Tsunade-sama has left the reports with Shizune. When Tonton refuses to eat anything but carrots, Shizune asks %name% for help.'),
+    'j1_story': ("Tsunade-sama raporları Shizune'ye bırakmış. Tonton havuç dışında ağzına lokma koymayınca Shizune senden yardım istiyor.", 'Tsunade-sama has left the reports with Shizune. When Tonton refuses to eat anything but carrots, Shizune asks %name% for help.'),
     'j1_goal': ("Shizune'ye Tonton için 12 havuç getir.", 'Bring Shizune 12 carrots for Tonton.'),
     'j2_title': ('İlk İzin Günü', 'A Day Off at Last'),
-    'j2_story': ('Shizune yıllar sonra ilk kez izin yapacaktır. Şifalı ot bahçesinde gün doğumunu %name% ile izlemek ister.', 'Shizune has her first day off in years. She wants to watch the sunrise in the herb garden with %name%.'),
+    'j2_story': ('Shizune yıllar sonra ilk kez izin yapacak. Şifalı ot bahçesinde gün doğumunu %name% ile izlemek istiyor.', 'Shizune has her first day off in years. She wants to watch the sunrise in the herb garden with %name%.'),
     'j2_goal': ('Şafak sökerken Shizune ile konuş.', 'Talk to Shizune at dawn.'),
     'j3_title': ('Çalınan Örnekler', 'Stolen Samples'),
-    'j3_story': ("Üç kaçakçı, Shizune'nin panzehir çalışmaları için kullandığı zehir örneklerini çalar. Şimdi Shizune ile %name%'nin üzerine gelirler.", "Three smugglers steal the poison samples Shizune uses to develop antidotes. Now they're coming straight for Shizune and %name%."),
+    'j3_story': ("Üç kaçakçı, Shizune'nin panzehir çalışmaları için kullandığı zehir örneklerini çaldı. Şimdi de Shizune ile senin üzerine geliyorlar.", "Three smugglers steal the poison samples Shizune uses to develop antidotes. Now they're coming straight for Shizune and %name%."),
     'j3_goal': ('Yakındaki 3 zehir kaçakçısını alt et.', 'Defeat the 3 nearby poison smugglers.'),
 }
 NEW = {

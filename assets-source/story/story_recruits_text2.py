@@ -84,7 +84,7 @@ R2A = {
             ("rec_fuguki", "On altı. Tamam. Şimdi kimin neyi bilmesi gerektiğini konuşalım.", "Sixteen. Good. Now let's talk about who needs to know what."),
         ],
         ask=[
-            ("rec_fuguki", "Sis'te bir sır uğruna kendi adamını gözden çıkarırlardı. Ses'te Gozu da Rinji de Guren'in ekibindeydi. Sırf aynı ekipteyiz diye bildiğin her şeyi bana verir misin?", "In the Mist they'd write off one of their own for a secret. In the Sound, Gozu and Rinji both served in Guren's squad. Would you tell me everything you know just because we're on the same side?"),
+            ("rec_fuguki", "Sis'te bir sır uğruna kendi adamını gözden çıkarırlardı. Sırf aynı ekipteyiz diye bildiğin her şeyi bana verir misin?", "In the Mist they'd write off one of their own for a secret. Would you tell me everything you know just because we're on the same side?"),
         ],
         right=[
             ("\"Her adam işine yetecek kadarını bilir. Kapıma gelen bir haberciye bir anlık dalgınlıkla fazlasını gösterdim. Bedelini ailem ödedi.\"", "\"Each man gets enough to do his job. A moment's carelessness showed a messenger at my door too much. My family paid for it.\""),
@@ -151,7 +151,7 @@ R2A = {
             ("narrator", "Ranmaru bir elmayı Raiga'nın taşıdığı çantaya koyuyor. Ötekini iki eliyle tutuyor.", "Ranmaru puts one apple in the bag Raiga carries. He holds the other in both hands."),
         ],
         ask=[
-            ("rec_ranmaru", "Ses'te Guren, Yukimaru'yu korumuş. Oysa Orochimaru'yla Kabuto'nun çocukla başka işi varmış. Bir gün ben gözlerimi kullanmak istemezsem beni yanında tutar mısın?", "In the Sound, Guren protected Yukimaru. Orochimaru and Kabuto had other plans for him. If one day I don't want to use my eyes, would you still keep me around?"),
+            ("rec_ranmaru", "Herkes gözlerim işe yarıyor diye beni istiyor. Bir gün ben gözlerimi kullanmak istemezsem beni yanında tutar mısın?", "Everyone wants me because my eyes are useful. If one day I don't want to use my eyes, would you still keep me around?"),
         ],
         right=[
             ("\"Kalabilirsin. Ne gördüğünü söylemeye de susmaya da sen karar verirsin. Sana bu yüzden borç çıkarmam.\"", "\"You can stay. You decide whether to tell us what you see or keep quiet. I won't hold it against you.\""),
@@ -304,14 +304,14 @@ R2A = {
     ),
     "chojuro": dict(
         start=[
-            ("narrator", "Hiramekarei'yi gördüğünü söyleyen kayıkçı seni Sis'e giden eski iskeleye götürüyor. Chojuro suya bakıyor.", "A boatman who saw Hiramekarei takes you to the old landing on the way to the Mist. Chojuro is watching the water."),
+            ("narrator", "Hiramekarei'yi gördüğünü söyleyen kayıkçı seni Sis'e giden eski iskeleye götürüyor. Chōjūrō suya bakıyor.", "A boatman who saw Hiramekarei takes you to the old landing on the way to the Mist. Chōjūrō is watching the water."),
         ],
         meet=[
             ("rec_chojuro", "Ah, buyurun. Bir an Mei Hanım'ın adamlarından biri sandım sizi.", "Oh, hello. For a moment I thought you were one of Lady Mei's people."),
             ("you", "Beş köye karşı bir teşkilat kuruyorum. Kılıcına ihtiyacım var.", "I am building an organisation against the five villages. I need your sword."),
             ("rec_chojuro", "Böyle bir şeye hemen cevap veremem. Lütfen yarım dakika burada bekleyin. Düşünmem gerek.", "I can't answer something like that right away. Please wait here for half a minute. I need to think."),
         ],
-        task=("Chojuro'nun kararını 30 saniye bekle.", "Wait 30 seconds for Chojuro's decision."),
+        task=("Chōjūrō'nun kararını 30 saniye bekle.", "Wait 30 seconds for Chōjūrō's decision."),
         done=[
             ("rec_chojuro", "Beklediğiniz için sağ olun. Sanırım asıl sormak istediğim şeyi buldum.", "Thank you for waiting. I think I know what I really want to ask."),
         ],
@@ -332,7 +332,7 @@ R2A = {
         ],
         no=[
             ("rec_chojuro", "Ben o kararı size bırakamam. Köyüme dönüyorum.", "I can't leave that decision to you. I'm going back to my village."),
-            ("narrator", "Chojuro Hiramekarei'yi sırtına alıp iskeleden ayrılıyor.", "Chojuro lifts Hiramekarei onto his back and leaves the landing."),
+            ("narrator", "Chōjūrō Hiramekarei'yi sırtına alıp iskeleden ayrılıyor.", "Chōjūrō lifts Hiramekarei onto his back and leaves the landing."),
         ],
     ),
     "kinkaku": dict(
@@ -378,7 +378,7 @@ R2B = {
         meet=[
             ("rec_ginkaku", "Altın ve Gümüş Kardeşler'i arıyorsan Gümüş karşında. Kinkaku'yu ne yapacaksın?", "If you are looking for the Gold and Silver Brothers, Silver is right here. What do you want with Kinkaku?"),
             ("you", "Beş köye savaş açacağım. İkinize de yer var.", "I will wage war on the five villages. There is room for both of you."),
-            ("rec_ginkaku", "Dokuz Kuyruk'un etini yediğimizi duyan titrerdi. Şu dört Bulut genini hikâyeyi eksik dinlemiş.", "People used to shake when they heard we ate the Nine-Tails' flesh. Those four Cloud genin must have missed that part."),
+            ("rec_ginkaku", "Dokuz Kuyruk'un etini yediğimizi duyan titrerdi. Şu dört Bulut genini hikayeyi eksik dinlemiş.", "People used to shake when they heard we ate the Nine-Tails' flesh. Those four Cloud genin must have missed that part."),
             ("rec_ginkaku", "Hadi, dördünü de yen. Savaş lafı ağzına yakışıyor mu görelim.", "Go on, beat all four. Let's see if you have any business talking about war."),
         ],
         task=("4 Bulut geninini yen.", "Defeat 4 Cloud genin."),
@@ -421,7 +421,7 @@ R2B = {
             ("rec_dosu", "Şimdi sesini alçaltmana gerek yok.", "You can speak up now."),
         ],
         ask=[
-            ("rec_dosu", "Yahiko, Nagato ve Konan'la ilk Akatsuki'yi barış için kurdu. Sen savaş diyorsun.", "Yahiko founded the first Akatsuki with Nagato and Konan to make peace. You say you want war."),
+            ("rec_dosu", "Orochimaru bize görevin hep yalnız yarısını söylerdi. Sen açıkça savaş diyorsun.", "Orochimaru only ever told us half the mission. You say war, plainly."),
             ("rec_dosu", "Peki beni göreve yolladığında işin asıl amacını kim bilecek?", "When you send me on a mission, who will know what it's really for?"),
         ],
         right=[

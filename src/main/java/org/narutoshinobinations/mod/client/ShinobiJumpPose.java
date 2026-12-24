@@ -13,6 +13,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
+import org.joml.Matrix3f;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
 import org.narutoshinobinations.mod.NarutoShinobiNationsMod;
@@ -135,7 +136,7 @@ final class ShinobiJumpPose {
             Quaternionf parent = i < 4 ? upper : hips;
             Vector3f pivot = parent.transform(new Vector3f(original[i].x, bindY - HIPS, 0));
             Quaternionf rotation = new Quaternionf(parent).mul(orientation(angles.x, angles.y, angles.z));
-            rotation.getEulerAnglesZYX(angles);
+            eulerZYX(rotation, angles);
             part.setPos(Mth.lerp(weight, original[i].x, pivot.x),
                     Mth.lerp(weight, original[i].y, pivot.y + HIPS + lift),
                     Mth.lerp(weight, original[i].z, pivot.z));
@@ -187,6 +188,12 @@ final class ShinobiJumpPose {
 
     static Quaternionf orientation(float x, float y, float z) {
         return new Quaternionf().rotationZYX(z, y, x);
+    }
+
+    /** Inverse of orientation(): JOML 1.10.5's getEulerAnglesZYX does not invert rotationZYX past small angles. */
+    static Vector3f eulerZYX(Quaternionf q, Vector3f dest) {
+        Matrix3f m = new Matrix3f().set(q);
+        return dest.set((float) Math.atan2(m.m12, m.m22), (float) Math.asin(Mth.clamp(-m.m02, -1, 1)), (float) Math.atan2(m.m01, m.m00));
     }
 
     private record Blend(Animation base, float tick, Animation previousAir, float airTick, float braceWeight,

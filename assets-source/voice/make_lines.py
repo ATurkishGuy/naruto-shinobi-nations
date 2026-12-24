@@ -9,6 +9,7 @@ page's own line first and falls back to the short mood voices), assets-source/vo
 file was made from: a rerun only makes the changed or new ones) and adds the new voices to credits.txt.
 The narrator and the player ("you") stay unvoiced.
 """
+import collections
 import hashlib
 import json
 import os
@@ -26,11 +27,15 @@ MANIFEST = os.path.join(os.path.dirname(__file__), "lines_manifest.json")
 PREFIX = "text.naruto_shinobi_nations."
 ENCODE = "24k-q0"   # part of each file's stamp: changing the encoding remakes them all
 
-FEMALE = {"akari", "ameyuri", "guren", "kin", "kurotsuchi", "mio", "nanami", "sayo"}   # beyond the cast in make_voices.CAST
-OLD = {"oldkage"}
-MALE_POOL = ["玄野武宏", "白上虎太郎", "青山龍星", "剣崎雌雄", "雀松朱司", "麒ヶ島宗麟", "栗田まろん", "†聖騎士 紅桜†"]
-FEMALE_POOL = ["冥鳴ひまり", "春歌ナナ", "小夜/SAYO", "もち子さん", "櫻歌ミコ", "東北イタコ", "琴詠ニア", "東北ずん子"]   # none of the heroines' voices
-OLD_POOL = ["ちび式じい", "麒ヶ島宗麟"]
+FEMALE = {"akari", "ameyuri", "guren", "karui", "kin", "kurotsuchi", "mio", "nanami", "sayo", "wit_sand"}   # beyond the cast in make_voices.CAST
+# The main road's people, each a voice no one else in the story has (user, 9 Dec 2026: "every character his own voice")
+EXCLUSIVE = {"kenji": ("離途", "シリアス"), "shiro": ("黒沢冴白", "ノーマル"), "pupil": ("ずんだもん", "ノーマル"),
+             "wit_leaf": ("雀松朱司", "ノーマル"), "wit_mist": ("青山龍星", "しっとり"), "wit_cloud": ("栗田まろん", "ノーマル"),
+             "wit_stone": ("†聖騎士 紅桜†", "ノーマル"), "wit_sand": ("冥鳴ひまり", "ノーマル")}
+MALE_VOICES = ["白上虎太郎", "玄野武宏", "青山龍星", "剣崎雌雄", "麒ヶ島宗麟", "離途", "黒沢冴白", "雀松朱司", "栗田まろん", "†聖騎士 紅桜†", "ちび式じい"]
+FEMALE_VOICES = ["東北イタコ", "東北きりたん", "あいえるたん", "ナースロボ＿タイプＴ", "あんこもん", "暁記ミタマ", "春歌ナナ", "小夜/SAYO", "もち子さん",
+                 "櫻歌ミコ", "琴詠ニア", "東北ずん子", "中国うさぎ", "後鬼"]
+NOT_A_BASE = {"ささやき", "ヒソヒソ", "囁き", "内緒話", "びえーん", "泣き", "なみだめ", "ヘロヘロ", "へろへろ", "ぬいぐるみver.", "鬼ver.", "ロリ", "ツクモちゃん"}
 SAME_AS = {"akari": "whisper"}   # Akari is the Whisper, heard plainly once the mask is off (whisper-is-akari)
 
 
@@ -72,7 +77,7 @@ def speakable(text):
 
 
 def voice_for(who, speakers):
-    """(engine name, styles, first style, pitch, speed, intonation, whispered style) for any speaker."""
+    """(engine name, styles, first style, pitch, speed, intonation, whispered style, calm style) for a cast member, else None."""
     cast_id = SAME_AS.get(who, who)
     if cast_id in mv.CAST:
         names, _, pitch, speed, inton = mv.CAST[cast_id]
@@ -81,14 +86,42 @@ def voice_for(who, speakers):
         calm = mv.CALM.get(cast_id)
         if name:
             return name, styles, first, pitch, speed, inton, whisper, calm
-    pool = OLD_POOL if who in OLD else FEMALE_POOL if who in FEMALE else MALE_POOL
-    h = int(hashlib.md5(who.encode("utf-8")).hexdigest(), 16)
-    for k in range(len(pool)):
-        name, styles, first = mv.styles_of(speakers, [pool[(h + k) % len(pool)]])
-        if name:
-            # a pitch and pace of their own, so two pool speakers on one voice still differ
-            return name, styles, first, ((h >> 8) % 9 - 4) * 0.012, 0.95 + ((h >> 16) % 11) * 0.01, 1.0 + ((h >> 24) % 5) * 0.06, None, None
     return None
+
+
+def fixed(speakers, name, style, pitch=0.0, speed=1.0, inton=1.0):
+    """One voice in one style only: emotions change pace and pitch, never the style, so two people never meet in one style."""
+    _, styles, _ = mv.styles_of(speakers, [name])
+    return (name, {style: styles[style]}, styles[style], pitch, speed, inton, None, None) if styles and style in styles else None
+
+
+def cast_plan(counts, speakers):
+    """Every speaker of the story -> a voice. The cast and EXCLUSIVE keep theirs; the rest get (voice, style) pairs no one
+    else has, the least-used voices first; only when the pairs run out does a pair come back, a pitch apart."""
+    plan, used, taken = {}, set(), set()   # taken: (voice, style) pairs that belong to one person only
+    for who in counts:
+        v = voice_for(who, speakers)
+        if v:
+            plan[who] = v
+            used.add(v[0])
+            taken.add((v[0], next(k for k, i in v[1].items() if i == v[2])))
+    for who, (name, style) in EXCLUSIVE.items():
+        v = fixed(speakers, name, style)
+        if who in counts and v:
+            plan[who] = v
+            used.add(name)
+            taken.add((name, style))
+    for female, voices in ((False, MALE_VOICES), (True, FEMALE_VOICES)):
+        pairs = []
+        for name in sorted(voices, key=lambda n: n in used):   # voices nobody on the main road has come first
+            _, styles, _ = mv.styles_of(speakers, [name])
+            pairs += [(name, s) for s in (styles or {}) if s not in NOT_A_BASE and (name, s) not in taken]
+        rest = sorted((w for w in counts if w not in plan and (w in FEMALE) == female), key=lambda w: (-counts[w], w))
+        for i, who in enumerate(rest):
+            name, style = pairs[i % len(pairs)]
+            lap = i // len(pairs)
+            plan[who] = fixed(speakers, name, style, (0.0, 0.05, -0.05, 0.09, -0.09)[lap % 5], 1.0 + 0.04 * (lap % 3))
+    return plan
 
 
 def main():
@@ -118,17 +151,20 @@ def main():
         sounds = {k: v for k, v in json.load(f).items() if not k.startswith("line.")}
     credits_path = os.path.join(os.path.dirname(__file__), "credits.txt")
     credits = {c for c in open(credits_path, encoding="utf-8").read().splitlines() if c} if os.path.exists(credits_path) else set()
-    voices, made = {}, 0
+    voices, made = cast_plan(collections.Counter(who for who, _, _ in jobs.values()), speakers), 0
+    if "--plan" in sys.argv:   # show who speaks with which voice, make nothing
+        for who, v in sorted(voices.items(), key=lambda x: (x[1][0], x[0])):
+            print("%-40s %s %s %+.2f" % (who, v[0], next(k for k, i in v[1].items() if i == v[2]), v[3]))
+        return
     for n, (lid, (who, text, emotion)) in enumerate(sorted(jobs.items()), 1):
-        if who not in voices:
-            voices[who] = voice_for(who, speakers)
-        v = voices[who]
+        v = voices.get(who)
         if v is None:
             print("no voice for", who)
             continue
         name, styles, first, pitch, speed, inton, whispered, calm = v
         wanted = [whispered] if whispered else [calm] if calm and emotion == "normal" else []
-        stamp = hashlib.md5(("%s|%s|%s|%s|%s" % (ENCODE, name, text, emotion, pitch) + ("|%s" % wanted if wanted else "")).encode("utf-8")).hexdigest()
+        stamp = hashlib.md5(("%s|%s|%s|%s|%s" % (ENCODE, name, text, emotion, pitch) + ("|%s" % wanted if wanted else "")
+                             + ("" if SAME_AS.get(who, who) in mv.CAST else "|s%d|%.2f" % (first, speed))).encode("utf-8")).hexdigest()
         ogg = os.path.join(OUT, lid + ".ogg")
         if manifest.get(lid) != stamp or not os.path.exists(ogg):
             style = next((styles[s] for s in wanted + mv.STYLES[emotion] if s in styles), first)

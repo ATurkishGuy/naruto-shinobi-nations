@@ -51,6 +51,15 @@ public final class BijuuEntity extends Monster implements GeoEntity {
     private static final EntityDataAccessor<Integer> FORM_STAGE = SynchedEntityData.defineId(BijuuEntity.class, EntityDataSerializers.INT);
     private static final RawAnimation IDLE = RawAnimation.begin().thenLoop("animation.bijuu.idle");
     private static final RawAnimation WALK = RawAnimation.begin().thenLoop("animation.bijuu.walk");
+    private static final RawAnimation RUN = RawAnimation.begin().thenLoop("animation.bijuu.run");
+    private static final RawAnimation BITE = RawAnimation.begin().thenPlay("animation.bijuu.attack_bite");
+    private static final RawAnimation SLAM = RawAnimation.begin().thenPlay("animation.bijuu.attack_slam");
+    private static final RawAnimation BOMB_CHARGE = RawAnimation.begin().thenLoop("animation.bijuu.bomb_charge");
+    private static final RawAnimation BOMB_FIRE = RawAnimation.begin().thenPlay("animation.bijuu.bomb_fire");
+    /** One blow after the other: right claw, left claw, jaws, both paws, the tails over the back. */
+    static final String[] STRIKES = {"primary", "secondary", "bite", "slam", "special"};
+    /** Ticks into the bomb movement at which the ball leaves the mouth. */
+    private static final int BOMB_RELEASE = 21;
     private static final RawAnimation PRIMARY = RawAnimation.begin().thenPlay("animation.bijuu.attack_primary");
     private static final RawAnimation SECONDARY = RawAnimation.begin().thenPlay("animation.bijuu.attack_secondary");
     private static final RawAnimation SPECIAL = RawAnimation.begin().thenPlay("animation.bijuu.special");
@@ -249,9 +258,8 @@ public final class BijuuEntity extends Monster implements GeoEntity {
             if (getTarget() != null && getTarget().isAlive()) {
                 Vec3 direction = getTarget().getEyePosition().subtract(getEyePosition()).normalize();
                 BijuuBombEntity bomb = new BijuuBombEntity(ModEntities.BIJUU_BOMB.get(), level());
-                bomb.configure(this, direction, 0, Math.max(1, Math.min(3, formStage())));
-                bomb.setPos(position().add(0.0D, getBbHeight() * 0.72D, 0.0D)
-                        .add(direction.scale(Math.max(0.7D, getBbWidth() * 0.55D))));
+                bomb.configure(this, direction, BOMB_RELEASE, Math.max(1, Math.min(3, formStage())));
+                bomb.setPos(mouth());
                 level().addFreshEntity(bomb);
                 triggerAction("bomb");
             }
@@ -265,10 +273,15 @@ public final class BijuuEntity extends Monster implements GeoEntity {
     @Override public boolean doHurtTarget(Entity target) {
         boolean hit = super.doHurtTarget(target);
         if (hit) {
-            triggerAction((meleeVariant++ & 1) == 0 ? "primary" : "secondary");
+            triggerAction(STRIKES[Math.floorMod(meleeVariant++, STRIKES.length)]);
             if (target instanceof LivingEntity living) applyTypeImpact(living, false);
         }
         return hit;
+    }
+
+    /** Where its open jaws are, for the bomb. */
+    Vec3 mouth() {
+        return BijuuManager.mouth(bijuuType(), usesPartialForm() ? 3 : 4, position(), Vec3.directionFromRotation(0.0F, yBodyRot));
     }
 
     public void triggerAction(String animation) {
@@ -389,7 +402,7 @@ public final class BijuuEntity extends Monster implements GeoEntity {
     }
 
     @Override public AABB getBoundingBoxForCulling() {
-        if (!isAvatar()) return super.getBoundingBoxForCulling();
+        if (!isAvatar()) return getBoundingBox().inflate(getBbWidth() * 2.0D, getBbHeight(), getBbWidth() * 2.0D);   // tails and arms reach far out of the hit box
         EntityDimensions visual = BijuuManager.playerDimensions(bijuuType(), formStage());
         double half = visual.width * 0.6D;
         return new AABB(getX() - half, getY(), getZ() - half,
@@ -495,9 +508,18 @@ public final class BijuuEntity extends Monster implements GeoEntity {
 
     @Override public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
         controllers.add(new AnimationController<>(this, "bijuu_locomotion", 4,
-                state -> state.setAndContinue(state.isMoving() ? WALK : IDLE)));
-        controllers.add(new AnimationController<>(this, "bijuu_actions", 1, state -> PlayState.CONTINUE)
+                state -> {
+                    // measured from the way covered: a player's form has no movement of its own on other screens
+                    boolean moving = Math.hypot(getX() - xo, getZ() - zo) > 0.02D;
+                    // the bigger the body, the slower its stride
+                    state.getController().setAnimationSpeed(!moving || usesPartialForm() ? 1.0D
+                            : Math.min(1.0D, Math.sqrt(6.5D / BijuuManager.fullDimensions(bijuuType()).height)));
+                    return state.setAndContinue(!moving ? IDLE : isSprinting() || isAggressive() ? RUN : WALK);
+                }));
+        controllers.add(new AnimationController<>(this, "bijuu_actions", 2, state -> PlayState.CONTINUE)
                 .triggerableAnim("primary", PRIMARY).triggerableAnim("secondary", SECONDARY)
+                .triggerableAnim("bite", BITE).triggerableAnim("slam", SLAM)
+                .triggerableAnim("bomb_charge", BOMB_CHARGE).triggerableAnim("bomb_fire", BOMB_FIRE)
                 .triggerableAnim("special", SPECIAL).triggerableAnim("bomb", BOMB)
                 .triggerableAnim("roar", ROAR).triggerableAnim("transform", TRANSFORM));
     }

@@ -41,13 +41,20 @@ public final class StorySelfTest {
         playthroughEnded = false;
         playthroughNpcFingerprint = "";
         playthroughLastProgressTime = Long.MIN_VALUE;
-        int duration = 20 * 60 * 30;
+        strong(player);
+        player.setHealth(player.getMaxHealth());
+        DevSelfTest.say("PLAYTHROUGH combat prep: resistance, regeneration, fire resistance, strength; hp=" + player.getHealth());
+    }
+
+    /** The bot's shield, given again whenever a death or a drink took it (it tests the story, not the fights' difficulty). */
+    private static void strong(ServerPlayer player) {
+        var shield = player.getEffect(net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE);
+        if (shield != null && shield.getAmplifier() >= 4) return;
+        int duration = 20 * 60 * 180;   // the whole run, now that nothing is skipped
         player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE, duration, 4, false, false));
         player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.REGENERATION, duration, 3, false, false));
         player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.FIRE_RESISTANCE, duration, 0, false, false));
         player.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.DAMAGE_BOOST, duration, 4, false, false));
-        player.setHealth(player.getMaxHealth());
-        DevSelfTest.say("PLAYTHROUGH combat prep: resistance, regeneration, fire resistance, strength; hp=" + player.getHealth());
     }
 
     public static void answer(MinecraftServer server, String scene, String choice) {
@@ -56,7 +63,7 @@ public final class StorySelfTest {
         if (playthroughMode && !currentId.isEmpty()) {
             StoryScenes.Scene current = StoryScenes.get(currentId);
             if (current != null && !current.choices().isEmpty()) {
-                String picked = playthroughChoice(current);
+                String picked = playthroughChoice(player, current);
                 DevSelfTest.say("PLAYTHROUGH choice taken=" + currentId + ":" + picked + " (first sensible offered)");
                 scene = currentId;
                 choice = picked;
@@ -289,10 +296,28 @@ public final class StorySelfTest {
     /** Continue the same character after chapter 4; this is test setup, not a story reset. */
     public static void continuePlaythrough(MinecraftServer server) {
         ServerPlayer player = p(server);
-        StoryManager.data(player).putString("Stage", "ch4_done");
-        StoryManager.play(player, "ch5_night");
-        say(player, "continuous chapter 5 start");
+        String stage = StoryManager.stage(player);
+        // no shortcut any more (17 Dec 2026): a story that did not reach chapter 4's end on its own goes on through the
+        // same goal-following loop, so a stuck spot shows as STUCK instead of being skipped
+        DevSelfTest.say("PLAYTHROUGH chapters 0-4 steps over at stage=" + stage + " scene=" + StoryManager.data(player).getString("Scene")
+                + " goal=" + StoryManager.data(player).getString(StoryQuest.GOAL)
+                + (stage.equals("ch4_done") || StoryPanel.chapter(stage) >= 5 ? " (chapter 4 ended on its own)" : " (still under way: the loop goes on)"));
     }
+
+    /** The nameless grave in a pause of the story: three poppies picked, then at the grave, as a player would walk there. */
+    static void toruWalk(ServerPlayer player) {
+        BlockPos grave = StorySide.target(player, "toru");
+        if (grave == null) return;
+        ItemStack poppies = new ItemStack(net.minecraft.world.item.Items.POPPY, StorySide.FLOWERS);
+        if (!player.getInventory().add(poppies)) player.drop(poppies, false);
+        net.minecraft.server.level.ServerLevel world = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
+        BlockPos at = StoryManager.World.surface(world, grave.getX(), grave.getZ() + 3);
+        player.teleportTo(world, at.getX() + 0.5, at.getY(), at.getZ() + 0.5, 180F, 20F);
+        StorySide.tick(player);
+        DevSelfTest.say("PLAYTHROUGH side toru: at the grave " + grave.toShortString() + ", scene=" + StoryManager.data(player).getString("Scene")
+                + ", still open=" + StorySide.toruOpen(player));
+    }
+
 
     public static boolean advancePlaythrough(MinecraftServer server) {
         ServerPlayer player = p(server);
@@ -305,7 +330,7 @@ public final class StorySelfTest {
         String scene = StoryManager.data(player).getString("Scene");
         StoryScenes.Scene current = scene.isEmpty() ? null : StoryScenes.get(scene);
         if (current != null) {
-            String choice = playthroughChoice(current);
+            String choice = playthroughChoice(player, current);
             DevSelfTest.say("PLAYTHROUGH choice taken=" + scene + ":" + choice + " (first offered)");
             tracePlaythrough(server);
             StoryManager.answer(player, scene, choice);
@@ -317,16 +342,35 @@ public final class StorySelfTest {
         return !StoryManager.data(player).getString("Ended").isEmpty();
     }
 
-    private static String playthroughChoice(StoryScenes.Scene scene) {
+    /** The sensible pick where the road splits, else the first choice the player is actually shown (its condition holds). */
+    private static String playthroughChoice(ServerPlayer player, StoryScenes.Scene scene) {
         String sensible = switch (scene.id()) {
+            case "start_ask" -> "story";
+            case "war_declare", "war_declare2" -> "yes";
             case "ch5_voice" -> "no";
             case "ch5_sure" -> "live";
-            case "ch5_grave" -> "white";
+            case "ch5_grave" -> redRoad ? "red" : "white";
+            case "ch3b_m2" -> "comb";   // the first offered is another's: the bot would be refused for ever
+            case "ch3b_m3" -> "shells";
+            case "ch3b_kenji" -> redRoad ? "sneak" : "talk";
+            case "ch3b_quarrel" -> redRoad ? "draw" : "hum";
+            case "ch3b_shiro" -> redRoad ? "shame" : "find";
+            case "ch3b_43" -> redRoad ? "own" : "thief";
+            case "ch3b_raijin" -> redRoad ? "marks" : "blade";
             default -> "";
         };
-        return scene.choices().stream().anyMatch(c -> c.id().equals(sensible)) ? sensible
-                : scene.choices().isEmpty() ? "" : scene.choices().get(0).id();
+        var shown = scene.choices().stream().filter(c -> StoryManager.allowed(player, c.cond())).toList();
+        if (shown.stream().anyMatch(c -> c.id().equals(sensible))) return sensible;
+        if (shown.isEmpty()) return "";
+        if (otherAnswers) for (int i = shown.size() - 1; i >= 0; i--) {   // the last one offered, a new one each time a scene comes back
+            if (PICKED.add(scene.id() + ":" + shown.get(i).id())) return shown.get(i).id();
+        }
+        return shown.get(0).id();
     }
+
+    /** Modes "playthrough_other" and "playthrough_red_other": the answers the usual run never gives. */
+    public static volatile boolean otherAnswers;
+    private static final java.util.Set<String> PICKED = java.util.concurrent.ConcurrentHashMap.newKeySet();
 
     public static boolean isPlaythroughEnded(MinecraftServer server) {
         return !StoryManager.data(p(server)).getString("Ended").isEmpty();
@@ -335,11 +379,12 @@ public final class StorySelfTest {
     /** One human-sized playthrough action: finish the visible scene, or follow its current objective. */
     public static boolean playthroughAutoStep(MinecraftServer server) {
         ServerPlayer player = p(server);
+        strong(player);
         var data = StoryManager.data(player);
         String sceneId = data.getString("Scene");
         StoryScenes.Scene scene = sceneId.isEmpty() ? null : StoryScenes.get(sceneId);
         if (scene != null) {
-            String choice = playthroughChoice(scene);
+            String choice = playthroughChoice(player, scene);
             DevSelfTest.say("PLAYTHROUGH choice taken=" + sceneId + ":" + choice + " (first sensible)");
             tracePlaythrough(server);
             StoryManager.answer(player, sceneId, choice);
@@ -347,13 +392,159 @@ public final class StorySelfTest {
             return true;
         }
         String goal = data.getString(StoryQuest.GOAL);
-        if (goal.isEmpty()) return false;
+        if (StorySide.toruOpen(player) && (goal.isEmpty() || goal.startsWith("nextnight|"))) {   // a pause: the side story's walk
+            toruWalk(player);
+            return true;
+        }
+        if (goal.isEmpty() && "red".equals(data.getString(StoryPanel.PATH)) && !StoryManager.stage(player).equals("ch5")) return redStep(server, player);
+        return goal.isEmpty() ? walkOn(player) : act(server, data);
+    }
+
+    /** Whether the bot takes the Red Road at the grave (and the harder answers in the interlude). */
+    public static boolean redRoad;
+
+    /** The Red Road without recruits: war declared, each round struck down, then village after village. */
+    private static boolean redStep(MinecraftServer server, ServerPlayer player) {
+        var data = StoryManager.data(player);
+        switch (StoryWar.state(player)) {
+            case "" -> StoryWar.declare(player);
+            case "battle" -> {
+                strike(server, StoryWar.FOE);
+                strike(server, StoryWar.CMD);
+            }
+            case "campaign" -> {
+                if (!data.getString(StoryWar.RAID).isEmpty()) strike(server, StoryWar.RAID_FOE);
+                else for (String v : StoryManager.VILLAGES) {
+                    if (VillageRuinData.get(server).isRuined(ShinobiVillage.fromKey(v))) continue;
+                    StoryWar.askRaid(player, v);
+                    break;
+                }
+            }
+            default -> { return false; }
+        }
+        DevSelfTest.say("PLAYTHROUGH red road: war " + StoryWar.state(player) + ", round " + data.getInt(StoryWar.ROUND) + ", raid '" + data.getString(StoryWar.RAID) + "', ruined " + VillageRuinData.get(server).ruined());
+        return true;
+    }
+
+    private static void check(String what, boolean ok) {
+        DevSelfTest.say("STUCK " + (ok ? "PASS " : "FAIL ") + what);
+    }
+
+    /** Mode "unstuck": real deaths and real worlds, one step at a time (the client respawns between them). False when over. */
+    public static boolean stuck(MinecraftServer server, int step) {
+        ServerPlayer player = p(server);
+        var d = StoryManager.data(player);
+        switch (step) {
+            case 0 -> {
+                ch5(server);
+                d = StoryManager.data(player);
+                d.remove("Scene");
+                d.putString("Stage", "ch2");
+                StoryPlaces.teleport(player, "field");
+                StoryQuest.run(player, "memory", "leaf");
+                d.putString("Scene", "frag_leaf");   // read in there: with no scene open the memory is over
+            }
+            case 1 -> {
+                check("in a light's memory", StoryPlaces.isYanki(player.level()));
+                d.remove("Scene");
+                StoryQuest.run(player, "memory_back", "");
+                check("home from it", !StoryPlaces.isYanki(player.level()));
+                player.kill();
+            }
+            case 2 -> {
+                check("death after a light's memory wakes in the world", player.isAlive() && !StoryPlaces.isYanki(player.level()));
+                d.putString("YankiAt", "y_mem_leaf");   // an old save, caught inside
+                StoryPlaces.teleport(player, "y_mem_leaf");
+            }
+            case 3 -> {
+                check("an old save caught in there is sent home", !StoryPlaces.isYanki(player.level()) && !d.contains("YankiAt"));
+                d.putString("Stage", "ch4");
+                StoryQuest.run(player, "yanki", "on");
+                StoryPlaces.teleport(player, "y_hill");
+                StoryQuest.run(player, "goal", "reach|y_road|5|y1_gate");
+            }
+            case 4 -> {
+                check("in chapter 4's past", StoryPlaces.isYanki(player.level()));
+                BlockPos cave = StoryManager.World.get(server).cave;   // out by another door
+                player.teleportTo(server.getLevel(ShinobiDimensions.SHINOBI_WORLD), cave.getX(), cave.getY(), cave.getZ(), 0, 0);
+            }
+            case 5 -> {
+                check("left another way, taken back in", StoryPlaces.isYanki(player.level()) && StoryQuest.target(player) != null);
+                player.kill();
+            }
+            case 6 -> {
+                check("death in the past wakes in the past", player.isAlive() && StoryPlaces.isYanki(player.level()));
+                StoryQuest.run(player, "nogoal", "");
+                StoryQuest.run(player, "yanki", "off");
+                check("out of the past", !StoryPlaces.isYanki(player.level()));
+                d.putString("Stage", "ch0_hana");
+                BlockPos cave = StoryManager.World.get(server).cave;
+                player.teleportTo(server.getLevel(ShinobiDimensions.SHINOBI_WORLD), cave.getX(), cave.getY(), cave.getZ(), 0, 0);
+                StoryManager.tagged(player, "hana", 160).forEach(net.minecraft.world.entity.Entity::discard);
+            }
+            case 7 -> {
+                check("Hana gone from the cave comes back, once: " + StoryManager.tagged(player, "hana", 48).size(), StoryManager.tagged(player, "hana", 48).size() == 1);
+                d.putString("Stage", StoryPanel.INTERLUDE);
+                StoryPlaces.teleport(player, "vigil");
+                StoryManager.play(player, "ch3b_quarrel");
+                player.kill();   // dead with a question open
+            }
+            case 8 -> {
+                check("a question open at death still waits", player.isAlive() && d.getString("Scene").equals("ch3b_quarrel"));
+                if (!player.level().dimension().equals(ShinobiDimensions.SHINOBI_WORLD)) DevSelfTest.say("  (woke in " + player.level().dimension().location() + ")");
+                StoryPlaces.teleport(player, "vigil");
+                StoryManager.answer(player, "ch3b_quarrel", "draw");
+                StoryManager.answer(player, "ch3b_draw", "");
+                check("the duel is a goal", d.getString(StoryQuest.GOAL).startsWith("duel|hothead"));
+                player.kill();
+            }
+            case 9 -> {
+                StoryPlaces.teleport(player, "cave_room");
+                check("death in the duel: the marker leads back", StoryQuest.target(player) != null);
+                StoryPlaces.teleport(player, "vigil");
+            }
+            case 10 -> {
+                check("the foe is there: " + StoryManager.tagged(player, "hothead", 160).size(), !StoryManager.tagged(player, "hothead", 160).isEmpty());
+                StoryManager.tagged(player, "hothead", 160).forEach(net.minecraft.world.entity.Entity::discard);
+            }
+            case 11 -> {
+                check("the foe removed comes again", StoryManager.tagged(player, "hothead", 160).size() == 1);
+                duel(server, "hothead");
+                check("he kneels, the story goes on: " + d.getString("Scene"), d.getString("Scene").equals("ch3b_draw_down") && d.getString(StoryQuest.GOAL).isEmpty());
+                StoryManager.answer(player, "ch3b_draw_down", "");
+            }
+            default -> { return false; }
+        }
+        return true;
+    }
+
+    /** Modes "lanterns" and "lanterns_red": everything up to chapter 3's end already lived; from the interlude on, the bot plays to an ending. */
+    public static void lanterns(MinecraftServer server) {
+        ch5(server);
+        ServerPlayer player = p(server);
+        var d = StoryManager.data(player);
+        d.remove("Scene");
+        d.putString("Stage", "ch3");
+        for (String flag : new String[]{"kenta_saved", "lullaby", "raijin_blade", "raijin_spared", "saw_marks", "cart_fixed", redRoad ? "ch3_hope" : "ch3_truth",
+                "wit_done_leaf", "wit_done_sand", "wit_done_mist", "wit_done_cloud", "wit_done_stone"}) StoryManager.run(player, "flag:" + flag);
+        if (!redRoad) StoryManager.run(player, "flag:dug_grave");
+        time(server, 6000);
+        StoryPlaces.teleport(player, "camp_tent");
+        StoryManager.play(player, "ch3_end");
+        say(player, "the interlude begins");
+    }
+
+    /** Does what an open goal asks: the main story's, or a tale's (its own slot). */
+    private static boolean act(MinecraftServer server, net.minecraft.nbt.CompoundTag data) {
+        ServerPlayer player = p(server);
+        String goal = data.getString(StoryQuest.GOAL);
         String[] a = goal.split("\\|", -1);
         switch (a[0]) {
             case "reach" -> StoryPlaces.teleport(player, a[1]);
+            case "lead" -> StoryPlaces.teleport(player, a[2]);
             case "touch", "touchall", "escort" -> {
                 var escorts = a[0].equals("escort") ? StoryManager.tagged(player, a[1], 2048) : java.util.List.<NarutoNpcEntity>of();
-                BlockPos target = StoryQuest.target(player);
+                BlockPos target = StoryQuest.target(player, data);
                 if (target != null) {
                     player.teleportTo(player.serverLevel(), target.getX() + 0.5, target.getY(), target.getZ() + 0.5, player.getYRot(), player.getXRot());
                     if (a[0].startsWith("touch")) StoryQuest.touch(player, target);
@@ -371,9 +562,24 @@ public final class StorySelfTest {
                 StoryQuest.tick(player);
             }
             case "clear" -> strike(server, a[1]);
+            case "duel" -> duel(server, a[1]);
+            case "nextnight" -> {   // a player sleeps the day away: past noon, then into the night
+                var clock = player.getServer().overworld();
+                long day = clock.getDayTime() - Math.floorMod(clock.getDayTime(), 24000L);
+                if (Math.floorMod(clock.getDayTime(), 24000L) >= 12000L) clock.setDayTime(day + 24000L + 6000L);
+                StoryQuest.tick(player);   // daylight seen
+                clock.setDayTime(clock.getDayTime() - Math.floorMod(clock.getDayTime(), 24000L) + 15000L);
+                StoryQuest.tick(player);
+            }
             case "night" -> {
                 if (a.length > 2 && !a[2].isEmpty()) StoryPlaces.teleport(player, a[2]);
-                player.serverLevel().setDayTime(player.serverLevel().getDayTime() + (15000 - Math.floorMod(player.serverLevel().getDayTime(), 24000) + 24000) % 24000);
+                player.getServer().overworld().setDayTime(player.getServer().overworld().getDayTime() + (15000 - Math.floorMod(player.getServer().overworld().getDayTime(), 24000) + 24000) % 24000);
+                StoryQuest.tick(player);
+            }
+            case "day" -> {
+                StoryPlaces.teleport(player, a[2]);
+                long time = player.getServer().overworld().getDayTime();
+                player.getServer().overworld().setDayTime(time - Math.floorMod(time, 24000L) + 24000L);
                 StoryQuest.tick(player);
             }
             case "sneak" -> {
@@ -383,13 +589,46 @@ public final class StorySelfTest {
             case "wait" -> {
                 if (a.length > 3 && !a[3].isEmpty()) StoryPlaces.teleport(player, a[3]);
                 long ticks = Long.parseLong(a[1]);
-                player.serverLevel().setDayTime(player.serverLevel().getDayTime() + ticks);
+                player.getServer().overworld().setDayTime(player.getServer().overworld().getDayTime() + ticks);
                 data.putInt("GoalStep", Math.max(data.getInt("GoalStep"), Integer.parseInt(a[1]) - 10));
                 StoryQuest.tick(player);
             }
             default -> { return false; }
         }
         DevSelfTest.say("PLAYTHROUGH objective action " + goal + " at " + player.blockPosition().toShortString());
+        return true;
+    }
+
+    /**
+     * No goal and no scene: what a player does next, by the stage (17 Dec 2026: the playthrough no longer runs the
+     * scripted shortcuts of chapters 0-2). Chapter 0's talk, way out and fight; afterwards the objective's own mark
+     * (the crossroads, the village, the nearest light or Kage), walked to. False: nothing to walk to, time passes.
+     */
+    static boolean walkOn(ServerPlayer player) {
+        MinecraftServer server = player.getServer();
+        String stage = StoryManager.stage(player);
+        switch (stage) {
+            case "ch0_hana" -> hana(server);
+            case "ch0_exit" -> leaveCave(server);
+            case "ch0_fight" -> fight(server);
+            default -> {
+                // a duel with no goal line (wave kind floor:/spar): the foe stands before the player, who fights him
+                var foe = player.serverLevel().getEntitiesOfClass(NarutoNpcEntity.class, player.getBoundingBox().inflate(48),
+                        n -> n.getPersistentData().contains(StoryQuest.FLOOR) && !n.isInvulnerable()
+                                && player.getUUID().toString().equals(n.getPersistentData().getString(StoryManager.FOR))).stream().findFirst();
+                if (foe.isPresent()) {
+                    duel(server, foe.get().getPersistentData().getString(StoryManager.NPC));
+                    DevSelfTest.say("PLAYTHROUGH walk on at stage " + stage + ": fought " + foe.get().getPersistentData().getString(StoryManager.NPC));
+                    return true;
+                }
+                BlockPos target = ShinobiDimensions.isShinobiWorld(player.level()) ? StoryManager.target(player) : null;
+                if (target == null) return false;
+                BlockPos at = StoryManager.World.surface(player.serverLevel(), target.getX(), target.getZ() + 2);
+                if (player.blockPosition().closerThan(at, 1.5D)) return false;   // already there: let the story's own tick act
+                player.teleportTo(player.serverLevel(), at.getX() + 0.5, at.getY(), at.getZ() + 0.5, 180F, 10F);
+            }
+        }
+        DevSelfTest.say("PLAYTHROUGH walk on at stage " + stage + " -> " + player.blockPosition().toShortString());
         return true;
     }
 
@@ -403,6 +642,7 @@ public final class StorySelfTest {
 
     public static boolean playthroughWhiteRoadStep(MinecraftServer server) {
         ServerPlayer player = p(server);
+        strong(player);
         if (!"white".equals(StoryManager.data(player).getString(StoryPanel.PATH))) return false;
         if (!StoryManager.data(player).getString("Ended").isEmpty()) return true;
         String stage = StoryManager.stage(player);
@@ -435,6 +675,69 @@ public final class StorySelfTest {
             return true;
         }
         return false;
+    }
+
+    // ---------------------------------------------------------------- mode "journal" (22 Dec 2026)
+
+    /** Chapter 5 begun, everything the four tales ask for already lived, one errand and one heart open. */
+    public static void journal(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        for (String flag : new String[]{"flag:wit_done_cloud", "flag:akari_revealed"}) StoryManager.run(player, flag);
+        net.minecraft.nbt.ListTag choices = StoryManager.data(player).getList("Choices", net.minecraft.nbt.Tag.TAG_STRING);
+        choices.add(net.minecraft.nbt.StringTag.valueOf("ch3_emi:find"));
+        StoryManager.data(player).put("Choices", choices);
+        StorySide.tag(player, "leaf").putInt("Q", 1);
+        sakura(server);
+        StoryManager.World.get(server).fragment(StoryPlaces.level(player, "home"), "cloud");
+        StoryTrack.pick(player, "main");
+        for (StoryTale.Tale t : StoryTale.ALL) StoryTale.tag(player, t.id()).putInt("Q", StoryTale.RUMOUR);
+    }
+
+    /** At a tale's giver, the first words open. */
+    public static void taleIntro(MinecraftServer server, String id) {
+        ServerPlayer player = p(server);
+        if (id.isEmpty()) {   // for the journal's picture: one finished, one failed
+            StoryTale.tag(player, "clerk").putInt("Q", StoryTale.DONE);
+            StoryTale.tag(player, "clerk").putString("Log", "wrote,true");
+            StoryTale.tag(player, "deserter").putInt("Q", StoryTale.FAILED);
+            return;
+        }
+        StoryManager.data(player).remove("Scene");
+        StoryManager.data(player).remove(StoryQuest.GOAL);
+        StoryPlaces.teleport(player, StoryTale.get(id).place());
+        StoryTale.tag(player, id).putBoolean("Met", false);
+        taleOver = false;
+        say(player, "tale " + id + " at " + player.blockPosition().toShortString());
+    }
+
+    public static volatile boolean taleOver;
+
+    /** One step of a tale: the open scene answered (with the first of these answers it offers), else its goal done. True while it runs. */
+    public static boolean taleStep(MinecraftServer server, String id, String... prefer) {
+        ServerPlayer player = p(server);
+        String scene = StoryManager.data(player).getString("Scene");
+        if (!scene.isEmpty()) {
+            var shown = StoryScenes.get(scene).choices().stream().filter(c -> StoryManager.allowed(player, c.cond())).map(StoryScenes.Choice::id).toList();
+            String pick = java.util.Arrays.stream(prefer).filter(shown::contains).findFirst().orElse(shown.isEmpty() ? "" : shown.get(0));
+            say(player, "tale " + id + " scene " + scene + " -> " + pick);
+            StoryManager.answer(player, scene, pick);
+            return true;
+        }
+        var tag = StoryTale.tag(player, id);
+        say(player, "tale " + id + " state " + tag.getInt("Q") + " goal '" + tag.getString(StoryQuest.GOAL) + "' track " + StoryTrack.packet(player));
+        taleOver = tag.getInt("Q") != StoryTale.OPEN;
+        if (taleOver) return false;
+        act(server, tag);
+        return true;
+    }
+
+    /** Looks from where he stands toward the followed goal. */
+    public static void faceGoal(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        BlockPos at = StoryTrack.packet(player).at();
+        player.lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, new net.minecraft.world.phys.Vec3(at.getX() + 0.5, player.getEyeY() + 1, at.getZ() + 0.5));
+        player.connection.teleport(player.getX(), player.getY(), player.getZ(), player.getYRot(), player.getXRot());
+        say(player, "tracks " + StoryTrack.packet(player));
     }
 
     /** Day, then night, in the shinobi world (its clock is the overworld's). */
@@ -509,6 +812,20 @@ public final class StorySelfTest {
         DevSelfTest.say("  met the " + village + " Kage, fragment at " + StoryManager.World.get(server).fragments.get(village));
     }
 
+    /** Mode "grave": chapter 2 with the Hokage met, standing at the Leaf's grave by day (Sōsuke's errand comes by itself). */
+    public static void graveSetup(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        answer(server, "ch0_wake", "");   // the opening scene closed first, or answering it later rewinds the stage
+        StoryManager.data(player).putString("Scene", "");
+        StoryManager.run(player, "stage:ch2");
+        server.overworld().setDayTime(1000);
+        meet(server, "leaf");
+        BlockPos frag = StoryManager.World.get(server).fragments.get("leaf");
+        if (frag == null) { DevSelfTest.say("  FAIL no leaf fragment"); return; }
+        player.teleportTo(player.serverLevel(), frag.getX() + 0.5, frag.getY(), frag.getZ() + 3.5, 180F, 10F);
+        say(player, "grave setup");
+    }
+
     public static void end(MinecraftServer server) {
         ServerPlayer player = server.getPlayerList().getPlayers().get(0);
         DevSelfTest.say("  end: fragments " + StoryManager.fragments(player) + ", light " + StoryManager.data(player).getInt("Light") + ", shadow "
@@ -552,6 +869,23 @@ public final class StorySelfTest {
         player.teleportTo(level, x + 0.5, level.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING, x, z), z + 0.5, 0, 0);
         time(server, 6000);
         say(player, "romance: ch5, goal " + StoryQuest.target(player));
+    }
+
+    /** Mode "memories": a light's memory opens (teleport to Yankı, who stands there). */
+    public static void memory(MinecraftServer server, String v) {
+        ServerPlayer player = p(server);
+        StoryManager.data(player).remove("Scene");
+        StoryManager.play(player, "frag_" + v);
+        say(player, "memory " + v + " open, people there " + StoryManager.tagged(player, "mem", 32).size());
+    }
+
+    /** Mode "memories": the memory answered; the player must be back where they left, the memory's people gone. */
+    public static void memoryEnd(MinecraftServer server, String v) {
+        ServerPlayer player = p(server);
+        StoryManager.answer(player, "frag_" + v, "light");
+        StoryManager.answer(player, "frag_end_" + v, "");
+        StoryManager.data(player).remove("Scene");
+        say(player, "memory " + v + " over, MemVisit " + StoryManager.data(player).getBoolean("MemVisit"));
     }
 
     /** Mode "places": stands off a story place, looking at it. */
@@ -764,6 +1098,20 @@ public final class StorySelfTest {
         say(player, "in the room");
     }
 
+    public static void run(MinecraftServer server, String action) {
+        StoryManager.run(p(server), action);
+    }
+
+    /** The tester floats at an offset from the summit's seat and looks at the middle of the table. */
+    public static void lookAtSummit(MinecraftServer server, double[] off) {
+        ServerPlayer player = p(server);
+        net.minecraft.world.phys.Vec3 seat = StoryPlaces.pos(player, "summit").getCenter();
+        player.setGameMode(net.minecraft.world.level.GameType.SPECTATOR);
+        player.teleportTo(player.serverLevel(), seat.x + off[0], seat.y + off[1], seat.z + off[2], 0, 0);
+        player.lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, seat.add(6, 0, 0));
+        say(player, "summit from " + java.util.Arrays.toString(off) + ", kage near " + StoryManager.tagged(player, "summit_kage", 64).size());
+    }
+
     public static void play(MinecraftServer server, String scene) {
         StoryManager.play(p(server), scene);
         say(p(server), "played " + scene);
@@ -881,5 +1229,62 @@ public final class StorySelfTest {
             if (level.getBlockState(b).is(net.minecraft.world.level.block.Blocks.FIRE)) fire++;
         }
         DevSelfTest.say("  fire blocks within 48: " + fire);
+    }
+
+    // ---------------------------------------------------------------- the nameless grave (second line "toru")
+
+    /** After the letter (revealed false: chapter 4's end, the Whisper still hidden) or on the White Road (true: Akari open). */
+    public static void toruSetup(MinecraftServer server, boolean revealed) {
+        ServerPlayer player = p(server);
+        var data = StoryManager.data(player);
+        if (!revealed) answer(server, "ch0_wake", "");   // the opening scene closed first
+        data.putString("Scene", "");
+        data.getCompound(StorySide.ROOT).remove("toru");
+        server.overworld().setDayTime(1000);
+        if (revealed) {
+            StoryManager.run(player, "flag:voice_refused");
+            StoryManager.run(player, "stage:ch5_white");
+            data.putString(StoryPanel.PATH, "white");
+            data.remove(StoryQuest.GOAL);
+        } else StoryManager.run(player, "stage:ch4_done");
+        StorySide.tick(player);
+        say(player, "toru setup (revealed " + revealed + "), target " + StorySide.target(player, "toru") + ", open " + StorySide.toruOpen(player));
+    }
+
+    /** At the grave, with or without the three flowers. */
+    public static void toruAt(MinecraftServer server, boolean flowers) {
+        ServerPlayer player = p(server);
+        player.getInventory().clearOrCountMatchingItems(s -> s.is(net.minecraft.tags.ItemTags.SMALL_FLOWERS), -1, player.inventoryMenu.getCraftSlots());
+        if (flowers) player.getInventory().add(new ItemStack(net.minecraft.world.item.Items.CORNFLOWER, StorySide.FLOWERS));
+        BlockPos grave = StorySide.target(player, "toru");
+        if (grave == null) { DevSelfTest.say("  FAIL no grave target"); return; }
+        net.minecraft.server.level.ServerLevel world = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
+        BlockPos at = StoryManager.World.surface(world, grave.getX(), grave.getZ() + 3);
+        player.teleportTo(world, at.getX() + 0.5, at.getY(), at.getZ() + 0.5, 180F, 25F);
+        StorySide.tick(player);
+        say(player, "toru at grave " + grave.toShortString() + " flowers " + flowers + ", open " + StorySide.toruOpen(player));
+    }
+
+    /** What stands at the grave now: the pots, the boards and what they say. */
+    public static void toruBlocks(MinecraftServer server) {
+        ServerPlayer player = p(server);
+        var t = StorySide.tag(player, "toru");
+        if (!t.contains("GX")) { DevSelfTest.say("  FAIL no grave"); return; }
+        net.minecraft.server.level.ServerLevel world = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
+        BlockPos grave = new BlockPos(t.getInt("GX"), t.getInt("GY"), t.getInt("GZ"));
+        StringBuilder out = new StringBuilder("  toru blocks:");
+        for (BlockPos b : BlockPos.betweenClosed(grave.offset(-4, -1, -4), grave.offset(4, 2, 4))) {
+            var state = world.getBlockState(b);
+            if (state.getBlock() instanceof net.minecraft.world.level.block.FlowerPotBlock && !state.is(net.minecraft.world.level.block.Blocks.FLOWER_POT)
+                    || state.getBlock() instanceof net.minecraft.world.level.block.SignBlock) {
+                out.append(" ").append(net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(state.getBlock()).getPath()).append("@")
+                        .append(b.getX() - grave.getX()).append(",").append(b.getY() - grave.getY()).append(",").append(b.getZ() - grave.getZ());
+                if (world.getBlockEntity(b) instanceof net.minecraft.world.level.block.entity.SignBlockEntity sign)
+                    out.append("='").append(sign.getFrontText().getMessage(1, false).getString()).append("'");
+            }
+        }
+        DevSelfTest.say(out.append(" | carved ").append(t.getBoolean("Carved")).append(", akari ").append(t.getBoolean("Akari"))
+                .append(", done ").append(!StorySide.toruOpen(player) && t.getInt("Q") == 2).append(", paid ").append(t.getBoolean("Paid")).toString());
+        player.teleportTo(world, grave.getX() + 0.5, grave.getY() + 1, grave.getZ() + 5.5, 180F, 20F);   // a look from the path
     }
 }

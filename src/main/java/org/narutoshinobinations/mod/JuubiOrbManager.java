@@ -39,8 +39,8 @@ public final class JuubiOrbManager {
     }
     private static final class Hold { int ticks; boolean used; long lastKeepAlive; }
     public static boolean active(ServerPlayer p) {
-        return p.isAlive() && !p.isSpectator() && PlayerBijuuData.type(p)==BijuuType.JUUBI
-                && PlayerBijuuData.activeStage(p)==5 && BijuuManager.isControlledForm(p);
+        return p.isAlive() && !p.isSpectator() && (OtsutsukiTechniques.sixPaths(p) || PlayerBijuuData.type(p)==BijuuType.JUUBI
+                && PlayerBijuuData.activeStage(p)==5 && BijuuManager.isControlledForm(p));
     }
     public static boolean isManaged(JuubiOrbEntity orb) {
         var s=SESSIONS.get(orb.ownerId());

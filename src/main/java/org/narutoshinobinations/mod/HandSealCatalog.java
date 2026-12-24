@@ -40,6 +40,7 @@ public final class HandSealCatalog {
                 ||k.contains("kamui")||k.equals("wood_walk"))return sequence(false);
         if(k.startsWith("wood_"))return sequence(true,"tiger","snake","palms");
         if(j.requiredKekkeiGenkai()==KekkeiGenkai.HYOTON)return sequence(true,"tiger","bird","palms");
+        if(j.requiredKekkeiGenkai()!=null&&j.requiredKekkeiGenkai().isRelease())return sequence(true,"ram","snake","palms");
         if(j.requiredNature()==NatureRelease.FIRE)return sequence(true,"snake","ram","tiger");
         if(j.requiredNature()==NatureRelease.WATER)return sequence(true,"tiger","snake","dog");
         if(j.requiredNature()==NatureRelease.EARTH)return sequence(true,"ram","horse","snake");

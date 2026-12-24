@@ -2,7 +2,7 @@
 TEXT = {
     'meet': [
         ('Sislerin içinde bile senin gibi dikkatli yürüyen birini gözden kaçırmam.', "Even in the mist, I don't miss someone who walks as carefully as you."),
-        ("Ben Mei Terumi, Sis Köyü'nün Beşinci Mizukage'si. Adını öğrenebilir miyim, yabancı?", "I'm Mei Terumi, Fifth Mizukage of the Mist. May I learn your name, stranger?"),
+        ("Burada Mizukage olarak değil, sadece Mei Terumi olarak konuşalım. Kolundaki mühürle gelen yolcunun adını kendi ağzından duyabilir miyim?", "Let's talk here not as Mizukage, just as Mei Terumi. May I hear the name of the traveller with the sealed arm from your own lips?"),
         ("Sakın 'geç kaldım' ya da 'yaşlı' gibi bir kelime etme de, güzel sohbetimiz bozulmasın.", "Just don't say anything about being 'late' or 'old,' and our lovely chat won't go up in steam."),
     ],
     'meet_c_warm': ("Adım %name%. Böyle zarif bir Mizukage'yle tanışmak onurdur.", "I'm %name%. Meeting such a graceful Mizukage is an honour."),
@@ -70,7 +70,7 @@ TEXT = {
     ],
     'dark_kill_last': ('Demek... benim için de çok geç kalmışsın, %name%...', 'So... even for me, you were too late, %name%...'),
     'dark_leave': [
-        ('Beni bağışlayacağını sanma. Savaş meydanında karşılaştığımızda merhamet bekleme, %name%.', "Don't think I'll spare you. When we meet on the battlefield, expect no mercy, %name%."),
+        ('Seni bağışlayacağımı sanma. Savaş meydanında karşılaştığımızda merhamet bekleme, %name%.', "Don't think I'll spare you. When we meet on the battlefield, expect no mercy, %name%."),
         ('Mei ardına bakmadan sisin içine karışıyor; aranızdaki son sıcaklık da soğuyup gidiyor.', 'Mei vanishes into the mist without looking back; the last warmth between you turns cold.'),
     ],
     'gift_love': ('Bunu gerçekten benim için mi getirdin?! Bayılırım, %name%, yüzümde güller açtırdın!', "Did you really bring this for me?! I adore it, %name%—you've made my whole day!"),
@@ -84,7 +84,7 @@ TEXT = {
     'hurt': ('Ne yaptığını sanıyorsun?! Bir daha elini kaldırırsan seni eritirim!', "What do you think you're doing?! Raise a hand to me again and I'll melt you!"),
     'q1_ask': [
         ('Huysuz ihtiyarların çayına biraz tat katalım, %name%. Bana 2 şişe bal getirir misin?', 'A little honey might sweeten those grumpy elders up, %name%. Would you bring me 2 honey bottles?'),
-        ('Ao’ya da bir fincan ayıracağım. Bütün gün kapımda nöbet tutuyor, bir yudum sıcak çayı hak etti.', "I'll pour Ao a cup too. He's been guarding my door all day. He's earned a hot cup of tea."),
+        ('Ao\'ya da bir fincan ayıracağım. Bütün gün kapımda nöbet tutuyor, bir yudum sıcak çayı hak etti.', "I'll pour Ao a cup too. He's been guarding my door all day. He's earned a hot cup of tea."),
     ],
     'q1_done': [
         ('Sağ ol, %name%. Ao, ne dedin? Geç mi kalmışım? Ha, çay gecikmiş.', "Thank you, %name%. Ao, what was that? I'm late? Oh, the tea's late."),
@@ -113,13 +113,13 @@ TEXT = {
 # her own three quests (user, 3 Dec 2026: "each romance its own, true to her anime self"; StoryRomance.ALL steps); the quest journal
 JOURNAL = {
     'j1_title': ('Ballı Çay', 'Tea with Honey'),
-    'j1_story': ('Mei, huysuz konsey üyelerine ballı çay demleyecek. Kapıda nöbet tutan Ao’ya da bir fincan ayırıyor.', "Mei plans to sweeten the grumpy elders' tea. She's saving a cup for Ao, who's on guard outside her door."),
-    'j1_goal': ('Mei’ye 2 şişe bal getir.', 'Bring Mei 2 honey bottles.'),
+    'j1_story': ('Mei, huysuz konsey üyelerine ballı çay demleyecek. Kapıda nöbet tutan Ao\'ya da bir fincan ayırıyor.', "Mei plans to sweeten the grumpy elders' tea. She's saving a cup for Ao, who's on guard outside her door."),
+    'j1_goal': ('Mei\'ye 2 şişe bal getir.', 'Bring Mei 2 honey bottles.'),
     'j2_title': ('Sis Dağılınca', 'When the Mist Lifts'),
     'j2_story': ('Mei, %name% ile deniz kıyısına yürümek ve Kanlı Sis devrinden sonra köyünde nelerin değiştiğini ona göstermek istiyor.', 'Mei wants to walk to the shore with %name% and show him how her village has changed since the Bloody Mist.'),
     'j2_goal': ('Mei ile deniz kıyısına git ve orada onunla konuş.', 'Walk Mei to the seashore and talk to her there.'),
     'j3_title': ('Kanlı Sisin Son İzleri', 'Remnants of the Bloody Mist'),
-    'j3_story': ('Eski acımasız düzeni geri getirmek isteyen dört Kanlı Sis artığı, Mei ile %name%’in etrafını sarıyor.', 'Four Bloody Mist holdouts surround Mei and %name%, determined to bring back the old regime.'),
+    'j3_story': ('Eski acımasız düzeni geri getirmek isteyen dört Kanlı Sis artığı, Mei ile senin etrafını sarıyor.', 'Four Bloody Mist holdouts surround Mei and %name%, determined to bring back the old regime.'),
     'j3_goal': ('Etrafınızı saran 4 Kanlı Sis artığını yen.', 'Defeat the 4 Bloody Mist holdouts surrounding you.'),
 }
 NEW = {
@@ -156,7 +156,7 @@ NEW = {
         ('Hayır, %name%. Ben sevdiğim adamla baş başa bir hayat istiyorum.', 'No, %name%. I want a life with the man I love, just the two of us.'),
         ('Elimi tutacaksan ikimizin de bunu istemesi gerek. Ben bu konuda fikrimi değiştirmem.', "If you're going to hold my hand, we both need to want that. I won't change my mind about it."),
     ],
-    'gossip': ('Sevgilinin arkasından başkasıyla flört ettiğini duydum, %name%. Umarım bu sefer konseydekilerin dili biraz fazla uzamıştır.', "I heard you flirted with someone behind your girlfriend's back, %name%. I hope the council's been gossiping a little too freely this time."),
+    'gossip': ('Sevgilinin arkasından başkasıyla flört ettiğini duydum, %name%. Umarım bu kez konseydekiler fazla dedikodu yapıyordur.', "I heard you flirted with someone behind your girlfriend's back, %name%. I hope the council's been gossiping a little too freely this time."),
     'after': [
         ('Bir dakika, sevgilim... Döndüğünden beri yüzün hiç gülmedi, ne oldu sana?', "Wait a moment, my love... You haven't smiled since you got back. What happened?"),
         ('Yüzüme bak, %name%. Hâlâ benimle olmak istiyor musun?', 'Look at me, %name%. Do you still want to be with me?'),

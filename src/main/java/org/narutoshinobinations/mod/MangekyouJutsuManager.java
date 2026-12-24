@@ -18,6 +18,7 @@ public final class MangekyouJutsuManager {
             JutsuType.UCHIHA_TSUKUYOMI,
             JutsuType.UCHIHA_SUSANOO
     );
+    static { DELAYED.addAll(MangekyouPowers.ALL); }
     private static final Map<UUID, PendingCast> PENDING = new HashMap<>();
 
     private MangekyouJutsuManager() {
@@ -28,15 +29,14 @@ public final class MangekyouJutsuManager {
     }
 
     public static boolean start(ServerPlayer player, JutsuType type) {
-        MangekyouType mangekyouType = PlayerMangekyouData.ensureType(player);
         boolean isKamuiTravel = type == JutsuType.KAMUI_DIMENSION_TRAVEL;
         boolean ownsRequiredEye = isKamuiTravel
                 ? PlayerMangekyouData.hasType(player, MangekyouType.OBITO_KAMUI)
-                : type == JutsuType.UCHIHA_SUSANOO
+                : type == JutsuType.UCHIHA_SUSANOO || type == JutsuType.UCHIHA_IZANAGI
                 || PlayerMangekyouData.getOwnedTypes(player).stream().anyMatch(eye -> eye.owns(type));
         if (!ownsRequiredEye) {
             player.displayClientMessage(ModText.text(
-                    "message.mangekyou.wrong_family", mangekyouType.displayComponent()
+                    "message.mangekyou.wrong_family", PlayerMangekyouData.ensureType(player).displayComponent()
             ), true);
             return false;
         }
@@ -56,6 +56,7 @@ public final class MangekyouJutsuManager {
             player.displayClientMessage(ModText.text("message.amaterasu.extinguished", removed), true);
             return true;
         }
+        if (type == JutsuType.UCHIHA_KAGUTSUCHI && SusanooManager.flames(player)) return true;
         if (PENDING.containsKey(player.getUUID())) {
             player.displayClientMessage(ModText.text("message.mangekyou.already_preparing"), true);
             return false;
@@ -76,7 +77,7 @@ public final class MangekyouJutsuManager {
                 return false;
             }
         }
-        if (type == JutsuType.UCHIHA_TSUKUYOMI) {
+        if (type == JutsuType.UCHIHA_TSUKUYOMI || MangekyouPowers.LOCKED.contains(type)) {
             lockedTarget = TsukuyomiManager.findTargetId(player);
             if (lockedTarget == null) {
                 player.displayClientMessage(ModText.text("message.tsukuyomi.no_target"), true);
@@ -91,7 +92,7 @@ public final class MangekyouJutsuManager {
         PENDING.put(player.getUUID(), new PendingCast(
                 type,
                 lockedTarget,
-                player.level().getGameTime() + PREPARATION_TICKS
+                player.level().getGameTime() + (MangekyouPowers.QUICK.contains(type) ? 3 : PREPARATION_TICKS)
         ));
         player.swing(net.minecraft.world.InteractionHand.MAIN_HAND, true);
         player.serverLevel().playSound(null, player.blockPosition(), SoundEvents.BEACON_POWER_SELECT,
@@ -116,7 +117,7 @@ public final class MangekyouJutsuManager {
             return;
         }
 
-        if (player.tickCount % 2 == 0) {
+        if (player.tickCount % 2 == 0 && !MangekyouPowers.ALL.contains(pending.type())) {
             player.serverLevel().sendParticles(ModParticles.SHARINGAN_TRACE.get(),
                     player.getX(), player.getEyeY() - 0.08D, player.getZ(),
                     5, 0.22D, 0.10D, 0.22D, 0.015D);
@@ -160,7 +161,8 @@ public final class MangekyouJutsuManager {
             case UCHIHA_TSUKUYOMI -> TsukuyomiManager.castLocked(player, pending.lockedTarget());
             case UCHIHA_SUSANOO -> SusanooManager.cast(player);
             case KAMUI_DIMENSION_TRAVEL -> KamuiDimensions.toggle(player);
-            default -> false;
+            default -> MangekyouPowers.cast(player, pending.type(),
+                    pending.lockedTarget() != null && player.serverLevel().getEntity(pending.lockedTarget()) instanceof net.minecraft.world.entity.LivingEntity target && target.isAlive() ? target : null);
         };
     }
 

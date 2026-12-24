@@ -13,6 +13,42 @@ import net.minecraftforge.gametest.*;
 @GameTestHolder(NarutoShinobiNationsMod.MOD_ID)
 @PrefixGameTestTemplate(false)
 public final class BijuuBombGameTests {
+    /** A beast's bomb gathers before its jaws, moves with it, and flies only when it is full. */
+    @GameTest(templateNamespace="forge",template="empty",timeoutTicks=60)
+    public static void bombGathersAtTheMouth(GameTestHelper h) {
+        var beast=ModEntities.BIJUU.get().create(h.getLevel());
+        beast.setBijuuType(BijuuType.KURAMA); beast.setNoAi(true); beast.setNoGravity(true);
+        beast.setPos(h.absoluteVec(new Vec3(1,1,1)).with(net.minecraft.core.Direction.Axis.Y,250));   // open sky: the test world has hills
+        h.getLevel().addFreshEntity(beast);
+        var ball=new BijuuBombEntity(ModEntities.BIJUU_BOMB.get(),h.getLevel());
+        ball.configure(beast,new Vec3(0,1,0),20,1); ball.setPos(beast.position());
+        h.getLevel().addFreshEntity(ball);
+        h.runAfterDelay(10,()->{
+            h.assertTrue(ball.isCharging(),"Still gathering");
+            h.assertTrue(ball.position().distanceTo(beast.mouth())<=ball.visualRadius()+.1,"Hangs at the jaws: "+ball.position().distanceTo(beast.mouth()));
+        });
+        h.runAfterDelay(26,()->{
+            h.assertTrue(!ball.isCharging() && ball.position().y>beast.mouth().y+2,"Fired upwards: charging "+ball.isCharging()+" gone "+ball.isRemoved()+" up "+(ball.position().y-beast.mouth().y)+" in "+h.getLevel().getBlockState(ball.blockPosition())+" at "+ball.position()+" near "+h.getLevel().getEntities(ball,ball.getBoundingBox().inflate(6)));
+            ball.discard(); beast.discard(); h.succeed();
+        });
+    }
+    /** The sixth Susanoo lives through a Ten-Tails bomb of up to 80%; a bomb is not multiplied like a left click. */
+    @GameTest(templateNamespace="forge",template="empty")
+    public static void bombAgainstPerfectSusanoo(GameTestHelper h) {
+        float eighty=SusanooManager.bombShare(6,BijuuBombPower.damage(.8,true),1),nine=SusanooManager.bombShare(6,BijuuBombPower.damage(1,false),1);
+        h.assertTrue(eighty>.85F && eighty<.95F,"Ten-Tails at 80% nearly kills: "+eighty);
+        h.assertTrue(nine<.15F,"A full ordinary bomb hurts far less: "+nine);
+        for(int s=2;s<=6;s++) h.assertTrue(SusanooManager.bombShare(s,1000,1)<SusanooManager.bombShare(s-1,1000,1),"Each stage bears a bomb better: "+s);
+        h.assertTrue(BijuuBombPower.damage(.86,true)>BijuuBombPower.damage(.8,true),"Above 80% it is not withstood");
+        var p=new FakePlayer(h.getLevel(),new GameProfile(UUID.randomUUID(),"BombOwner"));
+        PlayerBijuuData.seal(p,BijuuType.KURAMA);PlayerBijuuData.setUnlockedStage(p,BijuuType.KURAMA,4);PlayerBijuuData.select(p,BijuuType.KURAMA);BijuuManager.activate(p,4);
+        var cow=net.minecraft.world.entity.EntityType.COW.create(h.getLevel());
+        var blow=new net.minecraftforge.event.entity.living.LivingHurtEvent(cow,h.getLevel().damageSources().explosion(p,p),1000);
+        BijuuEvents.onLivingHurt(blow);
+        h.assertTrue(blow.getAmount()<1100,"No left-click multiplier on a bomb: "+blow.getAmount());
+        BijuuManager.deactivate(p);
+        h.succeed();
+    }
     @GameTest(templateNamespace="forge",template="empty",timeoutTicks=200)
     public static void filledSphereAndBlockEntity(GameTestHelper h) {
         var level=h.getLevel();

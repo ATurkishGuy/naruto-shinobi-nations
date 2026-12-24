@@ -7,7 +7,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 
 /** The story's own channel; server and client must run the same add-on version. */
 public final class StoryNetworking {
-    private static final String VERSION = "3";   // 2: the story panel (StoryPanel); 3: the way arrow (WayPacket)
+    private static final String VERSION = "6";   // 6: the interlude in PanelPacket; 5: the followed quest (StoryTrack) for the old way arrow, the minimap gone, the journal's tales and hours
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             ResourceLocation.fromNamespaceAndPath(StoryMod.MOD_ID, "main"), () -> VERSION, VERSION::equals, VERSION::equals);
     private static boolean registered;
@@ -28,8 +28,8 @@ public final class StoryNetworking {
                 .encoder(StoryManager.SealPacket::encode).decoder(StoryManager.SealPacket::decode).consumerMainThread(StoryManager.SealPacket::handle).add();
         CHANNEL.messageBuilder(StoryManager.MusicPacket.class, id++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(StoryManager.MusicPacket::encode).decoder(StoryManager.MusicPacket::decode).consumerMainThread(StoryManager.MusicPacket::handle).add();
-        CHANNEL.messageBuilder(StoryManager.WayPacket.class, id++, NetworkDirection.PLAY_TO_CLIENT)
-                .encoder(StoryManager.WayPacket::encode).decoder(StoryManager.WayPacket::decode).consumerMainThread(StoryManager.WayPacket::handle).add();
+        CHANNEL.messageBuilder(StoryTrack.TrackPacket.class, id++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(StoryTrack.TrackPacket::encode).decoder(StoryTrack.TrackPacket::decode).consumerMainThread(StoryTrack.TrackPacket::handle).add();
         CHANNEL.messageBuilder(StoryPanel.PanelPacket.class, id++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(StoryPanel.PanelPacket::encode).decoder(StoryPanel.PanelPacket::decode).consumerMainThread(StoryPanel.PanelPacket::handle).add();
         CHANNEL.messageBuilder(StoryPanel.ActionPacket.class, id, NetworkDirection.PLAY_TO_SERVER)

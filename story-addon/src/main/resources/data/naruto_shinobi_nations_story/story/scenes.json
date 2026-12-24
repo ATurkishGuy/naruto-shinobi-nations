@@ -160,6 +160,11 @@
     "cut": false
    },
    {
+    "who": "you",
+    "key": "story.ch0_hana2.you_1",
+    "cut": false
+   },
+   {
     "who": "hana",
     "key": "story.ch0_hana2.2",
     "cut": false
@@ -347,13 +352,18 @@
     "cut": false
    },
    {
+    "who": "you",
+    "key": "story.ch0_spared.you_1",
+    "cut": false
+   },
+   {
     "who": "whisper",
     "key": "story.ch0_spared.4",
     "cut": false
    }
   ],
   "choices": [],
-  "next": "ch0_end",
+  "next": "ch0_camp",
   "do": [],
   "after": [],
   "mode": "normal",
@@ -374,13 +384,18 @@
     "cut": false
    },
    {
+    "who": "you",
+    "key": "story.ch0_killed.you_1",
+    "cut": false
+   },
+   {
     "who": "whisper",
     "key": "story.ch0_killed.3",
     "cut": false
    }
   ],
   "choices": [],
-  "next": "ch0_end",
+  "next": "ch0_camp",
   "do": [],
   "after": [],
   "mode": "normal",
@@ -406,13 +421,18 @@
     "cut": false
    },
    {
+    "who": "you",
+    "key": "story.ch0_asked.you_1",
+    "cut": false
+   },
+   {
     "who": "whisper",
     "key": "story.ch0_asked.4",
     "cut": false
    }
   ],
   "choices": [],
-  "next": "ch0_end",
+  "next": "ch0_camp",
   "do": [],
   "after": [],
   "mode": "normal",
@@ -428,13 +448,33 @@
     "cut": false
    },
    {
+    "who": "you",
+    "key": "story.ch0_end.you_why",
+    "cut": false
+   },
+   {
     "who": "hana",
     "key": "story.ch0_end.2",
     "cut": false
    },
    {
-    "who": "narrator",
+    "who": "hana",
     "key": "story.ch0_end.3",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch0_end.4",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch0_end.you_1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch0_end.5",
     "cut": false
    }
   ],
@@ -444,7 +484,8 @@
   "after": [
    "stage:ch1_road",
    "objective:crossroads",
-   "give_map"
+   "give_map",
+   "goal:wait|400|ch1_kunai"
   ],
   "mode": "normal",
   "music": "explore",
@@ -542,6 +583,11 @@
     "cut": false
    },
    {
+    "who": "you",
+    "key": "story.ch1_chosen.you_1",
+    "cut": false
+   },
+   {
     "who": "narrator",
     "key": "story.ch1_chosen.2",
     "cut": false
@@ -552,7 +598,8 @@
   "do": [],
   "after": [
    "stage:ch1_travel",
-   "objective:travel"
+   "objective:travel",
+   "if:seen:ch1_kunai>goal:wait|700|ch1_cart"
   ],
   "mode": "normal",
   "music": "explore",
@@ -567,7 +614,12 @@
     "cut": false
    },
    {
-    "who": "kage_leaf",
+    "who": "you",
+    "key": "story.kage_leaf.you_greet",
+    "cut": false
+   },
+   {
+    "who": "hana",
     "key": "story.kage_leaf.2",
     "cut": false
    },
@@ -577,18 +629,18 @@
     "cut": false
    },
    {
-    "who": "kage_leaf",
-    "key": "story.kage_leaf.4",
+    "who": "you",
+    "key": "story.kage_leaf.you_1",
     "cut": false
    },
    {
-    "who": "whisper",
+    "who": "kage_leaf",
+    "key": "story.kage_leaf.4b",
+    "cut": false
+   },
+   {
+    "who": "kage_leaf",
     "key": "story.kage_leaf.5",
-    "cut": false
-   },
-   {
-    "who": "kage_leaf",
-    "key": "story.kage_leaf.6",
     "cut": false
    }
   ],
@@ -596,10 +648,9 @@
    {
     "id": "join",
     "key": "story.kage_leaf.c.join",
-    "next": "",
+    "next": "kage_end_leaf",
     "do": [
-     "join_village",
-     "met_kage"
+     "join_village"
     ],
     "remember": false,
     "cond": "no_village"
@@ -607,10 +658,9 @@
    {
     "id": "wander",
     "key": "story.kage_leaf.c.wander",
-    "next": "",
+    "next": "kage_end_leaf",
     "do": [
-     "flag:wanderer",
-     "met_kage"
+     "flag:wanderer"
     ],
     "remember": false,
     "cond": "no_village"
@@ -618,10 +668,8 @@
    {
     "id": "member",
     "key": "story.kage_leaf.c.member",
-    "next": "",
-    "do": [
-     "met_kage"
-    ],
+    "next": "kage_end_leaf",
+    "do": [],
     "remember": false,
     "cond": "has_village"
    }
@@ -629,6 +677,31 @@
   "next": "",
   "do": [],
   "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "kage_end_leaf": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.kage_end_leaf.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.kage_end_leaf.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_kakashi",
+   "met_kage"
+  ],
   "mode": "normal",
   "music": "explore",
   "timer": 0,
@@ -642,8 +715,13 @@
     "cut": false
    },
    {
-    "who": "kage_sand",
-    "key": "story.kage_sand.2",
+    "who": "you",
+    "key": "story.kage_sand.you_greet",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.kage_sand.2b",
     "cut": false
    },
    {
@@ -652,18 +730,18 @@
     "cut": false
    },
    {
-    "who": "kage_sand",
-    "key": "story.kage_sand.4",
+    "who": "you",
+    "key": "story.kage_sand.you_1",
     "cut": false
    },
    {
-    "who": "whisper",
+    "who": "kage_sand",
+    "key": "story.kage_sand.4b",
+    "cut": false
+   },
+   {
+    "who": "kage_sand",
     "key": "story.kage_sand.5",
-    "cut": false
-   },
-   {
-    "who": "kage_sand",
-    "key": "story.kage_sand.6",
     "cut": false
    }
   ],
@@ -671,10 +749,9 @@
    {
     "id": "join",
     "key": "story.kage_sand.c.join",
-    "next": "",
+    "next": "kage_end_sand",
     "do": [
-     "join_village",
-     "met_kage"
+     "join_village"
     ],
     "remember": false,
     "cond": "no_village"
@@ -682,10 +759,9 @@
    {
     "id": "wander",
     "key": "story.kage_sand.c.wander",
-    "next": "",
+    "next": "kage_end_sand",
     "do": [
-     "flag:wanderer",
-     "met_kage"
+     "flag:wanderer"
     ],
     "remember": false,
     "cond": "no_village"
@@ -693,10 +769,8 @@
    {
     "id": "member",
     "key": "story.kage_sand.c.member",
-    "next": "",
-    "do": [
-     "met_kage"
-    ],
+    "next": "kage_end_sand",
+    "do": [],
     "remember": false,
     "cond": "has_village"
    }
@@ -704,6 +778,31 @@
   "next": "",
   "do": [],
   "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "kage_end_sand": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.kage_end_sand.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.kage_end_sand.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_temari",
+   "met_kage"
+  ],
   "mode": "normal",
   "music": "explore",
   "timer": 0,
@@ -717,8 +816,13 @@
     "cut": false
    },
    {
-    "who": "kage_mist",
-    "key": "story.kage_mist.2",
+    "who": "you",
+    "key": "story.kage_mist.you_greet",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.kage_mist.2b",
     "cut": false
    },
    {
@@ -727,18 +831,18 @@
     "cut": false
    },
    {
-    "who": "kage_mist",
-    "key": "story.kage_mist.4",
+    "who": "you",
+    "key": "story.kage_mist.you_1",
     "cut": false
    },
    {
-    "who": "whisper",
+    "who": "kage_mist",
+    "key": "story.kage_mist.4b",
+    "cut": false
+   },
+   {
+    "who": "kage_mist",
     "key": "story.kage_mist.5",
-    "cut": false
-   },
-   {
-    "who": "kage_mist",
-    "key": "story.kage_mist.6",
     "cut": false
    }
   ],
@@ -746,10 +850,9 @@
    {
     "id": "join",
     "key": "story.kage_mist.c.join",
-    "next": "",
+    "next": "kage_end_mist",
     "do": [
-     "join_village",
-     "met_kage"
+     "join_village"
     ],
     "remember": false,
     "cond": "no_village"
@@ -757,10 +860,9 @@
    {
     "id": "wander",
     "key": "story.kage_mist.c.wander",
-    "next": "",
+    "next": "kage_end_mist",
     "do": [
-     "flag:wanderer",
-     "met_kage"
+     "flag:wanderer"
     ],
     "remember": false,
     "cond": "no_village"
@@ -768,10 +870,8 @@
    {
     "id": "member",
     "key": "story.kage_mist.c.member",
-    "next": "",
-    "do": [
-     "met_kage"
-    ],
+    "next": "kage_end_mist",
+    "do": [],
     "remember": false,
     "cond": "has_village"
    }
@@ -779,6 +879,31 @@
   "next": "",
   "do": [],
   "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "kage_end_mist": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.kage_end_mist.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.kage_end_mist.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_ao",
+   "met_kage"
+  ],
   "mode": "normal",
   "music": "explore",
   "timer": 0,
@@ -792,8 +917,13 @@
     "cut": false
    },
    {
-    "who": "kage_cloud",
-    "key": "story.kage_cloud.2",
+    "who": "you",
+    "key": "story.kage_cloud.you_greet",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.kage_cloud.2b",
     "cut": false
    },
    {
@@ -802,18 +932,18 @@
     "cut": false
    },
    {
-    "who": "kage_cloud",
-    "key": "story.kage_cloud.4",
+    "who": "you",
+    "key": "story.kage_cloud.you_1",
     "cut": false
    },
    {
-    "who": "whisper",
+    "who": "kage_cloud",
+    "key": "story.kage_cloud.4b",
+    "cut": false
+   },
+   {
+    "who": "kage_cloud",
     "key": "story.kage_cloud.5",
-    "cut": false
-   },
-   {
-    "who": "kage_cloud",
-    "key": "story.kage_cloud.6",
     "cut": false
    }
   ],
@@ -821,10 +951,9 @@
    {
     "id": "join",
     "key": "story.kage_cloud.c.join",
-    "next": "",
+    "next": "kage_end_cloud",
     "do": [
-     "join_village",
-     "met_kage"
+     "join_village"
     ],
     "remember": false,
     "cond": "no_village"
@@ -832,10 +961,9 @@
    {
     "id": "wander",
     "key": "story.kage_cloud.c.wander",
-    "next": "",
+    "next": "kage_end_cloud",
     "do": [
-     "flag:wanderer",
-     "met_kage"
+     "flag:wanderer"
     ],
     "remember": false,
     "cond": "no_village"
@@ -843,10 +971,8 @@
    {
     "id": "member",
     "key": "story.kage_cloud.c.member",
-    "next": "",
-    "do": [
-     "met_kage"
-    ],
+    "next": "kage_end_cloud",
+    "do": [],
     "remember": false,
     "cond": "has_village"
    }
@@ -854,6 +980,31 @@
   "next": "",
   "do": [],
   "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "kage_end_cloud": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.kage_end_cloud.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.kage_end_cloud.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_darui",
+   "met_kage"
+  ],
   "mode": "normal",
   "music": "explore",
   "timer": 0,
@@ -867,8 +1018,13 @@
     "cut": false
    },
    {
-    "who": "kage_stone",
-    "key": "story.kage_stone.2",
+    "who": "you",
+    "key": "story.kage_stone.you_greet",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.kage_stone.2b",
     "cut": false
    },
    {
@@ -877,18 +1033,18 @@
     "cut": false
    },
    {
-    "who": "kage_stone",
-    "key": "story.kage_stone.4",
+    "who": "you",
+    "key": "story.kage_stone.you_1",
     "cut": false
    },
    {
-    "who": "whisper",
+    "who": "kage_stone",
+    "key": "story.kage_stone.4b",
+    "cut": false
+   },
+   {
+    "who": "kage_stone",
     "key": "story.kage_stone.5",
-    "cut": false
-   },
-   {
-    "who": "kage_stone",
-    "key": "story.kage_stone.6",
     "cut": false
    }
   ],
@@ -896,10 +1052,9 @@
    {
     "id": "join",
     "key": "story.kage_stone.c.join",
-    "next": "",
+    "next": "kage_end_stone",
     "do": [
-     "join_village",
-     "met_kage"
+     "join_village"
     ],
     "remember": false,
     "cond": "no_village"
@@ -907,10 +1062,9 @@
    {
     "id": "wander",
     "key": "story.kage_stone.c.wander",
-    "next": "",
+    "next": "kage_end_stone",
     "do": [
-     "flag:wanderer",
-     "met_kage"
+     "flag:wanderer"
     ],
     "remember": false,
     "cond": "no_village"
@@ -918,12 +1072,683 @@
    {
     "id": "member",
     "key": "story.kage_stone.c.member",
-    "next": "",
-    "do": [
-     "met_kage"
-    ],
+    "next": "kage_end_stone",
+    "do": [],
     "remember": false,
     "cond": "has_village"
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "kage_end_stone": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.kage_end_stone.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.kage_end_stone.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_kurotsuchi",
+   "met_kage"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "leaf_hinata": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.leaf_hinata.1",
+    "cut": false
+   },
+   {
+    "who": "rec_hinata",
+    "key": "story.leaf_hinata.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.leaf_hinata.you_1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.leaf_hinata.3",
+    "cut": false
+   },
+   {
+    "who": "rec_hinata",
+    "key": "story.leaf_hinata.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "flirt",
+    "key": "story.leaf_hinata.c.flirt",
+    "next": "leaf_hinata_blush",
+    "do": [
+     "rom:meet|hinata|play"
+    ],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "go",
+    "key": "story.leaf_hinata.c.go",
+    "next": "",
+    "do": [
+     "rom:meet|hinata|warm",
+     "npc:guide_kakashi|KAKASHI|leaf_kakashi|who.rec_kakashi|still|",
+     "goal:lead|guide_hinata|leaf_kakashi|5|leaf_kakashi",
+     "objective:follow_hinata"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "flag:leaf_guided",
+   "npc:guide_hinata|HINATA|here|who.rec_hinata|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "leaf_hinata_blush": {
+  "lines": [
+   {
+    "who": "rec_hinata",
+    "key": "story.leaf_hinata_blush.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.leaf_hinata_blush.2",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.leaf_hinata_blush.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "npc:guide_kakashi|KAKASHI|leaf_kakashi|who.rec_kakashi|still|",
+   "goal:lead|guide_hinata|leaf_kakashi|5|leaf_kakashi",
+   "objective:follow_hinata"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "leaf_kakashi": {
+  "lines": [
+   {
+    "who": "rec_hinata",
+    "key": "story.leaf_kakashi.1",
+    "cut": false
+   },
+   {
+    "who": "rec_kakashi",
+    "key": "story.leaf_kakashi.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.leaf_kakashi.you_1",
+    "cut": false
+   },
+   {
+    "who": "rec_kakashi",
+    "key": "story.leaf_kakashi.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "flirt",
+    "key": "story.leaf_kakashi.c.flirt",
+    "next": "leaf_hinata_bye",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "go",
+    "key": "story.leaf_kakashi.c.go",
+    "next": "",
+    "do": [
+     "gone:guide_hinata",
+     "goal:lead|guide_kakashi|leaf_office|6|kage_leaf",
+     "objective:follow_kakashi"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "leaf_hinata_bye": {
+  "lines": [
+   {
+    "who": "rec_hinata",
+    "key": "story.leaf_hinata_bye.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.leaf_hinata_bye.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_hinata",
+   "goal:lead|guide_kakashi|leaf_office|6|kage_leaf",
+   "objective:follow_kakashi"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "sand_guide": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.sand_guide.1",
+    "cut": false
+   },
+   {
+    "who": "rec_kankuro",
+    "key": "story.sand_guide.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.sand_guide.you_1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.sand_guide.3",
+    "cut": false
+   },
+   {
+    "who": "rec_kankuro",
+    "key": "story.sand_guide.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "go",
+    "key": "story.sand_guide.c.go",
+    "next": "",
+    "do": [
+     "npc:guide_temari|TEMARI|sand_guide2|who.rec_temari|still|",
+     "goal:lead|guide_kankuro|sand_guide2|5|sand_guide2",
+     "objective:follow_kankuro"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "flag:sand_guided",
+   "npc:guide_kankuro|KANKURO|here|who.rec_kankuro|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "sand_guide_flirt": {
+  "lines": [
+   {
+    "who": "rec_temari",
+    "key": "story.sand_guide_flirt.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.sand_guide_flirt.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_kankuro",
+   "goal:lead|guide_temari|sand_office|6|kage_sand",
+   "objective:follow_temari"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "sand_guide2": {
+  "lines": [
+   {
+    "who": "rec_kankuro",
+    "key": "story.sand_guide2.1",
+    "cut": false
+   },
+   {
+    "who": "rec_temari",
+    "key": "story.sand_guide2.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.sand_guide2.you_1",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "flirt",
+    "key": "story.sand_guide2.c.flirt",
+    "next": "sand_guide_flirt",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "go",
+    "key": "story.sand_guide2.c.go",
+    "next": "",
+    "do": [
+     "gone:guide_kankuro",
+     "goal:lead|guide_temari|sand_office|6|kage_sand",
+     "objective:follow_temari"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "mist_guide": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.mist_guide.1",
+    "cut": false
+   },
+   {
+    "who": "rec_chojuro",
+    "key": "story.mist_guide.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.mist_guide.you_1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.mist_guide.3",
+    "cut": false
+   },
+   {
+    "who": "rec_chojuro",
+    "key": "story.mist_guide.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "go",
+    "key": "story.mist_guide.c.go",
+    "next": "",
+    "do": [
+     "npc:guide_ao|AO|mist_guide2|who.rec_ao|still|",
+     "goal:lead|guide_chojuro|mist_guide2|5|mist_guide2",
+     "objective:follow_chojuro"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "flag:mist_guided",
+   "npc:guide_chojuro|CHOJURO|here|who.rec_chojuro|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "mist_guide2": {
+  "lines": [
+   {
+    "who": "rec_chojuro",
+    "key": "story.mist_guide2.1",
+    "cut": false
+   },
+   {
+    "who": "rec_ao",
+    "key": "story.mist_guide2.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.mist_guide2.you_1",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "go",
+    "key": "story.mist_guide2.c.go",
+    "next": "",
+    "do": [
+     "gone:guide_chojuro",
+     "goal:lead|guide_ao|mist_office|6|kage_mist",
+     "objective:follow_ao"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "cloud_guide": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.cloud_guide.1",
+    "cut": false
+   },
+   {
+    "who": "rec_karui",
+    "key": "story.cloud_guide.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.cloud_guide.you_1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.cloud_guide.3",
+    "cut": false
+   },
+   {
+    "who": "rec_karui",
+    "key": "story.cloud_guide.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "go",
+    "key": "story.cloud_guide.c.go",
+    "next": "",
+    "do": [
+     "npc:guide_darui|DARUI|cloud_guide2|who.rec_darui|still|",
+     "goal:lead|guide_karui|cloud_guide2|5|cloud_guide2",
+     "objective:follow_karui"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "flag:cloud_guided",
+   "npc:guide_karui|KARUI|here|who.rec_karui|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "cloud_guide_flirt": {
+  "lines": [
+   {
+    "who": "rec_karui",
+    "key": "story.cloud_guide_flirt.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.cloud_guide_flirt.2b",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_karui",
+   "goal:lead|guide_darui|cloud_office|6|kage_cloud",
+   "objective:follow_darui"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "cloud_guide2": {
+  "lines": [
+   {
+    "who": "rec_karui",
+    "key": "story.cloud_guide2.1",
+    "cut": false
+   },
+   {
+    "who": "rec_darui",
+    "key": "story.cloud_guide2.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.cloud_guide2.you_1",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "flirt",
+    "key": "story.cloud_guide2.c.flirt",
+    "next": "cloud_guide_flirt",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "go",
+    "key": "story.cloud_guide2.c.go",
+    "next": "",
+    "do": [
+     "gone:guide_karui",
+     "goal:lead|guide_darui|cloud_office|6|kage_cloud",
+     "objective:follow_darui"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "stone_guide": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.stone_guide.1",
+    "cut": false
+   },
+   {
+    "who": "rec_akatsuchi",
+    "key": "story.stone_guide.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.stone_guide.you_1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.stone_guide.3",
+    "cut": false
+   },
+   {
+    "who": "rec_akatsuchi",
+    "key": "story.stone_guide.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "go",
+    "key": "story.stone_guide.c.go",
+    "next": "",
+    "do": [
+     "npc:guide_kurotsuchi|KUROTSUCHI|stone_guide2|who.rec_kurotsuchi|still|",
+     "goal:lead|guide_akatsuchi|stone_guide2|5|stone_guide2",
+     "objective:follow_akatsuchi"
+    ],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "flag:stone_guided",
+   "npc:guide_akatsuchi|AKATSUCHI|here|who.rec_akatsuchi|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "stone_guide_flirt": {
+  "lines": [
+   {
+    "who": "rec_kurotsuchi",
+    "key": "story.stone_guide_flirt.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.stone_guide_flirt.2b",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:guide_akatsuchi",
+   "goal:lead|guide_kurotsuchi|stone_office|6|kage_stone",
+   "objective:follow_kurotsuchi"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "stone_guide2": {
+  "lines": [
+   {
+    "who": "rec_akatsuchi",
+    "key": "story.stone_guide2.1",
+    "cut": false
+   },
+   {
+    "who": "rec_kurotsuchi",
+    "key": "story.stone_guide2.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.stone_guide2.you_1",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "flirt",
+    "key": "story.stone_guide2.c.flirt",
+    "next": "stone_guide_flirt",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "go",
+    "key": "story.stone_guide2.c.go",
+    "next": "",
+    "do": [
+     "gone:guide_akatsuchi",
+     "goal:lead|guide_kurotsuchi|stone_office|6|kage_stone",
+     "objective:follow_kurotsuchi"
+    ],
+    "remember": false,
+    "cond": ""
    }
   ],
   "next": "",
@@ -981,6 +1806,11 @@
    {
     "who": "hana",
     "key": "story.ch1_end.3",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch1_end.you_1",
     "cut": false
    },
    {
@@ -1070,7 +1900,10 @@
    }
   ],
   "next": "",
-  "do": [],
+  "do": [
+   "memory:leaf",
+   "npc:mem|LEAF_CHUNIN|y_mem_leaf_npc|who.mem_leaf|still|"
+  ],
   "after": [],
   "mode": "memory",
   "music": "memory",
@@ -1094,6 +1927,8 @@
   "next": "",
   "do": [],
   "after": [
+   "gone:mem",
+   "memory_back",
    "note:leaf",
    "check_crack"
   ],
@@ -1155,7 +1990,10 @@
    }
   ],
   "next": "",
-  "do": [],
+  "do": [
+   "memory:sand",
+   "npc:mem|SAND_GENIN|y_mem_sand_npc|who.mem_sand|still|"
+  ],
   "after": [],
   "mode": "memory",
   "music": "memory",
@@ -1179,6 +2017,8 @@
   "next": "",
   "do": [],
   "after": [
+   "gone:mem",
+   "memory_back",
    "note:sand",
    "check_crack"
   ],
@@ -1240,7 +2080,10 @@
    }
   ],
   "next": "",
-  "do": [],
+  "do": [
+   "memory:mist",
+   "npc:mem|MIST_GENIN|y_mem_mist_npc|who.mem_mist|still|"
+  ],
   "after": [],
   "mode": "memory",
   "music": "memory",
@@ -1264,6 +2107,8 @@
   "next": "",
   "do": [],
   "after": [
+   "gone:mem",
+   "memory_back",
    "note:mist",
    "check_crack"
   ],
@@ -1325,7 +2170,10 @@
    }
   ],
   "next": "",
-  "do": [],
+  "do": [
+   "memory:cloud",
+   "npc:mem|SHINOBI_WORKER|y_mem_cloud_npc|who.mem_cloud|still|"
+  ],
   "after": [],
   "mode": "memory",
   "music": "memory",
@@ -1349,6 +2197,8 @@
   "next": "",
   "do": [],
   "after": [
+   "gone:mem",
+   "memory_back",
    "note:cloud",
    "check_crack"
   ],
@@ -1410,7 +2260,10 @@
    }
   ],
   "next": "",
-  "do": [],
+  "do": [
+   "memory:stone",
+   "npc:mem|STONE_GENIN|y_mem_stone_npc|who.mem_stone|still|"
+  ],
   "after": [],
   "mode": "memory",
   "music": "memory",
@@ -1434,6 +2287,8 @@
   "next": "",
   "do": [],
   "after": [
+   "gone:mem",
+   "memory_back",
    "note:stone",
    "check_crack"
   ],
@@ -1451,27 +2306,32 @@
    },
    {
     "who": "wit_leaf",
-    "key": "story.wit_leaf.2",
+    "key": "story.wit_leaf.greeting",
     "cut": false
    },
    {
     "who": "wit_leaf",
-    "key": "story.wit_leaf.3",
+    "key": "story.wit_leaf.flowers",
     "cut": false
    },
    {
     "who": "wit_leaf",
-    "key": "story.wit_leaf.4",
+    "key": "story.wit_leaf.light",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.wit_leaf.you_1",
     "cut": false
    },
    {
     "who": "wit_leaf",
-    "key": "story.wit_leaf.5",
+    "key": "story.wit_leaf.birthday",
     "cut": false
    },
    {
-    "who": "whisper",
-    "key": "story.wit_leaf.6",
+    "who": "wit_leaf",
+    "key": "story.wit_leaf.request",
     "cut": false
    }
   ],
@@ -1482,6 +2342,8 @@
     "next": "",
     "do": [
      "flag:wit_met_leaf",
+     "flag:wit_away_leaf",
+     "gone:wit_leaf",
      "goal:night|wit_leaf_night|leaf_grave|24",
      "objective:wit_night"
     ],
@@ -1506,7 +2368,7 @@
    },
    {
     "who": "robber",
-    "key": "story.wit_leaf_night.2",
+    "key": "story.wit_leaf_night.threat",
     "cut": false
    }
   ],
@@ -1515,7 +2377,7 @@
   "do": [],
   "after": [
    "wave:robber|ROGUE_NINJA|3|2||who.robber",
-   "goal:clear|robber|wit_leaf_done",
+   "goal:clear|robber|wit_leaf_wait",
    "objective:fight"
   ],
   "mode": "normal",
@@ -1523,11 +2385,36 @@
   "timer": 0,
   "default": ""
  },
+ "wit_leaf_wait": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.wit_leaf_wait.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "objective:wit_morning",
+   "goal:day|wit_leaf_done|leaf_grave|24"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "",
+  "timer": 0,
+  "default": ""
+ },
  "wit_leaf_done": {
   "lines": [
    {
     "who": "wit_leaf",
-    "key": "story.wit_leaf_done.1",
+    "key": "story.wit_leaf_done.thanks",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.wit_leaf_done.you_1",
     "cut": false
    },
    {
@@ -1538,6 +2425,11 @@
    {
     "who": "wit_leaf",
     "key": "story.wit_leaf_done.3",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.wit_leaf_done.you_2",
     "cut": false
    },
    {
@@ -1553,7 +2445,9 @@
   ],
   "choices": [],
   "next": "",
-  "do": [],
+  "do": [
+   "leaf_keeper_home"
+  ],
   "after": [
    "flag:wit_done_leaf",
    "talk:wit_leaf|",
@@ -1696,6 +2590,11 @@
    {
     "who": "narrator",
     "key": "story.wit_mist.4",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.wit_mist.you_rod",
     "cut": false
    },
    {
@@ -1930,7 +2829,9 @@
   ],
   "choices": [],
   "next": "",
-  "do": [],
+  "do": [
+   "npc:mio|KARUI|cloud_pass|who.mio|still|"
+  ],
   "after": [
    "wave:raider|ROGUE_NINJA|4|2||who.raider",
    "goal:clear|raider|wit_cloud_letter",
@@ -1964,7 +2865,8 @@
   "do": [],
   "after": [
    "gone:guard",
-   "play:wit_cloud_letter"
+   "goal:reach|cloud_mio|6|wit_cloud_letter",
+   "objective:wit_mio_back"
   ],
   "mode": "normal",
   "music": "",
@@ -2345,7 +3247,7 @@
    {
     "id": "find",
     "key": "story.ch3_emi.c.find",
-    "next": "",
+    "next": "ch3_shoulders",
     "do": [
      "light:1",
      "talk:emi|",
@@ -2358,7 +3260,7 @@
    {
     "id": "try",
     "key": "story.ch3_emi.c.try",
-    "next": "",
+    "next": "ch3_shoulders",
     "do": [
      "talk:emi|",
      "goal:reach|home|40|ch3_records",
@@ -2399,7 +3301,7 @@
   "lines": [
    {
     "who": "kage_leaf",
-    "key": "story.kage_leaf_records.1",
+    "key": "story.kage_leaf_records.1b",
     "cut": false
    },
    {
@@ -2434,7 +3336,7 @@
   "lines": [
    {
     "who": "kage_sand",
-    "key": "story.kage_sand_records.1",
+    "key": "story.kage_sand_records.1b",
     "cut": false
    },
    {
@@ -2469,7 +3371,7 @@
   "lines": [
    {
     "who": "kage_mist",
-    "key": "story.kage_mist_records.1",
+    "key": "story.kage_mist_records.1b",
     "cut": false
    },
    {
@@ -2504,7 +3406,7 @@
   "lines": [
    {
     "who": "kage_cloud",
-    "key": "story.kage_cloud_records.1",
+    "key": "story.kage_cloud_records.1b",
     "cut": false
    },
    {
@@ -2539,7 +3441,7 @@
   "lines": [
    {
     "who": "kage_stone",
-    "key": "story.kage_stone_records.1",
+    "key": "story.kage_stone_records.1b",
     "cut": false
    },
    {
@@ -2678,8 +3580,8 @@
    "npc:kenji|GENZAN_IWAGANE|field_grave|who.kenji|still|"
   ],
   "after": [
-   "goal:night|ch3_shiro|field|30",
-   "objective:ch3_night"
+   "goal:wait|240|ch3_spade|field_grave|30",
+   "objective:ch3_spade"
   ],
   "mode": "normal",
   "music": "grief",
@@ -2874,7 +3776,7 @@
    }
   ],
   "choices": [],
-  "next": "ch4_begin",
+  "next": "ch3b_begin",
   "do": [],
   "after": [],
   "mode": "normal",
@@ -2983,6 +3885,11 @@
     "cut": false
    },
    {
+    "who": "narrator",
+    "key": "story.y1_morning.you_tune",
+    "cut": false
+   },
+   {
     "who": "akari",
     "key": "story.y1_morning.3",
     "cut": false
@@ -3073,7 +3980,7 @@
   "next": "",
   "do": [],
   "after": [
-   "goal:reach|y_road|5|y2_return",
+   "goal:reach|y_road|5|y1_gate",
    "objective:y_road"
   ],
   "mode": "normal",
@@ -3229,7 +4136,10 @@
   "do": [],
   "after": [
    "bgm:grief",
-   "play:y3_office"
+   "if:flag:gift_ribbon>play:y2_gift_ribbon",
+   "if:flag:gift_story>play:y2_gift_story",
+   "if:flag:gift_self>play:y2_gift_self",
+   "if:noflag:gift_ribbon&noflag:gift_story&noflag:gift_self>play:y3_office"
   ],
   "mode": "memory",
   "music": "grief",
@@ -4144,7 +5054,7 @@
   "after": [
    "yanki:off",
    "bgm:none",
-   "play:ch4_crack"
+   "branch:flag:lanterns_lit|ch4_lantern|ch4_crack"
   ],
   "mode": "memory",
   "music": "grief",
@@ -4271,11 +5181,13 @@
    }
   ],
   "choices": [],
-  "next": "ch4_daiki",
+  "next": "",
   "do": [
    "flag:hana_stays"
   ],
-  "after": [],
+  "after": [
+   "branch:flag:deserter_stays&flag:hana_met_jinpei|ch4_hana_echo|ch4_daiki"
+  ],
   "mode": "normal",
   "music": "grief",
   "timer": 0,
@@ -4461,8 +5373,12 @@
    {
     "id": "field",
     "key": "story.ch4_emi.c.field",
-    "next": "ch4_emi_end",
-    "do": [],
+    "next": "",
+    "do": [
+     "if:flag:emi_promise>play:ch4_emi_found",
+     "if:flag:emi_pocket>play:ch4_emi_pocket",
+     "if:noflag:emi_promise&noflag:emi_pocket>play:ch4_emi_end"
+    ],
     "remember": true,
     "cond": ""
    },
@@ -4545,7 +5461,7 @@
   "lines": [
    {
     "who": "whisper",
-    "key": "story.ch4_end.1",
+    "key": "story.ch4_end.1b",
     "cut": false
    },
    {
@@ -5005,7 +5921,8 @@
   "after": [
    "bgm:grief",
    "goal:reach|field_grave|8|ch5_grave",
-   "objective:ch5_grave"
+   "objective:ch5_grave",
+   "if:flag:lanterns_lit>goal:reach|field_grave|40|ch5_road"
   ],
   "mode": "normal",
   "music": "grief",
@@ -12646,10 +13563,11 @@
    {
     "id": "yes",
     "key": "story.war_declare2.c.yes",
-    "next": "war_field",
+    "next": "",
     "do": [
      "war_start",
-     "shadow:3"
+     "shadow:3",
+     "branch:flag:lanterns_lit|war_lanterns|war_field"
     ],
     "remember": true,
     "cond": ""
@@ -16323,13 +17241,15 @@
    }
   ],
   "choices": [],
-  "next": "summit_attack",
+  "next": "",
   "do": [
    "flag:summit_started",
    "tp:summit",
    "kages_come"
   ],
-  "after": [],
+  "after": [
+   "branch:flag:lanterns_lit|summit_lanterns|summit_attack"
+  ],
   "mode": "normal",
   "music": "hero",
   "timer": 0,
@@ -37532,6 +38452,5428 @@
   "after": [],
   "mode": "normal",
   "music": "",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_intro": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_intro.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.side_toru_intro.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.side_toru_intro.you_1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:flag:voice_refused|side_toru_intro_a|side_toru_intro_w"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_intro_w": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.side_toru_intro_w.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.side_toru_intro_w.2",
+    "cut": true
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_intro_a": {
+  "lines": [
+   {
+    "who": "akari_ghost",
+    "key": "story.side_toru_intro_a.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.side_toru_intro_a.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_grave": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_grave.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.side_toru_grave.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.side_toru_grave.you_1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.side_toru_grave.you_2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.side_toru_grave.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.side_toru_grave.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "carve",
+    "key": "story.side_toru_grave.c.carve",
+    "next": "side_toru_carved",
+    "do": [
+     "side:toru_carve"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "leave",
+    "key": "story.side_toru_grave.c.leave",
+    "next": "side_toru_after",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "sound:bell"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_carved": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_carved.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.side_toru_carved.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "side_toru_after",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_after": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_after.1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.side_toru_after.you_1",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "stone",
+    "key": "story.side_toru_after.c.stone",
+    "next": "",
+    "do": [
+     "side:toru_akari",
+     "branch:flag:voice_refused|side_toru_akari_a|side_toru_akari_w"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "not",
+    "key": "story.side_toru_after.c.not",
+    "next": "side_toru_end",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_akari_w": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_akari_w.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.side_toru_akari_w.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.side_toru_akari_w.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "side_toru_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_akari_a": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_akari_a.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.side_toru_akari_a.2",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.side_toru_akari_a.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "side_toru_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_end": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_end.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "side:toru_done",
+   "branch:hana_here|side_toru_hana|side_toru_quiet"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_hana": {
+  "lines": [
+   {
+    "who": "hana",
+    "key": "story.side_toru_hana.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.side_toru_hana.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.side_toru_hana.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "side_toru_quiet": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.side_toru_quiet.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_fire": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch2_fire.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch2_fire.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch2_fire.you_1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch2_fire.3",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch2_fire.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "keep",
+    "key": "story.ch2_fire.c.keep",
+    "next": "ch2_fire_keep",
+    "do": [
+     "flag:hana_key"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "bury",
+    "key": "story.ch2_fire.c.bury",
+    "next": "ch2_fire_bury",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "quiet",
+    "key": "story.ch2_fire.c.quiet",
+    "next": "ch2_fire_quiet",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_fire_keep": {
+  "lines": [
+   {
+    "who": "hana",
+    "key": "story.ch2_fire_keep.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch2_fire_keep.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch2_fire_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_fire_bury": {
+  "lines": [
+   {
+    "who": "hana",
+    "key": "story.ch2_fire_bury.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch2_fire_bury.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch2_fire_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_fire_quiet": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch2_fire_quiet.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch2_fire_quiet.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch2_fire_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_fire_end": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.ch2_fire_end.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_lullaby": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch2_lullaby.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch2_lullaby.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch2_lullaby.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "hum",
+    "key": "story.ch2_lullaby.c.hum",
+    "next": "ch2_lullaby_hum",
+    "do": [
+     "flag:lullaby"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "ask",
+    "key": "story.ch2_lullaby.c.ask",
+    "next": "ch2_lullaby_ask",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_lullaby_hum": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch2_lullaby_hum.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch2_lullaby_hum.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch2_lullaby_hum.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch2_lullaby_ask": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.ch2_lullaby_ask.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch2_lullaby_ask.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch2_lullaby_ask.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_shoulders": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3_shoulders.1",
+    "cut": false
+   },
+   {
+    "who": "nanami",
+    "key": "story.ch3_shoulders.2",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "up",
+    "key": "story.ch3_shoulders.c.up",
+    "next": "ch3_shoulders_up",
+    "do": [
+     "light:1",
+     "flag:nanami_ride"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "no",
+    "key": "story.ch3_shoulders.c.no",
+    "next": "ch3_shoulders_no",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_shoulders_up": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3_shoulders_up.1",
+    "cut": false
+   },
+   {
+    "who": "nanami",
+    "key": "story.ch3_shoulders_up.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3_shoulders_up.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3_shoulders_up.4",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3_shoulders_up.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_shoulders_no": {
+  "lines": [
+   {
+    "who": "nanami",
+    "key": "story.ch3_shoulders_no.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3_shoulders_no.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch4_hana_echo": {
+  "lines": [
+   {
+    "who": "hana",
+    "key": "story.ch4_hana_echo.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch4_hana_echo.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch4_daiki",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_intro": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_intro.1",
+    "cut": false
+   },
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_intro.2",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_intro.3",
+    "cut": false
+   },
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_intro.4",
+    "cut": false
+   },
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_intro.5",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_intro.6",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_intro.7",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "spy",
+    "key": "story.tale_soup_intro.c.spy",
+    "next": "",
+    "do": [
+     "tale:start",
+     "tale:log|spy",
+     "goal:night|tale_soup_night|stalls|16",
+     "objective:tale_soup_night"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "honest",
+    "key": "story.tale_soup_intro.c.honest",
+    "next": "",
+    "do": [
+     "tale:start",
+     "tale:log|honest",
+     "goal:collect|minecraft:potato*3,minecraft:brown_mushroom*2|tale_soup_gift",
+     "objective:tale_soup_gather"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "no",
+    "key": "story.tale_soup_intro.c.no",
+    "next": "",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "npc:cook_cloud|URAKAKU|stall_cloud|who.cook_cloud|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_night": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_night.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:sneak|stall_pot|2.5|cook_cloud|tale_soup_pot|tale_soup_caught",
+   "objective:tale_soup_sneak"
+  ],
+  "mode": "normal",
+  "music": "stealth",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_caught": {
+  "lines": [
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_caught.1",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_caught.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "tale_soup_story",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_pot": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_pot.1",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_pot.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_pot.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "tale_soup_story",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_gift": {
+  "lines": [
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_gift.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_gift.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "tale_soup_story",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_story": {
+  "lines": [
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_story.1",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_story.2",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_story.3",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_story.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|story",
+   "goal:reach|stall_leaf|3|tale_soup_judge",
+   "objective:tale_soup_judge"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_judge": {
+  "lines": [
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_judge.1",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "truth",
+    "key": "story.tale_soup_judge.c.truth",
+    "next": "tale_soup_truth",
+    "do": [
+     "light:1"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "pot",
+    "key": "story.tale_soup_judge.c.pot",
+    "next": "tale_soup_one",
+    "do": [
+     "light:1"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "lie",
+    "key": "story.tale_soup_judge.c.lie",
+    "next": "tale_soup_lie",
+    "do": [
+     "shadow:1"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_truth": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_truth.1",
+    "cut": false
+   },
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_truth.2",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_truth.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_truth.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|truth",
+   "item:minecraft:mushroom_stew|2",
+   "tale:done"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_one": {
+  "lines": [
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_one.1",
+    "cut": false
+   },
+   {
+    "who": "cook_cloud",
+    "key": "story.tale_soup_one.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_one.3",
+    "cut": false
+   },
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_one.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|one",
+   "item:minecraft:mushroom_stew|2",
+   "tale:done"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_soup_lie": {
+  "lines": [
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_lie.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_soup_lie.2",
+    "cut": false
+   },
+   {
+    "who": "cook_leaf",
+    "key": "story.tale_soup_lie.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:cook_cloud",
+   "tale:log|lie",
+   "tale:done"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_intro": {
+  "lines": [
+   {
+    "who": "nanami",
+    "key": "story.tale_deserter_intro.1",
+    "cut": false
+   },
+   {
+    "who": "nanami",
+    "key": "story.tale_deserter_intro.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_intro.3",
+    "cut": false
+   },
+   {
+    "who": "nanami",
+    "key": "story.tale_deserter_intro.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "go",
+    "key": "story.tale_deserter_intro.c.go",
+    "next": "",
+    "do": [
+     "tale:start",
+     "goal:touchall|mine_clue|3|tale_deserter_clues",
+     "objective:tale_deserter_clues"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "no",
+    "key": "story.tale_deserter_intro.c.no",
+    "next": "",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "stealth",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_clues": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_clues.1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.tale_deserter_clues.you_1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_clues.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|clues",
+   "npc:deserter|TETSUMA_SARUTOBI|mine_den|who.deserter|still|",
+   "goal:night|tale_deserter_den|mine_den|9",
+   "objective:tale_deserter_den"
+  ],
+  "mode": "normal",
+  "music": "stealth",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_den": {
+  "lines": [
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_den.1",
+    "cut": false
+   },
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_den.2",
+    "cut": false
+   },
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_den.3",
+    "cut": false
+   },
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_den.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:hana_by|tale_deserter_hana|tale_deserter_alone"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_hana": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_hana.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.tale_deserter_hana.2",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.tale_deserter_hana.3",
+    "cut": false
+   },
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_hana.4",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_hana.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "flag:hana_met_jinpei"
+  ],
+  "after": [
+   "branch:noflag:akari_revealed|tale_deserter_w|tale_deserter_choice"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_alone": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_alone.1",
+    "cut": false
+   },
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_alone.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:noflag:akari_revealed|tale_deserter_w|tale_deserter_choice"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_w": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.tale_deserter_w.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "tale_deserter_choice",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_choice": {
+  "lines": [
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_choice.1",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "stay",
+    "key": "story.tale_deserter_choice.c.stay",
+    "next": "tale_deserter_stay",
+    "do": [
+     "light:1",
+     "flag:deserter_stays"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "judge",
+    "key": "story.tale_deserter_choice.c.judge",
+    "next": "tale_deserter_judge",
+    "do": [
+     "flag:deserter_judged"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "leave",
+    "key": "story.tale_deserter_choice.c.leave",
+    "next": "tale_deserter_leave",
+    "do": [
+     "shadow:1",
+     "flag:deserter_gone"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_stay": {
+  "lines": [
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_stay.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_stay.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|stay",
+   "npc:deserter|TETSUMA_SARUTOBI|camp_work|who.deserter|still|",
+   "npc:nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|",
+   "goal:reach|camp_child|6|tale_deserter_end_stay",
+   "objective:tale_deserter_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_judge": {
+  "lines": [
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_judge.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_judge.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|judge",
+   "gone:deserter",
+   "npc:nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|",
+   "goal:reach|camp_child|6|tale_deserter_end_judge",
+   "objective:tale_deserter_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_leave": {
+  "lines": [
+   {
+    "who": "deserter",
+    "key": "story.tale_deserter_leave.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_leave.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|leave",
+   "gone:deserter",
+   "npc:nanami|MOEGI_KAZAMATSURI|camp_child|who.nanami|still|",
+   "goal:reach|camp_child|6|tale_deserter_end_leave",
+   "objective:tale_deserter_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_end_stay": {
+  "lines": [
+   {
+    "who": "nanami",
+    "key": "story.tale_deserter_end_stay.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_end_stay.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:done",
+   "branch:hana_by|tale_deserter_last|tale_deserter_none"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_end_judge": {
+  "lines": [
+   {
+    "who": "nanami",
+    "key": "story.tale_deserter_end_judge.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_end_judge.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:done",
+   "branch:hana_by|tale_deserter_last|tale_deserter_none"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_end_leave": {
+  "lines": [
+   {
+    "who": "nanami",
+    "key": "story.tale_deserter_end_leave.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_end_leave.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:done",
+   "branch:hana_by|tale_deserter_last|tale_deserter_none"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_last": {
+  "lines": [
+   {
+    "who": "hana",
+    "key": "story.tale_deserter_last.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_last.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_deserter_none": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_deserter_none.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_intro": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_intro.1",
+    "cut": false
+   },
+   {
+    "who": "kiyo",
+    "key": "story.tale_mothers_intro.2",
+    "cut": false
+   },
+   {
+    "who": "tomoe",
+    "key": "story.tale_mothers_intro.3",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.tale_mothers_intro.4",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_intro.5",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.tale_mothers_intro.6",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "help",
+    "key": "story.tale_mothers_intro.c.help",
+    "next": "",
+    "do": [
+     "tale:start",
+     "goal:touchall|field_rel|3|tale_mothers_found",
+     "objective:tale_mothers_search"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "no",
+    "key": "story.tale_mothers_intro.c.no",
+    "next": "",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "npc:tomoe|NATSUHI|field_grave2|who.tomoe|still|",
+   "npc:kenji|GENZAN_IWAGANE|field_grave3|who.kenji|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_found": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_found.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_found.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.tale_mothers_found.you_1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_found.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|found",
+   "goal:reach|field_grave|6|tale_mothers_choice",
+   "objective:tale_mothers_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_choice": {
+  "lines": [
+   {
+    "who": "kiyo",
+    "key": "story.tale_mothers_choice.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_choice.2",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "truth",
+    "key": "story.tale_mothers_choice.c.truth",
+    "next": "tale_mothers_truth",
+    "do": [
+     "flag:mothers_truth"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "mercy",
+    "key": "story.tale_mothers_choice.c.mercy",
+    "next": "tale_mothers_mercy",
+    "do": [
+     "flag:mothers_mercy"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "confess",
+    "key": "story.tale_mothers_choice.c.confess",
+    "next": "tale_mothers_cant",
+    "do": [],
+    "remember": false,
+    "cond": "noflag:mothers_cant"
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_cant": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_cant.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_cant.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "tale_mothers_choice",
+  "do": [
+   "flag:mothers_cant"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_truth": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_truth.1",
+    "cut": false
+   },
+   {
+    "who": "kiyo",
+    "key": "story.tale_mothers_truth.2",
+    "cut": false
+   },
+   {
+    "who": "tomoe",
+    "key": "story.tale_mothers_truth.3",
+    "cut": false
+   },
+   {
+    "who": "tomoe",
+    "key": "story.tale_mothers_truth.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|truth",
+   "goal:reach|field_boy|5|tale_mothers_end_truth",
+   "objective:tale_mothers_grave"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_mercy": {
+  "lines": [
+   {
+    "who": "kiyo",
+    "key": "story.tale_mothers_mercy.1",
+    "cut": false
+   },
+   {
+    "who": "tomoe",
+    "key": "story.tale_mothers_mercy.2",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.tale_mothers_mercy.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|mercy",
+   "goal:reach|field_boy|5|tale_mothers_end_mercy",
+   "objective:tale_mothers_grave"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_end_truth": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_end_truth.1",
+    "cut": false
+   },
+   {
+    "who": "kiyo",
+    "key": "story.tale_mothers_end_truth.2",
+    "cut": false
+   },
+   {
+    "who": "tomoe",
+    "key": "story.tale_mothers_end_truth.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_end_truth.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:kiyo",
+   "gone:tomoe",
+   "tale:done"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_mothers_end_mercy": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_end_mercy.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_mothers_end_mercy.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:kiyo",
+   "gone:tomoe",
+   "tale:done"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_intro": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_intro.1",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_intro.2",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_intro.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_intro.4",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.tale_clerk_intro.5",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "fix",
+    "key": "story.tale_clerk_intro.c.fix",
+    "next": "",
+    "do": [
+     "tale:start",
+     "guards:guard|CLOUD_CHUNIN|cloud_records|5",
+     "goal:sneak|cloud_records|3|guard|tale_clerk_file|tale_clerk_caught",
+     "objective:tale_clerk_sneak"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "no",
+    "key": "story.tale_clerk_intro.c.no",
+    "next": "",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_caught": {
+  "lines": [
+   {
+    "who": "guard",
+    "key": "story.tale_clerk_caught.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "hostile:guard",
+   "goal:clear|guard|tale_clerk_file",
+   "objective:fight"
+  ],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_file": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_file.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.tale_clerk_file.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_file.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "write",
+    "key": "story.tale_clerk_file.c.write",
+    "next": "tale_clerk_wrote",
+    "do": [
+     "light:1",
+     "flag:clerk_wrote"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "burn",
+    "key": "story.tale_clerk_file.c.burn",
+    "next": "tale_clerk_burned",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "gone:guard"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_wrote": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_wrote.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.tale_clerk_wrote.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|wrote",
+   "goal:reach|cloud_wit|5|tale_clerk_free",
+   "objective:tale_clerk_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_burned": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_burned.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.tale_clerk_burned.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "tale:log|burned",
+   "goal:reach|cloud_wit|5|tale_clerk_free",
+   "objective:tale_clerk_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_free": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_free.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:flag:clerk_wrote|tale_clerk_free_true|tale_clerk_free_ash"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_free_true": {
+  "lines": [
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_free_true.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_free_true.2",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_free_true.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "dead",
+    "key": "story.tale_clerk_free_true.c.dead",
+    "next": "tale_clerk_dead",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "quiet",
+    "key": "story.tale_clerk_free_true.c.quiet",
+    "next": "tale_clerk_quiet",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_dead": {
+  "lines": [
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_dead.1",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_dead.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "npc:mio|KARUI|cloud_mio|who.mio|still|",
+   "follow:wit_cloud",
+   "goal:escort|wit_cloud|cloud_mio|7|tale_clerk_mio",
+   "objective:tale_clerk_escort"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_quiet": {
+  "lines": [
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_quiet.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_quiet.2",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_quiet.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "npc:mio|KARUI|cloud_mio|who.mio|still|",
+   "follow:wit_cloud",
+   "goal:escort|wit_cloud|cloud_mio|7|tale_clerk_mio",
+   "objective:tale_clerk_escort"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_free_ash": {
+  "lines": [
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_free_ash.1",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_free_ash.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "npc:mio|KARUI|cloud_mio|who.mio|still|",
+   "follow:wit_cloud",
+   "goal:escort|wit_cloud|cloud_mio|7|tale_clerk_mio",
+   "objective:tale_clerk_escort"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_mio": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_mio.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:flag:clerk_wrote|tale_clerk_mio_true|tale_clerk_mio_ash"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_mio_true": {
+  "lines": [
+   {
+    "who": "mio",
+    "key": "story.tale_clerk_mio_true.1",
+    "cut": false
+   },
+   {
+    "who": "mio",
+    "key": "story.tale_clerk_mio_true.2",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_mio_true.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_mio_true.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "tale_clerk_end",
+  "do": [],
+  "after": [
+   "tale:log|true"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_mio_ash": {
+  "lines": [
+   {
+    "who": "mio",
+    "key": "story.tale_clerk_mio_ash.1",
+    "cut": false
+   },
+   {
+    "who": "wit_cloud",
+    "key": "story.tale_clerk_mio_ash.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_mio_ash.3",
+    "cut": false
+   },
+   {
+    "who": "mio",
+    "key": "story.tale_clerk_mio_ash.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "tale_clerk_end",
+  "do": [],
+  "after": [
+   "tale:log|ash"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "tale_clerk_end": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.tale_clerk_end.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.tale_clerk_end.2",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.tale_clerk_end.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:wit_cloud",
+   "gone:mio",
+   "tale:done"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch0_camp": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch0_camp.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch0_camp.2",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch0_camp.3",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch0_camp.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "sit",
+    "key": "story.ch0_camp.c.sit",
+    "next": "ch0_camp_sit",
+    "do": [
+     "flag:saw_marks"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "ash",
+    "key": "story.ch0_camp.c.ash",
+    "next": "ch0_camp_ash",
+    "do": [
+     "flag:saw_marks"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "go",
+    "key": "story.ch0_camp.c.go",
+    "next": "ch0_end",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "build:cave_camp",
+   "sound:breath"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "cave",
+  "timer": 0,
+  "default": ""
+ },
+ "ch0_camp_sit": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch0_camp_sit.1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch0_camp_sit.you_1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch0_camp_sit.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch0_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "cave",
+  "timer": 0,
+  "default": ""
+ },
+ "ch0_camp_ash": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch0_camp_ash.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch0_camp_ash.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch0_camp_ash.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch0_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "cave",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_kunai": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch1_kunai.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch1_kunai.2",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch1_kunai.3",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch1_kunai.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "keep",
+    "key": "story.ch1_kunai.c.keep",
+    "next": "ch1_kunai_keep",
+    "do": [
+     "flag:raijin_blade"
+    ],
+    "remember": true,
+    "cond": "noflag:raijin_killed"
+   },
+   {
+    "id": "grave",
+    "key": "story.ch1_kunai.c.grave",
+    "next": "ch1_kunai_grave",
+    "do": [
+     "light:1"
+    ],
+    "remember": true,
+    "cond": "flag:raijin_killed"
+   },
+   {
+    "id": "throw",
+    "key": "story.ch1_kunai.c.throw",
+    "next": "ch1_kunai_throw",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_kunai_keep": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch1_kunai_keep.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "sound:bell",
+   "if:seen:ch1_crossroads>goal:wait|700|ch1_cart"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_kunai_grave": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch1_kunai_grave.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch1_kunai_grave.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "sound:bell",
+   "if:seen:ch1_crossroads>goal:wait|700|ch1_cart"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_kunai_throw": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch1_kunai_throw.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "if:seen:ch1_crossroads>goal:wait|700|ch1_cart"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_cart": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch1_cart.1",
+    "cut": false
+   },
+   {
+    "who": "tatsuo",
+    "key": "story.ch1_cart.2",
+    "cut": false
+   },
+   {
+    "who": "tatsuo",
+    "key": "story.ch1_cart.3",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch1_cart.4",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch1_cart.5",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "fix",
+    "key": "story.ch1_cart.c.fix",
+    "next": "ch1_cart_fix",
+    "do": [
+     "light:1",
+     "flag:cart_fixed"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "ask",
+    "key": "story.ch1_cart.c.ask",
+    "next": "ch1_cart_ask",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "pass",
+    "key": "story.ch1_cart.c.pass",
+    "next": "ch1_cart_pass",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "npc:tatsuo|SAZANAMI_HOZUKI|here|who.tatsuo|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_cart_fix": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch1_cart_fix.1",
+    "cut": false
+   },
+   {
+    "who": "tatsuo",
+    "key": "story.ch1_cart_fix.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:tatsuo",
+   "sound:wood"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_cart_ask": {
+  "lines": [
+   {
+    "who": "tatsuo",
+    "key": "story.ch1_cart_ask.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch1_cart_ask.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:tatsuo"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch1_cart_pass": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch1_cart_pass.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:tatsuo"
+  ],
+  "mode": "normal",
+  "music": "explore",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_spade": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3_spade.1",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3_spade.2",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3_spade.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "dig",
+    "key": "story.ch3_spade.c.dig",
+    "next": "ch3_spade_dig",
+    "do": [
+     "light:1",
+     "flag:dug_grave"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "why",
+    "key": "story.ch3_spade.c.why",
+    "next": "ch3_spade_why",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "sit",
+    "key": "story.ch3_spade.c.sit",
+    "next": "ch3_spade_sit",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_spade_dig": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3_spade_dig.1",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3_spade_dig.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3_spade_dig.you_slip",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "sound:wood",
+   "goal:night|ch3_shiro|field|30",
+   "objective:ch3_night"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_spade_why": {
+  "lines": [
+   {
+    "who": "kenji",
+    "key": "story.ch3_spade_why.1",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3_spade_why.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:night|ch3_shiro|field|30",
+   "objective:ch3_night"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3_spade_sit": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3_spade_sit.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3_spade_sit.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:night|ch3_shiro|field|30",
+   "objective:ch3_night"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_begin": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_begin.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_begin.2",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch3b_begin.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_begin.4",
+    "cut": false
+   },
+   {
+    "who": "pupil",
+    "key": "story.ch3b_begin.5",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch3b_begin.6",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_begin.7",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "go",
+    "key": "story.ch3b_begin.c.go",
+    "next": "",
+    "do": [
+     "gone:kenta",
+     "stage:ch3b",
+     "gone:emi",
+     "gone:nanami",
+     "goal:reach|vigil|11|ch3b_kenji",
+     "objective:ch3b_go"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "why",
+    "key": "story.ch3b_begin.c.why",
+    "next": "ch3b_why",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "side:kenta|here",
+   "sound:bell"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_why": {
+  "lines": [
+   {
+    "who": "pupil",
+    "key": "story.ch3b_why.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch3b_why.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:kenta",
+   "stage:ch3b",
+   "gone:emi",
+   "gone:nanami",
+   "goal:reach|vigil|11|ch3b_kenji",
+   "objective:ch3b_go"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_kenji": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_kenji.1",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_kenji.2",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_kenji.3",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_kenji.4",
+    "cut": false
+   },
+   {
+    "who": "pupil",
+    "key": "story.ch3b_kenji.5",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_kenji.6",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_kenji.7",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "sneak",
+    "key": "story.ch3b_kenji.c.sneak",
+    "next": "",
+    "do": [
+     "guards:peddler|ROGUE_NINJA|vigil_camp|4",
+     "goal:sneak|vigil_camp|3|peddler|ch3b_box|ch3b_caught",
+     "objective:ch3b_sneak"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "talk",
+    "key": "story.ch3b_kenji.c.talk",
+    "next": "",
+    "do": [
+     "npc:renzo|HOZAN_FUMA|vigil_camp|who.renzo|still|",
+     "goal:reach|vigil_camp|5|ch3b_renzo",
+     "objective:ch3b_renzo"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "npc:kenji|GENZAN_IWAGANE|vigil_kenji|who.kenji|still|",
+   "side:kenta|vigil_kenta"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_caught": {
+  "lines": [
+   {
+    "who": "looter",
+    "key": "story.ch3b_caught.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_caught.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "sound:wood"
+  ],
+  "after": [
+   "hostile:peddler",
+   "goal:clear|peddler|ch3b_box",
+   "objective:fight"
+  ],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_box": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_box.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_box.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_box.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "take",
+    "key": "story.ch3b_box.c.take",
+    "next": "",
+    "do": [
+     "gone:peddler",
+     "gone:renzo",
+     "flag:rings_taken",
+     "goal:reach|vigil|11|ch3b_sort",
+     "objective:ch3b_back"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "leave",
+    "key": "story.ch3b_box.c.leave",
+    "next": "",
+    "do": [
+     "gone:peddler",
+     "gone:renzo",
+     "flag:rings_left",
+     "goal:reach|vigil|11|ch3b_sort",
+     "objective:ch3b_back"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_renzo": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_renzo.1",
+    "cut": false
+   },
+   {
+    "who": "renzo",
+    "key": "story.ch3b_renzo.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch3b_renzo.3",
+    "cut": false
+   },
+   {
+    "who": "renzo",
+    "key": "story.ch3b_renzo.4",
+    "cut": false
+   },
+   {
+    "who": "renzo",
+    "key": "story.ch3b_renzo.5",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "dig",
+    "key": "story.ch3b_renzo.c.dig",
+    "next": "ch3b_renzo_dig",
+    "do": [
+     "light:1",
+     "flag:renzo_digs"
+    ],
+    "remember": true,
+    "cond": "flag:dug_grave"
+   },
+   {
+    "id": "split",
+    "key": "story.ch3b_renzo.c.split",
+    "next": "ch3b_renzo_split",
+    "do": [
+     "flag:rings_left"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "all",
+    "key": "story.ch3b_renzo.c.all",
+    "next": "ch3b_renzo_all",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_renzo_dig": {
+  "lines": [
+   {
+    "who": "renzo",
+    "key": "story.ch3b_renzo_dig.1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch3b_renzo_dig.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_renzo_dig.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:renzo",
+   "sound:bell",
+   "goal:reach|vigil|11|ch3b_sort",
+   "objective:ch3b_back"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_renzo_split": {
+  "lines": [
+   {
+    "who": "renzo",
+    "key": "story.ch3b_renzo_split.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_renzo_split.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:renzo",
+   "goal:reach|vigil|11|ch3b_sort",
+   "objective:ch3b_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_renzo_all": {
+  "lines": [
+   {
+    "who": "renzo",
+    "key": "story.ch3b_renzo_all.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "flag:rings_taken"
+  ],
+  "after": [
+   "wave:looter|ROGUE_NINJA|3|3||who.looter",
+   "goal:clear|looter|ch3b_renzo_down",
+   "objective:fight"
+  ],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_renzo_down": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_renzo_down.1",
+    "cut": false
+   },
+   {
+    "who": "renzo",
+    "key": "story.ch3b_renzo_down.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_renzo_down.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:renzo",
+   "goal:reach|vigil|11|ch3b_sort",
+   "objective:ch3b_back"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_sort": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_sort.1",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_sort.2",
+    "cut": false
+   },
+   {
+    "who": "pupil",
+    "key": "story.ch3b_sort.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_sort.4",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_sort.5",
+    "cut": false
+   },
+   {
+    "who": "pupil",
+    "key": "story.ch3b_sort.6",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_sort.7",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "sound:bell",
+   "goal:night|ch3b_arrive|vigil|28",
+   "objective:ch3b_night"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_arrive": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_arrive.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_arrive.2",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_arrive.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_arrive.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "sound:bell",
+   "npc:iwao|EBIZO|vigil_1|who.iwao|still|",
+   "npc:yui|HOTARU|vigil_2|who.yui|still|",
+   "npc:tatsuo|SAZANAMI_HOZUKI|vigil_3|who.tatsuo|still|",
+   "if:flag:wit_done_leaf>npc:wit_leaf|LEAF_GENIN|vigil_w1|who.wit_leaf|still|ch3b_w_leaf",
+   "if:flag:wit_done_sand>npc:wit_sand|MATSURI|vigil_w2|who.wit_sand|still|ch3b_w_sand",
+   "if:flag:wit_done_mist>npc:wit_mist|FUGUKI_SUIKAZAN|vigil_w3|who.wit_mist|still|ch3b_w_mist",
+   "if:flag:wit_done_cloud>npc:wit_cloud|KARUI|vigil_w4|who.mio|still|ch3b_w_cloud",
+   "if:flag:wit_done_stone>npc:wit_stone|ROSHI|vigil_w5|who.wit_stone|still|ch3b_w_stone"
+  ],
+  "after": [
+   "goal:reach|vigil_1|4|ch3b_m1",
+   "objective:ch3b_give"
+  ],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_w_leaf": {
+  "lines": [
+   {
+    "who": "wit_leaf",
+    "key": "story.ch3b_w_leaf.1",
+    "cut": false
+   },
+   {
+    "who": "wit_leaf",
+    "key": "story.ch3b_w_leaf.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "talk:wit_leaf|"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_w_sand": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_w_sand.1",
+    "cut": false
+   },
+   {
+    "who": "wit_sand",
+    "key": "story.ch3b_w_sand.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "talk:wit_sand|"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_w_mist": {
+  "lines": [
+   {
+    "who": "wit_mist",
+    "key": "story.ch3b_w_mist.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_w_mist.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "talk:wit_mist|"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_w_cloud": {
+  "lines": [
+   {
+    "who": "mio",
+    "key": "story.ch3b_w_cloud.1",
+    "cut": false
+   },
+   {
+    "who": "mio",
+    "key": "story.ch3b_w_cloud.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "talk:wit_cloud|"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_w_stone": {
+  "lines": [
+   {
+    "who": "wit_stone",
+    "key": "story.ch3b_w_stone.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "talk:wit_stone|"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m1": {
+  "lines": [
+   {
+    "who": "iwao",
+    "key": "story.ch3b_m1.1",
+    "cut": false
+   },
+   {
+    "who": "iwao",
+    "key": "story.ch3b_m1.2",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "spoon",
+    "key": "story.ch3b_m1.c.spoon",
+    "next": "ch3b_m1_yes",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "comb",
+    "key": "story.ch3b_m1.c.comb",
+    "next": "ch3b_m1_no",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "shells",
+    "key": "story.ch3b_m1.c.shells",
+    "next": "ch3b_m1_no",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m1_no": {
+  "lines": [
+   {
+    "who": "iwao",
+    "key": "story.ch3b_m1_no.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m1_no.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_m1",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m1_yes": {
+  "lines": [
+   {
+    "who": "iwao",
+    "key": "story.ch3b_m1_yes.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m1_yes.2",
+    "cut": false
+   },
+   {
+    "who": "iwao",
+    "key": "story.ch3b_m1_yes.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "sound:bell",
+   "goal:reach|vigil_2|4|ch3b_m2",
+   "objective:ch3b_give"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m2": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m2.1",
+    "cut": false
+   },
+   {
+    "who": "yui",
+    "key": "story.ch3b_m2.2",
+    "cut": false
+   },
+   {
+    "who": "yui",
+    "key": "story.ch3b_m2.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "spoon",
+    "key": "story.ch3b_m2.c.spoon",
+    "next": "ch3b_m2_no",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "comb",
+    "key": "story.ch3b_m2.c.comb",
+    "next": "ch3b_m2_yes",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "shells",
+    "key": "story.ch3b_m2.c.shells",
+    "next": "ch3b_m2_no",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m2_no": {
+  "lines": [
+   {
+    "who": "yui",
+    "key": "story.ch3b_m2_no.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m2_no.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_m2",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m2_yes": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m2_yes.1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch3b_m2_yes.you_1",
+    "cut": false
+   },
+   {
+    "who": "yui",
+    "key": "story.ch3b_m2_yes.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m2_yes.3",
+    "cut": false
+   },
+   {
+    "who": "yui",
+    "key": "story.ch3b_m2_yes.4",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_m2_yes.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "sound:bell",
+   "goal:reach|vigil_3|4|ch3b_m3",
+   "objective:ch3b_give"
+  ],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m3": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m3.1",
+    "cut": false
+   },
+   {
+    "who": "tatsuo",
+    "key": "story.ch3b_m3.2",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "spoon",
+    "key": "story.ch3b_m3.c.spoon",
+    "next": "ch3b_m3_no",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "comb",
+    "key": "story.ch3b_m3.c.comb",
+    "next": "ch3b_m3_no",
+    "do": [],
+    "remember": false,
+    "cond": ""
+   },
+   {
+    "id": "shells",
+    "key": "story.ch3b_m3.c.shells",
+    "next": "ch3b_m3_yes",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m3_no": {
+  "lines": [
+   {
+    "who": "tatsuo",
+    "key": "story.ch3b_m3_no.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m3_no.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_m3",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m3_yes": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m3_yes.1",
+    "cut": false
+   },
+   {
+    "who": "tatsuo",
+    "key": "story.ch3b_m3_yes.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "sound:bell",
+   "branch:flag:cart_fixed|ch3b_m3_debt|ch3b_m3_go"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m3_debt": {
+  "lines": [
+   {
+    "who": "tatsuo",
+    "key": "story.ch3b_m3_debt.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_m3_go",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_m3_go": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_m3_go.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "npc:emi|MEIHA_SUZUKAZE|vigil_emi|who.emi|still|",
+   "npc:nanami|MOEGI_KAZAMATSURI|vigil_nanami|who.nanami|still|"
+  ],
+  "after": [
+   "goal:reach|vigil_emi|5|ch3b_emi",
+   "objective:ch3b_emi"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_emi": {
+  "lines": [
+   {
+    "who": "emi",
+    "key": "story.ch3b_emi.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:flag:ch3_truth|ch3b_emi_truth|ch3b_emi_hope"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_emi_truth": {
+  "lines": [
+   {
+    "who": "emi",
+    "key": "story.ch3b_emi_truth.1",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch3b_emi_truth.2",
+    "cut": false
+   },
+   {
+    "who": "nanami",
+    "key": "story.ch3b_emi_truth.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_shiro",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_emi_hope": {
+  "lines": [
+   {
+    "who": "nanami",
+    "key": "story.ch3b_emi_hope.1",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch3b_emi_hope.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_shiro",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_shiro": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_shiro.1",
+    "cut": false
+   },
+   {
+    "who": "shiro",
+    "key": "story.ch3b_shiro.2",
+    "cut": false
+   },
+   {
+    "who": "shiro",
+    "key": "story.ch3b_shiro.3",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_shiro.4",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch3b_shiro.5",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_shiro.6",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch3b_shiro.7",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_shiro.8",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "find",
+    "key": "story.ch3b_shiro.c.find",
+    "next": "ch3b_shiro_find",
+    "do": [
+     "flag:emi_promise"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "shame",
+    "key": "story.ch3b_shiro.c.shame",
+    "next": "ch3b_shiro_shame",
+    "do": [
+     "flag:emi_pocket"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "quiet",
+    "key": "story.ch3b_shiro.c.quiet",
+    "next": "ch3b_quarrel",
+    "do": [
+     "flag:emi_pocket"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "npc:shiro|DAIGO_ARASHIBA|vigil_shiro|who.shiro|still|",
+   "sound:heartbeat"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_shiro_find": {
+  "lines": [
+   {
+    "who": "emi",
+    "key": "story.ch3b_shiro_find.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_shiro_find.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_quarrel",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_shiro_shame": {
+  "lines": [
+   {
+    "who": "emi",
+    "key": "story.ch3b_shiro_shame.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_shiro_shame.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_quarrel",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_quarrel": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_quarrel.1",
+    "cut": false
+   },
+   {
+    "who": "hothead",
+    "key": "story.ch3b_quarrel.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_quarrel.3",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch3b_quarrel.4",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "hum",
+    "key": "story.ch3b_quarrel.c.hum",
+    "next": "ch3b_hum",
+    "do": [
+     "light:1",
+     "flag:vigil_hum"
+    ],
+    "remember": true,
+    "cond": "flag:lullaby"
+   },
+   {
+    "id": "stand",
+    "key": "story.ch3b_quarrel.c.stand",
+    "next": "ch3b_stand",
+    "do": [
+     "light:1"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "draw",
+    "key": "story.ch3b_quarrel.c.draw",
+    "next": "ch3b_draw",
+    "do": [
+     "shadow:1",
+     "flag:vigil_blood"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "mood:red",
+   "sound:wood"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 16,
+  "default": "stand"
+ },
+ "ch3b_hum": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_hum.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_hum.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_hum.3",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_hum.4",
+    "cut": true
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_hum.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_light",
+  "do": [
+   "mood:",
+   "sound:breath"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_stand": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_stand.1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch3b_stand.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_stand.3",
+    "cut": false
+   },
+   {
+    "who": "hothead",
+    "key": "story.ch3b_stand.4",
+    "cut": false
+   },
+   {
+    "who": "sandboy",
+    "key": "story.ch3b_stand.5",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_stand.6",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_light",
+  "do": [
+   "mood:",
+   "sound:breath"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_draw": {
+  "lines": [
+   {
+    "who": "hothead",
+    "key": "story.ch3b_draw.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "mood:"
+  ],
+  "after": [
+   "wave:hothead|CLOUD_CHUNIN|1|3|floor:ch3b_draw_down|who.hothead",
+   "objective:fight"
+  ],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_draw_down": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_draw_down.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_draw_down.2",
+    "cut": false
+   },
+   {
+    "who": "hothead",
+    "key": "story.ch3b_draw_down.3",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_draw_down.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:hothead",
+   "play:ch3b_light"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_light": {
+  "lines": [
+   {
+    "who": "kenji",
+    "key": "story.ch3b_light.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_light.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:touchall|vigil_l|3|ch3b_lit",
+   "objective:ch3b_light"
+  ],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_lit": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_lit.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_lit.2",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_lit.3",
+    "cut": false
+   },
+   {
+    "who": "iwao",
+    "key": "story.ch3b_lit.4",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_lit.5",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_lit.6",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_lit.7",
+    "cut": false
+   },
+   {
+    "who": "nanami",
+    "key": "story.ch3b_lit.8",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_lit.9",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_43",
+  "do": [
+   "lanterns:42",
+   "sound:bell",
+   "flag:lanterns_lit"
+  ],
+  "after": [],
+  "mode": "memory",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_43": {
+  "lines": [
+   {
+    "who": "kenji",
+    "key": "story.ch3b_43.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_43.2",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_43.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "thief",
+    "key": "story.ch3b_43.c.thief",
+    "next": "ch3b_43_thief",
+    "do": [
+     "light:1",
+     "flag:lan_thief",
+     "lanterns:43"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "own",
+    "key": "story.ch3b_43.c.own",
+    "next": "ch3b_43_own",
+    "do": [
+     "flag:lan_own",
+     "lanterns:43"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "raijin",
+    "key": "story.ch3b_43.c.raijin",
+    "next": "ch3b_43_raijin",
+    "do": [
+     "light:1",
+     "lanterns:43"
+    ],
+    "remember": true,
+    "cond": "flag:raijin_killed"
+   },
+   {
+    "id": "none",
+    "key": "story.ch3b_43.c.none",
+    "next": "ch3b_43_none",
+    "do": [
+     "shadow:1"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_43_thief": {
+  "lines": [
+   {
+    "who": "whisper",
+    "key": "story.ch3b_43_thief.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_43_thief.2",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch3b_43_thief.you_1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_43_thief.3",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_43_thief.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "sound:whisper"
+  ],
+  "after": [
+   "branch:noflag:raijin_killed|ch3b_raijin|ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_43_own": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_43_own.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_43_own.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_43_own.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "sound:whisper"
+  ],
+  "after": [
+   "branch:noflag:raijin_killed|ch3b_raijin|ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_43_raijin": {
+  "lines": [
+   {
+    "who": "hana",
+    "key": "story.ch3b_43_raijin.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_43_raijin.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_43_raijin.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:noflag:raijin_killed|ch3b_raijin|ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_43_none": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_43_none.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_43_none.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "branch:noflag:raijin_killed|ch3b_raijin|ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_raijin": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_raijin.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "blade",
+    "key": "story.ch3b_raijin.c.blade",
+    "next": "ch3b_raijin_blade",
+    "do": [
+     "light:1",
+     "flag:raijin_repaid"
+    ],
+    "remember": true,
+    "cond": "flag:raijin_blade"
+   },
+   {
+    "id": "marks",
+    "key": "story.ch3b_raijin.c.marks",
+    "next": "ch3b_raijin_marks",
+    "do": [],
+    "remember": true,
+    "cond": "flag:saw_marks"
+   },
+   {
+    "id": "nod",
+    "key": "story.ch3b_raijin.c.nod",
+    "next": "ch3b_raijin_nod",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "call",
+    "key": "story.ch3b_raijin.c.call",
+    "next": "ch3b_raijin_call",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "npc:raijin_vigil|ROGUE_NINJA|vigil_far|who.raijin|still|",
+   "look:raijin_vigil",
+   "sound:heartbeat"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_raijin_blade": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_blade.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_blade.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_blade.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:raijin_vigil",
+   "play:ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_raijin_marks": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_marks.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_marks.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_raijin_marks.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:raijin_vigil",
+   "play:ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_raijin_nod": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_nod.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:raijin_vigil",
+   "play:ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "memory",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_raijin_call": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_call.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_raijin_call.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:raijin_vigil",
+   "play:ch3b_watch"
+  ],
+  "mode": "normal",
+  "music": "tension",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_watch": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_watch.1",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch3b_watch.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:day|ch3b_dawn|vigil|28",
+   "objective:ch3b_dawn"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_dawn": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_dawn.1",
+    "cut": false
+   },
+   {
+    "who": "iwao",
+    "key": "story.ch3b_dawn.2",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_dawn.3",
+    "cut": false
+   },
+   {
+    "who": "iwao",
+    "key": "story.ch3b_dawn.4",
+    "cut": false
+   },
+   {
+    "who": "nanami",
+    "key": "story.ch3b_dawn.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "sound:bell"
+  ],
+  "after": [
+   "if:flag:renzo_digs>play:ch3b_dawn_dig",
+   "if:flag:rings_left>play:ch3b_dawn_left",
+   "if:flag:rings_taken>play:ch3b_dawn_taken"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_dawn_dig": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_dawn_dig.1",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.ch3b_dawn_dig.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_dawn_left": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_dawn_left.1",
+    "cut": false
+   },
+   {
+    "who": "renzo",
+    "key": "story.ch3b_dawn_left.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_dawn_taken": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch3b_dawn_taken.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_dawn_taken.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch3b_end",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch3b_end": {
+  "lines": [
+   {
+    "who": "emi",
+    "key": "story.ch3b_end.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_end.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch3b_end.3",
+    "cut": false
+   },
+   {
+    "who": "hana",
+    "key": "story.ch3b_end.4",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_end.5",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch3b_end.6",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch4_begin",
+  "do": [],
+  "after": [
+   "gone:iwao",
+   "gone:yui",
+   "gone:tatsuo",
+   "gone:shiro",
+   "gone:kenji",
+   "gone:kenta",
+   "gone:wit_leaf",
+   "gone:wit_sand",
+   "gone:wit_mist",
+   "gone:wit_cloud",
+   "gone:wit_stone"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "y1_gate": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.y1_gate.1",
+    "cut": false
+   },
+   {
+    "who": "akari",
+    "key": "story.y1_gate.2",
+    "cut": false
+   },
+   {
+    "who": "akari",
+    "key": "story.y1_gate.3",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "ribbon",
+    "key": "story.y1_gate.c.ribbon",
+    "next": "y1_gate_go",
+    "do": [
+     "flag:gift_ribbon"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "story",
+    "key": "story.y1_gate.c.story",
+    "next": "y1_gate_go",
+    "do": [
+     "flag:gift_story"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "self",
+    "key": "story.y1_gate.c.self",
+    "next": "y1_gate_go",
+    "do": [
+     "flag:gift_self"
+    ],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "npc:akari|HARUKA_UZUMORI|here|who.akari|still|"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "y1_gate_go": {
+  "lines": [
+   {
+    "who": "akari",
+    "key": "story.y1_gate_go.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.y1_gate_go.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.y1_gate_go.3",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.y1_gate_go.4",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "gone:akari",
+   "play:y2_return"
+  ],
+  "mode": "normal",
+  "music": "home",
+  "timer": 0,
+  "default": ""
+ },
+ "y2_gift_ribbon": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.y2_gift_ribbon.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "y3_office",
+  "do": [],
+  "after": [],
+  "mode": "memory",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "y2_gift_story": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.y2_gift_story.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "y3_office",
+  "do": [],
+  "after": [],
+  "mode": "memory",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "y2_gift_self": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.y2_gift_self.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "y3_office",
+  "do": [],
+  "after": [],
+  "mode": "memory",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch4_lantern": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch4_lantern.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch4_lantern.2",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch4_lantern.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [
+   "sound:heartbeat"
+  ],
+  "after": [
+   "if:noflag:lan_thief&noflag:lan_own>play:ch4_crack",
+   "if:flag:lan_thief>play:ch4_lan_thief",
+   "if:flag:lan_own>play:ch4_lan_own"
+  ],
+  "mode": "memory",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch4_lan_thief": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch4_lan_thief.1",
+    "cut": false
+   },
+   {
+    "who": "whisper",
+    "key": "story.ch4_lan_thief.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch4_crack",
+  "do": [],
+  "after": [],
+  "mode": "memory",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch4_lan_own": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch4_lan_own.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch4_lan_own.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch4_crack",
+  "do": [],
+  "after": [],
+  "mode": "memory",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch4_emi_found": {
+  "lines": [
+   {
+    "who": "emi",
+    "key": "story.ch4_emi_found.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch4_emi_found.2",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch4_emi_found.3",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch4_emi_found.4",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch4_emi_found.5",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch4_emi_found.6",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch4_emi_end",
+  "do": [
+   "sound:heartbeat"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch4_emi_pocket": {
+  "lines": [
+   {
+    "who": "emi",
+    "key": "story.ch4_emi_pocket.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch4_emi_pocket.2",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch4_emi_pocket.3",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch4_emi_pocket.4",
+    "cut": false
+   },
+   {
+    "who": "emi",
+    "key": "story.ch4_emi_pocket.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "ch4_emi_end",
+  "do": [
+   "sound:heartbeat"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch5_road": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.ch5_road.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_road.2",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_road.3",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch5_road.4",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_road.5",
+    "cut": false
+   }
+  ],
+  "choices": [
+   {
+    "id": "here",
+    "key": "story.ch5_road.c.here",
+    "next": "ch5_road_here",
+    "do": [
+     "light:1"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "name",
+    "key": "story.ch5_road.c.name",
+    "next": "ch5_road_name",
+    "do": [
+     "light:1"
+    ],
+    "remember": true,
+    "cond": ""
+   },
+   {
+    "id": "walk",
+    "key": "story.ch5_road.c.walk",
+    "next": "ch5_road_walk",
+    "do": [],
+    "remember": true,
+    "cond": ""
+   }
+  ],
+  "next": "",
+  "do": [
+   "sound:heartbeat"
+  ],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch5_road_here": {
+  "lines": [
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_road_here.1",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_road_here.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:reach|field_grave|8|ch5_grave",
+   "objective:ch5_grave",
+   "if:flag:gift_ribbon>play:ch5_gift_ribbon",
+   "if:flag:gift_story>play:ch5_gift_story",
+   "if:flag:gift_self>play:ch5_gift_self"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch5_road_name": {
+  "lines": [
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_road_name.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:reach|field_grave|8|ch5_grave",
+   "objective:ch5_grave",
+   "if:flag:gift_ribbon>play:ch5_gift_ribbon",
+   "if:flag:gift_story>play:ch5_gift_story",
+   "if:flag:gift_self>play:ch5_gift_self"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch5_road_walk": {
+  "lines": [
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_road_walk.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [
+   "goal:reach|field_grave|8|ch5_grave",
+   "objective:ch5_grave",
+   "if:flag:gift_ribbon>play:ch5_gift_ribbon",
+   "if:flag:gift_story>play:ch5_gift_story",
+   "if:flag:gift_self>play:ch5_gift_self"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch5_gift_ribbon": {
+  "lines": [
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_gift_ribbon.1",
+    "cut": false
+   },
+   {
+    "who": "you",
+    "key": "story.ch5_gift_ribbon.2",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_gift_ribbon.3",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch5_gift_story": {
+  "lines": [
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_gift_story.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.ch5_gift_story.2",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "ch5_gift_self": {
+  "lines": [
+   {
+    "who": "akari_ghost",
+    "key": "story.ch5_gift_self.1",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "",
+  "do": [],
+  "after": [],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "war_lanterns": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.war_lanterns.1",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.war_lanterns.2",
+    "cut": false
+   },
+   {
+    "who": "kenji",
+    "key": "story.war_lanterns.3",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.war_lanterns.4",
+    "cut": false
+   },
+   {
+    "who": "narrator",
+    "key": "story.war_lanterns.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "war_field",
+  "do": [
+   "npc:kenji|GENZAN_IWAGANE|vigil_kenji|who.kenji|still|",
+   "sound:bell"
+  ],
+  "after": [
+   "gone:kenji"
+  ],
+  "mode": "normal",
+  "music": "grief",
+  "timer": 0,
+  "default": ""
+ },
+ "summit_lanterns": {
+  "lines": [
+   {
+    "who": "narrator",
+    "key": "story.summit_lanterns.1",
+    "cut": false
+   },
+   {
+    "who": "yui",
+    "key": "story.summit_lanterns.2",
+    "cut": false
+   },
+   {
+    "who": "iwao",
+    "key": "story.summit_lanterns.3",
+    "cut": false
+   },
+   {
+    "who": "tatsuo",
+    "key": "story.summit_lanterns.4",
+    "cut": false
+   },
+   {
+    "who": "akari_ghost",
+    "key": "story.summit_lanterns.5",
+    "cut": false
+   }
+  ],
+  "choices": [],
+  "next": "summit_attack",
+  "do": [
+   "npc:iwao|EBIZO|here|who.iwao|still|",
+   "sound:bell"
+  ],
+  "after": [
+   "gone:iwao"
+  ],
+  "mode": "normal",
+  "music": "home",
   "timer": 0,
   "default": ""
  }

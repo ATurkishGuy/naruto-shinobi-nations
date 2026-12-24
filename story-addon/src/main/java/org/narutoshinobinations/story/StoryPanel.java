@@ -20,6 +20,8 @@ public final class StoryPanel {
     /** Player data: the path chosen in chapter 5, "red" (war) or "white" (union); empty before. */
     static final String PATH = "Path";
     public static final int CHAPTERS = 7;
+    /** "Forty-Two Lanterns", between chapters 3 and 4: it still counts as chapter 3, so no saved number moves. */
+    static final String INTERLUDE = "ch3b";
 
     private StoryPanel() {
     }
@@ -42,12 +44,25 @@ public final class StoryPanel {
         if (story && !ended.isEmpty()) objective.add("story.panel.voice.end_" + ended);
         else if (story && chapter == 5 && !path.isEmpty()) objective.add("story.panel.voice.5_" + path);
         else if (story && chapter == 5 && StoryManager.flag(player, "voice_refused")) objective.add("story.panel.voice.5_quiet");
-        else if (story && chapter >= 0) objective.add("story.panel.voice." + chapter + (done ? "_done" : ""));
+        else if (story && chapter >= 0) objective.add("story.panel.voice." + (stage.equals(INTERLUDE) ? "3b" : chapter) + (done ? "_done" : ""));
         if (story) objective.addAll(StoryManager.objectiveLines(player));
-        return new PanelPacket(story, chapter, done, objective,
+        int interlude = stage.equals(INTERLUDE) ? 1 : StoryManager.flag(player, "lanterns_lit") ? 2 : 0;
+        return new PanelPacket(story, chapter, interlude, done, objective,
                 story && !pending.isEmpty() && StoryScenes.get(pending) != null,
-                !data.getBoolean(NO_TRACK), data.getString(PATH), sideStories(player),
+                !data.getBoolean(NO_TRACK), data.getString(PATH), StoryTrack.key(player), waits(player), sideStories(player),
                 story && "red".equals(path) ? redRows(player) : story && "white".equals(path) ? StoryUnion.rows(player) : List.of());
+    }
+
+    /** "key|hour" for every open quest that waits for an hour (the journal's "Wait" button). */
+    private static List<String> waits(ServerPlayer player) {
+        if (StoryManager.mode(player) != StoryManager.STORY) return List.of();
+        List<String> out = new ArrayList<>(), keys = new ArrayList<>(List.of("main"));
+        for (String r : sideStories(player)) keys.add(r.substring(0, r.indexOf('|')));
+        for (String key : keys) {
+            String hour = StoryTrack.open(player, key) ? StoryTrack.waits(player, key) : "";
+            if (!hour.isEmpty()) out.add(key + "|" + hour);
+        }
+        return out;
     }
 
     private static List<String> redRows(ServerPlayer player) {
@@ -56,11 +71,12 @@ public final class StoryPanel {
         return rows;
     }
 
-    /** Side stories: none written yet; each will be "id|state" (state: open, active, done). */
+    /** Everything beside the main story: hearts (StoryRomance.rows), errands (StorySide.rows), tales (StoryTale.rows). */
     static List<String> sideStories(ServerPlayer player) {
         if (StoryManager.mode(player) != StoryManager.STORY) return new ArrayList<>();
         List<String> rows = StoryRomance.rows(player);
         rows.addAll(StorySide.rows(player));
+        rows.addAll(StoryTale.rows(player));
         return rows;
     }
 
@@ -110,26 +126,18 @@ public final class StoryPanel {
             send(player);
             return;
         }
-        if (action.startsWith("track|side_") || action.startsWith("map|side_")) {   // a village errand: kept in the same slot, "side_<id>"
-            action = action.replace("|side_", "|rom_side_");
-        }
-        if (action.startsWith("track|rom_") || action.startsWith("map|rom_")) {   // a heroine picked in the journal (user, 3 Dec)
-            String id = action.substring(action.indexOf("|rom_") + 5);
-            if (story && (StoryRomance.get(id) != null && StoryRomance.stage(player, id) >= StoryRomance.MET
-                    || id.startsWith("side_") && StorySide.get(id.substring(5)) != null)) {
-                if (action.startsWith("track|")) {
-                    boolean same = id.equals(data.getString(StoryManager.TRACK_ROM)) && !data.getBoolean(NO_TRACK);
-                    data.putString(StoryManager.TRACK_ROM, same ? "" : id);
-                    data.putBoolean(NO_TRACK, same);
-                } else {
-                    data.putString(StoryManager.TRACK_ROM, id);
-                    StoryNetworking.CHANNEL.send(PacketDistributor.PLAYER.with(() -> player), new StoryManager.MapPacket(StoryManager.marks(player),
-                            player.getBlockX(), player.getBlockZ(), ShinobiDimensions.isShinobiWorld(player.level())));
-                    return;
-                }
+        if (action.startsWith("pick|") || action.startsWith("wait|")) {   // the journal: follow this quest; sit until its hour
+            if (story && action.startsWith("pick|")) StoryTrack.pick(player, action.substring(5));
+            else if (story && StoryTrack.open(player, action.substring(5))) {
+                StoryTrack.rest(player, action.substring(5));
+                StoryTrack.send(player);
             }
             send(player);
             return;
+        }
+        if (action.startsWith("map|")) {   // the map with this quest's mark on it
+            if (story) StoryTrack.pick(player, action.substring(4));
+            action = "map";
         }
         if (action.startsWith("org|")) {
             if (StoryRecruits.open(player)) StoryRecruits.name(player, action.substring(4));
@@ -140,10 +148,7 @@ public final class StoryPanel {
             case "open" -> {
             }
             case "track" -> {
-                if (story && !data.getString(StoryManager.TRACK_ROM).isEmpty()) {   // from following her back to the story
-                    data.putString(StoryManager.TRACK_ROM, "");
-                    data.putBoolean(NO_TRACK, false);
-                } else if (story) data.putBoolean(NO_TRACK, !data.getBoolean(NO_TRACK));
+                if (story) StoryTrack.pick(player, StoryTrack.key(player).equals("main") ? "" : "main");
             }
             case "pending" -> {   // the scene still waiting for an answer, shown again
                 String pending = data.getString("Scene");
@@ -167,23 +172,27 @@ public final class StoryPanel {
         send(player);
     }
 
-    public record PanelPacket(boolean story, int chapter, boolean chapterDone, List<String> objective, boolean pending,
-                              boolean track, String path, List<String> sides, List<String> rows) {
+    /** interlude: 0 not met, 1 under way, 2 behind him. */
+    public record PanelPacket(boolean story, int chapter, int interlude, boolean chapterDone, List<String> objective, boolean pending,
+                              boolean track, String path, String tracked, List<String> waits, List<String> sides, List<String> rows) {
         public static void encode(PanelPacket p, FriendlyByteBuf b) {
             b.writeBoolean(p.story);
             b.writeVarInt(p.chapter);
+            b.writeVarInt(p.interlude);
             b.writeBoolean(p.chapterDone);
             b.writeCollection(p.objective, (buf, s) -> buf.writeUtf(s, 256));
             b.writeBoolean(p.pending);
             b.writeBoolean(p.track);
             b.writeUtf(p.path, 16);
+            b.writeUtf(p.tracked, 64);
+            b.writeCollection(p.waits, (buf, s) -> buf.writeUtf(s, 96));
             b.writeCollection(p.sides, (buf, s) -> buf.writeUtf(s, 128));
             b.writeCollection(p.rows, (buf, s) -> buf.writeUtf(s, 256));
         }
 
         public static PanelPacket decode(FriendlyByteBuf b) {
-            return new PanelPacket(b.readBoolean(), b.readVarInt(), b.readBoolean(), b.readList(buf -> buf.readUtf(256)), b.readBoolean(),
-                    b.readBoolean(), b.readUtf(16), b.readList(buf -> buf.readUtf(128)), b.readList(buf -> buf.readUtf(256)));
+            return new PanelPacket(b.readBoolean(), b.readVarInt(), b.readVarInt(), b.readBoolean(), b.readList(buf -> buf.readUtf(256)), b.readBoolean(),
+                    b.readBoolean(), b.readUtf(16), b.readUtf(64), b.readList(buf -> buf.readUtf(96)), b.readList(buf -> buf.readUtf(128)), b.readList(buf -> buf.readUtf(256)));
         }
 
         public static void handle(PanelPacket p, Supplier<NetworkEvent.Context> c) {

@@ -19,12 +19,27 @@ public final class StorySelfTestClient {
     @SubscribeEvent
     public static void setup(FMLClientSetupEvent event) {
         DevSelfTestClient.ADDON_MODES.put("story", StorySelfTestClient::step);
-        DevSelfTestClient.ADDON_MODES.put("playthrough", StorySelfTestClient::playthroughStep);
+        DevSelfTestClient.ADDON_MODES.put("journal", StorySelfTestClient::journalStep);
+        DevSelfTestClient.ADDON_MODES.put("tales", StorySelfTestClient::talesStep);
+        DevSelfTestClient.ADDON_MODES.put("grave", StorySelfTestClient::graveStep);
+        DevSelfTestClient.ADDON_MODES.put("toru", StorySelfTestClient::toruStep);
+        DevSelfTestClient.ADDON_MODES.put("playthrough", (st, mc, sv) -> playthroughFrom0(st, mc, sv, false));
+        DevSelfTestClient.ADDON_MODES.put("playthrough_red", (st, mc, sv) -> playthroughFrom0(st, mc, sv, true));
+        for (boolean red : new boolean[]{false, true}) DevSelfTestClient.ADDON_MODES.put(red ? "playthrough_red_other" : "playthrough_other", (st, mc, sv) -> {
+            StorySelfTest.otherAnswers = true;
+            return playthroughFrom0(st, mc, sv, red);
+        });
+        DevSelfTestClient.ADDON_MODES.put("lanterns", (st, mc, sv) -> lanternsStep(st, mc, sv, false));
+        DevSelfTestClient.ADDON_MODES.put("lanterns_red", (st, mc, sv) -> lanternsStep(st, mc, sv, true));
+        DevSelfTestClient.ADDON_MODES.put("unstuck", StorySelfTestClient::unstuckStep);
+        DevSelfTestClient.ADDON_MODES.put("vigil", StorySelfTestClient::vigilStep);
         DevSelfTestClient.ADDON_MODES.put("story5", StorySelfTestClient::step5);
+        DevSelfTestClient.ADDON_MODES.put("summit", StorySelfTestClient::summitStep);
         DevSelfTestClient.ADDON_MODES.put("ruin", StorySelfTestClient::ruinStep);
         DevSelfTestClient.ADDON_MODES.put("romance", StorySelfTestClient::romanceStep);
         DevSelfTestClient.ADDON_MODES.put("rquests", StorySelfTestClient::questStep);
         DevSelfTestClient.ADDON_MODES.put("places", StorySelfTestClient::placesStep);
+        DevSelfTestClient.ADDON_MODES.put("memories", StorySelfTestClient::memoriesStep);
         DevSelfTestClient.ADDON_MODES.put("ruin_sand", (st, mc, sv) -> {
             StorySelfTest.ruinVillage = org.narutoshinobinations.mod.ShinobiVillage.SAND;
             return ruinStep(st, mc, sv);
@@ -33,6 +48,106 @@ public final class StorySelfTestClient {
             StorySelfTest.ruinVillage = org.narutoshinobinations.mod.ShinobiVillage.STONE;
             return ruinStep(st, mc, sv);
         });
+    }
+
+    private static void scale(Minecraft mc, int scale) {
+        mc.options.guiScale().set(scale);
+        mc.resizeDisplay();
+    }
+
+    private static int scaleWas;
+
+    /** Mode "journal": the quest journal at GUI scales 2 and 4, a quest followed by a click, its mark ahead, behind and in the HUD. */
+    private static int journalStep(int stage, Minecraft mc, MinecraftServer server) {
+        java.util.function.Consumer<java.util.function.Consumer<MinecraftServer>> on = act -> server.execute(() -> act.accept(server));
+        var journal = mc.screen instanceof StoryJournalScreen j ? j : null;
+        switch (stage) {
+        case 1000 -> { scaleWas = mc.options.guiScale().get(); mc.getWindow().setWindowed(1920, 1080); on.accept(StorySelfTest::romance); DevSelfTestClient.waitTicks(200); }
+        case 1001 -> { mc.setScreen(null); scale(mc, 2); on.accept(StorySelfTest::journal); DevSelfTestClient.waitTicks(60); }
+        case 1002 -> { mc.setScreen(null); on.accept(StorySelfTest::faceGoal); DevSelfTestClient.waitTicks(40); }
+        case 1003 -> { DevSelfTestClient.shot("jr_1_hud_main"); DevSelfTestClient.waitTicks(10); }
+        case 1004 -> { StoryJournalScreen.request(); DevSelfTestClient.waitTicks(40); }
+        case 1005 -> { DevSelfTestClient.shot("jr_2_journal_s2"); DevSelfTestClient.waitTicks(10); }
+        case 1006 -> { org.narutoshinobinations.mod.DevSelfTest.say("journal clicked: " + (journal != null && journal.clickQuest("tale_mothers"))); DevSelfTestClient.waitTicks(40); }
+        case 1007 -> { DevSelfTestClient.shot("jr_3_journal_tale_s2"); DevSelfTestClient.waitTicks(10); }
+        case 1008 -> { mc.setScreen(null); on.accept(StorySelfTest::faceGoal); DevSelfTestClient.waitTicks(40); }
+        case 1009 -> { DevSelfTestClient.shot("jr_4_hud_tale"); DevSelfTestClient.waitTicks(10); }
+        case 1010 -> { mc.player.setYRot(mc.player.getYRot() + 180); DevSelfTestClient.waitTicks(20); }
+        case 1011 -> { DevSelfTestClient.shot("jr_5_mark_behind"); DevSelfTestClient.waitTicks(10); }
+        case 1012 -> { scale(mc, 4); StoryJournalScreen.request(); DevSelfTestClient.waitTicks(40); }
+        case 1013 -> { DevSelfTestClient.shot("jr_6_journal_s4"); DevSelfTestClient.waitTicks(10); }
+        case 1014 -> { if (journal != null) journal.clickQuest("rom_sakura"); DevSelfTestClient.waitTicks(40); }
+        case 1015 -> { DevSelfTestClient.shot("jr_7_journal_heart_s4"); DevSelfTestClient.waitTicks(10); }
+        case 1016 -> { if (journal != null) journal.clickQuest("side_leaf"); DevSelfTestClient.waitTicks(40); }
+        case 1017 -> { DevSelfTestClient.shot("jr_8_journal_side_s4"); DevSelfTestClient.waitTicks(10); }
+        case 1018 -> { mc.setScreen(null); DevSelfTestClient.waitTicks(30); }
+        case 1019 -> { DevSelfTestClient.shot("jr_9_hud_s4"); DevSelfTestClient.waitTicks(10); }
+        case 1020 -> { scale(mc, 3); on.accept(sv -> StorySelfTest.view(sv, "stalls", 0, 2, 9)); DevSelfTestClient.waitTicks(100); }
+        case 1021 -> { DevSelfTestClient.shot("jr_10_stalls"); on.accept(sv -> StorySelfTest.taleIntro(sv, "")); DevSelfTestClient.waitTicks(60); }
+        case 1022 -> { StoryJournalScreen.request(); DevSelfTestClient.waitTicks(40); }
+        case 1023 -> { if (journal != null) for (String row : new String[]{"failed", "done", ""}) journal.clickQuest(row); DevSelfTestClient.waitTicks(20); }
+        case 1024 -> { DevSelfTestClient.shot("jr_11_journal_done"); DevSelfTestClient.waitTicks(10); }
+        case 1025 -> { mc.setScreen(null); on.accept(sv -> StorySelfTest.play(sv, "ch2_fire")); DevSelfTestClient.waitTicks(80); }
+        case 1026 -> { DevSelfTestClient.shot("jr_12_fire"); DevSelfTestClient.waitTicks(10); }
+        default -> { scale(mc, scaleWas); return 140; }
+        }
+        return stage + 1;
+    }
+
+    private static final String[][] TALES = {   // the tale, the answers the bot prefers, the place to look at when it is over
+            {"clerk", "fix", "write", "dead", "cloud_mio"}, {"mothers", "help", "confess", "truth", "field_boy"}, {"deserter", "go", "stay", "stay", "mine_den"}, {"soup", "spy", "pot", "pot", "stalls"}};
+    private static int tale, moves;
+
+    /** Mode "tales": the four side quests played from the first word to the last, a picture at every talk and at its place. */
+    private static int talesStep(int stage, Minecraft mc, MinecraftServer server) {
+        java.util.function.Consumer<java.util.function.Consumer<MinecraftServer>> on = act -> server.execute(() -> act.accept(server));
+        switch (stage) {
+        case 1000 -> { scaleWas = mc.options.guiScale().get(); mc.getWindow().setWindowed(1920, 1080); tale = 0; on.accept(StorySelfTest::romance); DevSelfTestClient.waitTicks(200); return 1001; }
+        case 1001 -> { mc.setScreen(null); scale(mc, 3); on.accept(StorySelfTest::journal); DevSelfTestClient.waitTicks(60); return 1002; }
+        case 1002 -> {
+            if (tale >= TALES.length) { scale(mc, scaleWas); return 140; }
+            moves = 0;
+            mc.setScreen(null);
+            on.accept(sv -> StorySelfTest.taleIntro(sv, TALES[tale][0]));
+            DevSelfTestClient.waitTicks(120);
+            return 1003;
+        }
+        case 1003 -> { DevSelfTestClient.shot("tale_" + TALES[tale][0] + "_" + moves); DevSelfTestClient.waitTicks(5); return 1004; }
+        case 1004 -> {
+            mc.setScreen(null);
+            String[] t = TALES[tale];
+            on.accept(sv -> StorySelfTest.taleStep(sv, t[0], t[1], t[2], t[3]));
+            DevSelfTestClient.waitTicks(50);
+            if (++moves < 26 && !StorySelfTest.taleOver) return 1003;
+            boolean den = t[4].equals("mine_den");
+            on.accept(sv -> { StorySelfTest.time(sv, 6000); StorySelfTest.view(sv, t[4], den ? 0 : 5, den ? 0 : 3, den ? 0 : 7); });
+            DevSelfTestClient.waitTicks(120);
+            return 1005;
+        }
+        case 1005 -> { DevSelfTestClient.shot("tale_" + TALES[tale][0] + "_place"); tale++; DevSelfTestClient.waitTicks(10); return 1002; }
+        default -> { return 140; }
+        }
+    }
+
+    /** Mode "memories": each of the five lights' memories in Yankı, with and without the talk on screen, then back. */
+    private static int memoriesStep(int stage, Minecraft mc, MinecraftServer server) {
+        String[] v = {"leaf", "sand", "mist", "cloud", "stone"};
+        if (stage == 1000) {
+            server.execute(() -> StorySelfTest.romance(server));
+            DevSelfTestClient.waitTicks(200);
+            return 1001;
+        }
+        int i = (stage - 1001) / 5, step = (stage - 1001) % 5;   // a picture lags one step: never in the step of the next action
+        if (i >= v.length) return 140;
+        String key = v[i];
+        switch (step) {
+            case 0 -> { mc.setScreen(null); server.execute(() -> StorySelfTest.memory(server, key)); DevSelfTestClient.waitTicks(240); }
+            case 1 -> { DevSelfTestClient.shot("mem_" + key + "_talk"); DevSelfTestClient.waitTicks(20); }
+            case 2 -> { mc.setScreen(null); DevSelfTestClient.waitTicks(40); }
+            case 3 -> { DevSelfTestClient.shot("mem_" + key); DevSelfTestClient.waitTicks(20); }
+            default -> { server.execute(() -> StorySelfTest.memoryEnd(server, key)); DevSelfTestClient.waitTicks(100); }
+        }
+        return stage + 1;
     }
 
     /** Mode "places": the mine camp, the Red Plain and the Sand's well as a player finds them; the pupil only at a calm moment. */
@@ -90,12 +205,60 @@ public final class StorySelfTestClient {
         case 1000 -> { server.execute(() -> StorySelfTest.romance(server)); DevSelfTestClient.waitTicks(200); return 1001; }
         case 1001 -> { mc.setScreen(null); server.execute(() -> StorySelfTest.sakura(server)); DevSelfTestClient.waitTicks(100); return 1002; }
         case 1002 -> { DevSelfTestClient.shot("rom_way"); StoryJournalScreen.request(); DevSelfTestClient.waitTicks(40); return 1003; }
-        case 1003 -> { DevSelfTestClient.shot("rom_journal"); mc.setScreen(null); StoryPanelScreen.send("track|rom_sakura"); DevSelfTestClient.waitTicks(80); return 1004; }
+        case 1003 -> { DevSelfTestClient.shot("rom_journal"); mc.setScreen(null); StoryPanelScreen.send("pick|rom_sakura"); DevSelfTestClient.waitTicks(80); return 1004; }
         case 1004 -> { DevSelfTestClient.shot("rom_way_her"); StoryJournalScreen.request(); DevSelfTestClient.waitTicks(40); return 1005; }
         case 1005 -> { DevSelfTestClient.shot("rom_journal_her"); mc.setScreen(null); server.execute(() -> StorySelfTest.talkSakura(server)); DevSelfTestClient.waitTicks(80); return 1006; }
         case 1006 -> { DevSelfTestClient.click(4); DevSelfTestClient.waitTicks(40); return 1007; }
         case 1007 -> { DevSelfTestClient.shot("rom_after"); server.execute(() -> StorySelfTest.answer(server, "rom_sakura_after", "stay")); DevSelfTestClient.waitTicks(60); return 1008; }
         case 1008 -> { DevSelfTestClient.shot("rom_after_stay"); mc.setScreen(null); DevSelfTestClient.waitTicks(20); return 140; }
+        default -> { return 140; }
+        }
+    }
+
+    /** Mode "grave": the story to the Leaf's grave, then Sōsuke's night watch played through (no witness shortcut): the robbers, the morning, the thanks, the piece. */
+    private static int graveStep(int stage, Minecraft mc, MinecraftServer server) {
+        switch (stage) {
+        case 1000 -> { server.execute(() -> { StorySelfTest.ask(server); StorySelfTest.answer(server, "start_ask", "story"); }); DevSelfTestClient.waitTicks(100); return 1001; }
+        case 1001 -> { mc.setScreen(null); server.execute(() -> StorySelfTest.graveSetup(server)); DevSelfTestClient.waitTicks(200); return 1200; }
+        case 1200 -> { DevSelfTestClient.shot("grave_1_ask"); mc.setScreen(null); server.execute(() -> StorySelfTest.answer(server, "wit_leaf", "guard")); DevSelfTestClient.waitTicks(60); return 1201; }
+        case 1201 -> { DevSelfTestClient.shot("grave_2_day"); server.execute(() -> StorySelfTest.time(server, 13500)); DevSelfTestClient.waitTicks(160); return 1202; }
+        case 1202 -> { DevSelfTestClient.shot("grave_3_night"); mc.setScreen(null); server.execute(() -> StorySelfTest.answerAny(server, "")); DevSelfTestClient.waitTicks(100); return 1203; }
+        case 1203 -> { DevSelfTestClient.shot("grave_4_robbers"); server.execute(() -> StorySelfTest.strike(server, "robber")); DevSelfTestClient.waitTicks(100); return 1204; }
+        case 1204 -> { DevSelfTestClient.shot("grave_5_wait"); mc.setScreen(null); server.execute(() -> { StorySelfTest.answerAny(server, ""); StorySelfTest.time(server, 1000); }); DevSelfTestClient.waitTicks(160); return 1205; }
+        case 1205 -> { DevSelfTestClient.shot("grave_6_morning"); mc.setScreen(null); server.execute(() -> StorySelfTest.answerAny(server, "")); DevSelfTestClient.waitTicks(160); return 1206; }
+        case 1206 -> { DevSelfTestClient.shot("grave_7_after"); mc.setScreen(null); server.execute(() -> StorySelfTest.answerAny(server, "")); DevSelfTestClient.waitTicks(60); return 1207; }
+        case 1207 -> { DevSelfTestClient.shot("grave_8_end"); DevSelfTestClient.waitTicks(20); return 140; }
+        default -> { return 140; }
+        }
+    }
+
+    /** Mode "toru": the nameless grave twice, once after the letter (the Whisper hidden), once on the White Road (Akari open). */
+    private static int toruStep(int stage, Minecraft mc, MinecraftServer server) {
+        java.util.function.Consumer<java.util.function.Consumer<MinecraftServer>> on = act -> server.execute(() -> act.accept(server));
+        if (stage != 1000) mc.setScreen(null);
+        switch (stage) {
+        case 1000 -> { on.accept(sv -> { StorySelfTest.ask(sv); StorySelfTest.answer(sv, "start_ask", "story"); }); DevSelfTestClient.waitTicks(200); return 1001; }
+        case 1001 -> { on.accept(sv -> StorySelfTest.toruSetup(sv, false)); DevSelfTestClient.waitTicks(60); return 1002; }
+        case 1002 -> { DevSelfTestClient.shot("toru_1_intro"); on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(40); return 1003; }
+        case 1003 -> { DevSelfTestClient.shot("toru_2_whisper"); on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(20); return 1004; }
+        case 1004 -> { on.accept(sv -> StorySelfTest.toruAt(sv, false)); DevSelfTestClient.waitTicks(120); return 1005; }
+        case 1005 -> { DevSelfTestClient.shot("toru_3_no_flowers"); on.accept(sv -> StorySelfTest.toruAt(sv, true)); DevSelfTestClient.waitTicks(60); return 1006; }
+        case 1006 -> { DevSelfTestClient.shot("toru_4_grave"); on.accept(sv -> StorySelfTest.answerAny(sv, "carve")); DevSelfTestClient.waitTicks(40); return 1007; }
+        case 1007 -> { DevSelfTestClient.shot("toru_5_carved"); on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(40); return 1008; }
+        case 1008 -> { on.accept(sv -> StorySelfTest.answerAny(sv, "stone")); DevSelfTestClient.waitTicks(40); return 1009; }
+        case 1009 -> { DevSelfTestClient.shot("toru_6_akari_whisper"); on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(40); return 1010; }
+        case 1010 -> { on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(40); return 1011; }
+        case 1011 -> { DevSelfTestClient.shot("toru_7_end"); on.accept(sv -> { StorySelfTest.answerAny(sv, ""); StorySelfTest.toruBlocks(sv); }); DevSelfTestClient.waitTicks(80); return 1012; }
+        case 1012 -> { DevSelfTestClient.shot("toru_8_the_grave"); on.accept(sv -> StorySelfTest.toruSetup(sv, true)); DevSelfTestClient.waitTicks(60); return 1013; }
+        case 1013 -> { DevSelfTestClient.shot("toru_9_intro_again"); on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(40); return 1014; }
+        case 1014 -> { DevSelfTestClient.shot("toru_10_akari"); on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(20); return 1015; }
+        case 1015 -> { on.accept(sv -> StorySelfTest.toruAt(sv, true)); DevSelfTestClient.waitTicks(60); return 1016; }
+        case 1016 -> { on.accept(sv -> StorySelfTest.answerAny(sv, "leave")); DevSelfTestClient.waitTicks(40); return 1017; }
+        case 1017 -> { on.accept(sv -> StorySelfTest.answerAny(sv, "stone")); DevSelfTestClient.waitTicks(40); return 1018; }
+        case 1018 -> { DevSelfTestClient.shot("toru_11_akari_open"); on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(40); return 1019; }
+        case 1019 -> { on.accept(sv -> StorySelfTest.answerAny(sv, "")); DevSelfTestClient.waitTicks(40); return 1020; }
+        case 1020 -> { on.accept(sv -> { StorySelfTest.answerAny(sv, ""); StorySelfTest.toruBlocks(sv); StorySelfTest.scene(sv, "after both"); }); DevSelfTestClient.waitTicks(60); return 1021; }
+        case 1021 -> { DevSelfTestClient.shot("toru_12_end"); DevSelfTestClient.waitTicks(20); return 140; }
         default -> { return 140; }
         }
     }
@@ -232,6 +395,106 @@ public final class StorySelfTestClient {
         }
     }
 
+    private static int unstuckStep(int stage, Minecraft mc, MinecraftServer server) {
+        int step = stage - 1000;
+        if (step > 11) return 140;
+        if (mc.player != null && mc.player.isDeadOrDying()) {   // the "respawn" button
+            mc.player.respawn();
+            mc.setScreen(null);
+            stuckTick = server.getTickCount();
+            DevSelfTestClient.waitTicks(60);
+            return stage;
+        }
+        if (server.getTickCount() < stuckTick + 130) {   // server ticks: while a world loads, the client's clock runs on alone
+            DevSelfTestClient.waitTicks(10);
+            return stage;
+        }
+        stuckTick = Integer.MAX_VALUE - 1000;
+        server.execute(() -> {
+            StorySelfTest.stuck(server, step);
+            stuckTick = server.getTickCount();
+        });
+        DevSelfTestClient.waitTicks(40);
+        return stage + 1;
+    }
+
+    private static volatile int stuckTick;
+
+    /** Modes "playthrough" and "playthrough_red": from the armband's question to the white or the red ending. */
+    private static int playthroughFrom0(int stage, Minecraft mc, MinecraftServer server, boolean red) {
+        if (stage == 1000) StorySelfTest.redRoad = red;
+        return playthroughStep(stage, mc, server);
+    }
+
+    /** From chapter 3's end through the interlude to an ending (the white one, or the red one). */
+    private static int lanternsStep(int stage, Minecraft mc, MinecraftServer server, boolean red) {
+        if (stage != 1000) {
+            int next = playthroughStep(stage, mc, server);
+            if (next == 140) lens(mc, false);
+            return next;
+        }
+        lens(mc, true);
+        mc.getWindow().setWindowed(1920, 1080);
+        StorySelfTest.redRoad = red;
+        server.execute(() -> StorySelfTest.lanterns(server));
+        DevSelfTestClient.waitTicks(200);
+        return 1300;
+    }
+
+    private static int fovWas = -1;
+    private static double fovEffectWas;
+
+    /** A plain 70-degree view for the pictures; the player's own setting is put back at the end. */
+    private static void lens(Minecraft mc, boolean on) {
+        if (on) {
+            fovWas = mc.options.fov().get();
+            fovEffectWas = mc.options.fovEffectScale().get();
+        } else if (fovWas < 0) return;
+        mc.options.fov().set(on ? 70 : fovWas);
+        mc.options.fovEffectScale().set(on ? 0.0D : fovEffectWas);
+    }
+
+    /** What the interlude looks like: the posts dark and lit, the peddler's tent, the watcher's camp, the panel and the journal during it and after. */
+    private static int vigilStep(int stage, Minecraft mc, MinecraftServer server) {
+        java.util.function.Consumer<java.util.function.Consumer<MinecraftServer>> on = act -> server.execute(() -> act.accept(server));
+        String[] views = {"cave_camp|3|2|5", "vigil|0|3|9", "vigil_camp|4|3|8", "vigil|0|4|11", "vigil|10|8|-4", "vigil_far|0|3|-6"};
+        if (stage == 1000) {
+            scaleWas = mc.options.guiScale().get();
+            lens(mc, true);
+            mc.getWindow().setWindowed(1920, 1080);
+            on.accept(StorySelfTest::lanterns);
+            DevSelfTestClient.waitTicks(200);
+        } else if (stage < 1000 + views.length * 2 + 1) {
+            int i = (stage - 1001) / 2;
+            String[] v = views[i].split("\\|");
+            if (stage % 2 == 1) {
+                mc.setScreen(null);
+                scale(mc, 3);
+                on.accept(sv -> {
+                    if (i == 3) { StorySelfTest.run(sv, "lanterns:43"); StorySelfTest.time(sv, 16000); }
+                    StorySelfTest.view(sv, v[0], Integer.parseInt(v[1]), Integer.parseInt(v[2]), Integer.parseInt(v[3]));
+                });
+                DevSelfTestClient.waitTicks(100);
+            } else {
+                DevSelfTestClient.shot("vig_" + i);
+                DevSelfTestClient.waitTicks(10);
+            }
+        } else {
+            switch (stage - 1001 - views.length * 2) {
+                case 0 -> { on.accept(sv -> { StorySelfTest.run(sv, "stage:ch3b"); StorySelfTest.run(sv, "objective:ch3b_light"); StorySelfTest.run(sv, "goal:touchall|vigil_l|3|ch3b_lit"); }); DevSelfTestClient.waitTicks(30); }
+                case 1 -> { mc.setScreen(null); StoryPanelScreen.send("open"); DevSelfTestClient.waitTicks(40); }
+                case 2, 5, 9 -> { DevSelfTestClient.shot("vig_ui_" + (stage - 1001 - views.length * 2)); DevSelfTestClient.waitTicks(10); }
+                case 3 -> { mc.setScreen(null); DevSelfTestClient.waitTicks(10); }
+                case 4 -> { StoryJournalScreen.request(); DevSelfTestClient.waitTicks(40); }
+                case 6 -> { mc.setScreen(null); on.accept(sv -> { StorySelfTest.run(sv, "flag:lanterns_lit"); StorySelfTest.run(sv, "stage:ch4"); }); DevSelfTestClient.waitTicks(30); }
+                case 7 -> { StoryJournalScreen.request(); DevSelfTestClient.waitTicks(40); }
+                case 8 -> { if (mc.screen instanceof StoryJournalScreen j) { j.clickQuest("done"); j.clickQuest(""); } DevSelfTestClient.waitTicks(20); }
+                default -> { scale(mc, scaleWas); lens(mc, false); return 140; }
+            }
+        }
+        return stage + 1;
+    }
+
     private static int playthroughShots;
     private static int playthroughTraceTick;
     private static volatile boolean playthroughEnded;
@@ -241,6 +504,13 @@ public final class StorySelfTestClient {
     private static int playthroughStep(int stage, Minecraft mc, MinecraftServer server) {
         playthroughActive = true;
         if (stage == 1000) server.execute(() -> StorySelfTest.preparePlaythrough(server));
+        if (mc.player != null && mc.player.isDeadOrDying()) {   // the "respawn" button; the log says it happened
+            org.narutoshinobinations.mod.DevSelfTest.say("PLAYTHROUGH the bot died and respawns");
+            mc.player.respawn();
+            mc.setScreen(null);
+            DevSelfTestClient.waitTicks(60);
+            return stage;
+        }
         server.execute(() -> {
             StorySelfTest.tracePlaythrough(server);
             playthroughEnded = StorySelfTest.isPlaythroughEnded(server);
@@ -277,6 +547,11 @@ public final class StorySelfTestClient {
             });
             DevSelfTestClient.waitTicks(80);
             if (StorySelfTest.consumePlaythroughTraceChanged()) DevSelfTestClient.shot(String.format(java.util.Locale.ROOT, "play_%03d", playthroughShots++));
+            return 1300;
+        }
+        if (stage == 1000) {   // the armband's question, then only what a player would do (no scripted shortcuts)
+            server.execute(() -> { StorySelfTest.ask(server); StorySelfTest.answer(server, "start_ask", "story"); });
+            DevSelfTestClient.waitTicks(160);
             return 1300;
         }
         int next = step(stage, mc, server);
@@ -417,6 +692,40 @@ public final class StorySelfTestClient {
             if (!playthroughActive || !StorySelfTest.playthroughAutoStep(server)) step.act().accept(server);
         });
         DevSelfTestClient.waitTicks(step.ticks());
+        return stage + 1;
+    }
+
+    /** Mode "summit": the five Kage at their table, seen from the player's seat, from above and from the side. */
+    private static int summitStep(int stage, Minecraft mc, MinecraftServer server) {
+        String[] shots = {"summit_seat", "summit_above", "summit_side"};
+        double[][] eye = {{0, 0, 0}, {-3, 7, -9}, {6, 2, 10}};
+        if (stage == 1000) {
+            server.execute(() -> { StorySelfTest.time(server, 6000); StorySelfTest.ask(server); StorySelfTest.answer(server, "start_ask", "story"); });
+            DevSelfTestClient.waitTicks(100);
+            return 1001;
+        }
+        if (stage == 1001) {
+            lens(mc, true);
+            server.execute(() -> StorySelfTest.play(server, "summit_begin"));
+            DevSelfTestClient.waitTicks(300);
+            return 1002;
+        }
+        int i = (stage - 1002) / 2;
+        if (i >= shots.length) {
+            lens(mc, false);
+            return 140;
+        }
+        if ((stage & 1) == 0) {
+            if (i > 0) {
+                mc.options.hideGui = true;
+                mc.setScreen(null);
+                server.execute(() -> StorySelfTest.lookAtSummit(server, eye[i]));
+                DevSelfTestClient.waitTicks(40);
+            }
+        } else {
+            DevSelfTestClient.shot(shots[i]);
+            DevSelfTestClient.waitTicks(10);
+        }
         return stage + 1;
     }
 

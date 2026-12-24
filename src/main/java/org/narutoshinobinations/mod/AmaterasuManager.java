@@ -6,8 +6,6 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.core.particles.DustParticleOptions;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -22,13 +20,12 @@ import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.AABB;
-import org.joml.Vector3f;
 
 public final class AmaterasuManager {
     public static final int MAX_FIRE_BLOCKS = 2048;
     private static final Map<UUID, UUID> BURNING_TARGETS = new ConcurrentHashMap<>();
-    private static final DustParticleOptions BLACK_FLAME =
-            new DustParticleOptions(new Vector3f(0.025F, 0.005F, 0.035F), 1.25F);
+    /** The black flames drawn on whoever burns. */
+    private static final Map<UUID, JutsuModelEntity> SHOWN = new ConcurrentHashMap<>();
 
     private AmaterasuManager() {
     }
@@ -56,10 +53,7 @@ public final class AmaterasuManager {
             player.displayClientMessage(ModText.text("message.amaterasu.no_surface"), true);
             return false;
         }
-        level.sendParticles(BLACK_FLAME, center.getX() + 0.5D, center.getY() + 0.5D, center.getZ() + 0.5D,
-                90, 1.35D, 0.65D, 1.35D, 0.025D);
-        level.sendParticles(ParticleTypes.LARGE_SMOKE, center.getX() + 0.5D, center.getY() + 0.5D, center.getZ() + 0.5D,
-                35, 1.1D, 0.45D, 1.1D, 0.02D);
+        JutsuModelEntity.at(level, "ots_blast_black", Vec3.atCenterOf(center), 3, 14);
         level.playSound(null, center, SoundEvents.FIRECHARGE_USE, SoundSource.PLAYERS, 1.35F, 0.55F);
         return true;
     }
@@ -71,22 +65,29 @@ public final class AmaterasuManager {
             return false;
         }
 
-        BURNING_TARGETS.put(target.getUUID(), player.getUUID());
-        target.setSecondsOnFire(12);
+        ignite(target, player.getUUID());
         ServerLevel level = player.serverLevel();
-        Vec3 center = target.getBoundingBox().getCenter();
-        level.sendParticles(BLACK_FLAME, center.x, center.y, center.z,
-                70, Math.max(0.35D, target.getBbWidth() * 0.55D),
-                Math.max(0.65D, target.getBbHeight() * 0.45D),
-                Math.max(0.35D, target.getBbWidth() * 0.55D), 0.018D);
-        level.sendParticles(ParticleTypes.LARGE_SMOKE, center.x, center.y, center.z,
-                24, 0.35D, 0.6D, 0.35D, 0.015D);
+        JutsuModelEntity.at(level, "ots_blast_black", target.getBoundingBox().getCenter(), target.getBbWidth() + 1.2F, 12);
         level.playSound(null, target.blockPosition(), SoundEvents.FIRECHARGE_USE,
                 SoundSource.PLAYERS, 1.2F, 0.45F);
         return true;
     }
 
+    static void ignite(LivingEntity target, UUID owner) {
+        BURNING_TARGETS.put(target.getUUID(), owner);
+        target.setSecondsOnFire(12);
+        show(target, 40);
+    }
+
+    /** Black flames on him in place of the orange ones, for this long or until he no longer burns. */
+    static void show(LivingEntity target, int ticks) {
+        JutsuModelEntity shown = SHOWN.get(target.getUUID());
+        if (shown != null && !shown.isRemoved() && shown.follows(target)) shown.keepAlive(ticks);
+        else SHOWN.put(target.getUUID(), JutsuModelEntity.on((ServerLevel) target.level(), "ots_blackfire", target, 1, ticks));
+    }
+
     public static void tick(ServerLevel level) {
+        SHOWN.values().removeIf(Entity::isRemoved);
         if (BURNING_TARGETS.isEmpty()) {
             return;
         }
@@ -105,12 +106,7 @@ public final class AmaterasuManager {
             if (target.tickCount % 20 == 0) {
                 target.hurt(level.damageSources().inFire(), 4.0F);
             }
-            if (target.tickCount % 3 == 0) {
-                Vec3 center = target.getBoundingBox().getCenter();
-                level.sendParticles(BLACK_FLAME, center.x, center.y, center.z,
-                        4, target.getBbWidth() * 0.4D, target.getBbHeight() * 0.4D,
-                        target.getBbWidth() * 0.4D, 0.008D);
-            }
+            show(target, 40);
 
             BlockPos feet = target.blockPosition();
             if (target.onGround() && !level.getBlockState(feet.below()).isAir()) {
@@ -146,6 +142,7 @@ public final class AmaterasuManager {
             if (owner.equals(entry.getValue())
                     && BURNING_TARGETS.remove(entry.getKey(), entry.getValue())) {
                 burningTargets++;
+                for (ServerLevel level : server.getAllLevels()) if (level.getEntity(entry.getKey()) instanceof LivingEntity target) target.clearFire();
             }
         }
         for (ServerLevel level : server.getAllLevels()) {

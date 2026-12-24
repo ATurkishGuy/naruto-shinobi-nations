@@ -1118,10 +1118,11 @@ public final class NarutoNpcRemainingCombat {
         }
 
         private void tickAmaterasu(ServerLevel level, NarutoNpcEntity caster, LivingEntity target, Vec3 center) {
-            if (age % 2 == 0) burst(level, center.add(0, 1, 0), AMATERASU, 15, 0.65D);
+            if (age % 20 == 0) JutsuModelEntity.at(level, "ots_blackfield", center, 1.4F, 21);
             if (age % 15 == 0 && target != null) {
                 damage(level, caster, target, power * 0.22F);
                 target.setSecondsOnFire(5);
+                AmaterasuManager.show(target, 100);
                 target.addEffect(new MobEffectInstance(MobEffects.WITHER, 35, 1));
             }
         }

@@ -49,7 +49,7 @@ public final class ComboFx {
     private static final int SWOOSH_LIFE = 8, HIT_LIFE = 7, FINISH_LIFE = 10;
     private static ClientLevel world;
 
-    private record Blow(long at, boolean finisher) {}
+    private record Blow(long at, boolean finisher, long lands) {}
 
     private ComboFx() {}
 
@@ -60,13 +60,42 @@ public final class ComboFx {
         sync(minecraft.level);
         long now = world.getGameTime();
         boolean finisher = step == MeleeCombo.LENGTHS[Math.floorMod(set, MeleeCombo.SETS)] - 1;
-        BLOWS.put(attacker, new Blow(now, finisher));
+        long lands = ShinobiComboPose.landsAt(attacker, set, step, now);   // the wind comes with the fist, not with the click
+        BLOWS.put(attacker, new Blow(now, finisher, lands));
         // the falling and rising specials and the dragon swing up and down; the rest sweep across, tilted by turns
         boolean vertical = set == 8 || set == 9 || set == 10 || set == 17 || set == MeleeCombo.ESCAPE || set == MeleeCombo.LION;
         if (set == MeleeCombo.SHUNSHIN || set == MeleeCombo.KAWARIMI || set == MeleeCombo.ESCAPE) poof(attacker, now);
         float roll = vertical ? 90 : (step % 2 == 0 ? 1 : -1) * (8 + step * 6 % 18);
         LIVE.add(new Fx(true, "animation.combo_swoosh.slash", attacker, attacker.position(), attacker.getYRot(), roll,
-                step % 2 == 1, finisher ? 1.25F : 1, now, SWOOSH_LIFE, ShinobiComboPose.limb(set, step), ShinobiComboPose.aim(set, step)));
+                step % 2 == 1, finisher ? 1.25F : 1, Math.max(now, lands - 2), SWOOSH_LIFE, ShinobiComboPose.limb(set, step), ShinobiComboPose.aim(set, step)));
+    }
+
+    /**
+     * Kinshiki's weapon blow (user, 18 Dec 2026: "not the thin wind of the normal taijutsu, it bothers the eye; half-domes
+     * or V shapes"): one clean crescent of light along the weapon's path at chest height, thick in the middle and thin at
+     * the tips (geo/effect/kinshiki_slash, assets-source/otsutsuki-v2/make_kinshiki_fx.py). No motes, no hit flash.
+     */
+    public static void kinshiki(Entity attacker, boolean vertical, boolean flip, float scale) {
+        Minecraft minecraft = Minecraft.getInstance();
+        if (minecraft.level == null || !ModClientConfig.COMBO_FX.get()) return;
+        sync(minecraft.level);
+        long now = world.getGameTime();
+        LIVE.add(new Fx("kinshiki_slash", "animation.kinshiki_slash.cut", attacker, attacker.position(), attacker.getYRot(),
+                vertical ? 90 : flip ? -10 : 10, flip, scale, now, 9, 'C', vertical ? -15 : 0));
+    }
+
+    /**
+     * The trail of one of his weapon clips (user, 19 Dec 2026: "the pink wave and the swings don't match"): baked from the
+     * same pose keyframes (assets-source/otsutsuki-v2/make_kinshiki_trails.py), so it starts with the pose and lights
+     * where the blade's tip is. Turned with the body, as the pose is.
+     */
+    public static void kinshikiClip(Entity attacker, String clip, float scale) {
+        Minecraft minecraft = Minecraft.getInstance();
+        if (minecraft.level == null || !ModClientConfig.COMBO_FX.get()) return;
+        sync(minecraft.level);
+        float yaw = attacker instanceof LivingEntity living ? living.yBodyRot : attacker.getYRot();
+        LIVE.add(new Fx("kinshiki_slash", "animation.kinshiki_slash." + clip, attacker, attacker.position(), yaw,
+                0, false, scale, world.getGameTime(), 36, 'C', 0));
     }
 
     @SubscribeEvent
@@ -85,7 +114,7 @@ public final class ComboFx {
                 Long last = HIT.get(target);
                 if (last != null && now - last < 6) continue;
                 HIT.put(target, now);
-                landed(attacker, target, entry.getValue().finisher(), now);
+                landed(attacker, target, entry.getValue().finisher(), now, entry.getValue().lands());
             }
         }
     }
@@ -103,12 +132,12 @@ public final class ComboFx {
 
     // shortcut: any fresh hurt next to a fresh blow counts as that blow landing (no extra packet); send the hit from
     // MeleeCombo.hit if other damage nearby ever shows false flashes
-    private static void landed(Entity attacker, LivingEntity target, boolean finisher, long now) {
+    private static void landed(Entity attacker, LivingEntity target, boolean finisher, long now, long lands) {
         Vec3 toward = attacker.position().subtract(target.position()).multiply(1, 0, 1);
         toward = toward.lengthSqr() < 1.0E-4 ? Vec3.ZERO : toward.normalize().scale(target.getBbWidth() * 0.55);
         Vec3 at = target.position().add(toward).add(0, target.getBbHeight() * 0.62, 0);
         if (finisher) LIVE.add(new Fx(false, "animation.combo_hit.ring", null, at, 0, world.random.nextFloat() * 360, false,
-                1.5F, now, FINISH_LIFE, 'R', 0));   // the ordinary blow shows no flash, only the finisher's shock ring
+                1.5F, Math.max(now, lands), FINISH_LIFE, 'R', 0));   // the ordinary blow shows no flash, only the finisher's shock ring
         if (finisher || world.random.nextFloat() < 0.35F) {   // the white motes: now and then, not every time
             var white = new DustParticleOptions(new Vector3f(1, 1, 1), 0.45F);
             for (int i = 0; i < (finisher ? 7 : 4); i++) {
@@ -127,15 +156,16 @@ public final class ComboFx {
         Vec3 camera = event.getCamera().getPosition();
         float partial = event.getPartialTick();
         for (Fx fx : LIVE) {
+            if (world.getGameTime() < fx.start) continue;   // its blow has not landed yet
             Vec3 at = fx.follow != null && !fx.follow.isRemoved() ? fx.follow.getPosition(partial) : fx.at;
             stack.pushPose();
             stack.translate(at.x - camera.x, at.y - camera.y, at.z - camera.z);
             if (fx.swoosh) {   // at the striking limb: shoulder height and to its side for an arm, hip height for a leg
-                boolean leg = Character.isLowerCase(fx.limb), right = Character.toLowerCase(fx.limb) == 'r';
+                boolean centre = fx.limb == 'C', leg = Character.isLowerCase(fx.limb), right = Character.toLowerCase(fx.limb) == 'r';
                 float height = fx.follow != null ? fx.follow.getBbHeight() : 1.8F;
-                stack.translate(0, height * (leg ? 0.42 : 0.72), 0);
+                stack.translate(0, height * (centre ? 0.68 : leg ? 0.42 : 0.72), 0);   // centre: chest height (Gemini review 18 Dec: it read as ankle level)
                 stack.mulPose(Axis.YP.rotationDegrees(-fx.yaw));
-                stack.translate((right ? -1 : 1) * height * (leg ? 0.07 : 0.18), 0, height * 0.1);   // +x is the left side
+                if (!centre) stack.translate((right ? -1 : 1) * height * (leg ? 0.07 : 0.18), 0, height * 0.1);   // +x is the left side
                 stack.mulPose(Axis.XP.rotationDegrees(-fx.aim));   // along the limb: up for a high kick, down for a sweep
                 stack.mulPose(Axis.ZP.rotationDegrees(fx.roll));
                 if (fx.mirror) stack.scale(-1, 1, 1);   // every other blow sweeps the other way
@@ -168,16 +198,22 @@ public final class ComboFx {
             @Override public ResourceLocation getTextureResource(Fx fx) { return texture; }
             @Override public ResourceLocation getAnimationResource(Fx fx) { return animation; }
         }) {
+            private final boolean tinted = name.startsWith("kinshiki");   // keeps its pink over a bright sky: alpha, not additive
+
             @Override
             public RenderType getRenderType(Fx fx, ResourceLocation tex, MultiBufferSource source, float partial) {
-                return RenderType.eyes(tex);   // additive and full bright: black is see-through, the streaks glow
+                return tinted ? RenderType.entityTranslucentEmissive(tex)
+                        : RenderType.eyes(tex);   // additive and full bright: black is see-through, the streaks glow
             }
 
             @Override
             public Color getRenderColor(Fx fx, float partial, int light) {
                 float age = (float) (world.getGameTime() - fx.start) + partial;
                 float fade = Mth.clamp(1 - (age - fx.life * 0.4F) / (fx.life * 0.6F), 0, 1);
-                return Color.ofRGBA(fade, fade, fade, 1);
+                Minecraft minecraft = Minecraft.getInstance();
+                if (!tinted && fx.follow == minecraft.getCameraEntity() && minecraft.options.getCameraType().isFirstPerson())
+                    fade *= 0.4F;   // seen from inside, one's own wind filled half the screen
+                return tinted ? Color.ofRGBA(1, 1, 1, fade) : Color.ofRGBA(fade, fade, fade, 1);
             }
         };
     }
@@ -199,8 +235,19 @@ public final class ComboFx {
 
         Fx(boolean swoosh, String clip, Entity follow, Vec3 at, float yaw, float roll, boolean mirror,
            float scale, long start, int life, char limb, int aim) {
+            this(swoosh ? "combo_swoosh" : "combo_hit", swoosh, clip, follow, at, yaw, roll, mirror, scale, start, life, limb, aim);
+        }
+
+        /** A swoosh-placed effect of another model (Kinshiki's slash). */
+        Fx(String model, String clip, Entity follow, Vec3 at, float yaw, float roll, boolean mirror,
+           float scale, long start, int life, char limb, int aim) {
+            this(model, true, clip, follow, at, yaw, roll, mirror, scale, start, life, limb, aim);
+        }
+
+        private Fx(String model, boolean swoosh, String clip, Entity follow, Vec3 at, float yaw, float roll, boolean mirror,
+                   float scale, long start, int life, char limb, int aim) {
             this.swoosh = swoosh;
-            this.renderer = renderer(swoosh ? "combo_swoosh" : "combo_hit");
+            this.renderer = renderer(model);
             this.clip = clip;
             this.follow = follow;
             this.at = at;
@@ -216,7 +263,7 @@ public final class ComboFx {
 
         @Override
         public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
-            controllers.add(new AnimationController<>(this, "fx", 0, state -> state.setAndContinue(RawAnimation.begin().thenPlay(clip))));
+            controllers.add(new AnimationController<>(this, "fx", 0, state -> state.setAndContinue(RawAnimation.begin().thenPlayAndHold(clip))));   // held: past its end a model would snap back to its full ring
         }
 
         @Override public AnimatableInstanceCache getAnimatableInstanceCache() { return cache; }

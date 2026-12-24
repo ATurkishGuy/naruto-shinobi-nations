@@ -13,7 +13,8 @@ import sys
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, os.path.dirname(__file__))
-from make_combo import COMBOS, GUARD  # noqa: E402
+from combo_engine import head_turn  # noqa: E402
+from make_combo import COMBOS, ready  # noqa: E402
 
 OUT = os.path.join(os.path.dirname(__file__), "preview", "combo_sheet.png")
 SKIN, SHIRT, PANTS, HAIR = (222, 176, 140), (60, 90, 160), (50, 50, 70), (40, 30, 25)
@@ -51,7 +52,7 @@ def body_quads(p):
     """The posed model as (polygon in model space, colour) list."""
     hips = orient(p["root"])
     upper = lambda v: hips(orient(p["body"])(v))   # noqa: E731
-    lift = -p["lift"]
+    dx, lift, dz = p["pos"][0], -p["pos"][1], p["pos"][2]
     quads = []
 
     def part(parent, pivot, local, boxes):
@@ -65,11 +66,12 @@ def body_quads(p):
                         v = (v[0], v[1] + hinge, v[2])
                     w = rot(v)
                     w = parent((w[0] + pivot[0], w[1] + pivot[1] - 12, w[2] + pivot[2]))
-                    pts.append((w[0], w[1] + 12 + lift, w[2]))
+                    pts.append((w[0] + dx, w[1] + 12 + lift, w[2] + dz))
                 quads.append((pts, col))
 
     part(upper, (0, 0, 0), (0, 0, 0), [((-4, 0, -2), (8, 12, 4), SHIRT, None, 0)])
-    part(upper, (0, 0, 0), (0, 0, 0), [((-4, -8, -4), (8, 8, 8), SKIN, None, 0), ((-4.2, -8.4, -4.2), (8.4, 3, 8.4), HAIR, None, 0)])
+    neck, turn = upper((0, -12, 0)), head_turn(p["root"], p["body"])
+    part(lambda v: tuple(turn @ (v[0], v[1] + 12, v[2]) + neck), (0, 0, 0), (0, 0, 0), [((-4, -8, -4), (8, 8, 8), SKIN, None, 0), ((-4.2, -8.4, -4.2), (8.4, 3, 8.4), HAIR, None, 0)])
     for side, x, sgn in (("right", -5, -1), ("left", 5, 1)):
         a, e = p["arm_" + side], p["elbow_" + side]
         ox = -3 if sgn < 0 else -1
@@ -103,25 +105,25 @@ def render(p, yaw, size=(150, 190), scale=5.0):
 
 
 def main():
-    """One row per combo: each blow at the moment it lands, from the front three-quarter and the side."""
-    rows = []
+    """Film strips: every blow of a style from its first frame to its stance, front three-quarter above, side below."""
+    pick = sys.argv[1:] or [n for n, _ in COMBOS[:8]]
+    w, h, n = 118, 150, 10
     for name, blows in COMBOS:
-        tiles = []
-        for h, (length, frames) in enumerate(blows, 1):
-            t, p = frames[-3]
-            for yaw in (-35, 90):
-                im = render(p, yaw)
-                ImageDraw.Draw(im).text((4, 4), "%s %d %s" % (name, h, "front" if yaw < 0 else "side"), fill=(230, 230, 230))
-                tiles.append(im)
-        rows.append(tiles)
-    w, h = 150, 190
-    sheet = Image.new("RGB", (w * max(len(r) for r in rows), h * len(rows)), (40, 44, 52))
-    for j, r in enumerate(rows):
-        for i, im in enumerate(r):
-            sheet.paste(im, (i * w, j * h))
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    sheet.save(OUT)
-    print("wrote", OUT)
+        if name not in pick:
+            continue
+        done = ready(blows)
+        sheet = Image.new("RGB", (w * n, 2 * h * len(done)), (40, 44, 52))
+        for j, (code, t_hit, frames, length) in enumerate(done):
+            times = [t_hit * k / 5 for k in range(6)] + [t_hit + 0.05, t_hit + (length - t_hit) * 0.45, t_hit + (length - t_hit) * 0.7, length]
+            for i, t in enumerate(times):
+                p = min(frames, key=lambda f: abs(f[0] - t))[1]
+                for r, yaw in enumerate((-35, 90)):
+                    im = render(p, yaw, (w, h), 3.6)
+                    ImageDraw.Draw(im).text((3, 2), "%s%d %s %.2f%s" % (name, j + 1, code, t, " HIT" if i == 5 else ""), fill=(255, 220, 90) if i == 5 else (220, 220, 220))
+                    sheet.paste(im, (i * w, (2 * j + r) * h))
+        os.makedirs(os.path.dirname(OUT), exist_ok=True)
+        sheet.save(os.path.join(os.path.dirname(OUT), "strip_%s.png" % name))
+        print("wrote", name)
 
 
 if __name__ == "__main__":

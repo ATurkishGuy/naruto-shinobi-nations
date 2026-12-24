@@ -205,7 +205,7 @@ R = {
         ),
         yes=[
             ("rec_kakuzu", "Kabul. Hesabı düzgün tut. Ben tutarım.", "Accepted. Keep accurate accounts. I will."),
-            ("whisper", 'Parayla aldın onu. Beni kurtarmak için tek kuruş harcamadın.', 'You bought him with gold. You never spent a single coin to save me.'),
+            ("whisper", 'Parayla aldın onu. Beni kurtarmak için tek ryo harcamadın.', 'You bought him with gold. You never spent a single ryō to save me.'),
         ],
         no=[
             ("rec_kakuzu", "Henüz senin olmayan altını teklif ediyorsun. Anlaşma yok.", "You are offering gold you do not own yet. No deal."),
@@ -271,11 +271,11 @@ R = {
         ],
         wrong=(
             "\"Teşkilatta tek bir ses olur. Pain'in barışı da benim savaşımın içinde bir adım olarak kalır.\"",
-            "\"A single command is essential. If Pain wants peace, he must accept that I may force him into line.\"",
+            "\"There will be one voice in the organisation. Pain's peace will be one step inside my war, no more.\"",
         ),
         yes=[
             ("rec_konan", "Çiçeklerin yanına yenilerini koymak istemiyorum. Bunun için seninle geleceğim.", "I do not want to place more flowers beside these. For that, I will come with you."),
-            ("whisper", 'Bir mezara kağıt çiçek bıraktı. Sen benim mezarıma hiçbir şey bırakmadın. Bir mezarım bile yok.', "She left a paper flower on a grave. You left nothing on mine. I don't even have a grave."),
+            ("whisper", 'Bir mezara kâğıt çiçek bıraktı. Sen benim mezarıma hiçbir şey bırakmadın. Bir mezarım bile yok.', "She left a paper flower on a grave. You left nothing on mine. I don't even have a grave."),
         ],
         no=[
             ("rec_konan", "Barış umudunu itaat sınavına çevirdin. Sana katılmayacağım.", "You turned hope for peace into a test of obedience. I will not join you."),
@@ -326,7 +326,7 @@ R = {
             ("rec_zetsu", "Bizi aramak için epey iz bıraktın.", "You left quite a trail looking for us."),
             ("you", "Beş köye savaş açacağım. Topladığın bilgiye ihtiyacım var.", "I will wage war on the five villages. I need the information you gather."),
             ("rec_zetsu", "İhtiyaç bir alışverişin yarısıdır.", "Need is half a transaction."),
-            ("rec_zetsu", "Bir yazı kitabı getir. İçine bildiğin bir sırrı yaz. Tuz Adası hakkında olabilir.", "Bring a writing book. Put a secret you know inside it. Perhaps something about Salt Island."),
+            ("rec_zetsu", "Bir yazı kitabı getir. İçine kimsenin bilmediği bir sır yaz.", "Bring a writing book. Write a secret inside it that nobody else knows."),
         ],
         task=("Zetsu'ya bir sır yazdığın 1 yazı kitabı ver.", "Give Zetsu 1 writing book containing a secret."),
         done=[
@@ -413,7 +413,7 @@ R = {
         ],
         wrong=(
             "\"Araştırma kararlarında son sözü yine Orochimaru'ya bırakırsın. Böylesi senin için de daha güvenli.\"",
-            "\"You would be most useful running things as Orochimaru's shadow. You can continue in the role you know.\"",
+            "\"You'll leave the last word on research to Orochimaru, as before. It's safer for you that way.\"",
         ),
         yes=[
             ("rec_kabuto", "O hâlde cevabım da bana ait olsun. Katılıyorum.", "Then let the answer be mine as well. I accept."),
@@ -447,8 +447,8 @@ R = {
             ("\"İnsanların korkusu ve hırsı. Bunlar dururken savaşsız bir dünya vaat edemem.\"", "\"Human fear and ambition. While those remain, I cannot promise a world without war.\""),
         ],
         wrong=(
-            "\"Senin adın yeter. Yardımını esirgeme; o zaman savaşmadan diz çökmelerini sağlayabiliriz.\"",
-            "\"Your name will be enough. Do not deny me your help; then we can make them kneel without a fight.\"",
+            "\"Senin adın yeter. Yanımda ol; o zaman savaşmadan diz çökerler.\"",
+            "\"Your name is enough. Stand beside me and they will kneel without a fight.\"",
         ),
         yes=[
             ("rec_madara", "Gördüğünü söyleyebiliyorsun. Geleceğim. Sancağının altında eğileceğimi sanma.", "You can say what you see. I will come. Do not imagine I will bow beneath your banner."),
@@ -518,7 +518,7 @@ R = {
         ],
         wrong=(
             "\"Savaşta merhamete yer yok. Yanımda olacaksan onu kapıda bırakman gerekecek.\"",
-            "\"Your compassion weakens you. Follow my orders and you will overcome that failing in time.\"",
+            "\"There is no room for mercy in war. If you're to stand with me, you'll have to leave it at the door.\"",
         ),
         yes=[
             ("rec_haku", "Öyleyse korumak için de yer var. Sana katılacağım.", "Then there is room to protect, too. I will join you."),
@@ -601,17 +601,17 @@ R = {
     ),
     "jugo": dict(
         start=[
-            ("narrator", "Orman içindeki açıklıkta ağaç kabukları parçalanmış. Jugo, devrilmiş bir gövdenin yanında nefesini düzeltmeye çalışıyor.", "Bark lies torn in the forest clearing. Jugo tries to steady his breathing beside a fallen trunk."),
+            ("narrator", "Orman içindeki açıklıkta ağaç kabukları parçalanmış. Jūgo, devrilmiş bir gövdenin yanında nefesini düzeltmeye çalışıyor.", "Bark lies torn in the forest clearing. Jūgo tries to steady his breathing beside a fallen trunk."),
         ],
         meet=[
             ("rec_jugo", "Yaklaşma. Henüz geçmedi.", "Do not come closer. It has not passed yet."),
             ("you", "Beş köye karşı bir teşkilat kuruyorum. Seninle konuşmak istiyorum.", "I am forming an organisation against the five villages. I want to speak with you."),
-            ("narrator", "Jugo'nun eli gövdeye kapanıyor. Söyleyeceği kelime nefesinde takılıyor.", "Jugo's hand closes on the trunk. The word he tries to say catches in his breath."),
+            ("narrator", "Jūgo'nun eli gövdeye kapanıyor. Söyleyeceği kelime nefesinde takılıyor.", "Jūgo's hand closes on the trunk. The word he tries to say catches in his breath."),
             ("rec_jugo", "Geliyor... Sakin kal. Benimle dövüş; canım yarıya düşünce dur. Kendini öfkeme kaptırma.", "It is coming... Stay calm. Fight me; stop when my strength falls to half. Do not let my rage take you too."),
         ],
-        task=("Sakin kalarak Jugo'ya dayan; canını yarıya indirince dur.", "Stay calm and withstand Jugo; stop when he reaches half health."),
+        task=("Sakin kalarak Jūgo'ya dayan; canını yarıya indirince dur.", "Stay calm and withstand Jūgo; stop when he reaches half health."),
         done=[
-            ("narrator", "Ellerini indiriyorsun. Jugo'nun nefesi yavaşlıyor. Açıklıkta yeniden yaprakları duyuyorsun.", "You lower your hands. Jugo's breathing slows. You can hear the leaves in the clearing again."),
+            ("narrator", "Ellerini indiriyorsun. Jūgo'nun nefesi yavaşlıyor. Açıklıkta yeniden yaprakları duyuyorsun.", "You lower your hands. Jūgo's breathing slows. You can hear the leaves in the clearing again."),
             ("rec_jugo", "Durabildin.", "You could stop."),
         ],
         ask=[
@@ -632,7 +632,7 @@ R = {
         ],
         no=[
             ("rec_jugo", "Ben onu susturmaya çalışıyorum. Sen daha yüksek sesle duymak istiyorsun.", "I am trying to quiet it. You want to hear it louder."),
-            ("narrator", "Jugo ağaçların arasına çekiliyor. Peşinden gitmiyorsun.", "Jugo withdraws between the trees. You do not follow."),
+            ("narrator", "Jūgo ağaçların arasına çekiliyor. Peşinden gitmiyorsun.", "Jūgo withdraws between the trees. You do not follow."),
         ],
     ),
 }

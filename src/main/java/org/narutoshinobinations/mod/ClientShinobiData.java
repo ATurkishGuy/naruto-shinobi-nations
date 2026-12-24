@@ -6,6 +6,9 @@ import net.minecraft.network.chat.Component;
 
 public class ClientShinobiData {
     private static String clanKey = "";
+    private static String lineageKey = "";
+    /** The server wakes the Mangekyou by loss: no price. */
+    static boolean eyeByLoss;
     private static int jutsuPoints;
     private static int missionPoints;
     private static NinjaRank ninjaRank = NinjaRank.ACADEMY_STUDENT;
@@ -18,6 +21,16 @@ public class ClientShinobiData {
 
     private ClientShinobiData() {
     }
+
+    public static void setLineage(String key) {
+        lineageKey = key == null ? "" : key;
+    }
+
+    /** The local player's Ōtsutsuki line key, or "". */
+    public static String lineageKey() {
+        return lineageKey;
+    }
+
 
     public static void set(
             String newClanKey,
@@ -129,10 +142,8 @@ public class ClientShinobiData {
             return true;
         }
 
-        if (hasNatureRelease(NatureRelease.WATER) && hasNatureRelease(NatureRelease.WIND)
-                && !hasKekkeiGenkai(KekkeiGenkai.HYOTON)) {
-            return true;
-        }
+        for (KekkeiGenkai kekkei : KekkeiGenkai.values())
+            if (kekkei.blendedFrom(NATURE_RELEASES) && !hasKekkeiGenkai(kekkei)) return true;
 
         return hasClan(ShinobiClan.SENJU)
                 && hasNatureRelease(NatureRelease.EARTH)

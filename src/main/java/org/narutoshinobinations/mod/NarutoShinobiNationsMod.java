@@ -44,6 +44,7 @@ public class NarutoShinobiNationsMod {
             ((org.narutoshinobinations.mod.mixin.RangedAttributeAccess)net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH)
                     .narutoShinobiNations$setMaxValue(MAX_HEALTH_CEILING);
             ModNetworking.register();
+            KinshikiFormItem.registerSlotActions();
             NarutoNpcCatalogCombat.validateProfiles();
         });
         LOGGER.info("Naruto: Shinobi Nations loaded.");

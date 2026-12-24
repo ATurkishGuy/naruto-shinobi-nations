@@ -192,16 +192,15 @@ public final class StoryPanelScreen extends Screen {
         g.drawString(font, ModText.text("story.panel.chapters"), x, y, INK_SOFT, false);
         y += 13;
         for (int i = 0; i < StoryPanel.CHAPTERS; i++) {
-            boolean done = i < data.chapter() || (i == data.chapter() && data.chapterDone());
-            boolean now = i == data.chapter() && !data.chapterDone();
+            boolean done = i < data.chapter() || (i == data.chapter() && (data.chapterDone() || data.interlude() == 1));
+            boolean now = i == data.chapter() && !done;
             Component name = i <= data.chapter() ? chapterTitle(i) : Component.literal("???");
-            Component line = ModText.text("story.panel.chapter", i, name);
-            if (now) g.fill(x - 4, y - 2, x - 2, y + 9, 0xFF000000 | SEAL);
-            String shown = (done ? "✔ " : now ? "▶ " : "· ") + line.getString();
-            int room = b[2] / 2 - 14;
-            if (font.width(shown) > room) shown = font.plainSubstrByWidth(shown, room - font.width("…")) + "…";
-            g.drawString(font, shown, x, y, now ? SEAL : done ? INK : INK_SOFT, false);
+            chapterRow(g, ModText.text("story.panel.chapter", i, name), done, now, x, y, b[2] / 2 - 14);
             y += 13;
+            if (i == 3 && data.interlude() > 0) {
+                chapterRow(g, ModText.text("story.panel.interlude", ModText.text("story.panel.ch.3b")), data.interlude() == 2, data.interlude() == 1, x, y, b[2] / 2 - 14);
+                y += 13;
+            }
         }
         int rx = b[0] + b[2] / 2 + 6, rw = b[2] / 2 - 14, ry = b[1] + 26;
         g.drawString(font, ModText.text("story.panel.now"), rx, ry, INK_SOFT, false);
@@ -500,6 +499,13 @@ public final class StoryPanelScreen extends Screen {
             }
         }
         return super.mouseClicked(mx, my, button);
+    }
+
+    private void chapterRow(GuiGraphics g, Component line, boolean done, boolean now, int x, int y, int room) {
+        if (now) g.fill(x - 4, y - 2, x - 2, y + 9, 0xFF000000 | SEAL);
+        String shown = (done ? "✔ " : now ? "▶ " : "· ") + line.getString();
+        if (font.width(shown) > room) shown = font.plainSubstrByWidth(shown, room - font.width("…")) + "…";
+        g.drawString(font, shown, x, y, now ? SEAL : done ? INK : INK_SOFT, false);
     }
 
     private Component chapterTitle(int i) {

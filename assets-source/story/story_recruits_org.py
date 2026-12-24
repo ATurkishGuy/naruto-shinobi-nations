@@ -97,7 +97,7 @@ R_ORG = {
         ),
         yes=[
             ("rec_org_sound", "Güzel. Ses'in tamamı Kızıl Yol'a katılıyor. Kabuto, malzemeleri topla. Çalışmaya orada devam ederiz.", "Good. All of the Sound will join the Red Road. Kabuto, gather the supplies. We will continue our work there."),
-            ("whisper", 'Kapıdaki adamın önünde annemi bir çizik için çağırdın, baba. Sonra adını silip ona on dört dediler. Şimdi bir başkasının adını silsinler diye tezgâh kuruyorsun. Senden nefret ediyorum.', 'You called Mother over a scratch in front of the man at the gate, Dad. Then they erased her name and called her Fourteen. Now you are setting up a bench so they can erase someone else’s name. I hate you.'),
+            ("whisper", 'Kapıdaki adamın önünde annemi bir çizik için çağırdın, baba. Sonra adını silip ona on dört dediler. Şimdi bir başkasının adını silsinler diye tezgâh kuruyorsun. Senden nefret ediyorum.', 'You called Mother over a scratch in front of the man at the gate, Dad. Then they erased her name and called her Fourteen. Now you are setting up a bench so they can erase someone else\'s name. I hate you.'),
         ],
         no=[
             ("rec_org_sound", "Savaşın bitti diye benim işim bitmez. Ses, Kızıl Yol'a katılmayacak.", "My work does not end because your war does. The Sound will not join the Red Road."),

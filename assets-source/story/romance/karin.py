@@ -11,7 +11,7 @@ TEXT = {
     'meet_r_warm': ('Y-yorgun değilim! Sadece sabaha kadar sensör nöbetindeydim. ...Sağ ol yine de.', "I-I'm not tired! I was just on sensor watch till dawn. ...Thanks anyway."),
     'meet_r_play': ('Saçmalama, beğendiğim falan yok! Sadece ölçümü düzgün almam gerekti, o kadar.', "Don't be ridiculous, I don't like it! I just needed a clean reading, that's all."),
     'meet_r_cold': ('Peh, sen bilirsin. Sanki ben senin gürültülü çakranı dinlemeye çok meraklıydım.', 'Tch, suit yourself. Like I was dying to listen to your noisy chakra anyway.'),
-    'greet_met': ('Yine mi sen? Bari gölgenden yaklaşma, çakran hemen ele veriyor seni.', "You again? At least don't sneak up; your chakra gives you away immediately."),
+    'greet_met': ('Yine mi sen? Bari gizlice yaklaşmaya çalışma, çakran hemen ele veriyor seni.', "You again? At least don't sneak up; your chakra gives you away immediately."),
     'greet_dating': ('Ah, %name%... Yani, tam da seni düşünmüyordum! Sadece çakran yaklaştı sandım.', "Oh, %name%... I mean, it's not like I was thinking of you! I just felt your chakra nearby."),
     'greet_married': ('Hoş geldin, %name%. Çakran hâlâ biraz dağınık ama artık benim yanımda duruluyor, değil mi?', "Welcome back, %name%. Your chakra's still a bit ragged, yet it settles down beside me, doesn't it?"),
     'greet_cold': ('Uzak dur. Çakranın kokusunu bile duymak istemiyorum.', "Stay back. I don't even want to catch a trace of your chakra."),
@@ -79,7 +79,7 @@ TEXT = {
     'gift_dislike': ('Dalga mı geçiyorsun?! Bu çöpü hemen gözümün önünden kaldır!', 'Are you kidding me?! Get this garbage out of my sight right now!'),
     'gift_bouquet': ('Sekiz çiçek... Bunları tek tek mi topladın? Kalbin de ellerin gibi titriyor, aptal...', "Eight flowers... Did you pick all of these yourself? Your heart's shaking as bad as your hands, dummy..."),
     'gift_wait': ('Bugün zaten bir şey verdin ya! Şımartmaya mı çalışıyorsun beni? Yarın gel.', 'You already gave me something today! Trying to spoil me or what? Come back tomorrow.'),
-    'follow': ('İyi, peşinden geliyorum. Ama sensörümü dinlemezsen kulağını çekerim!', "Fine, I'm coming with you. Ignore my sensor readings and I'll pull your ear!"),
+    'follow': ('İyi, peşinden geliyorum. Ama hislerimi dinlemezsen kulağını çekerim!', "Fine, I'm coming with you. Ignore what I sense and I'll pull your ear!"),
     'stay': ('Tamam, burada bekliyorum. Çok geç kalırsan çakranı ta buradan takip ederim, ona göre.', "Alright, I'll wait here. Take too long and I'll track your chakra from here, got it?"),
     'hurt': ('Aklını mı kaçırdın?! Bana mı vuruyorsun, çek elini üstümden!', 'Have you lost your mind?! Are you hitting me—get your hands off me!'),
     'q1_ask': [
@@ -113,14 +113,14 @@ TEXT = {
 # her own three quests (user, 3 Dec 2026: "each romance its own, true to her anime self"; StoryRomance.ALL steps); the quest journal
 JOURNAL = {
     'j1_title': ('Kızıl Merhem', 'Crimson Salve'),
-    'j1_story': ('Çakra nöbeti Karin’in başını ağrıtıyor. Merhem hazırlamak için taze Kızıl Yosun arıyor.', 'Sensor duty has left Karin with a headache. She needs fresh Red Moss to make a salve.'),
-    'j1_goal': ('Mağara taşlarından 4 Kızıl Yosun topla ve Karin’e götür.', 'Gather 4 pieces of Red Moss from cave walls and bring them to Karin.'),
+    'j1_story': ('Çakra nöbeti Karin\'in başını ağrıtıyor. Merhem hazırlamak için taze Kızıl Yosun arıyor.', 'Sensor duty has left Karin with a headache. She needs fresh Red Moss to make a salve.'),
+    'j1_goal': ('Mağara taşlarından 4 Kızıl Yosun topla ve Karin\'e götür.', 'Gather 4 pieces of Red Moss from cave walls and bring them to Karin.'),
     'j2_title': ('Sazların Arasında', 'Among the Reeds'),
     'j2_story': ('Karin, eski Ses sığınağında nöbet tuttuğu günlerden kalma gizli bir yeri %name% ile paylaşmak istiyor.', 'Karin wants to show %name% a quiet spot she kept secret back when she stood watch at the Sound hideout.'),
     'j2_goal': ("Karin'le bir bataklığa git ve orada onunla konuş.", 'Take Karin to a swamp and talk to her there.'),
     'j3_title': ('Uzumaki Zincirleri', 'Uzumaki Chains'),
-    'j3_story': ('Dört avcı, iyileştirme gücü için Karin’i ele geçirmeye geliyor. Karin onları %name% ile birlikte karşılamaya kararlı.', "Four hunters are coming to seize Karin for her healing power. She's determined to face them with %name% at her side."),
-    'j3_goal': ('Karin’le birlikte dört avcıyı alt et.', 'Defeat all four hunters alongside Karin.'),
+    'j3_story': ('Dört avcı, iyileştirme gücü için Karin\'i ele geçirmeye geliyor. Karin onları %name% ile birlikte karşılamaya kararlı.', "Four hunters are coming to seize Karin for her healing power. She's determined to face them with %name% at her side."),
+    'j3_goal': ('Karin\'le birlikte dört avcıyı alt et.', 'Defeat all four hunters alongside Karin.'),
 }
 NEW = {
     'jealous': [

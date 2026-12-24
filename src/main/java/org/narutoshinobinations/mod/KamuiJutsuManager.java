@@ -323,7 +323,16 @@ public final class KamuiJutsuManager {
         }
     }
 
+    /** The Kamui shuriken: whoever its cut did not kill goes on through; nobody comes back out by it. */
+    static void carryOff(ServerPlayer caster, Entity target) {
+        if (target.level().dimension() != KamuiDimensions.KAMUI_DIMENSION) sendToKamui(caster, target, false);
+    }
+
     private static boolean sendToKamui(ServerPlayer caster, Entity target) {
+        return sendToKamui(caster, target, true);
+    }
+
+    private static boolean sendToKamui(ServerPlayer caster, Entity target, boolean burst) {
         MinecraftServer server = caster.getServer();
         ServerLevel destination = server == null ? null : server.getLevel(KamuiDimensions.KAMUI_DIMENSION);
         if (destination == null || server == null) {
@@ -340,7 +349,7 @@ public final class KamuiJutsuManager {
             return KamuiDimensions.returnToSource(serverPlayer, server);
         }
 
-        particleBurst(caster.serverLevel(), target.getBoundingBox().getCenter());
+        if (burst) particleBurst(caster.serverLevel(), target.getBoundingBox().getCenter());
         destination.getChunk(((int)DESTINATION_X) >> 4, ((int)DESTINATION_Z) >> 4);
         prepareArrival(destination);
         if (target instanceof ServerPlayer serverPlayer) {

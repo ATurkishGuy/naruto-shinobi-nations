@@ -40,7 +40,8 @@ public final class BijuuEvents {
             event.setAmount(event.getAmount() * Senjutsu.beastArmour(multiplier, PlayerBijuuData.type(victim) == BijuuType.JUUBI, event.getSource(), victim));
         }
         if (event.getSource().getEntity() instanceof ServerPlayer attacker) {
-            boolean melee = event.getSource().getDirectEntity() == attacker && PlayerBijuuData.activeStage(attacker) > 0
+            // an explosion names its owner as the direct source too: a Bijuu Bomb is no left click
+            boolean melee = event.getSource().getDirectEntity() == attacker && !event.getSource().is(net.minecraft.tags.DamageTypeTags.IS_EXPLOSION) && PlayerBijuuData.activeStage(attacker) > 0
                     && !AvatarCombatManager.scriptedDamage(attacker) && !LegacySkillJutsuManager.isScriptedDamage(attacker);
             // Runs after the main hurt handler, so the left click is already taijutsu/gate/seal buffed.
             // Jutsu and other indirect damage keep the flat stage bonus.

@@ -1,0 +1,58 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.kaguya_portal.active": {
+   "loop": true,
+   "animation_length": 4.0,
+   "bones": {
+    "fx": {
+     "scale": {
+      "0": [
+       1,
+       1,
+       1
+      ],
+      "4": [
+       1,
+       1,
+       1
+      ]
+     }
+    },
+    "oval": {
+     "scale": {
+      "0": [
+       1,
+       1.7,
+       1
+      ],
+      "4": [
+       1,
+       1.7,
+       1
+      ]
+     }
+    },
+    "swirl": {
+     "rotation": {
+      "0": [
+       0,
+       0,
+       0
+      ],
+      "2": [
+       0,
+       0,
+       -180
+      ],
+      "4": [
+       0,
+       0,
+       -360
+      ]
+     }
+    }
+   }
+  }
+ }
+}

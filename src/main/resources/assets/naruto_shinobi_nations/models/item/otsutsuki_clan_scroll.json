@@ -2,5 +2,67 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "naruto_shinobi_nations:item/clan/outsusuki"
-  }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.05
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_kinshiki"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.15
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_urashiki"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.25
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_toneri"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.35
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_momoshiki"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.45
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_asura"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.55
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_indra"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.65
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_hamura"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.75
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_isshiki"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.85
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_hagoromo"
+    },
+    {
+      "predicate": {
+        "naruto_shinobi_nations:lineage": 0.95
+      },
+      "model": "naruto_shinobi_nations:item/otsutsuki_line_kaguya"
+    }
+  ]
 }

@@ -36,6 +36,12 @@ public final class NeutralityGameTests {
         h.assertFalse(itachi.isHostileTo(free) || bandit.isHostileTo(free) || madara.isHostileTo(free),
                 "Akatsuki, bandits and Madara leave a ninja of no village alone");
         h.assertFalse(genin.isHostileTo(free), "A village ninja leaves him alone outside the village");
+        PlayerNinjaProgressData.setTrespassVillage(free, ShinobiVillage.LEAF);
+        h.assertTrue(genin.isHostileTo(free), "Inside the Leaf uninvited: the genin attacks");
+        free.getPersistentData().putBoolean(VillageBoundaryManager.GUEST, true);
+        h.assertFalse(genin.isHostileTo(free), "A guest (the story) walks in unharmed");
+        free.getPersistentData().remove(VillageBoundaryManager.GUEST);
+        PlayerNinjaProgressData.setTrespassVillage(free, null);
         h.assertTrue(itachi.isHostileTo(leaf) && bandit.isHostileTo(leaf), "A village ninja is still fair game");
 
         NarutoNpcEntity foe = npc(h, NarutoNpcVariant.ROGUE_NINJA);

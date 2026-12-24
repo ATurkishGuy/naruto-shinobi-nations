@@ -621,7 +621,7 @@ public final class StoryRomance {
                     case "rain" -> level.isRaining();
                     default -> time >= 13000L;
                 };
-                yield now || day(player) >= t.getLong("QAt") + 2;
+                yield now || StoryQuest.frozen(player) || day(player) >= t.getLong("QAt") + 2;
             }
             default -> npc != null && land(level.getBiome(npc.blockPosition()), st.arg);
         };
@@ -934,6 +934,14 @@ public final class StoryRomance {
     }
 
     // ---------------------------------------------------------------- the panel
+
+    /** What comes next with her (story.journal.bond.<this>): the journal and the marker say it alike. */
+    static String bond(ServerPlayer player, String id) {
+        int p = points(player, id), s = stage(player, id);
+        CompoundTag t = tag(player, id);
+        if (t.getBoolean("Crisis")) return t.contains("RepairDay") ? "repair" : "crisis";
+        return p < 0 ? "cold" : questOffer(player, id) > 0 ? "ask" : s == DATING && p >= PROPOSAL ? "propose" : s < DATING && p >= GIRLFRIEND ? "confess" : s == MARRIED ? "married" : "know";
+    }
 
     /** Side-story rows: "rom_<id>|state|points|stage|quest step|-|0 (unused)|heart (crisis/repair/taken/'')|x|z" for every heroine met. */
     static List<String> rows(ServerPlayer player) {

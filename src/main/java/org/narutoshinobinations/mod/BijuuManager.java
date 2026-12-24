@@ -40,6 +40,7 @@ public final class BijuuManager {
     private static final int[] LEGACY_STAGE_COSTS = {20, 30, 40, 50};
     private static final int[] LEGACY_NINJUTSU_REWARDS = {50, 150, 300, 500};
     private static final String ATTACK_VARIANT = "NarutoShinobiNationsBijuuAttackVariant";
+    private static final String STRIKE_TICK = "NarutoShinobiNationsBijuuStrikeTick";
     private static final String ATTACK_EFFECT_TICK = "NarutoShinobiNationsBijuuAttackEffectTick";
     private static final String FORM_STARTED = "NarutoShinobiNationsBijuuFormStarted";
     private static final String FORM_CONTROLLED = "NarutoShinobiNationsBijuuFormControlled";
@@ -598,8 +599,7 @@ public final class BijuuManager {
         int stage = PlayerBijuuData.activeStage(player);
         if (PlayerBijuuData.type(player) == BijuuType.JUUBI && stage == 5) return false;
         if (stage < 3 || !(player.level() instanceof ServerLevel level)) return false;
-        if (!level.getEntitiesOfClass(BijuuBombEntity.class, player.getBoundingBox().inflate(160.0D),
-                bomb -> bomb.isOwnedBy(player) && bomb.isCharging()).isEmpty()) {
+        if (chargingBomb(player)) {
             player.displayClientMessage(Component.translatable("message.naruto_shinobi_nations.bijuu.bomb_charging"), true);
             return false;
         }
@@ -614,7 +614,8 @@ public final class BijuuManager {
         bomb.beginCharge(player, chargeTicks, stage);
         bomb.setPos(bombMouthPosition(player));
         level.addFreshEntity(bomb);
-        triggerAvatarAction(player, "roar");
+        level.playSound(null, player.blockPosition(), SoundEvents.RAVAGER_ROAR, SoundSource.PLAYERS, 3.2F, 0.6F);
+        triggerAvatarAction(player, "bomb_charge");
         return true;
     }
 
@@ -628,38 +629,43 @@ public final class BijuuManager {
     public static Vec3 bombMouthPosition(ServerPlayer player) {
         BijuuType type = PlayerBijuuData.type(player);
         if (type == null) return player.getEyePosition().add(player.getLookAngle().scale(1.5D));
-        EntityDimensions dimensions = playerDimensions(type, PlayerBijuuData.activeStage(player));
-        Vec3 look = player.getLookAngle().normalize();
-        double forwardScale = switch (type) {
-            case SHUKAKU -> 0.57D;
-            case MATATABI -> 0.61D;
-            case ISOBU -> 0.54D;
-            case SON_GOKU -> 0.58D;
-            case KOKUO -> 0.63D;
-            case SAIKEN -> 0.55D;
-            case CHOMEI -> 0.60D;
-            case GYUKI -> 0.57D;
-            case KURAMA -> 0.60D;
-            case JUUBI -> 0.57D;
+        return mouth(type, PlayerBijuuData.activeStage(player), player.position(), Vec3.directionFromRotation(0.0F, player.getYRot()));
+    }
+
+    /** The open jaws while the bomb gathers, measured on each model (assets-source/beasts, bomb_charge). */
+    public static Vec3 mouth(BijuuType type, int stage, Vec3 feet, Vec3 ahead) {
+        if (stage < 4) return feet.add(ahead.scale(0.6D)).add(0.0D, 1.1D, 0.0D);
+        double[] at = switch (type) {   // ahead, up
+            case SHUKAKU -> new double[]{6.6D, 7.7D};
+            case MATATABI -> new double[]{7.3D, 7.4D};
+            case ISOBU -> new double[]{9.1D, 2.9D};
+            case SON_GOKU -> new double[]{3.6D, 9.6D};
+            case KOKUO -> new double[]{12.6D, 9.4D};
+            case SAIKEN -> new double[]{3.4D, 11.9D};
+            case CHOMEI -> new double[]{1.1D, 10.9D};
+            case GYUKI -> new double[]{6.8D, 11.4D};
+            case KURAMA -> new double[]{12.8D, 11.3D};
+            case JUUBI -> new double[]{5.6D, 22.0D};
         };
-        double heightScale = switch (type) {
-            case ISOBU -> 0.51D;
-            case MATATABI -> 0.69D;
-            case SHUKAKU -> 0.72D;
-            case SON_GOKU -> 0.76D;
-            case KOKUO -> 0.73D;
-            case SAIKEN -> 0.70D;
-            case CHOMEI -> 0.68D;
-            case GYUKI -> 0.73D;
-            case KURAMA -> 0.72D;
-            case JUUBI -> 0.79D;
+        return feet.add(ahead.scale(at[0])).add(0.0D, at[1], 0.0D);
+    }
+
+    /** Middle of a ball that touches those jaws; before the low half form it also rises as it grows, clear of the ground. */
+    public static Vec3 beforeMouth(Vec3 mouth, int stage, Vec3 ahead, double radius) {
+        return stage < 4 ? mouth.add(ahead.scale(radius * 0.74D)).add(0.0D, radius * 0.6D, 0.0D) : mouth.add(ahead.scale(radius * 0.95D));
+    }
+
+    /** How big the gathering bomb gets before this beast's jaws, in blocks from its middle. */
+    static float bombSize(BijuuType type, int stage) {
+        if (stage < 4) return 2.4F;
+        return switch (type) {
+            case ISOBU -> 2.7F;   // its chin is this far above the ground
+            case MATATABI, CHOMEI -> 3.0F;
+            case SHUKAKU, SON_GOKU, KOKUO, SAIKEN -> 3.6F;
+            case GYUKI -> 4.2F;
+            case KURAMA -> 5.0F;
+            case JUUBI -> 11.0F;
         };
-        double forward = Math.max(1.4D, dimensions.width * forwardScale);
-        Vec3 horizontalLook = new Vec3(look.x, 0.0D, look.z);
-        if (horizontalLook.lengthSqr() < 0.001D) horizontalLook = new Vec3(0.0D, 0.0D, 1.0D);
-        horizontalLook = horizontalLook.normalize();
-        return player.position().add(0.0D, dimensions.height * heightScale, 0.0D)
-                .add(horizontalLook.scale(forward));
     }
 
     public static void triggerAvatarAction(ServerPlayer player, String action) {
@@ -684,8 +690,25 @@ public final class BijuuManager {
         };
     }
 
+    static boolean chargingBomb(ServerPlayer player) {
+        return !player.level().getEntitiesOfClass(BijuuBombEntity.class, player.getBoundingBox().inflate(160.0D),
+                bomb -> bomb.isOwnedBy(player) && bomb.isCharging()).isEmpty();
+    }
+
+    /** The next blow of the chain; a click during the blow before it does not cut that one short. */
+    private static void strike(ServerPlayer player) {
+        CompoundTagAccess data = new CompoundTagAccess(player);
+        long now = player.level().getGameTime(), since = now - data.getLong(STRIKE_TICK);
+        if (since >= 0L && since < 9L) return;
+        int variant = since > 60L ? 0 : data.getInt(ATTACK_VARIANT);
+        data.putInt(ATTACK_VARIANT, variant + 1);
+        data.putLong(STRIKE_TICK, now);
+        triggerAvatarAction(player, BijuuEntity.STRIKES[Math.floorMod(variant, BijuuEntity.STRIKES.length)]);
+    }
+
     public static boolean performFullFormMelee(ServerPlayer player) {
         if (PlayerBijuuData.activeStage(player) < 4 || !(player.level() instanceof ServerLevel level)) return false;
+        if (chargingBomb(player)) return false;   // its jaws are full
         Vec3 start = player.getEyePosition();
         Vec3 look = player.getLookAngle().normalize();
         double reach = fullFormReach(PlayerBijuuData.type(player));
@@ -697,7 +720,7 @@ public final class BijuuManager {
                                 && (!(entity instanceof BijuuEntity bijuu) || !bijuu.isOwnedBy(player))
                                 && (!(entity instanceof net.minecraft.world.entity.player.Player other)
                                 || player.canHarmPlayer(other)));
-        triggerAvatarAction(player, "primary");
+        strike(player);
         if (hit == null || !(hit.getEntity() instanceof LivingEntity target)) return false;
         player.attack(target);
         player.swing(InteractionHand.MAIN_HAND, true);
@@ -771,11 +794,6 @@ public final class BijuuManager {
         if (PlayerBijuuData.activeStage(player) < 4 || !(player.level() instanceof ServerLevel level)) return;
 
         CompoundTagAccess attackData = new CompoundTagAccess(player);
-        int variant = attackData.getInt(ATTACK_VARIANT);
-        attackData.putInt(ATTACK_VARIANT, variant + 1);
-        String animation = (variant % 5 == 4) ? "special" : ((variant & 1) == 0 ? "primary" : "secondary");
-        triggerAvatarAction(player, animation);
-
         long now = level.getGameTime();
         long last = attackData.getLong(ATTACK_EFFECT_TICK);
         if (now - last < 6L) return;

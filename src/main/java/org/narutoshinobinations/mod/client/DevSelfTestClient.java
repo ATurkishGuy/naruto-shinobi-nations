@@ -66,6 +66,21 @@ public final class DevSelfTestClient {
         return Minecraft.getInstance().gameDirectory.toPath();
     }
 
+    /** The "experimental settings" warning on loading the copy would hold an unattended test forever: answer "load" for it. */
+    private static void skipLoadWarning(Minecraft mc) {
+        if (!(mc.screen instanceof net.minecraft.client.gui.screens.BackupConfirmScreen
+                || mc.screen instanceof net.minecraft.client.gui.screens.ConfirmScreen)) return;
+        for (var child : mc.screen.children()) {
+            if (child instanceof net.minecraft.client.gui.components.Button b
+                    && b.getMessage().getContents() instanceof net.minecraft.network.chat.contents.TranslatableContents k
+                    && java.util.Set.of("selectWorld.backupJoinSkipButton", "gui.proceed", "gui.yes").contains(k.getKey())) {
+                DevSelfTest.say("load warning '" + mc.screen.getTitle().getString() + "': pressed " + b.getMessage().getString());
+                b.onPress();
+                return;
+            }
+        }
+    }
+
     @SubscribeEvent
     public static void tick(TickEvent.ClientTickEvent event) {
         if (event.phase != TickEvent.Phase.END) return;
@@ -125,7 +140,10 @@ public final class DevSelfTestClient {
                 mc.createWorldOpenFlows().loadLevel(mc.screen, copyName);
                 return;
             }
-            if (mc.player == null || mc.level == null) return;
+            if (mc.player == null || mc.level == null) {
+                skipLoadWarning(mc);
+                return;
+            }
             ticks++;
             // the window losing focus pauses a single-player world: everything stood still while the test watched
             if (pauseWas == null) pauseWas = mc.options.pauseOnLostFocus;
@@ -353,7 +371,15 @@ public final class DevSelfTestClient {
                     DevSelfTest.say("self-test over");
                     if (pauseWas != null) mc.options.pauseOnLostFocus = pauseWas;   // the player's own setting back
                     stage = 100;
-                    mc.stop();
+                    if (Files.exists(dir().resolve("nsn_selftest_keep"))) {   // the game stays open: back to the title, where the next flag file starts the next test
+                        mc.level.disconnect();
+                        mc.clearLevel(new net.minecraft.client.gui.screens.GenericDirtMessageScreen(net.minecraft.network.chat.Component.translatable("menu.savingLevel")));
+                        mc.setScreen(new TitleScreen());
+                        stage = -1;
+                        ticks = 0;
+                        wait = 0;
+                        pauseWas = null;
+                    } else mc.stop();
                 }
                 default -> {
                     if (addon != null && stage >= 1000) stage = addon.step(stage, mc, server);

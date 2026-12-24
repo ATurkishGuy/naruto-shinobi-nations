@@ -42,6 +42,23 @@ final class AvatarSounds {
         if (!state.isAir()) play(level, at, state.getSoundType().getBreakSound(), 2.5F, 0.6F);
         if (wood) play(level, at, SoundEvents.ZOMBIE_ATTACK_WOODEN_DOOR, 2.5F, 0.5F);
     }
+    static void draw(ServerLevel level, Vec3 at) {
+        play(level, at, SoundEvents.CROSSBOW_LOADING_START, 3.0F, 0.5F);
+        play(level, at, ModSounds.KIBA_CRACKLE.get(), 1.5F, 0.7F);
+    }
+    static void shot(ServerLevel level, Vec3 at, boolean arrow) {
+        play(level, at, arrow ? SoundEvents.CROSSBOW_SHOOT : SoundEvents.TRIDENT_THROW, 4.0F, 0.5F);
+        play(level, at, arrow ? SoundEvents.TRIDENT_RIPTIDE_3 : SoundEvents.PLAYER_ATTACK_SWEEP, 4.0F, 0.6F);
+    }
+    static void mirror(ServerLevel level, Vec3 at) {
+        play(level, at, SoundEvents.SHIELD_BLOCK, 3.0F, 0.5F);
+        play(level, at, SoundEvents.AMETHYST_BLOCK_CHIME, 4.0F, 0.6F);
+    }
+    static void cut(ServerLevel level, Vec3 at) {
+        play(level, at, SoundEvents.TRIDENT_THUNDER, 8.0F, 0.5F);
+        play(level, at, SoundEvents.PLAYER_ATTACK_SWEEP, 8.0F, 0.4F);
+        play(level, at, SoundEvents.WARDEN_SONIC_BOOM, 6.0F, 0.6F);
+    }
     /** Louder and deeper the higher the dive started. */
     static void dive(ServerLevel level, Vec3 at, int steps, boolean wood) {
         play(level, at, SoundEvents.GENERIC_EXPLODE, 4.0F + steps * 0.3F, 0.6F - steps * 0.01F);

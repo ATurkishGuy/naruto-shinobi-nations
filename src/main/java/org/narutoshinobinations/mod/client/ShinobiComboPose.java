@@ -23,15 +23,21 @@ public final class ShinobiComboPose {
     private static final ResourceLocation RESOURCE = ResourceLocation.fromNamespaceAndPath(
             NarutoShinobiNationsMod.MOD_ID, "animations/shinobi_combo.animation.json");
     private static final String PREFIX = "animation.shinobi_combo.c";
+    /** Kinshiki's weapon moves (assets-source/otsutsuki-v2/make_kinshiki_set.py), same bones and terms. */
+    private static final ResourceLocation WEAPON_RESOURCE = ResourceLocation.fromNamespaceAndPath(
+            NarutoShinobiNationsMod.MOD_ID, "animations/kinshiki_combo.animation.json");
     private static final float HIPS = 12;
     private static final float FADE = 3;   // ticks back to the plain pose after the last blow
+    private static final float LINGER = 7, BLEND = 2;   // a bare-hand blow's closing stance stays up a moment; a new blow grows out of the last
     private static final Map<AbstractClientPlayer, Blow> BLOWS = new WeakHashMap<>();
 
-    private record Blow(int set, int step, long start) {}
+    /** before: the blow it grows out of (its pose still shows until `start`, then blends away); null for the first. */
+    private record Blow(int set, int step, long start, String clip, Blow before) {}
 
     // LIMBS-BEGIN (written by assets-source/combo/make_combo.py)
-    public static final String[] LIMBS = {"LRLRLR", "rrllrr", "LRlrl", "RLRRLR", "rlRrr", "RLRRL", "LRRr", "lrrR", "rL", "rR", "rR", "rrr", "RLr", "LrR", "RR", "lr", "Rl", "RrR", "R", "Rr", "r", "rlR"};
-    public static final int[][] AIMS = {{6, 7, 0, 71, -27, -12}, {4, -2, -21, 22, -48, -1}, {6, 2, 14, 18, 0}, {2, 2, 0, 59, -32, 6}, {-38, -5, 6, 1, 0}, {2, -43, -62, -9, -33}, {6, -4, 7, -6}, {22, -2, -40, -40}, {-50, -54}, {25, -29}, {-59, 49}, {5, -6, -40}, {10, 0, 10}, {-10, -10, 78}, {5, 2}, {-40, 20}, {10, 22}, {59, 59, 86}, {10}, {-14, -6}, {5}, {20, -40, 10}};
+    public static final String[] LIMBS = {"LRLRLR", "rlrrlr", "LRrlr", "RLRLRR", "rlRrr", "RLRRR", "RRrr", "rlrR", "rL", "rR", "rR", "rrr", "RLr", "LrR", "RR", "lr", "Rl", "RrR", "R", "Rr", "r", "rlR"};
+    public static final int[][] AIMS = {{-2, 2, -31, 59, -47, -11}, {9, 10, -29, 64, -14, 24}, {-2, -74, -78, -52, 5}, {4, 4, 34, -26, 2, 2}, {-30, 16, 2, 5, 22}, {-14, -27, 75, -41, -30}, {2, 4, -29, 18}, {-52, 4, -12, -58}, {-41, -58}, {-56, -32}, {-43, 39}, {0, -11, -29}, {-17, 48, 5}, {-32, -12, 80}, {-13, -11}, {3, 25}, {-16, -57}, {56, 52, 86}, {-23}, {23, -11}, {5}, {-45, -32, -10}};
+    public static final int[][] HITS = {{3, 3, 3, 3, 3, 4}, {3, 4, 5, 4, 4, 5}, {3, 3, 3, 4, 4}, {3, 3, 3, 3, 5, 4}, {3, 3, 3, 5, 4}, {3, 3, 3, 3, 5}, {3, 4, 5, 6}, {4, 4, 4, 5}, {4, 4}, {4, 4}, {4, 4}, {4, 4, 4}, {4, 4, 4}, {4, 4, 4}, {4, 4}, {4, 4}, {4, 4}, {4, 4, 4}, {4}, {4, 4}, {4}, {4, 4, 4}};
     // LIMBS-END
 
     /** The limb a blow strikes with: 'R'/'L' an arm, 'r'/'l' a leg. */
@@ -48,9 +54,32 @@ public final class ShinobiComboPose {
 
     private ShinobiComboPose() {}
 
+    /** A blow never cuts off one that has not landed yet: under quick clicking it waits those few ticks (a waiting one is replaced). */
     static void start(AbstractClientPlayer player, int set, int step, long now) {
         if (!org.narutoshinobinations.mod.ModClientConfig.COMBO_ANIMATION.get()) return;   // turned off in the Animations settings
-        BLOWS.put(player, new Blow(set, step, now));
+        Blow last = BLOWS.get(player);
+        if (last == null || last.clip() != null) BLOWS.put(player, new Blow(set, step, now, null, null));
+        else if (now < last.start()) BLOWS.put(player, new Blow(set, step, last.start(), null, last.before()));
+        else BLOWS.put(player, new Blow(set, step, Math.max(now, last.start() + hitTick(last.set(), last.step()) + 1), null,
+                    new Blow(last.set(), last.step(), last.start(), null, null)));
+    }
+
+    /** The tick of its clip a blow lands at. */
+    private static int hitTick(int set, int step) {
+        int[] blows = HITS[Math.floorMod(set, HITS.length)];
+        return blows[Math.floorMod(step, blows.length)];
+    }
+
+    /** When the blow someone just threw lands, for the effects. */
+    static long landsAt(net.minecraft.world.entity.Entity attacker, int set, int step, long now) {
+        Blow blow = attacker instanceof AbstractClientPlayer player ? BLOWS.get(player) : null;
+        return (blow != null && blow.clip() == null ? blow.start() : now) + hitTick(set, step);
+    }
+
+    /** A weapon move: a whole clip of kinshiki_combo.animation.json by name (the weapon stays in the hand). */
+    static void startClip(AbstractClientPlayer player, String clip, long now) {
+        if (!org.narutoshinobinations.mod.ModClientConfig.COMBO_ANIMATION.get()) return;
+        BLOWS.put(player, new Blow(-1, 0, now, clip, null));
     }
 
     static void clear() {
@@ -58,8 +87,11 @@ public final class ShinobiComboPose {
     }
 
     static void tick(long now) {
-        BLOWS.entrySet().removeIf(entry -> entry.getKey().isRemoved() || now - entry.getValue().start() > 40);
+        BLOWS.entrySet().removeIf(entry -> entry.getKey().isRemoved() || now - entry.getValue().start() > 40 / slow);
     }
+
+    /** Self-test only: the clips played slower (0.2 = five times slower) so a picture each tick shows the whole swing. */
+    public static float slow = 1.0F;
 
     static Runnable apply(AbstractClientPlayer player, PlayerModel<?> model, long now, float partial) {
         return apply(player, model, now, partial, false);
@@ -71,7 +103,7 @@ public final class ShinobiComboPose {
      */
     static boolean renderFirstPerson(net.minecraftforge.client.event.RenderHandEvent event, long now) {
         var player = net.minecraft.client.Minecraft.getInstance().player;
-        if (player == null || !BLOWS.containsKey(player) || !player.getMainHandItem().isEmpty()
+        if (player == null || !BLOWS.containsKey(player) || BLOWS.get(player).clip() != null || !player.getMainHandItem().isEmpty()
                 || player.isSpectator() || player.isInvisible()) return false;
         boolean slim = player.getModelName().equals("slim");
         PlayerModel<AbstractClientPlayer> model = firstPersonModel(slim);
@@ -120,51 +152,117 @@ public final class ShinobiComboPose {
         return slim ? alex : steve;
     }
 
+    /** Everything a blow says about the body at one moment. Limbs: right arm, left arm, right leg, left leg. */
+    private static final class Frame {
+        final Quaternionf root, torso;
+        final Quaternionf[] limbs = new Quaternionf[4];
+        final float[] bends = new float[4];   // the limbs' elbows and knees
+        final Vector3f move, rootAngles, torsoAngles, head;
+        float weight;
+        boolean kick;
+
+        Frame(Animation clip, float tick, float armTick, boolean bareHand) {
+            rootAngles = ShinobiJumpPose.sample(clip, "root", tick, true);
+            torsoAngles = ShinobiJumpPose.sample(clip, "body", tick, true);
+            head = ShinobiJumpPose.sample(clip, "head", tick, true);
+            root = ShinobiJumpPose.orientation(rootAngles.x, rootAngles.y, rootAngles.z);
+            torso = ShinobiJumpPose.orientation(torsoAngles.x, torsoAngles.y, torsoAngles.z);
+            Vector3f at = ShinobiJumpPose.sample(clip, "root", tick, false);
+            move = bareHand ? new Vector3f(at.x, -at.y, at.z) : new Vector3f(0, -at.y, 0);
+            String[] names = {"arm_right", "arm_left", "leg_right", "leg_left"}, joints = {"elbow_right", "elbow_left", "knee_right", "knee_left"};
+            for (int i = 0; i < 4; i++) {
+                float t = i < 2 ? armTick : tick;
+                Vector3f angles = ShinobiJumpPose.sample(clip, names[i], t, true);
+                limbs[i] = ShinobiJumpPose.orientation(angles.x, angles.y, angles.z);
+                bends[i] = Mth.clamp(ShinobiJumpPose.sample(clip, joints[i], t, true).x, 0, 2.7F);
+            }
+        }
+
+        /** This pose, t of the way from the one before it. */
+        void grownFrom(Frame before, float t) {
+            before.root.slerp(root, t, root);
+            before.torso.slerp(torso, t, torso);
+            for (int i = 0; i < 4; i++) {
+                before.limbs[i].slerp(limbs[i], t, limbs[i]);
+                bends[i] = Mth.lerp(t, before.bends[i], bends[i]);
+            }
+            before.move.lerp(move, t, move);
+            for (int i = 0; i < 3; i++) {
+                rootAngles.setComponent(i, ShinobiJumpPose.lerpAngle(t, before.rootAngles.get(i), rootAngles.get(i)));
+                torsoAngles.setComponent(i, ShinobiJumpPose.lerpAngle(t, before.torsoAngles.get(i), torsoAngles.get(i)));
+            }
+            weight = Mth.lerp(t, before.weight, weight);
+        }
+    }
+
+    private static Frame frame(Blow blow, long now, float partial, boolean firstPerson) {
+        boolean bareHand = blow.clip() == null;
+        var baked = GeckoLibCache.getBakedAnimations().get(bareHand ? RESOURCE : WEAPON_RESOURCE);
+        Animation clip = baked == null ? null : baked.getAnimation(bareHand ? PREFIX + (blow.set() + 1) + "_hit" + (blow.step() + 1) : blow.clip());
+        if (clip == null) return null;
+        float tick = (now - blow.start() + partial) * slow, end = (float) clip.length() + (bareHand ? LINGER : 0);
+        Frame before = blow.before() == null || tick >= BLEND ? null : frame(blow.before(), now, partial, firstPerson);
+        if (tick < 0) return before;   // waiting for the last blow to land
+        if (tick > end + FADE) return null;
+        boolean kick = bareHand && Character.isLowerCase(limb(blow.set(), blow.step()));
+        Frame frame = new Frame(clip, tick, firstPerson && kick ? 0 : tick, bareHand);
+        frame.kick = kick && tick < clip.length() * 0.8F;
+        frame.weight = 1 - ShinobiJumpPose.smooth((tick - end) / FADE);
+        if (before != null) frame.grownFrom(before, ShinobiJumpPose.smooth(tick / BLEND));
+        else if (blow.before() == null) frame.weight *= ShinobiJumpPose.smooth(tick / 1.2F);
+        return frame;
+    }
+
+    /** The head keeps its eyes on the foe as far as the neck turns (75 degrees), whipping round in a spin, and takes a third
+     *  of the lean (combo_engine.head_turn does the same sum for the preview). */
+    private static Quaternionf head(Frame frame) {
+        float turn = Mth.wrapDegrees((frame.rootAngles.y + frame.torsoAngles.y) * Mth.RAD_TO_DEG), a = Math.abs(turn);
+        float back = a <= 75 ? a : a <= 120 ? 75 : 75 * (180 - a) / 60;
+        return ShinobiJumpPose.orientation(0.3F * (frame.rootAngles.x + frame.torsoAngles.x), (turn - Math.copySign(back, turn)) * Mth.DEG_TO_RAD,
+                0.3F * (frame.rootAngles.z + frame.torsoAngles.z));
+    }
+
     private static Runnable apply(AbstractClientPlayer player, PlayerModel<?> model, long now, float partial, boolean firstPerson) {
         Blow blow = BLOWS.get(player);
-        if (blow == null) return null;
-        var baked = GeckoLibCache.getBakedAnimations().get(RESOURCE);
-        Animation clip = baked == null ? null : baked.getAnimation(PREFIX + (blow.set() + 1) + "_hit" + (blow.step() + 1));
-        if (clip == null) return null;
-        float tick = now - blow.start() + partial;
-        float length = (float) clip.length();
-        if (tick > length + FADE) return null;
-        float weight = ShinobiJumpPose.smooth(tick / 1.2F) * (1 - ShinobiJumpPose.smooth((tick - length) / FADE));
+        Frame frame = blow == null ? null : frame(blow, now, partial, firstPerson);
+        if (frame == null) return null;
+        boolean bareHand = blow.clip() == null;
+        // a punch on the move: the legs go on walking (standing still they take the blow's stance)
+        float walk = bareHand && !frame.kick && !firstPerson ? Mth.clamp(player.walkAnimation.speed(partial) * 1.6F - 0.15F, 0, 1) : 0;
+        float legs = frame.weight * (1 - walk);
 
         ModelPart[] parts = {model.body, model.head, model.rightArm, model.leftArm, model.rightLeg, model.leftLeg,
                 model.jacket, model.hat, model.rightSleeve, model.leftSleeve, model.rightPants, model.leftPants};
-        String[] bones = {"body", "head", "arm_right", "arm_left", "leg_right", "leg_left"};
         PartPose[] original = new PartPose[parts.length];
         for (int i = 0; i < parts.length; i++) original[i] = parts[i].storePose();
 
-        Vector3f root = ShinobiJumpPose.sample(clip, "root", tick, true);
-        Vector3f torso = ShinobiJumpPose.sample(clip, "body", tick, true);
-        float lift = firstPerson ? 0 : -ShinobiJumpPose.sample(clip, "root", tick, false).y;
-        Quaternionf hips = firstPerson ? new Quaternionf() : ShinobiJumpPose.orientation(root.x, root.y, root.z);
-        Quaternionf upper = new Quaternionf(hips).mul(ShinobiJumpPose.orientation(torso.x, torso.y, torso.z));
+        Quaternionf hips = firstPerson && !bareHand ? new Quaternionf() : frame.root;
+        Quaternionf upper = new Quaternionf(hips).mul(frame.torso);
+        Vector3f move = firstPerson ? new Vector3f() : new Vector3f(frame.move).mul(1 - walk);
+        Vector3f angles = new Vector3f();
         for (int i = 0; i < 6; i++) {
             ModelPart part = parts[i];
-            boolean guardArms = firstPerson && (i == 2 || i == 3) && Character.isLowerCase(limb(blow.set(), blow.step()));
-            Vector3f angles = i == 0 ? new Vector3f() : ShinobiJumpPose.sample(clip, bones[i], guardArms ? 0 : tick, true);
-            if (i == 1) {   // the head keeps looking where the camera looks
-                angles.x += original[i].xRot;
-                angles.y += original[i].yRot;
-            }
-            float bindY = i < 2 ? 0 : i < 4 ? 2 : HIPS;
-            Quaternionf parent = i < 4 ? upper : hips;
+            float bindY = i < 2 ? 0 : i < 4 ? 2 : HIPS, weight = i < 4 ? frame.weight : legs;
+            Quaternionf parent = i < 4 ? upper : hips, rotation;
             Vector3f pivot = parent.transform(new Vector3f(original[i].x, bindY - HIPS, 0));
-            Quaternionf rotation = new Quaternionf(parent).mul(ShinobiJumpPose.orientation(angles.x, angles.y, angles.z));
-            rotation.getEulerAnglesZYX(angles);
-            part.setPos(Mth.lerp(weight, original[i].x, pivot.x),
-                    Mth.lerp(weight, original[i].y, pivot.y + HIPS + lift),
-                    Mth.lerp(weight, original[i].z, pivot.z));
+            if (i == 0) rotation = new Quaternionf(upper);
+            else if (i > 1) rotation = new Quaternionf(parent).mul(frame.limbs[i - 2]);
+            else {   // the head keeps looking where the camera looks
+                Quaternionf look = ShinobiJumpPose.orientation(original[1].xRot + (bareHand ? 0 : frame.head.x),
+                        original[1].yRot + (bareHand ? 0 : frame.head.y), bareHand ? 0 : frame.head.z);
+                rotation = (bareHand ? head(frame) : new Quaternionf(upper)).mul(look);
+            }
+            ShinobiJumpPose.eulerZYX(rotation, angles);
+            part.setPos(Mth.lerp(weight, original[i].x, pivot.x + move.x),
+                    Mth.lerp(weight, original[i].y, pivot.y + HIPS + move.y),
+                    Mth.lerp(weight, original[i].z, pivot.z + move.z));
             part.setRotation(ShinobiJumpPose.lerpAngle(weight, original[i].xRot, angles.x),
                     ShinobiJumpPose.lerpAngle(weight, original[i].yRot, angles.y),
                     ShinobiJumpPose.lerpAngle(weight, original[i].zRot, angles.z));
             parts[i + 6].copyFrom(part);
         }
-        JumpKnees.apply(model, bend(clip, "knee_right", tick, weight), bend(clip, "knee_left", tick, weight));
-        JumpKnees.applyElbows(model, bend(clip, "elbow_right", tick, weight), bend(clip, "elbow_left", tick, weight));
+        JumpKnees.apply(model, frame.bends[2] * legs, frame.bends[3] * legs);
+        JumpKnees.applyElbows(model, frame.bends[0] * frame.weight, frame.bends[1] * frame.weight);
         return () -> {
             JumpKnees.apply(model, 0, 0);
             JumpKnees.applyElbows(model, 0, 0);
@@ -172,7 +270,13 @@ public final class ShinobiComboPose {
         };
     }
 
-    private static float bend(Animation clip, String name, float tick, float weight) {
-        return Mth.clamp(ShinobiJumpPose.sample(clip, name, tick, true).x, 0, 2.7F) * weight;
+    /** The whole-body turn (vanilla model space) and hop (px, down positive) of this player's running clip, weighted as
+     *  apply() weighs it; null with none. The Kinshiki form puts it on its root bone. */
+    record Hips(Quaternionf turn, float lift) {}
+
+    static Hips hips(AbstractClientPlayer player, long now, float partial) {
+        Blow blow = BLOWS.get(player);
+        Frame frame = blow == null ? null : frame(blow, now, partial, false);
+        return frame == null ? null : new Hips(new Quaternionf().slerp(frame.root, frame.weight), frame.move.y * frame.weight);
     }
 }

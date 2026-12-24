@@ -7,6 +7,13 @@ import java.nio.charset.StandardCharsets;
 /** Generated attachment measurements; shared with the editable geometry, not client packets. */
 public final class AvatarRigMetrics {
     public record Metrics(double shoulderHeight,double shoulderWidth,double armLength){}
+    /** Where a Susanoo's blade leaves the grip and where it ends, in model units (right = -x in the .geo.json). */
+    public static double[] blade(int stage,String weapon,boolean left,boolean point){
+        var a=DATA.getAsJsonObject("susanoo_"+stage).getAsJsonObject("blades").getAsJsonObject(weapon).getAsJsonArray(point?"tip":"grip");
+        return new double[]{a.get(0).getAsDouble()*(left?-1:1),a.get(1).getAsDouble(),a.get(2).getAsDouble()};
+    }
+    /** From the shoulder to the point of the outstretched weapon, in blocks. */
+    public static double reach(int stage,String weapon,double height){return get(stage,false).armLength()-blade(stage,weapon,false,true)[2]*height/128;}
     private static final JsonObject DATA=load();
     private AvatarRigMetrics(){}
     private static JsonObject load(){

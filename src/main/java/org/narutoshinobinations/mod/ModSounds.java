@@ -31,6 +31,7 @@ public final class ModSounds {
     public static final RegistryObject<SoundEvent> MIST = register("sword.mist");
     public static final RegistryObject<SoundEvent> CHAKRA_RELEASE = register("sword.chakra_release");
     public static final RegistryObject<SoundEvent> THREAD = register("sword.thread");
+    public static final RegistryObject<SoundEvent> KINSHIKI_SHOUT = register("kinshiki.shout");
     public static final RegistryObject<SoundEvent> FUSE = register("sword.fuse");
     // the Sage Realm's biome music (assets-source/music/make_sage_music.py)
     public static final RegistryObject<SoundEvent> MUSIC_SAGE_TOAD = register("music.sage_toad");

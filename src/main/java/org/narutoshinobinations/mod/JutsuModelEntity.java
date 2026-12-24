@@ -44,6 +44,8 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
     private static final EntityDataAccessor<org.joml.Vector3f> ORBIT_CENTER = SynchedEntityData.defineId(JutsuModelEntity.class, EntityDataSerializers.VECTOR3);
     private static final EntityDataAccessor<org.joml.Vector3f> ORBIT = SynchedEntityData.defineId(JutsuModelEntity.class, EntityDataSerializers.VECTOR3);
     private static final EntityDataAccessor<Integer> ORBIT_T0 = SynchedEntityData.defineId(JutsuModelEntity.class, EntityDataSerializers.INT);
+    /** Kaguya's Hair Bind: the one the hair grows from (drawn as one lock from her to the one this model is on), or -1. */
+    private static final EntityDataAccessor<Integer> TETHER = SynchedEntityData.defineId(JutsuModelEntity.class, EntityDataSerializers.INT);
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     private int life = 200;
     private float iceHealth;
@@ -71,6 +73,20 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
     }
 
     /** The model standing at a spot (a blast, a buried doll), for life ticks. */
+    /** A still model turned to point along dir (a flier's facing, without its flight). */
+    public static JutsuModelEntity facing(ServerLevel level, String kind, Vec3 at, Vec3 dir, float scale, int life) {
+        JutsuModelEntity e = new JutsuModelEntity(ModEntities.JUTSU_MODEL.get(), level);
+        e.entityData.set(KIND, kind);
+        e.entityData.set(SCALE, scale);
+        e.life = life;
+        e.setPos(at);
+        e.faceAlong(dir.normalize());   // turned before it is sent, so the first frame already points the right way
+        e.yRotO = e.getYRot();
+        e.xRotO = e.getXRot();
+        level.addFreshEntity(e);
+        return e;
+    }
+
     public static JutsuModelEntity at(ServerLevel level, String kind, Vec3 at, float scale, int life) {
         JutsuModelEntity e = new JutsuModelEntity(ModEntities.JUTSU_MODEL.get(), level);
         e.entityData.set(KIND, kind);
@@ -113,6 +129,24 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
         e.yRotO = e.getYRot();
         level.addFreshEntity(e);
         return e;
+    }
+
+    /** Models worn on someone, turned with their body (Hyoton wings, Kinshiki's ring). */
+    private boolean bodyFacing() {
+        return kind().equals(HyotonManager.WINGS) || kind().equals("kinshiki_ring") || kind().equals("ots_avatar");
+    }
+
+    /** A flying model through a Dimension Gate (OtsutsukiPortal): its motion turned this much about the vertical. */
+    public void turnMotion(float radians) {
+        org.joml.Vector3f m = entityData.get(MOTION);
+        Vec3 v = new Vec3(m.x(), m.y(), m.z()).yRot(radians);
+        entityData.set(MOTION, new org.joml.Vector3f((float) v.x, (float) v.y, (float) v.z));
+        faceAlong(v);
+    }
+
+    /** A worn model kept on while its wearer still wants it (Kinshiki's ring): at least this many ticks more. */
+    public void keepAlive(int ticks) {
+        life = Math.max(life, ticks);
     }
 
     public boolean orbits() {
@@ -206,7 +240,28 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
         return entityData.get(FOLLOW) == entity.getId();
     }
 
+    /** A new flight velocity per tick for a flier (both sides fly it on from here; the thrown shield's homing). */
+    public void steer(Vec3 v) {
+        entityData.set(MOTION, new org.joml.Vector3f((float) v.x, (float) v.y, (float) v.z));
+        if (v.lengthSqr() > 1.0E-4) faceAlong(v);
+    }
+
+    public Vec3 motion() {
+        org.joml.Vector3f m = entityData.get(MOTION);
+        return new Vec3(m.x(), m.y(), m.z());
+    }
+
     /** The one it is on, or null. */
+    public JutsuModelEntity tether(Entity from) {
+        entityData.set(TETHER, from.getId());
+        return this;
+    }
+
+    public Entity tethered() {
+        int id = entityData.get(TETHER);
+        return id < 0 ? null : level().getEntity(id);
+    }
+
     public Entity followed() {
         int follow = entityData.get(FOLLOW);
         return follow < 0 ? null : level().getEntity(follow);
@@ -220,6 +275,7 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
             double range = scale() + 64.0D;
             return distance < range * range;
         }
+        if (kind.startsWith("ots_")) return distance < 256.0D * 256.0D;
         if (!kind.startsWith("hyoton_")) return super.shouldRenderAtSqrDistance(distance);
         double reach = kind.equals(HyotonManager.WINTER) ? 140 : 96;
         return distance < reach * reach;
@@ -265,7 +321,7 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
             }
         } else if (followed != null && followed.isAlive()) {
             setPos(followed.position());
-            if (kind().equals(HyotonManager.WINGS)) {
+            if (bodyFacing()) {
                 setYRot(followed instanceof net.minecraft.world.entity.LivingEntity living ? living.yBodyRot : followed.getYRot());
                 setXRot(0);
             } else {
@@ -290,6 +346,7 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
         entityData.define(ORBIT_CENTER, new org.joml.Vector3f());
         entityData.define(ORBIT, new org.joml.Vector3f());
         entityData.define(ORBIT_T0, 0);
+        entityData.define(TETHER, -1);
     }
 
     @Override
@@ -305,7 +362,8 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
         double radius = switch (kind()) {
             case HyotonManager.WINTER -> 136;
             case HyotonManager.WINGS -> 4.5;
-            default -> 2;
+            case "kaguya_dust", "kaguya_dust_lump" -> 6;   // the ash rises and drifts
+            default -> kind().startsWith("ots_") ? 3 : 2;
         };
         return getBoundingBox().inflate(radius * scale());
     }
@@ -387,7 +445,7 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
         controllers.add(new AnimationController<>(this, "loop", 0, state -> {
-            if (kind().startsWith("hyoton_")) {
+            if (kind().startsWith("hyoton_") || kind().startsWith("kinshiki_") || kind().startsWith("kaguya_") || kind().startsWith("ots_")) {
                 return state.setAndContinue(RawAnimation.begin().thenPlay("animation." + kind() + ".active"));
             }
             if (isFallingClay()) return software.bernie.geckolib.core.object.PlayState.STOP;   // a doll lying still

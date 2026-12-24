@@ -3,7 +3,6 @@ package org.narutoshinobinations.mod;
 import java.util.Optional;
 import java.util.UUID;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
@@ -30,7 +29,6 @@ import net.minecraft.world.phys.EntityHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.network.NetworkHooks;
-import org.joml.Vector3f;
 
 /** A charged, server-authoritative tailed-beast bomb fired directly by a transformed player. */
 public final class BijuuBombEntity extends Projectile {
@@ -45,6 +43,12 @@ public final class BijuuBombEntity extends Projectile {
             BijuuBombEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Integer> FORM_STAGE = SynchedEntityData.defineId(
             BijuuBombEntity.class, EntityDataSerializers.INT);
+    /** The gathering ball's full size, the beast's own (BijuuManager.bombSize). */
+    private static final EntityDataAccessor<Float> SIZE = SynchedEntityData.defineId(
+            BijuuBombEntity.class, EntityDataSerializers.FLOAT);
+    /** Entity id of whose jaws it hangs at: the client draws it at the jaws it draws. */
+    private static final EntityDataAccessor<Integer> HOLDER = SynchedEntityData.defineId(
+            BijuuBombEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Boolean> LAUNCHED = SynchedEntityData.defineId(
             BijuuBombEntity.class, EntityDataSerializers.BOOLEAN);
     private static final EntityDataAccessor<Integer> RELEASE_TICKS = SynchedEntityData.defineId(
@@ -53,8 +57,6 @@ public final class BijuuBombEntity extends Projectile {
             BijuuBombEntity.class, EntityDataSerializers.INT);
     private static final EntityDataAccessor<Optional<UUID>> CHARGE_OWNER = SynchedEntityData.defineId(
             BijuuBombEntity.class, EntityDataSerializers.OPTIONAL_UUID);
-    private static final DustParticleOptions RED_CHAKRA = new DustParticleOptions(new Vector3f(1.0F, 0.05F, 0.03F), 1.15F);
-    private static final DustParticleOptions BLUE_CHAKRA = new DustParticleOptions(new Vector3f(0.03F, 0.25F, 1.0F), 1.15F);
     /** Uses Minecraft's native explosion while letting Bijuu power break obsidian, never bedrock. */
     private static final ExplosionDamageCalculator BIJUU_EXPLOSION_CALCULATOR = new ExplosionDamageCalculator() {
         @Override
@@ -83,23 +85,29 @@ public final class BijuuBombEntity extends Projectile {
         noPhysics = false;
     }
 
-    /** Compatibility path for naturally spawned Bijuu. */
+    /** A wild or raging beast's bomb: with a delay it gathers at the beast's mouth first. */
     public void configure(LivingEntity owner, Vec3 direction, int delay, int power) {
         setOwner(owner);
+        entityData.set(HOLDER, owner.getId());
         launchDirection = direction.normalize();
         legacyPower = Math.max(1, Math.min(3, power));
         entityData.set(TOTAL_CHARGE, Math.max(0, delay));
         entityData.set(CHARGE_REMAINING, Math.max(0, delay));
         entityData.set(FORM_STAGE, 0);
+        if (owner instanceof BijuuEntity beast) {
+            entityData.set(SIZE, BijuuManager.bombSize(beast.bijuuType(), beast.usesPartialForm() ? 3 : 4));
+        }
         entityData.set(LAUNCHED, delay <= 0);
     }
 
     public void beginCharge(ServerPlayer owner, int ticks, int stage) {
         setOwner(owner);
         entityData.set(CHARGE_OWNER, Optional.of(owner.getUUID()));
+        entityData.set(HOLDER, owner.getId());
         entityData.set(TOTAL_CHARGE, Math.max(1, ticks));
         entityData.set(CHARGE_REMAINING, Math.max(1, ticks));
         entityData.set(FORM_STAGE, Math.max(3, stage));
+        entityData.set(SIZE, BijuuManager.bombSize(PlayerBijuuData.type(owner), stage));
         entityData.set(LAUNCHED, false);
         tenTails = stage >= 4 && PlayerBijuuData.type(owner) == BijuuType.JUUBI;
         setDeltaMovement(Vec3.ZERO);
@@ -121,6 +129,7 @@ public final class BijuuBombEntity extends Projectile {
     }
 
     public boolean isCharging() { return !entityData.get(LAUNCHED); }
+    public Entity holder() { return level().getEntity(entityData.get(HOLDER)); }
     public int formStage() { return entityData.get(FORM_STAGE); }
     public boolean isTenTailsBomb() { return tenTails && formStage() >= 4; }
     public float chargeProgress() {
@@ -129,27 +138,36 @@ public final class BijuuBombEntity extends Projectile {
     }
 
     public float visualRadius() {
-        if (formStage() <= 0) return 1.22F;
-        float releasedVisualProgress = Math.max(0.01F, entityData.get(RELEASE_PERCENT) / 100.0F);
-        float compactRadius = 0.45F + 2.75F * releasedVisualProgress;
-        if (!isCharging()) return compactRadius;
+        float size = entityData.get(SIZE), progress = Math.max(0.01F, chargeProgress());
+        if (formStage() <= 0) return size * 0.45F * (isCharging() ? progress : 1.0F);
+        float compact = Math.min(size, 0.45F + 2.75F * Math.max(0.01F, entityData.get(RELEASE_PERCENT) / 100.0F));
+        if (!isCharging()) return compact;
+        float least = size * 0.1F;
         if (formStage() >= 4) {
             int releaseTicks = entityData.get(RELEASE_TICKS);
-            float grown = 1.2F + 10.8F * Math.max(0.01F, chargeProgress());
-            return releaseTicks >= 0
-                    ? compactRadius + (grown - compactRadius) * releaseTicks / 4.0F : grown;
+            float grown = least + (size - least) * progress;
+            return releaseTicks >= 0 ? compact + (grown - compact) * releaseTicks / 4.0F : grown;
         }
-        float progress = chargeProgress();
-        if (progress <= 0.82F) return 1.2F + 10.8F * (progress / 0.82F);
-        // Anime-like compression: the huge red/blue chakra mass collapses into a dense black core.
-        float compression = (progress - 0.82F) / 0.18F;
-        return 12.0F + (3.2F - 12.0F) * compression;
+        if (progress <= 0.82F) return least + (size - least) * (progress / 0.82F);
+        // Anime-like compression: the chakra mass collapses into a dense black core.
+        return size + (Math.min(size, 1.4F) - size) * (progress - 0.82F) / 0.18F;
+    }
+
+    /** The ball and the beads spiralling into it, not the small collision box. */
+    @Override public net.minecraft.world.phys.AABB getBoundingBoxForCulling() {
+        return getBoundingBox().inflate(3.0D + visualRadius() * 2.6D);
+    }
+
+    @Override public boolean shouldRenderAtSqrDistance(double distance) {
+        return distance < 256.0D * 256.0D;
     }
 
     @Override protected void defineSynchedData() {
         entityData.define(CHARGE_REMAINING, 0);
         entityData.define(TOTAL_CHARGE, 0);
         entityData.define(FORM_STAGE, 0);
+        entityData.define(SIZE, 2.7F);
+        entityData.define(HOLDER, 0);
         entityData.define(LAUNCHED, true);
         entityData.define(RELEASE_TICKS, -1);
         entityData.define(RELEASE_PERCENT, 100);
@@ -162,18 +180,48 @@ public final class BijuuBombEntity extends Projectile {
         else tickFlight();
     }
 
+    /** The ball hangs right before the jaws, so it moves ahead as it grows. */
+    private void hangAt(Vec3 mouth, int stage, float yaw) {
+        Vec3 at = BijuuManager.beforeMouth(mouth, stage, Vec3.directionFromRotation(0.0F, yaw), visualRadius());
+        moveTo(at.x, at.y, at.z, yaw, 0.0F);
+    }
+
     private void tickCharge() {
         setDeltaMovement(Vec3.ZERO);
+        if (formStage() <= 0) {
+            if (level().isClientSide) return;   // the server moves it with the beast
+            if (!(getOwner() instanceof BijuuEntity beast) || !beast.isAlive()) {
+                discard();
+                return;
+            }
+            LivingEntity prey = beast.getTarget();
+            if (prey != null && prey.isAlive()) {   // it stands and takes aim, or the bomb would leave through its own body
+                beast.getNavigation().stop();
+                float yaw = (float) Math.toDegrees(Math.atan2(beast.getX() - prey.getX(), prey.getZ() - beast.getZ()));
+                beast.setYRot(yaw);
+                beast.setYBodyRot(yaw);
+                beast.setYHeadRot(yaw);
+            }
+            hangAt(beast.mouth(), beast.usesPartialForm() ? 3 : 4, beast.yBodyRot);
+            int left = entityData.get(CHARGE_REMAINING) - 1;
+            entityData.set(CHARGE_REMAINING, Math.max(0, left));
+            if (left > 0) return;
+            if (prey != null && prey.isAlive()) launchDirection = prey.getEyePosition().subtract(position()).normalize();
+            setDeltaMovement(launchDirection.scale(1.35D));
+            entityData.set(LAUNCHED, true);
+            return;
+        }
         if (!(getOwner() instanceof ServerPlayer owner) || !owner.isAlive()
                 || PlayerBijuuData.type(owner) == BijuuType.JUUBI && PlayerBijuuData.activeStage(owner) == 5
                 || PlayerBijuuData.activeStage(owner) < 3
                 || formStage() >= 4 && PlayerBijuuData.activeStage(owner) != formStage()) {
-            if (!level().isClientSide) discard();
+            if (level().isClientSide) return;
+            if (getOwner() instanceof ServerPlayer gone) BijuuManager.triggerAvatarAction(gone, "bomb_fire");   // the jaws close again
+            discard();
             return;
         }
-        Vec3 mouth = BijuuManager.bombMouthPosition(owner);
-        moveTo(mouth.x, mouth.y, mouth.z, owner.getYRot(), owner.getXRot());
-        if (!(level() instanceof ServerLevel serverLevel)) return;
+        hangAt(BijuuManager.bombMouthPosition(owner), PlayerBijuuData.activeStage(owner), owner.getYRot());
+        if (level().isClientSide) return;
 
         if (formStage() >= 4 && entityData.get(RELEASE_TICKS) < 0) {
             int drain = tenTails ? JUUBI_CHARGE_DRAIN_PER_TICK : NORMAL_CHARGE_DRAIN_PER_TICK;
@@ -185,7 +233,6 @@ public final class BijuuBombEntity extends Projectile {
         }
 
         int remaining = entityData.get(CHARGE_REMAINING);
-        emitConvergingChakra(serverLevel, remaining);
         int releaseTicks = entityData.get(RELEASE_TICKS);
         if (formStage() >= 4 && releaseTicks < 0) {
             entityData.set(CHARGE_REMAINING, Math.max(0, remaining - 1));
@@ -200,24 +247,8 @@ public final class BijuuBombEntity extends Projectile {
             setDeltaMovement(launchDirection.scale(formStage() >= 4 ? 2.35D : 1.85D));
             entityData.set(CHARGE_REMAINING, 0);
             entityData.set(LAUNCHED, true);
-            BijuuManager.triggerAvatarAction(owner, "bomb");
+            BijuuManager.triggerAvatarAction(owner, "bomb_fire");
         } else entityData.set(CHARGE_REMAINING, remaining - 1);
-    }
-
-    private void emitConvergingChakra(ServerLevel level, int remaining) {
-        int total = Math.max(1, entityData.get(TOTAL_CHARGE));
-        float progress = 1.0F - remaining / (float) total;
-        double orbit = 3.8D * (1.0D - progress) + 0.35D;
-        int count = formStage() >= 4 ? 8 : 5;
-        for (int i = 0; i < count; i++) {
-            double angle = tickCount * 0.41D + i * Math.PI * 2.0D / count;
-            double y = Math.sin(angle * 1.7D) * orbit * 0.55D;
-            double x = Math.cos(angle) * orbit;
-            double z = Math.sin(angle) * orbit;
-            level.sendParticles((i & 1) == 0 ? RED_CHAKRA : BLUE_CHAKRA,
-                    getX() + x, getY() + y, getZ() + z, 2,
-                    -x * 0.09D, -y * 0.09D, -z * 0.09D, 0.03D);
-        }
     }
 
     private void tickFlight() {
@@ -295,6 +326,7 @@ public final class BijuuBombEntity extends Projectile {
         tag.putInt("ReleaseTicks", entityData.get(RELEASE_TICKS));
         tag.putInt("ReleasePercent", entityData.get(RELEASE_PERCENT));
         tag.putFloat("ReleasedProgress", releasedProgress);
+        tag.putFloat("Size", entityData.get(SIZE));
         tag.putBoolean("TenTails", tenTails);
         entityData.get(CHARGE_OWNER).ifPresent(owner -> tag.putUUID("ChargeOwner", owner));
         tag.putDouble("DirX", launchDirection.x);
@@ -316,6 +348,7 @@ public final class BijuuBombEntity extends Projectile {
         entityData.set(RELEASE_PERCENT, tag.contains("ReleasePercent")
                 ? Math.max(1, Math.min(100, tag.getInt("ReleasePercent")))
                 : Math.max(1, Math.min(100, Math.round(releasedProgress * 100.0F))));
+        if (tag.contains("Size")) entityData.set(SIZE, tag.getFloat("Size"));
         tenTails = tag.getBoolean("TenTails");
         entityData.set(CHARGE_OWNER, tag.hasUUID("ChargeOwner")
                 ? Optional.of(tag.getUUID("ChargeOwner")) : Optional.empty());

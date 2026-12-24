@@ -17,30 +17,39 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
     scene("wit_leaf", [
         L(N, "Mavi ışık eski mezarlığın en dibinde, taşında isim olmayan bir mezarın başında titriyor. Yaklaşınca bir şey seni yumuşakça geri itiyor.",
           "The blue light flickers at the far end of the old graveyard, over a grave with no name on its stone. As you come near, something gently pushes you back."),
-        L("wit_leaf", "Uzak dur, yabancı. Kimse o taşa dokunamıyor. Ben de dokunamıyorum.", "Keep back, stranger. No one can touch that stone. I can't either."),
-        L("wit_leaf", "Adım Sōsuke. Otuz yıldır bu mezarlığın bekçisiyim. Birkaç yıldır her bahar biri bu adsız mezara taze kır çiçeği bırakırdı. Hiç görmedim kim olduğunu.",
-          "My name is Sōsuke. I've kept this graveyard for thirty years. For some years, every spring, someone left fresh wildflowers on this nameless grave. I never saw who."),
-        L("wit_leaf", "Bu bahar çiçek gelmedi. Onun yerine ışık geldi. Bir de sen.", "This spring no flowers came. A light came instead. And you."),
-        L("wit_leaf", "Geceleri mezar soyguncuları dolanıyor. Işığın altında altın var sanıyorlar. Mezarı korursan sana anlatacaklarım var.",
-          "At night grave robbers prowl here. They think there's gold under the light. Guard the grave, and I'll have things to tell you."),
-        L(W, "Bir mezar bekçisi, bir adsız taş ve bir gece nöbeti. Romantik.", "A gravekeeper, a nameless stone and a night watch. Romantic."),
+        L("wit_leaf", "Merhaba. O ışığı sen de gördün, değil mi?", "Hello. You saw the light too, didn't you?", key="greeting"),
+        L("wit_leaf", "Ben Sōsuke. Otuz yıldır buranın bekçisiyim. Yıllarca her bahar bu adsız mezara taze kır çiçekleri bırakıldı. Kimin getirdiğini hiç göremedim.",
+          "I'm Sōsuke. I've kept this graveyard for thirty years. For years, someone left fresh wildflowers on this nameless grave every spring. I never saw who.", key="flowers"),
+        L("wit_leaf", "Bu bahar çiçek gelmedi. Onun yerine şu ışık çıktı.", "This spring no flowers came. Then that light appeared.", key="light"),
+        L("you", "Ben de o ışık yüzünden buradayım. Kolumdaki mühür onu görünce ısınıyor.", "I'm here because of that light too. The seal on my arm warms when it's near.", key="you_1"),
+        L("wit_leaf", "Bu akşam kızımın doğum gününü kutlayacağız. Konoha'ya, eve gitmek istiyorum. Ama geceleri burada mezar soyguncuları dolaşıyor.",
+          "It's my daughter's birthday tonight. I'd like to go home to Konoha and celebrate with her. But grave robbers come around at night.", key="birthday"),
+        L("wit_leaf", "Bu gece mezarı sen bekler misin? Sabah dönüp bu mezar hakkında öğrendiklerimi anlatırım.",
+          "Could you guard the grave tonight? I'll come back in the morning and tell you what I found out about it.", key="request"),
     ], choices=[
-        C("guard", "Bu gece mezarı ben beklerim.", "I'll watch the grave tonight.", do=["flag:wit_met_leaf", "goal:night|wit_leaf_night|leaf_grave|24", "objective:wit_night"]),
+        C("guard", "Sen kızının yanına git. Bu gece mezarı ben beklerim.", "Go to your daughter. I'll watch the grave tonight.",
+          do=["flag:wit_met_leaf", "flag:wit_away_leaf", "gone:wit_leaf", "goal:night|wit_leaf_night|leaf_grave|24", "objective:wit_night"]),
     ], music="explore")
     scene("wit_leaf_night", [
         L(N, "Gece çöküyor. Mezarlığın kapısı gıcırdıyor. Kürekli, maskeli üç gölge taşların arasından süzülüyor.",
           "Night falls. The graveyard gate creaks. Three masked shadows with shovels slip between the stones."),
-        L("robber", "Işığın altında ne varsa bizim! Bekçiyi de, şu yabancıyı da gömün!", "Whatever's under the light is ours! Bury the keeper, and the stranger too!"),
-    ], music="tension", after=["wave:robber|ROGUE_NINJA|3|2||who.robber", "goal:clear|robber|wit_leaf_done", "objective:fight"])
+        L("robber", "Işığın altında ne varsa bizim! Şunu da gömün!", "Whatever's under the light is ours! Bury anyone in the way!", key="threat"),
+    ], music="tension", after=["wave:robber|ROGUE_NINJA|3|2||who.robber", "goal:clear|robber|wit_leaf_wait", "objective:fight"])
+    scene("wit_leaf_wait", [
+        L(N, "Soyguncular öldü. Sōsuke sabah dönecek.", "The robbers are dead. Sōsuke will be back in the morning."),
+    ], do=["objective:wit_morning", "goal:day|wit_leaf_done|leaf_grave|24"])
     scene("wit_leaf_done", [
-        L("wit_leaf", "Gittiler. Sağ ol, yabancı. Şimdi sana sözümü tutayım.", "They're gone. Thank you, stranger. Now let me keep my word."),
-        L("wit_leaf", "Arşivden yaşlı bir dostum kayıtlara baktı. O mezar savaştan önce gömülen bir ANBU'nun. Köy onu belge çalan bir hain saydı; taşına isim yazdırmadı.",
-          "An old friend in the archive checked the records. That grave belongs to an ANBU buried before the war. The village counted him a traitor who stole documents; it allowed no name on his stone."),
+        L("wit_leaf", "Mezarı gece boyunca beklediğin için sağ ol. Kızım doğum gününü birlikte kutladığımıza çok sevindi.",
+          "Thank you for guarding the grave all night. My daughter was happy we got to celebrate her birthday together.", key="thanks"),
+        L("you", "Gece sakin geçmedi ama mezar yerinde. Kızının doğum günü kutlu olsun.", "The night wasn't quiet, but the grave is untouched. Happy birthday to your daughter.", key="you_1"),
+        L("wit_leaf", "Dün akşam kutlamadan önce arşivdeki yaşlı bir dostuma uğradım, kayıtlara baktı. O mezar savaştan önce gömülen bir ANBU'nun. Köy onu belge çalan bir hain saydı; taşına isim yazdırmadı.",
+          "Last evening, before the party, I stopped by an old friend in the archive and he checked the records. That grave belongs to an ANBU buried before the war. The village counted him a traitor who stole documents; it allowed no name on his stone."),
         L("wit_leaf", "Kimdi, ne çaldı, kimse söylemiyor. Ama bir hain için yıllarca çiçek getiren biri vardı. Tuhaf, değil mi?",
           "Who he was, what he stole, nobody will say. But someone brought flowers to a traitor for years. Strange, isn't it?"),
+        L("you", "Bir hain için yıllarca çiçek... Belki de hain değildi.", "Years of flowers for a traitor... Maybe he wasn't one.", key="you_2"),
         L(N, "Mavi ışık sakinleşiyor. Artık seni itmiyor; çağırıyor.", "The blue light grows calm. It no longer pushes you back; it calls you."),
         L(W, "İyi olanlar hep erken ölür. Ve hep birinin kollarında.", "The good ones always die early. And always in someone's arms."),
-    ], after=["flag:wit_done_leaf", "talk:wit_leaf|", "objective:fragment"])
+    ], do=["leaf_keeper_home"], after=["flag:wit_done_leaf", "talk:wit_leaf|", "objective:fragment"])
 
     # ---------------------------------------------------------------- Sand: the burnt workshop
     scene("wit_sand", [
@@ -51,12 +60,12 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "I was twelve. In the first year of the Great War, one night it all burned. I was under the table. Someone carried me out. Or didn't, and I crawled out myself. I don't remember."),
         L("wit_sand", "Babamın son kuklası burada bir yerde gömülü. Dört parça: kafa, iki kol, gövde. Savaş bittiğinden beri arıyorum.",
           "My father's last puppet is buried somewhere here. Four pieces: the head, two arms, the body. I've looked since the war ended."),
-        L("wit_sand", "Ellerine bakıyorum... Parmakların kukla iplerine alışkın gibi. Bana yardım eder misin?", "I'm looking at your hands... They hold themselves as if they held strings. Will you help me?"),
+        L("wit_sand", "Tek başıma bütün bu külü kazamam. Bana yardım eder misin?", "I can't dig through all these ashes alone. Will you help me?"),
     ], choices=[
         C("help", "Parçaları birlikte bulalım.", "Let's find the pieces together.", do=["flag:wit_met_sand", "goal:touchall|sand_dig|4|wit_sand_storm", "objective:wit_dig"]),
     ], music="explore")
     scene("wit_sand_storm", [
-        L(N, "Son parçayı kumdan çıkardığın anda rüzgar dönüyor. Bir kum fırtınası atölyeyi yutuyor ve fırtınanın içinden silahlı gölgeler çıkıyor.",
+        L(N, "Son parçayı kumdan çıkardığın anda rüzgâr dönüyor. Bir kum fırtınası atölyeyi yutuyor ve fırtınanın içinden silahlı gölgeler çıkıyor.",
           "The moment you pull the last piece from the sand, the wind turns. A sandstorm swallows the workshop, and armed shadows step out of it."),
         L("bandit", "Kukla ustasının hurdası bizim! Bırak onları!", "The puppet maker's scrap is ours! Drop it!"),
     ], music="tension", after=["wave:bandit|ROGUE_NINJA|3|2||who.bandit", "goal:clear|bandit|wit_sand_done", "objective:fight"])
@@ -78,19 +87,20 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L("wit_mist", "Işık birkaç gece önce yandı. Şimdi de sen geldin.", "The light lit a few nights ago. And now you've come."),
         L(N, "Konuşurken elin kendiliğinden kalkıyor; iki parmak alna, sonra kalbe. Ne yaptığını bilmiyorsun.",
           "As you talk your hand rises on its own; two fingers to the brow, then to the heart. You don't know what you're doing."),
-        L("wit_mist", "...Olta suya düşüyor. \"O işareti kimden öğrendin?\"", "...The rod falls into the water. \"Who taught you that sign?\""),
+        L(N, "Olta suya düşüyor.", "The rod falls into the water.", key="you_rod"),
+        L("wit_mist", "...O işareti kimden öğrendin?", "...Who taught you that sign?"),
     ], choices=[
         C("dunno", "Bilmiyorum. Elim kendiliğinden yaptı.", "I don't know. My hand did it by itself.", next="wit_mist2", do=["flag:wit_met_mist"]),
         C("lie", "Bir dosttan.", "From a friend.", next="wit_mist2", do=["flag:wit_met_mist", "shadow:1"]),
     ], music="explore")
     scene("wit_mist2", [
         L("wit_mist", "Ryūsei de öyle selam verirdi. Kimden öğrendiğini hiç söylemedi. \"Bir dosttan, baba,\" derdi.", "Ryūsei saluted like that too. He never said who taught him. \"From a friend, father,\" he'd say."),
-        L("wit_mist", "Batıdaki küçük adaya bir sandık gömmüş. Yerini bana son gece söyledi. Hiç açmaya cesaret edemedim. Benimle gel. Sisin içi tehlikeli; korsanlar dolaşıyor.",
-          "He buried a chest on the little island to the west. He told me where on his last night. I never dared open it. Come with me. The mist is dangerous; pirates roam it."),
+        L("wit_mist", "İskelenin doğusundaki küçük adaya bir sandık gömmüş. Yerini bana son gece söyledi. Hiç açmaya cesaret edemedim. Benimle gel. Sisin içi tehlikeli; korsanlar dolaşıyor.",
+          "He buried a chest on the little island east of the pier. He told me where on his last night. I never dared open it. Come with me. The mist is dangerous; pirates roam it."),
     ], after=["follow:wit_mist", "goal:escort|wit_mist|mist_island|6|wit_mist_ambush", "objective:wit_escort"])
     scene("wit_mist_ambush", [
         L(N, "Adaya vardığınız anda sisin içinden kayık gölgeleri beliriyor. Kancalar, bıçaklar, kahkahalar.", "The moment you reach the island, shapes of boats loom out of the mist. Hooks, knives, laughter."),
-        L("wit_mist", "Arkamı kolla, genç! Eskisi gibi!", "Watch my back, youngster! Like the old days!"),
+        L("wit_mist", "Arkamı kolla, genç! Ben de seninkini kollarım!", "Watch my back, youngster! I'll watch yours!"),
     ], music="tension", after=["wave:pirate|ROGUE_NINJA|4|2||who.pirate", "goal:clear|pirate|wit_mist_done", "objective:fight"])
     scene("wit_mist_done", [
         L(N, "Isaribi kumu kazıyor ve paslı bir sandık çıkarıyor. İçinde Ryūsei'nin annesine yazdığı birkaç mektup ve parşömenin Ryūsei'nin kendi eliyle tuttuğu, yarısı yanmış bir kopyası.",
@@ -103,7 +113,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
 
     # ---------------------------------------------------------------- Cloud: the prisoner
     scene("wit_cloud", [
-        L(N, "Mavi ışık rüzgar kayasının dibinde, eski hapishanenin duvarına bakan yerde. Duvarın dibinde zincirli yaşlı bir adam oturuyor; gardiyanlar onu her gün ışığa bakmaya çıkarıyormuş.",
+        L(N, "Mavi ışık rüzgâr kayasının dibinde, eski hapishanenin duvarına bakan yerde. Duvarın dibinde zincirli yaşlı bir adam oturuyor; gardiyanlar onu her gün ışığa bakmaya çıkarıyormuş.",
           "The blue light burns at the foot of the wind rock, where it faces the old prison wall. An old man sits chained at the wall's foot; the guards bring him out every day to look at the light."),
         L("wit_cloud", "Savaşın ilk yılından beri kimseyle konuşmadım. Seninle konuşacağım, ama bir şartla.", "I haven't spoken to anyone since the first year of the war. I'll speak to you, on one condition."),
         L("wit_cloud", "Adım Gōra. Kızım Mio köyde. Bana bir mektup yazsın. Tek satır bile olur. Getir, sonra konuşurum.",
@@ -126,14 +136,14 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(N, "Dağ geçidinde Mio'nun ekibi haydutlarla çarpışıyor. Biri yere düşmüş. Mio tek başına iki kişiyle dövüşüyor.",
           "In the mountain pass Mio's team clashes with bandits. One is down. Mio fights two alone."),
         L("mio", "Ne duruyorsun?! Yardım edeceksen et!", "What are you standing there for?! If you're helping, help!"),
-    ], music="tension", after=["wave:raider|ROGUE_NINJA|4|2||who.raider", "goal:clear|raider|wit_cloud_letter", "objective:fight"])
+    ], music="tension", do=["npc:mio|KARUI|cloud_pass|who.mio|still|"], after=["wave:raider|ROGUE_NINJA|4|2||who.raider", "goal:clear|raider|wit_cloud_letter", "objective:fight"])
     scene("wit_cloud_records", [
         L(N, "Kulübenin içinde, kürsüde tozlu bir dosya: Gōra'nın davası. Kanıtlar kusursuz. Fazla kusursuz.",
           "Inside the hut, on the lectern, a dusty file: Gōra's case. The evidence is flawless. Too flawless."),
         L(N, "İhbarcı bir katip. Dosyaya sonradan düşülmüş bir not: \"Bu adda bir katip bulunamadı.\"", "The informer is a clerk. A note added to the file later: \"No clerk by this name could be found.\""),
         L(W, "Kim bu kadar düzgün yalan söyler? Gerçeği kullanan biri. Kâğıt gerçek, mühür gerçek; yalnız hikaye yalan.",
           "Who lies this neatly? Someone who uses the truth. Real paper, real seal; only the story is a lie."),
-    ], after=["gone:guard", "play:wit_cloud_letter"])
+    ], after=["gone:guard", "goal:reach|cloud_mio|6|wit_cloud_letter", "objective:wit_mio_back"])
     scene("wit_cloud_caught", [
         L("guard", "Hey! Kim var orada?! Dur!", "Hey! Who's there?! Stop!"),
         L(N, "Nöbetçiler seni gördü. Kaçacak yer yok.", "The sentries have seen you. There's nowhere to run."),
@@ -224,17 +234,27 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(W, "Duydun mu? Onlara yardım etmelisin. İyi biri olduğunu görmek istiyorum.",
           "Did you hear? You must help them. I want to see that you're a good person."),
     ], music="grief", choices=[
-        C("find", "Kocanı bulacağım, Emi.", "I'll find your husband, Emi.", do=["light:1", "talk:emi|", "goal:reach|home|40|ch3_records", "objective:ch3_records"], remember=True),
-        C("try", "Söz veremem. Ama arayacağım.", "I can't promise. But I'll look.", do=["talk:emi|", "goal:reach|home|40|ch3_records", "objective:ch3_records"], remember=True),
+        C("find", "Kocanı bulacağım, Emi.", "I'll find your husband, Emi.", next="ch3_shoulders", do=["light:1", "talk:emi|", "goal:reach|home|40|ch3_records", "objective:ch3_records"], remember=True),
+        C("try", "Söz veremem. Ama arayacağım.", "I can't promise. But I'll look.", next="ch3_shoulders", do=["talk:emi|", "goal:reach|home|40|ch3_records", "objective:ch3_records"], remember=True),
     ])
+    LEDGER = {   # whose hand opens the ledger: each Kage in their own words
+        "leaf": ("Beş köy, bir defter. Barıştan sonra yapabildiğimiz tek dürüst iş bu oldu. Her sayfası bir köy kadar ağır.",
+                 "Five villages, one ledger. It's the only honest thing we managed after the peace. Every page weighs as much as a village."),
+        "sand": ("Bu defteri ilk açtığımda sabaha kadar okudum. Kum'un sayfaları çok. Ötekilerin de.",
+                 "The first time I opened this ledger I read until morning. The Sand has many pages. So do the others."),
+        "mist": ("Eskiden Sis ölülerini saymazdı. Şimdi sayıyoruz. Her köyün kaybı aynı defterde.",
+                 "The Mist never used to count its dead. Now we do. Every village's losses are in the same ledger."),
+        "cloud": ("Bu deftere bakmayı sevmem. Ama bakarım! Beş köyün kaybı burada, hepsi sırayla.",
+                  "I don't like looking at this ledger. But I look! The losses of five villages are in here, all in order."),
+        "stone": ("Üç savaş gördüm, hiçbirinin defteri bu kadar kalın değildi.", "I've seen three wars. None had a ledger this thick."),
+    }
     scene("ch3_records", [
-        L(N, "Köyüne dönüyorsun. Kage seni dinliyor ve arşivden kalın, kara kaplı bir defter getirtiyor.",
-          "You return to your village. The Kage hears you out and has a thick, black-bound ledger brought from the archive."),
+        L(N, "Kage seni kapıda bekletmiyor. Söylediklerini sonuna kadar dinliyor ve arşivden kalın, kara kaplı bir defter getirtiyor.",
+          "The Kage does not keep you waiting. They hear you out to the end and have a thick, black-bound ledger brought from the archive."),
     ], music="grief", after=["vplay:kage_|_records"])
     for v in ("leaf", "sand", "mist", "cloud", "stone"):
         scene("kage_%s_records" % v, [
-            L("kage_" + v, "Barıştan sonra beş köy kayıplarını tek bir deftere yazdı. Kalınlığına bak. Her sayfa bir köy kadar.",
-              "After the peace the five villages wrote their dead and missing into one ledger. Look how thick it is. Every page is as big as a village."),
+            L("kage_" + v, *LEDGER[v], key="1b"),
             L("kage_" + v, "Daiki... Burada. \"Kızıl Ova, son gün. Kayıp. Ceset bulunamadı.\"", "Daiki... Here. \"Red Plain, last day. Missing. Body not found.\""),
             L("kage_" + v, "Kızıl Ova'yı barıştan sonra Yaprak'ın temizlik ekipleri temizledi. Tanınmayan ölüler ovanın kenarındaki toplu mezara gömüldü. Bir mezarcı hâlâ orada.",
               "After the peace the Leaf's clean-up teams cleared the Red Plain. The unknown dead were buried in the mass grave at its edge. A gravedigger is still there."),
@@ -245,18 +265,18 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "The Red Plain. The grass has grown back but the soil is still reddish. Rusted swords, broken armour, a half-buried banner."),
         L(N, "Ovanın kenarındaki büyük toprak yığınında birileri kazıyor. Ölülerin dişlerindeki altını, parmaklarındaki yüzükleri arıyorlar.",
           "Someone is digging in the great mound of earth at the plain's edge. They're after the gold in the dead's teeth, the rings on their fingers."),
-        L("looter", "Ölüler kimseye bir şey vermez! Biz alalım bari! Kes sesini ve git!", "The dead give nothing to anyone! We may as well take it! Shut up and go!"),
+        L("looter", "Ölüler kimseye bir şey vermez! Biz alalım bari! Sen de görmedin say, yürü git!", "The dead give nothing to anyone! We may as well take it! You saw nothing. Now walk on!"),
     ], music="tension", after=["wave:looter|ROGUE_NINJA|3|2||who.looter", "goal:clear|looter|ch3_kenta", "objective:fight"])
     scene("ch3_kenta", [   # the boy who asks to be taught later, at home (StorySide): he has a reason to
         L(N, "Yağmacıların kazdığı çukurun yanında elleri bağlı bir çocuk oturuyor. Alnında genin bandı var. İplerini çözüyorsun.",
           "By the pit the looters dug sits a boy with his hands tied. He wears a genin's headband. You undo the ropes."),
-        L("pupil", "Teşekkür ederim... Ben Kenta. Abim bu yığında yatıyor. Mezarını kazmasınlar diye tek başıma geldim. Üçüne birden gücüm yetmedi.",
-          "Thank you... I'm Kenta. My brother lies in this mound. I came alone so they wouldn't dig up his grave. I was no match for three."),
+        L("pupil", "Teşekkür ederim... Ben Kenta. Abim Kızıl Ova'dan dönmedi; bu yığında yatıyor olmalı. Mezarını kazmasınlar diye tek başıma geldim. Üçüne birden gücüm yetmedi.",
+          "Thank you... I'm Kenta. My brother never came back from the Red Plain; he must be in this mound. I came alone so they wouldn't dig up his grave. I was no match for three."),
         L("pupil", "Köye dönmem lazım, annem merak eder. Bunu hiç unutmayacağım.", "I have to get back to the village, my mother will worry. I'll never forget this."),
     ], music="grief", do=["side:kenta", "flag:kenta_saved"], after=["gone:kenta", "play:ch3_kenji"])
     scene("ch3_kenji", [
-        L(N, "Yağmacılar kaçıyor. Toprak yığınının arkasından küreğine dayanmış yaşlı bir adam çıkıyor.",
-          "The looters flee. From behind the mound an old man comes out, leaning on his shovel."),
+        L(N, "Yağmacıların sesi kesildi. Toprak yığınının arkasından küreğine dayanmış yaşlı bir adam çıkıyor.",
+          "The looters have fallen silent. From behind the mound an old man comes out, leaning on his shovel."),
         L("kenji", "Sağ ol. Adım Kenji. Barıştan beri bu ovanın mezarcısıyım. Kırk iki kişi yatıyor bu yığında. Kırk ikisinin de adı yok.",
           "Thank you. My name is Kenji. I've been this plain's gravedigger since the peace. Forty-two people lie in this mound. Not one of the forty-two has a name."),
         L("kenji", "Daiki mi? Bilmem. Kimliği olanı köyüne yolladık. Olmayanı buraya gömdük.", "Daiki? I wouldn't know. Those with papers we sent home. Those without we buried here."),
@@ -268,7 +288,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "What a terrible person. To empty a dead man's pocket... You'd never do that, would you?"),
         L("kenji", "Daiki'nin birliğinden sağ kalan biri var: Shiro. Geceleri bu ovada dolaşır, arkadaşlarını arar. Aklı pek yerinde değil. Dikkat et.",
           "There's one survivor of Daiki's unit: Shiro. He walks this plain at night, looking for his friends. His mind isn't quite right. Be careful."),
-    ], music="grief", do=["npc:kenji|GENZAN_IWAGANE|field_grave|who.kenji|still|"], after=["goal:night|ch3_shiro|field|30", "objective:ch3_night"])
+    ], music="grief", do=["npc:kenji|GENZAN_IWAGANE|field_grave|who.kenji|still|"], after=["goal:wait|240|ch3_spade|field_grave|30", "objective:ch3_spade"])
     scene("ch3_shiro", [
         L(N, "Gece. Ovanın üstünde ay, toprağı daha da kızıl gösteriyor. Sisin içinden biri yürüyor; kılıcı çekili, gözleri boş.",
           "Night. The moon over the plain makes the soil look redder still. Someone walks out of the mist; sword drawn, eyes empty."),
@@ -309,7 +329,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(W, "Bugün iyi bir şey yaptın. Yorgunsun. Mağaraya dön; orada seni bekleyen bir şey var. Sana iyi gelecek.",
           "You did a good thing today. You're tired. Go back to the cave; something is waiting for you there. It'll do you good."),
         L(N, "BÖLÜM 3 SONU.", "END OF CHAPTER 3."),
-    ], music="grief", next="ch4_begin")
+    ], music="grief", next="ch3b_begin")
 
     # ================================================================== chapter 4: the Crack
     scene("ch4_begin", [
@@ -333,6 +353,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "Birdsong. Sunlight. The murmur of a river. Everything a little faded, like an old yellowed photograph."),
         L(N, "Burası Yankı. Mührün içinde saklanan anılardan kurulmuş bir dünya. Geçmiş değişmez. Sadece yaşanır.",
           "This is the Echo. A world built from the memories the seal keeps. The past does not change. It is only lived."),
+        L(N, "Biri kapının önünde bir ezgi mırıldanıyor. Üç nota iniyor, bir nota çıkıyor.", "Someone is humming outside the door. Three notes down, one note up.", key="you_tune"),
         L("akari", "Baba! Uyandın sonunda! Bugün beni yenemezsen bulaşıkları sen yıkıyorsun!", "Dad! You're finally up! If you can't beat me today, you're doing the dishes!"),
         L(N, "Kızın Akari. On altı yaşında, elinde tahta bir kunai, gözlerinde senin inadın.", "Your daughter Akari. Sixteen, a wooden kunai in her hand, your stubbornness in her eyes."),
         L(W, "Bunu hatırlıyorum. Bunu... hep hatırlıyorum.", "I remember this. I... always remember this."),
@@ -352,7 +373,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(W, "Bir çizik. Sadece bir çizikti.", "A scratch. It was only a scratch."),
         L("akari", "Üç gün, değil mi? Döndüğünde kunaimi bileyle! Söz mü?", "Three days, right? Sharpen my kunai when you're back! Promise?"),
         L(Y, "Üç gün. Söz.", "Three days. I promise."),
-    ], music="home", after=["goal:reach|y_road|5|y2_return", "objective:y_road"])
+    ], music="home", after=["goal:reach|y_road|5|y1_gate", "objective:y_road"])
     scene("y2_return", [
         L(N, "Görev üçüncü gün bitti. Ama kaçan düşmanların izini buldun. Komutan \"bırak, eve dön\" dedi. Sen bırakmadın.",
           "The mission ended on the third day. But you found the trail of the ones who fled. The captain said \"let it go, go home\". You didn't."),
@@ -381,9 +402,10 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(N, "Yetmiyor. Kayık sise giriyor ve kayboluyor. Sayo'yu hiç göremedin.", "It's not enough. The boat enters the mist and is gone. You never even saw Sayo."),
         L(W, "Bunu yüzlerce kez yaşadım. Sen bir kere bile yetişemedin.", "I've lived this hundreds of times. Not once did you make it."),
         L(N, "Yerden kırık tahta kunaiyi alıyorsun.", "You pick the broken wooden kunai up off the ground."),
-    ], mode="memory", music="grief", after=["bgm:grief", "play:y3_office"])
+    ], mode="memory", music="grief", after=["bgm:grief", "if:flag:gift_ribbon>play:y2_gift_ribbon", "if:flag:gift_story>play:y2_gift_story",
+        "if:flag:gift_self>play:y2_gift_self", "if:noflag:gift_ribbon&noflag:gift_story&noflag:gift_self>play:y3_office"])
     scene("y3_office", [
-        L(N, "Yaprak'ın Kage'si seni dinliyor. Ama gözlerini kaçırıyor.", "The Leaf's Kage listens to you. But he won't meet your eyes."),
+        L(N, "Hokage seni dinliyor. Ama gözlerini kaçırıyor.", "The Hokage listens to you. But he won't meet your eyes."),
         L("oldkage", "Sis ve Kum'la şu an savaşamayız. Bekle. Araştırıyoruz.", "We cannot go to war with the Mist and the Sand right now. Wait. We're looking into it."),
         L(N, "Masasında, bir dosyanın altında, küçük bir şey dikkatini çekiyor.", "On his desk, under a file, something small catches your eye."),
     ], music="grief", do=["tp:y_office", "mood:sepia", "npc:oldkage|HIRUZEN|y_kage|who.oldkage|still|"], after=["goal:touch|y_vial|y3_vial", "objective:y_vial"])
@@ -548,7 +570,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         C("blame", "\"Onlar başlattı. Ben sadece bitirdim.\"", "\"They started it. I only finished it.\"", next="y7_leave", do=["shadow:1"], remember=True),
     ])
     scene("y7_leave", [
-        L(N, "Rüzgar. Uzakta bir karga. Yerde yatanlardan birinin parmakları kıpırdıyor gibi. Belki de rüzgardır.",
+        L(N, "Rüzgâr. Uzakta bir karga. Yerde yatanlardan birinin parmakları kıpırdıyor gibi. Belki de rüzgârdır.",
           "Wind. A crow far off. The fingers of one of those lying on the ground seem to twitch. Perhaps it's the wind."),
         L(N, "Mektubu ekibe verseydin Daiki'nin adı listeye yazılırdı. Vermiyorsun. Cebine koyuyorsun. Ceset, adı bilinmeyen ölülerin arasına gidiyor.",
           "Had you handed the letter to the team, Daiki's name would have gone on the list. You don't. You pocket it. The body goes among the nameless dead."),
@@ -576,7 +598,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "Emi. Nanami. The woman and her daughter at the shelter. The husband you searched for. The dead man whose letter you took from his pocket."),
         L(W, "Hatırladın mı? Onlara seni ben götürdüm. Bilmen gerekiyordu. Senin iyiliğin için.",
           "Do you remember? I'm the one who took you to them. You needed to know. For your own good."),
-    ], mode="memory", music="grief", after=["yanki:off", "bgm:none", "play:ch4_crack"])
+    ], mode="memory", music="grief", after=["yanki:off", "bgm:none", "branch:flag:lanterns_lit|ch4_lantern|ch4_crack"])
     scene("ch4_crack", [
         L(W, "Hatırladın sonunda. Şimdi kendine bakmak biraz zor geliyor, değil mi?", "You remember at last. It's a little hard to look at yourself now, isn't it?"),
         L(N, "Mühür çatlıyor. Cam gibi. Derinden bir uğultu dünyaya yayılıyor.", "The seal cracks. Like glass. A deep hum spreads out into the world."),
@@ -594,14 +616,14 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
     scene("ch4_hana_stay", [
         L(N, "Anlatıyorsun. Sayo'yu, Akari'yi, Tōru'yu. Mektupları, köprüyü, tapınağı. Beş yılı. Hana bir kez bile sözünü kesmiyor.",
           "You tell her. Sayo, Akari, Tōru. The letters, the bridge, the temple. The five years. Hana does not interrupt once."),
-        L(H, "Benim köyüm de o savaşta yandı. Annem, kardeşlerim...", "My village burned in that war too. My mother, my siblings..."),
+        L(H, "Sana köyümün yandığını söylemiştim. Annem, kardeşlerim de oradaydı...", "I told you my village burned. My mother, my siblings were there..."),
         L(N, "Hana ağlıyor. Ama gitmiyor.", "Hana is crying. But she doesn't leave."),
         L(H, "Bana yalan söyleyebilirdin. Söylemedin. Bunu yapan adam ile bunu itiraf eden adam aynı kişi değil. Hangisiyle yaşayacağını sen seçeceksin. Ben buradayım.",
           "You could have lied to me. You didn't. The man who did this and the man who confesses it are not the same. You'll choose which one you live with. I'm here."),
-    ], music="grief", next="ch4_daiki", do=["flag:hana_stays"])
+    ], music="grief", do=["flag:hana_stays"], after=["branch:flag:deserter_stays&flag:hana_met_jinpei|ch4_hana_echo|ch4_daiki"])
     scene("ch4_hana_leave", [
         L(N, "Anlatıyorsun. Hana dinliyor. Yüzü her cümlede biraz daha soluyor.", "You tell her. Hana listens. Her face grows paler with every sentence."),
-        L(H, "Benim köyüm de o savaşta yandı. Annem, kardeşlerim... Hepsi senin bir mektubun yüzünden mi?", "My village burned in that war too. My mother, my siblings... All because of one of your letters?"),
+        L(H, "Sana köyümün yandığını söylemiştim. Annem, kardeşlerim de oradaydı... Hepsi senin bir mektubun yüzünden mi?", "I told you my village burned. My mother, my siblings were there... All because of one of your letters?"),
         L(H, "Sana zarar vermeyeceğim. Ama yanında da kalamam. Hoşça kal, %name%.", "I won't harm you. But I can't stay with you either. Goodbye, %name%."),
     ], music="grief", next="ch4_daiki", do=["flag:hana_left", "gone:hana"])
     scene("ch4_hana_unsure", [
@@ -632,7 +654,8 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         L(N, "Okuyor. Nanami'ye okuyor. \"...onu omzuma alıp pazara götüreceğim.\"", "She reads it. She reads it to Nanami. \"...I'll put her on my shoulders and take her to the market.\""),
         L("emi", "Nereden buldun bunu?", "Where did you find this?"),
     ], music="grief", choices=[
-        C("field", "\"Kızıl Ova'da. Temizlik ekibindeydim.\"", "\"On the Red Plain. I was on the clean-up team.\"", next="ch4_emi_end", remember=True),
+        C("field", "\"Kızıl Ova'da. Temizlik ekibindeydim.\"", "\"On the Red Plain. I was on the clean-up team.\"", remember=True,
+          do=["if:flag:emi_promise>play:ch4_emi_found", "if:flag:emi_pocket>play:ch4_emi_pocket", "if:noflag:emi_promise&noflag:emi_pocket>play:ch4_emi_end"]),
         C("sorry", "\"Özür dilerim. Çok geç getirdim.\"", "\"I'm sorry. I brought it far too late.\"", next="ch4_emi_end", remember=True),
     ])
     scene("ch4_emi_end", [
@@ -648,16 +671,20 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
           "Wise. Some pain shouldn't reach its owner. ...Or cowardice. You know which it is."),
     ], music="grief", next="ch4_end")
     scene("ch4_end", [
-        L(W, "Görüyor musun? İyilik hep pahalı. Kötülük peşin.", "See? Kindness always comes at a price. Cruelty is paid for up front."),
+        L(W, "Artık hepsini biliyorsun ve hâlâ ayaktasın. ...Merak ediyorum, daha ne kadar?", "You know all of it now, and you're still standing. ...I wonder for how much longer.", key="1b"),
         L(N, "BÖLÜM 4 SONU.", "END OF CHAPTER 4."),
     ], music="crack", after=["stage:ch4_done", "objective:ch5_night", "goal:nextnight|ch5_night"])
 
     # ================================================================== the journal and names
     OBJECTIVES.update({
         "wit_night": ("Gece mezarlıkta nöbet tut (%s blok, %s).", "Keep watch at the graveyard by night (%s blocks, %s)."),
+        "wit_night_wait": ("Bu gece mezarlığı koru. Hava kararana kadar mezarlıkta bekle (%s blok, %s).",
+                           "Guard the graveyard tonight. Wait there until nightfall (%s blocks, %s)."),
+        "wit_morning": ("Sabah olana kadar mezarlıkta bekle (%s blok, %s).", "Wait for morning at the graveyard (%s blocks, %s)."),
         "wit_dig": ("Kumda dört kukla parçasını bul (%s blok, %s).", "Find the four puppet pieces in the sand (%s blocks, %s)."),
         "wit_escort": ("Isaribi'yi adaya götür (%s blok, %s).", "Take Isaribi to the island (%s blocks, %s)."),
         "wit_mio": ("Bulut Köyü'nde Mio'yu bul (%s blok, %s).", "Find Mio in the Cloud (%s blocks, %s)."),
+        "wit_mio_back": ("Kayıtlarda gördüklerini Mio'ya anlat (%s blok, %s).", "Tell Mio what you saw in the records (%s blocks, %s)."),
         "wit_pass": ("Dağ geçidindeki ekibe yardım et (%s blok, %s).", "Help the team in the mountain pass (%s blocks, %s)."),
         "wit_sneak": ("Çömelerek kayıt kulübesine gir; nöbetçilere görünme (%s blok, %s).", "Crouch and slip into the records hut; don't be seen by the sentries (%s blocks, %s)."),
         "wit_back": ("Mektubu Gōra'ya götür (%s blok, %s).", "Take the letter to Gōra (%s blocks, %s)."),
@@ -683,7 +710,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         "y_roll": ("Haberci kulesinde ruloyu değiştir (%s blok, %s).", "Swap the scroll in the messenger tower (%s blocks, %s)."),
         "y_pier": ("Köprünün ayağına mühür koy (%s blok, %s).", "Set a tag on the bridge's pier (%s blocks, %s)."),
         "y_bodies": ("Ölülerin ceplerine bak (%s blok, %s).", "Search the pockets of the dead (%s blocks, %s)."),
-        "ch4_done": ("Bölüm 4 bitti. Hikaye devam edecek.", "Chapter 4 is over. To be continued."),
+        "ch4_done": ("Dinlen. Gece seni bulacak.", "Rest. The night will find you."),
     })
     EXTRA.update({
         "who.wit_leaf": ("Bekçi Sōsuke", "Sōsuke the Keeper"), "who.wit_sand": ("Yuzuki", "Yuzuki"), "who.wit_mist": ("Isaribi", "Isaribi"),
@@ -693,7 +720,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         "who.emi": ("Emi", "Emi"), "who.nanami": ("Nanami", "Nanami"), "who.kenji": ("Mezarcı Kenji", "Kenji the Gravedigger"),
         "who.shiro": ("Shiro", "Shiro"), "who.looter": ("Yağmacı", "Looter"), "who.labguard": ("Ada Muhafızı", "Island Guard"),
         "who.akari": ("Akari", "Akari"), "who.sayo": ("Sayo", "Sayo"), "who.toru": ("Tōru Minase", "Tōru Minase"),
-        "who.oldkage": ("Yaprak'ın Kage'si (savaştan önce)", "The Leaf's Kage (before the war)"), "who.hunter": ("Maskeli Avcı", "Masked Hunter"),
+        "who.oldkage": ("Hokage (savaştan önce)", "Hokage (before the war)"), "who.hunter": ("Maskeli Avcı", "Masked Hunter"),
         "map.goal": ("Hikayenin seni beklediği yer", "Where the story waits for you"),
         "found": ("Bulundu: %s/%s", "Found: %s/%s"),
         "spawns_on": ("Mühür çatladı: düşman ninjalar artık bu dünyada doğuyor.", "The seal has cracked: hostile shinobi now spawn in this world."),

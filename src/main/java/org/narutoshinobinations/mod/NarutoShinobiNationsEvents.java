@@ -248,31 +248,7 @@ public class NarutoShinobiNationsEvents {
                         .executes(context -> recoverOwnedItems(context.getSource().getPlayerOrException())))
                 .then(Commands.literal("unlock")
                         .requires(source -> source.hasPermission(2))
-                        .then(Commands.literal("mangekyou")
-                                .then(Commands.literal("sasuke")
-                                        .executes(context -> unlockMangekyou(
-                                                context.getSource().getPlayerOrException(),
-                                                MangekyouType.SASUKE_AMATERASU,
-                                                "Sasuke Mangekyou Sharingan"
-                                        )))
-                                .then(Commands.literal("obito")
-                                        .executes(context -> unlockMangekyou(
-                                                context.getSource().getPlayerOrException(),
-                                                MangekyouType.OBITO_KAMUI,
-                                                "Obito Mangekyou Sharingan"
-                                        )))
-                                .then(Commands.literal("madara")
-                                        .executes(context -> unlockMangekyou(
-                                                context.getSource().getPlayerOrException(),
-                                                MangekyouType.MADARA_IZANAGI,
-                                                "Madara Mangekyou Sharingan"
-                                        )))
-                                .then(Commands.literal("itachi")
-                                        .executes(context -> unlockMangekyou(
-                                                context.getSource().getPlayerOrException(),
-                                                MangekyouType.ITACHI_TSUKUYOMI,
-                                                "Itachi Mangekyou Sharingan"
-                                        )))
+                        .then(mangekyouUnlocks()
                                 .then(Commands.literal("all")
                                         .executes(context -> unlockAllMangekyou(
                                                 context.getSource().getPlayerOrException()
@@ -565,6 +541,14 @@ public class NarutoShinobiNationsEvents {
         return 1;
     }
 
+    /** /... unlock mangekyou <whose>: every eye there is. */
+    private static com.mojang.brigadier.builder.LiteralArgumentBuilder<net.minecraft.commands.CommandSourceStack> mangekyouUnlocks() {
+        var command = Commands.literal("mangekyou");
+        for (MangekyouType type : MangekyouType.values()) command.then(Commands.literal(type.user())
+                .executes(context -> unlockMangekyou(context.getSource().getPlayerOrException(), type, type.displayComponent().getString())));
+        return command;
+    }
+
     private static int unlockMangekyou(
             ServerPlayer player,
             MangekyouType type,
@@ -669,6 +653,8 @@ public class NarutoShinobiNationsEvents {
             changes++;
         }
         giveIfMissing(player, ModItems.KAMUI_DIMENSION.get());
+        changes += OtsutsukiArts.unlockAll(player);   // the Ōtsutsuki arts are kept apart from JutsuType
+        for (OtsutsukiArts.Art art : OtsutsukiArts.ARTS.values()) giveIfMissing(player, art.item().get());
         return changes;
     }
 
@@ -795,7 +781,7 @@ public class NarutoShinobiNationsEvents {
         return 1;
     }
 
-    private static int recoverOwnedItems(ServerPlayer player) {
+    static int recoverOwnedItems(ServerPlayer player) {
         int recovered = 0;
 
         for (NatureRelease release : PlayerShinobiData.getNatureReleases(player)) {
@@ -831,6 +817,8 @@ public class NarutoShinobiNationsEvents {
                 }
             }
         }
+
+        for (Item item : OtsutsukiArts.ownedItems(player)) recovered += giveIfMissing(player, item);   // kept apart from JutsuType
 
         // Bijuu seals are player-owned transformation jutsu items, not entries in
         // PlayerJutsuUnlockData. Restore one specific seal for every Bijuu the player has sealed.
@@ -901,7 +889,6 @@ public class NarutoShinobiNationsEvents {
             TsukuyomiManager.tickPlayer(player);
             PlayerMissionData.tick(player);
             KamuiJutsuManager.tick(player);
-            OtsutsukiNinjutsuAbsorptionManager.tick(player);
             SusanooManager.tick(player);
             TransformationMovementManager.tick(player);
             LegacySkillJutsuManager.tick(player);
@@ -1060,7 +1047,6 @@ public class NarutoShinobiNationsEvents {
             BijuuManager.releaseOnDeath(deadPlayer);
             LegacySkillJutsuManager.onPlayerDeath(deadPlayer);
             KamuiJutsuManager.deactivate(deadPlayer, false);
-            OtsutsukiNinjutsuAbsorptionManager.clearPlayer(deadPlayer);
             ChakraWalkManager.deactivate(deadPlayer, false);
             WindReleaseManager.deactivate(deadPlayer, false);
             TsukuyomiManager.clearPlayer(deadPlayer, false);
@@ -1135,8 +1121,7 @@ public class NarutoShinobiNationsEvents {
         }
         AburameClanJutsuManager.handleHurt(event);
         YamanakaClanJutsuManager.handleHurt(event);
-        if (KamuiJutsuManager.handleLivingHurt(event)
-                || OtsutsukiNinjutsuAbsorptionManager.handleLivingHurt(event)) {
+        if (KamuiJutsuManager.handleLivingHurt(event)) {
             return;
         }
 
@@ -1159,6 +1144,7 @@ public class NarutoShinobiNationsEvents {
 
         if (event.getSource().getEntity() instanceof ServerPlayer attacker
                 && event.getSource().getDirectEntity() == attacker
+                && !event.getSource().is(net.minecraft.tags.DamageTypeTags.IS_EXPLOSION)
                 && !LegacySkillJutsuManager.isScriptedDamage(attacker)
                 && !AvatarCombatManager.scriptedDamage(attacker)) {
             float bonusDamage = PlayerSkillData.taijutsuDamageBonus(attacker);
@@ -1175,6 +1161,11 @@ public class NarutoShinobiNationsEvents {
         }
 
         SusanooManager.handleLivingHurt(event);
+    }
+
+    @SubscribeEvent(priority = net.minecraftforge.eventbus.api.EventPriority.LOWEST)
+    public static void onLivingDamage(net.minecraftforge.event.entity.living.LivingDamageEvent event) {
+        SusanooManager.settleBomb(event);
     }
 
     @SubscribeEvent
@@ -1432,7 +1423,7 @@ public class NarutoShinobiNationsEvents {
             VillageGovernanceData.get(player.serverLevel()).updatePlayer(player);
             DiplomacyMessageService.notifyPendingOffers(player);
             AffiliationManager.notifyPendingRequests(player);
-            PlayerShinobiData.ensureOtsutsukiByakugan(player);
+            OtsutsukiLineage.ensure(player);   // old saves: the line is rolled and the old jutsu's points come back
             // Clan scrolls come from the origin roll and the recover command, never from logging in.
             giveOnceOnLogin(player, ModItems.MEDICAL_JUTSU_SCROLL.get());
             PlayerSkillData.applyDerivedStats(player);
@@ -1451,7 +1442,6 @@ public class NarutoShinobiNationsEvents {
             BijuuBondDialogueManager.clear(player);
             BijuuLocatorMissionManager.onLogout(player);
             KamuiJutsuManager.deactivate(player, false);
-            OtsutsukiNinjutsuAbsorptionManager.clearPlayer(player);
             ChakraWalkManager.deactivate(player, false);
             WindReleaseManager.deactivate(player, false);
             SusanooManager.deactivate(player, false);

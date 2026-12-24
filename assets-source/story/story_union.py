@@ -109,7 +109,7 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
         ], music="home", after=[f"uhelp_done:{v}"])
 
     s = SUMMIT
-    scene("summit_begin", lines(s["begin"]), music="hero", do=["flag:summit_started", "tp:summit", "kages_come"], next="summit_attack")
+    scene("summit_begin", lines(s["begin"]), music="hero", do=["flag:summit_started", "tp:summit", "kages_come"], after=["branch:flag:lanterns_lit|summit_lanterns|summit_attack"])
     scene("summit_attack", lines(s["attack"]), music="tension", after=["branch:noflag:raijin_killed|summit_raijin|summit_hold"])
     fight = [f"wave:summit_foe|{v}_JONIN|2|6" for v in ("LEAF", "SAND", "MIST", "CLOUD", "STONE")] \
         + ["goal:clear|summit_foe|summit_end", "objective:summit_fight"]   # hardliners of all five villages

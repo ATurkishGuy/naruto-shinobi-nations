@@ -28,6 +28,11 @@ public final class ScrollTooltipHelper {
         }
 
         if (!ClientShinobiData.hasKekkeiGenkai(KekkeiGenkai.MANGEKYOU_SHARINGAN)) {
+            if (ClientShinobiData.eyeByLoss) {
+                tooltip.add(ModText.text("tooltip.next_unlock.by_loss", ModText.kekkei(KekkeiGenkai.MANGEKYOU_SHARINGAN)).withStyle(ChatFormatting.RED));
+                tooltip.add(ModText.text("tooltip.next_unlock.by_loss_how").withStyle(ChatFormatting.GRAY));
+                return;
+            }
             addCostLine(tooltip, ModText.kekkei(KekkeiGenkai.MANGEKYOU_SHARINGAN), PlayerJutsuUnlockData.MANGEKYOU_UNLOCK_COST);
             return;
         }

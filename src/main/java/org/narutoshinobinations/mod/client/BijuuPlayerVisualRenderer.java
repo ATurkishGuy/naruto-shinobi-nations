@@ -15,6 +15,7 @@ import org.narutoshinobinations.mod.ModEntities;
 public final class BijuuPlayerVisualRenderer {
     private record Visual(BijuuEntity proxy, long actionSequence) {}
     private static final Map<Integer, Visual> VISUALS = new HashMap<>();
+    private static int swings;
 
     private BijuuPlayerVisualRenderer() {}
 
@@ -48,7 +49,11 @@ public final class BijuuPlayerVisualRenderer {
         if (proxy.bijuuType() != state.type() || proxy.formStage() != visualStage) {
             proxy.configureRenderProxy(player, state.type(), visualStage);
         }
+        boolean swung = proxy.usesPartialForm() && proxy.attackAnim == 0.0F && player.attackAnim > 0.0F;
         copyPlayerAnimation(player, proxy);
+        if (swung) {   // a blow in the chakra cloak forms: one paw, then the other
+            proxy.triggerClientAction((swings++ & 1) == 0 ? "primary" : "secondary");
+        }
 
         ClientBijuuData.Action action = ClientBijuuData.getAction(player.getId());
         if (action != null && action.sequence() != visual.actionSequence()) {
@@ -138,6 +143,10 @@ public final class BijuuPlayerVisualRenderer {
         proxy.xRotO = player.xRotO;
         proxy.yBodyRot = player.yBodyRot;
         proxy.yBodyRotO = player.yBodyRotO;
+        if (!proxy.usesPartialForm()) {   // the whole beast faces where the player looks, as Susanoo does: its bomb and blows go there
+            proxy.yBodyRot = player.getYRot();
+            proxy.yBodyRotO = player.yRotO;
+        }
         proxy.yHeadRot = player.yHeadRot;
         proxy.yHeadRotO = player.yHeadRotO;
         proxy.attackAnim = player.attackAnim;

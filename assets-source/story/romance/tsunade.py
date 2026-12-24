@@ -1,8 +1,8 @@
 """Romance dialogue: tsunade (written by Gemini 4 Hydrogen, checked by Claude, 2 Dec 2026)."""
 TEXT = {
     'meet': [
-        ('Elindeki şişeyi şöyle bir sallayıp sana kaşlarını çatarak bakıyor; yüzün yabancı ama duruşun tanıdık geliyor.', 'She gives the bottle in her hand a gentle swirl and eyes you with a furrowed brow; your face is unfamiliar, yet your stance rings a bell.'),
-        ("Ben Beşinci Hokage Tsunade. Konoha'nın kapısından giren her eski savaşçıyı gözünden tanırım.", "I'm Tsunade, the Fifth Hokage. I can spot an old veteran walking through Konoha's gates a mile away."),
+        ('Kolunda mühür olan yolcu demek sensin. Dur, şu şişeyi bırakayım da yüzüne bir bakayım.', "So you're the traveller with the seal on your arm. Wait, let me put this bottle down and get a look at you."),
+        ("Burada Hokage değil, sadece Tsunade'yim. Konoha'nın kapısından giren her eski savaşçıyı gözünden tanırım.", "Out here I'm not the Hokage, just Tsunade. I can spot an old veteran walking through Konoha's gates a mile away."),
         ('Sert bir adama benziyorsun, %name%. Bakalım bir kadeh sakenin altında da o kadar dik durabilecek misin?', "You look like a tough one, %name%. Let's see if you still stand that tall after a cup of sake."),
     ],
     'meet_c_warm': ('Sizinle tanışmak onur, Leydi Tsunade. Bu köyün yükünü tek başınıza taşıdığınızı görebiliyorum.', "It's an honor, Lady Tsunade. I can see how much of this village's burden you carry alone."),
@@ -16,7 +16,7 @@ TEXT = {
     'greet_married': ('Hoş geldin, hayatım. Evraklar yine bitmedi ama sen kapıdan girince bütün yorgunluğum uçup gidiyor.', 'Welcome back, love. The paperwork never ends, though the moment you walk in, half the weight lifts off my shoulders.'),
     'greet_cold': ('Ne işin var burada? Sabrımı zorlayacaksan hiç konuşma daha iyi.', "What do you want here? If you're only going to test my patience, save your breath."),
     'chat_a': [
-        ('Şizune yine bütün şişelerimi saklamış. Sanki Hokage olunca insanın boğazı kurumuyor!', 'Shizune hid all my bottles again. Like becoming Hokage suddenly stops a woman from getting thirsty!'),
+        ('Shizune yine bütün şişelerimi saklamış. Sanki Hokage olunca insanın boğazı kurumuyor!', 'Shizune hid all my bottles again. Like becoming Hokage suddenly stops a woman from getting thirsty!'),
         ('Yine de bir kadeh bulurum ben, merak etme. Eski kumarbazların her zaman gizli bir zulası vardır.', "Don't worry, I'll track down a cup anyway. An old gambler always keeps a hidden stash."),
     ],
     'chat_b': [
@@ -24,7 +24,7 @@ TEXT = {
         ('Ama seni görünce insanın bahis oynayası geliyor doğrusu. Belki de bu sefer şansım gerçekten değişmiştir.', 'Still, looking at you makes me want to place a wager anyway. Maybe my luck really has changed this time.'),
     ],
     'chat_c': [
-        ('Gözlerindeki o eski savaş yorgunluğunu tanıyorum. Kaybettiklerinin ağırlığını hâlâ sırtında taşıyorsun.', "I recognize that old war-weariness in your eyes. You're still carrying the weight of everyone you lost."),
+        ('Gözlerinde bir yorgunluk var. Ne taşıdığını bilmiyorum, ama anlatmak istersen dinlerim.', "There's a weariness in your eyes. I don't know what you're carrying, but if you want to talk, I'll listen."),
         ('Ben de yıllarca o acıdan kaçtım. Ama bir gün fark ediyorsun ki yaşayanlara tutunmadan iyileşemiyorsun.', "I ran from that pain for years too. Eventually you learn you can't heal without holding onto the living."),
     ],
     'flirt_a': [
@@ -35,7 +35,7 @@ TEXT = {
         ('Hmph, bu sözleri gençlere sakla diyeceğim ama... yalan yok, kulağa fena gelmiyor.', "Hmph, I ought to tell you to save those lines for someone younger, though... I won't lie, it sounds nice."),
         ('Biraz daha böyle bakarsan kadehimi düşüreceğim, haberin olsun.', "Keep looking at me like that and I'm going to drop my cup, just so you know."),
     ],
-    'confess_you': ('Savaşlar ikimizden de çok şey aldı, Tsunade. Ama kalan hayatımı senin yanında yürüyerek geçirmek istiyorum.', 'War took plenty from both of us, Tsunade. Still, I want to spend the rest of my life walking beside you.'),
+    'confess_you': ('Ben geçmişimi hatırlamıyorum, Tsunade. Ama kalan hayatımı senin yanında yürüyerek geçirmek istiyorum.', 'I do not remember my past, Tsunade. But I want to spend the rest of my life walking beside you.'),
     'confess': [
         ("...Şimdi durup dururken bir Sannin'in kalbini böyle yerinden oynatmak da neyin nesi, %name%?", "...Pulling a stunt like that and making a Sannin's heart skip out of nowhere—what's the big idea, %name%?"),
         ('Yıllar önce bir daha kimseyi bu kadar yakınıma sokmamaya yemin etmiştim. Kaybetmekten ödüm kopuyordu.', "Years ago I swore I'd never let anyone get that close again. I was terrified of losing someone else."),
@@ -48,8 +48,8 @@ TEXT = {
         ('Evet, %name%. Bin kez evet. Bu sefer kazanan bahsi ben oynadım!', 'Yes, %name%. A thousand times yes. Looks like I finally placed the winning bet!'),
     ],
     'wedding': [
-        ("Konoha'nın kiraz ağaçlarıyla çevrili sessiz Hokage terasında, sadece birkaç yakın dostun katıldığı sade bir masa kurulur.", "On the quiet Hokage terrace framed by Konoha's cherry blossoms, a small table is set before just a few close friends."),
-        ('Kırmızı şakayıklar rüzgârda salınırken, Tsunade elindeki porselen kadehi indirip senin gözlerinin içine bakar.', 'As red petals drift in the breeze, Tsunade sets down her porcelain cup and looks straight into your eyes.'),
+        ("Konoha'nın kiraz ağaçlarıyla çevrili sessiz Hokage terasında, sadece birkaç yakın dostun katıldığı sade bir masa kuruluyor.", "On the quiet Hokage terrace framed by Konoha's cherry blossoms, a small table is set before just a few close friends."),
+        ('Kırmızı şakayıklar rüzgârda salınırken, Tsunade elindeki porselen kadehi indirip gözlerinin içine bakıyor.', 'As red petals drift in the breeze, Tsunade sets down her porcelain cup and looks straight into your eyes.'),
         ('Ne geçmişin gölgesi ne de yarının savaşı bizi ayıracak, %name%. Bugünden sonra ömrüm de kadehim de senindir.', "Neither past ghosts nor tomorrow's wars will part us, %name%. From today on, my life and my cup belong with you."),
     ],
     'dark_stay': [
@@ -58,15 +58,15 @@ TEXT = {
         ('Yanında kalacağım, lanet olsun... Ama ellerini o ateşten çekene kadar gölgen gibi ensende olacağım!', "Damn it, I'll stay beside you... But I'll be right at your shoulder until I pull you out of that fire!"),
     ],
     'dark_reject': [
-        ("Köyler yanarken senin arkana saklanacağımı mı sandın, %name%? Ben Konoha'nın Beşinci Hokage'siyim!", "Did you think I'd look away while villages burn, %name%? I am the Fifth Hokage of Konoha!"),
-        ('Sana gönlümü verdim ama halkımın kanını satacak değilim. Bir daha bana o isimle seslenme!', "I gave you my heart, not my people's lives to trade away. Don't ever call me by that name again!"),
+        ("Köyler yanarken gözümü yumacağımı mı sandın, %name%? Ben Konoha'nın Beşinci Hokage'siyim!", "Did you think I'd look away while villages burn, %name%? I am the Fifth Hokage of Konoha!"),
+        ('Sana gönlümü verdim ama halkımın kanını satacak değilim. Bir daha adımı ağzına alma!', "I gave you my heart, not my people's lives to trade away. Don't you ever speak my name again!"),
         ('Arkanı dön ve git, yoksa bir sonraki adımda bu yumruk seni bir daha kalkamayacağın yere gömer!', "Turn around and walk away, or my next punch puts you somewhere you'll never get back up from!"),
     ],
     'dark_c_kill': ('Hemen şimdi kılıcını çekip onu indir', 'Draw your blade and strike her down now'),
     'dark_c_leave': ('Silahını indir ve gitmesine izin ver', 'Lower your weapon and let her go'),
     'dark_kill': [
         ("Gözünü kırpmadan ileri atılıyorsun; çeliğin soğuk ucu Tsunade'nin karnını delip geçiyor.", "Without blinking, you lunge forward; the cold steel drives straight through Tsunade's stomach."),
-        ('Güçlü omuzları bir anda çöküyor, Tsunade ağır adımlarla dizlerinin üstüne düşüyor.', 'Her proud shoulders give way at once, and Tsunade sinks heavily onto her knees.'),
+        ('Güçlü omuzları bir anda düşüyor, Tsunade ağır ağır dizlerinin üstüne çöküyor.', 'Her proud shoulders give way at once, and Tsunade sinks heavily onto her knees.'),
     ],
     'dark_kill_last': ('Yine... kaybettim... Keşke o bahsi hiç... oynamasaydım, %name%...', "Lost... again... I wish I'd never... placed that bet, %name%..."),
     'dark_leave': [

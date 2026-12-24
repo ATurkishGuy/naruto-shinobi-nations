@@ -90,6 +90,18 @@ public final class PlayerMangekyouData {
         ModNetworking.syncSkills(player);
     }
 
+    /** Opens one eye not owned yet, the Sharingan and the Mangekyou with it if need be; null when all are owned. */
+    static MangekyouType awaken(ServerPlayer player) {
+        List<MangekyouType> left = new ArrayList<>(List.of(MangekyouType.values()));
+        left.removeAll(getOwnedTypes(player));
+        if (left.isEmpty()) return null;
+        MangekyouType eye = left.get(player.getRandom().nextInt(left.size()));
+        setType(player, eye);
+        PlayerShinobiData.addKekkeiGenkai(player, KekkeiGenkai.SHARINGAN);
+        PlayerShinobiData.addKekkeiGenkai(player, KekkeiGenkai.MANGEKYOU_SHARINGAN);
+        return eye;
+    }
+
     public static boolean hasEternal(ServerPlayer player) {
         return data(player).getBoolean(ETERNAL_KEY);
     }
@@ -167,9 +179,6 @@ public final class PlayerMangekyouData {
         if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.UCHIHA_AMATERASU_GROUND)
                 || PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.UCHIHA_AMATERASU_TARGET)) {
             return MangekyouType.SASUKE_AMATERASU;
-        }
-        if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.UCHIHA_IZANAGI)) {
-            return MangekyouType.MADARA_IZANAGI;
         }
         if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.UCHIHA_TSUKUYOMI)) {
             return MangekyouType.ITACHI_TSUKUYOMI;

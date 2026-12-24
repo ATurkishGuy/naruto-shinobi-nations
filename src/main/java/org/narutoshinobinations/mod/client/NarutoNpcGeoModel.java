@@ -18,6 +18,19 @@ public final class NarutoNpcGeoModel extends DefaultedEntityGeoModel<NarutoNpcEn
         return ResourceLocation.fromNamespaceAndPath(NarutoShinobiNationsMod.MOD_ID, path);
     }
 
+    /** Forced to its knees (MangekyouPowers.kneel): shins on the ground behind it, back and head bowed. */
+    @Override
+    public void setCustomAnimations(NarutoNpcEntity npc, long instanceId, software.bernie.geckolib.core.animation.AnimationState<NarutoNpcEntity> state) {
+        super.setCustomAnimations(npc, instanceId, state);
+        if (npc.getPose() != net.minecraft.world.entity.Pose.CROUCHING) return;
+        float bend = net.minecraft.util.Mth.DEG_TO_RAD;
+        getBone("root").ifPresent(b -> b.setPosY(-9.5F));
+        getBone("body").ifPresent(b -> b.setRotX(-16 * bend));
+        getBone("head").ifPresent(b -> b.setRotX(-28 * bend));
+        for (String leg : new String[] {"left_leg", "right_leg"}) getBone(leg).ifPresent(b -> b.setRotX(-84 * bend));
+        for (String arm : new String[] {"left_arm", "right_arm"}) getBone(arm).ifPresent(b -> b.setRotX(8 * bend));
+    }
+
     @Override
     public ResourceLocation getModelResource(NarutoNpcEntity npc) {
         if (npc.getVariant().heroine()) return resource("geo/entity/npc/heroine/" + npc.getVariant().key() + ".geo.json");

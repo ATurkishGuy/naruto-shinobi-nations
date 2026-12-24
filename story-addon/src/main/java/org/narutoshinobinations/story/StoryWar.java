@@ -122,6 +122,13 @@ public final class StoryWar {
         }
     }
 
+    /** Where the war waits for a player who left it: the Red Plain, or the village under attack; null between them. */
+    static BlockPos target(ServerPlayer player) {
+        Side s = side(StoryManager.data(player).getString(RAID));
+        if (s != null) return s.zone.horizontalCenter();
+        return state(player).equals("battle") && StoryPlaces.sameLevel(player, "field") ? StoryPlaces.pos(player, "field") : null;
+    }
+
     /** One of five fronts round a centre: north, then clockwise. */
     private static BlockPos front(ServerLevel level, BlockPos center, int i, int radius) {
         double a = Math.PI * 2 * i / 5.0D - Math.PI / 2;

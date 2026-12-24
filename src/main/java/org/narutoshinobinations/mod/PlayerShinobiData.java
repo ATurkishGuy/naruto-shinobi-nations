@@ -1,6 +1,7 @@
 package org.narutoshinobinations.mod;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
@@ -22,6 +23,7 @@ public class PlayerShinobiData {
     private static final String NATURE_RELEASES_KEY = "nature_releases";
     private static final String KEKKEI_GENKAI_KEY = "kekkei_genkai";
     private static final String HYOTON_INITIAL_ROLL_DONE_KEY = "hyoton_initial_roll_done";
+    private static final String RELEASE_INITIAL_ROLL_DONE_KEY = "release_initial_roll_done";
     private static final String MOKUTON_INITIAL_ROLL_DONE_KEY = "mokuton_initial_roll_done";
     private static final String JUTSU_POINTS_KEY = "jutsu_points";
     private static final String DATA_VERSION_KEY = "data_version";
@@ -136,7 +138,7 @@ public class PlayerShinobiData {
 
         data.put(NATURE_RELEASES_KEY, releaseTags);
         List<KekkeiGenkai> newKekkeiGenkai = grantAutomaticKekkeiGenkai(data, List.of(clan), releases, random, true);
-        grantOtsutsukiByakugan(player, clan);
+        OtsutsukiLineage.ensure(player);
         data.putBoolean(STARTER_ITEM_GIVEN_KEY, true);
         giveNatureScrolls(player, releases);
         giveKekkeiGenkaiScrolls(player, newKekkeiGenkai);
@@ -191,7 +193,7 @@ public class PlayerShinobiData {
         giveClanScroll(player, clan);
         grantClanRewards(player, clan);
         giveKekkeiGenkaiScrolls(player, grantAutomaticKekkeiGenkai(player, player.getRandom(), false));
-        grantOtsutsukiByakugan(player, clan);
+        OtsutsukiLineage.ensure(player);
         PlayerSkillData.applyDerivedStats(player);
         sync(player);
         return true;
@@ -216,7 +218,7 @@ public class PlayerShinobiData {
         giveClanScroll(player, clan);
         grantClanRewards(player, clan);
         giveKekkeiGenkaiScrolls(player, grantAutomaticKekkeiGenkai(player, player.getRandom(), false));
-        grantOtsutsukiByakugan(player, clan);
+        OtsutsukiLineage.ensure(player);
         PlayerSkillData.applyDerivedStats(player);
         sync(player);
         return true;
@@ -286,6 +288,7 @@ public class PlayerShinobiData {
 
     public static boolean addRandomKekkeiGenkaiForCost(ServerPlayer player) {
         List<KekkeiGenkai> candidates = eligibleMissingKekkeiGenkai(player);
+        if (MangekyouLoss.on(player.level())) candidates.remove(KekkeiGenkai.MANGEKYOU_SHARINGAN);
 
         if (candidates.isEmpty()) {
             player.displayClientMessage(ModText.text("message.no_eligible_kekkei"), true);
@@ -332,6 +335,7 @@ public class PlayerShinobiData {
         data.put(NATURE_RELEASES_KEY, new ListTag());
         data.put(KEKKEI_GENKAI_KEY, new ListTag());
         data.putBoolean(HYOTON_INITIAL_ROLL_DONE_KEY, false);
+        data.putBoolean(RELEASE_INITIAL_ROLL_DONE_KEY, false);
         data.putBoolean(MOKUTON_INITIAL_ROLL_DONE_KEY, false);
         data.putBoolean(STARTER_ITEM_GIVEN_KEY, false);
         data.putBoolean(NAMIKAZE_REWARDS_GIVEN_KEY, false);
@@ -442,8 +446,6 @@ public class PlayerShinobiData {
 
             if (ShinobiClan.UZUMAKI.key().equals(key)) {
                 bonus += 500;
-            } else if (ShinobiClan.OUTSUSUKI.key().equals(key)) {
-                bonus += 1000;
             }
         }
 
@@ -489,6 +491,7 @@ public class PlayerShinobiData {
         List<ShinobiClan> owned = new java.util.ArrayList<>(getOwnedClans(player));
         if (owned.isEmpty() || owned.get(0) == clan || !owned.remove(clan)) return false;
         setClanList(getOrCreateData(player), owned);
+        OtsutsukiLineage.ensure(player);   // the clan gone: its line goes with it
         PlayerSkillData.applyDerivedStats(player);
         sync(player);
         return true;
@@ -545,6 +548,15 @@ public class PlayerShinobiData {
             }
         }
 
+        List<KekkeiGenkai> blends = Arrays.stream(KekkeiGenkai.values()).filter(k -> k.isRelease() && k.blendedFrom(natureReleases)).toList();
+        if (allowMokutonRoll && !blends.isEmpty() && !data.getBoolean(RELEASE_INITIAL_ROLL_DONE_KEY)) {   // one chance for all of them, and none beside Hyoton or Mokuton
+            data.putBoolean(RELEASE_INITIAL_ROLL_DONE_KEY, true);
+            if (!unlocked.contains(KekkeiGenkai.HYOTON) && !unlocked.contains(KekkeiGenkai.MOKUTON) && random.nextFloat() < 0.35F) {
+                KekkeiGenkai won = blends.get(random.nextInt(blends.size()));
+                if (addKekkeiGenkai(data, won)) unlocked.add(won);
+            }
+        }
+
         return unlocked;
     }
 
@@ -566,22 +578,6 @@ public class PlayerShinobiData {
         return true;
     }
 
-    private static void grantOtsutsukiByakugan(ServerPlayer player, ShinobiClan clan) {
-        if (clan != ShinobiClan.OUTSUSUKI) {
-            return;
-        }
-        ensureOtsutsukiByakugan(player);
-    }
-
-    public static void ensureOtsutsukiByakugan(ServerPlayer player) {
-        if (!hasClan(player, ShinobiClan.OUTSUSUKI)) {
-            return;
-        }
-        PlayerJutsuUnlockData.unlock(player, JutsuType.HYUGA_BYAKUGAN);
-        PlayerJutsuUnlockData.unlock(player, JutsuType.HYUGA_BYAKUGAN_2);
-        PlayerJutsuUnlockData.unlock(player, JutsuType.HYUGA_BYAKUGAN_3);
-    }
-
     static List<KekkeiGenkai> eligibleMissingKekkeiGenkai(ServerPlayer player) {
         List<KekkeiGenkai> candidates = new ArrayList<>();
         List<ShinobiClan> clans = getClans(player);
@@ -595,7 +591,7 @@ public class PlayerShinobiData {
                         && natureReleases.contains(NatureRelease.EARTH)
                         && natureReleases.contains(NatureRelease.WATER));
 
-        addCandidate(player, candidates, KekkeiGenkai.HYOTON, hasHyotonNatures(natureReleases));
+        for (KekkeiGenkai kekkei : KekkeiGenkai.values()) addCandidate(player, candidates, kekkei, kekkei.blendedFrom(natureReleases));
 
         return candidates;
     }
@@ -676,6 +672,11 @@ public class PlayerShinobiData {
         return 5;
     }
 
+    /** The shinobi data that survives death (clone copy); the Ōtsutsuki line lives here too. */
+    static CompoundTag data(ServerPlayer player) {
+        return getOrCreateData(player);
+    }
+
     private static CompoundTag getOrCreateData(ServerPlayer player) {
         CompoundTag persistentData = player.getPersistentData();
 
@@ -687,6 +688,7 @@ public class PlayerShinobiData {
             data.put(NATURE_RELEASES_KEY, new ListTag());
             data.put(KEKKEI_GENKAI_KEY, new ListTag());
             data.putBoolean(HYOTON_INITIAL_ROLL_DONE_KEY, false);
+            data.putBoolean(RELEASE_INITIAL_ROLL_DONE_KEY, false);
             data.putBoolean(MOKUTON_INITIAL_ROLL_DONE_KEY, false);
             data.putInt(JUTSU_POINTS_KEY, 0);
             data.putInt(DATA_VERSION_KEY, CURRENT_DATA_VERSION);

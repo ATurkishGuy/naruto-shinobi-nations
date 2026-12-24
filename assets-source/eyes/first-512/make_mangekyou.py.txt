@@ -1,0 +1,138 @@
+"""Eye textures (512x256, the old 128x64 layout x4) and 256 px jutsu icons of the eleven later Mangekyou.
+Run: python make_mangekyou.py   ->  resources + preview.png beside this file."""
+import os, numpy as np
+from PIL import Image, ImageDraw
+HERE = os.path.dirname(os.path.abspath(__file__))
+A = os.path.join(HERE, "../../src/main/resources/assets/naruto_shinobi_nations")
+TAU = 2 * np.pi
+
+def grid(n):
+    v = (np.arange(n) + .5) / n * 2 - 1
+    return np.meshgrid(v, -v)
+
+def pol(x, y): return np.hypot(x, y), np.arctan2(y, x)
+def turn(x, y, a): return x * np.cos(a) + y * np.sin(a), -x * np.sin(a) + y * np.cos(a)
+def fold(t, n): return (t + np.pi / n) % (TAU / n) - np.pi / n   # angle to the nearest of n spokes
+def ring(r, at, w): return np.abs(r - at) < w / 2
+def disc(x, y, cx, cy, q): return np.hypot(x - cx, y - cy) < q
+
+def blades(x, y, n, inner, outer, twist, wide, start=np.pi / 2, sharp=1.0):
+    """n curved blades, wide at the root, to a point at the rim, each bent by twist."""
+    r, t = pol(x, y); g = np.clip((r - inner) / (outer - inner), 0, 1)
+    return (r > inner * .9) & (r < outer) & (np.abs(fold(t - start - twist * g, n)) < wide * (1 - g ** sharp))
+
+def scythes(x, y, n, at, big, small, shift, start=np.pi / 2):
+    """n crescents: one circle cut by another."""
+    m = np.zeros_like(x, bool)
+    for k in range(n):
+        u, v = turn(x, y, start + k * TAU / n)
+        m |= disc(u, v, at, 0, big) & ~disc(u, v, at + shift[0], shift[1], small)
+    return m
+
+def shisui(x, y):
+    r, _ = pol(x, y); return blades(x, y, 4, .16, .86, .75, .62) | (r < .24)
+def izuna(x, y):
+    r, _ = pol(x, y); m = ring(r, .6, .1)
+    for k in range(3):
+        u, v = turn(x, y, np.pi / 2 + k * TAU / 3)
+        m |= (np.abs(v) < .1) & (u > .2) & (u < .82) | (np.abs(u - .78) < .09) & (v > -.1) & (v < .34)
+    return m | (r < .2)
+def fugaku(x, y):
+    r, _ = pol(x, y); return scythes(x, y, 3, .47, .42, .36, (-.02, .24)) & (r < .92) | (r < .26)
+def indra(x, y):
+    r, t = pol(x, y); m = blades(x, y, 3, .2, .9, -1.1, .55) | (r < .2)
+    return m | (np.abs(fold(t - np.pi / 2 - np.pi / 3, 3)) < .1) & (r < .62)
+def shin(x, y):
+    r, t = pol(x, y); return (np.abs(fold(t - np.pi / 2 - .5 * r, 3)) < .47) & (r > .3) & (r < .84) | (r < .2)
+def sarada(x, y):
+    r, t = pol(x, y); star = r < .33 + .5 * np.abs(np.cos(4 * t)) ** 2.4
+    return star & ~((r < .4) & (r > .27)) | ring(r, .87, .05)
+def naori(x, y):
+    r, t = pol(x, y); m = r < .17
+    for k in range(3):
+        u, v = turn(x, y, np.pi / 2 + k * TAU / 3); q, _ = pol(u - .47, v)
+        m |= ring(q, .33, .1) | disc(u, v, .47, 0, .12)
+    return m
+def naka(x, y):
+    r, t = pol(x, y); f = fold(t - np.pi / 2 - .9 * r, 3); return (r < .9 - 1.0 * np.abs(f) ** .75) & (r > .14) | (r < .1)
+def rai(x, y):
+    r, t = pol(x, y); m = r < .16
+    for k in range(6):
+        m |= (np.abs(fold(t - np.pi / 2 - k * TAU / 6 - 2.1 * r, 1)) < (.34 if k % 2 else .1) * (1 - r * .55)) & (r > .1) & (r < .86)
+    return m
+def baru(x, y):
+    r, t = pol(x, y); f = np.cos(fold(t - np.pi / 2 - np.pi / 3, 3)) * r; m = (f < .36) & (f > .25)
+    for k in range(3):
+        u, v = turn(x, y, np.pi / 2 + np.pi / 3 + k * TAU / 3); q, _ = pol(u - 1.02, v); m |= ring(q, .5, .11) & (r < .88)
+    return m | (r < .14)
+def hagoromo(x, y):
+    r, t = pol(x, y); m = ring(r, .42, .1) | (r < .16)
+    return m | (np.abs(fold(t - np.pi / 2, 6)) < .2 * (1.15 - r)) & (r > .45) & (r < .9)
+EYES = dict(shisui=shisui, izuna=izuna, fugaku=fugaku, indra=indra, shin=shin, sarada=sarada, naori=naori, naka=naka, rai=rai, baru=baru, hagoromo=hagoromo)
+
+def iris(f, eternal, n, red=(196, 8, 18)):
+    """RGBA disc of n px; supersampled 4x."""
+    k = 4; x, y = grid(n * k); x, y = x * 1.02, y * 1.02; r, t = pol(x, y)
+    c = np.zeros(x.shape + (4,), float)
+    glow = 1.18 - .5 * r ** 2 + .05 * np.sin(t * 46) * (r > .2)
+    for i in range(3): c[..., i] = np.clip(red[i] * glow + (16 if i == 0 else 0), 0, 255)
+    m = f(x, y)
+    if eternal:   # a ring joins the pattern, and light wakes in its heart
+        m = (m | ring(r, .76, .06)) & ~ring(r, .1, .06)
+    c[m, :3] = (10, 2, 6)
+    c[(r > .92), :3] = (24, 2, 6)
+    c[..., 3] = 255 * (r < 1)
+    c[..., :3] *= c[..., 3:] / 255
+    c = c.reshape(n, k, n, k, 4).mean((1, 3)); al = np.maximum(c[..., 3:], 1) / 255; c[..., :3] = c[..., :3] / al
+    return Image.fromarray(np.clip(c, 0, 255).astype("uint8"), "RGBA")
+
+def eye(f, eternal):
+    out = Image.new("RGBA", (512, 256)); disc_ = iris(f, eternal, 240).resize((66, 124), Image.LANCZOS)
+    for cx in (32, 96):
+        box = [int((cx - 16) * 4), 17 * 4, int((cx + 16) * 4) - 1, 48 * 4 - 1]
+        ImageDraw.Draw(out).rectangle(box, fill=(246, 244, 244, 255))
+        out.alpha_composite(disc_, (cx * 4 - 33, int(32.5 * 4) - 62))
+    return out
+
+def comma(x, y, q):   # a magatama of size q
+    m = disc(x, y, 0, 0, q); 
+    for i in range(24):
+        g = i / 23; m |= disc(x, y, q * (.45 * np.cos(g * 3) - .45), q * 1.75 * np.sin(g * 1.75), q * (.62 - .55 * g))
+    return m & ~disc(x, y, q * .1, 0, q * .3)
+def flame(x, y):   # a spear of black flame
+    w = .34 * np.clip((y + .8) / .5, 0, 1) * np.clip((.92 - y) / 1.25, 0, 1) + .05 * np.sin(y * 11)
+    return np.abs(x + .09 * np.sin(y * 5)) < w
+
+def icon(kind, n=256):
+    if kind in EYES: return iris(EYES[kind], False, n)
+    k = 4; x, y = grid(n * k); r, _ = pol(x, y); c = np.zeros(x.shape + (4,), float)
+    if kind == "yasaka":
+        c[..., :3] = np.stack([10 + 14 * (1 - r), 22 + 40 * (1 - r), 58 + 90 * (1 - r)], -1); parts = []
+        for i in range(3):
+            a = np.pi / 2 + i * TAU / 3; parts.append(comma(*turn(x - .48 * np.cos(a), y - .48 * np.sin(a), a + .6), .24))
+        m = parts[0] | parts[1] | parts[2]; c[m, :3] = (150, 214, 255); edge = (120, 190, 255)
+    else:
+        c[..., :3] = np.stack([150 - 80 * r, 12 + 0 * r, 26 + 0 * r], -1)
+        for dx, q in ((-.45, 1.5), (.45, 1.5), (0, 1.0)):
+            c[flame((x - dx) * q, y * q * .94 + .1 * (q - 1)), :3] = (122, 60, 190); c[flame((x - dx) * q * 1.4, y * q * 1.12 + .1 * (q - 1)), :3] = (12, 4, 20)
+        edge = (30, 4, 10)
+    c[r > .93, :3] = edge; c[..., 3] = 255 * (r < 1); c[..., :3] *= c[..., 3:] / 255
+    c = c.reshape(n, k, n, k, 4).mean((1, 3)); c[..., :3] /= np.maximum(c[..., 3:], 1) / 255
+    return Image.fromarray(np.clip(c, 0, 255).astype("uint8"), "RGBA")
+
+JUTSU = dict(kotoamatsukami="shisui", brothers_bond="izuna", suppression="fugaku", hinokagutsuchi="indra", marked_weapons="shin", gravity_orbs="sarada",
+             izanami="naori", foresight="naka", eye_lightning="rai", blood_wrath="baru", quell="hagoromo", yasaka_magatama="yasaka", kagutsuchi="kagutsuchi")
+
+if __name__ == "__main__":
+    for j, k in JUTSU.items():
+        icon(k).save(os.path.join(A, f"textures/item/uchiha_{j}_jutsu.png"))
+        open(os.path.join(A, f"models/item/uchiha_{j}_jutsu.json"), "w").write('{\n  "parent": "minecraft:item/generated",\n  "textures": {\n    "layer0": "naruto_shinobi_nations:item/uchiha_%s_jutsu"\n  }\n}\n' % j)
+    sheet = Image.new("RGB", (6 * 330, 4 * 200), (60, 62, 70)); i = 0
+    for k, f in EYES.items():
+        for et in (False, True):
+            e = eye(f, et); e.save(os.path.join(A, f"textures/entity/eyes/mangekyou_{k}{'_eternal' if et else ''}.png"))
+            d = iris(f, et, 150); at = (i % 6 * 330, i // 6 * 200); sheet.paste(d, (at[0] + 5, at[1] + 10), d)
+            crop = e.crop((64, 64, 194, 196)).resize((150, 80)); sheet.paste(crop, (at[0] + 165, at[1] + 40), crop)
+            ImageDraw.Draw(sheet).text((at[0] + 10, at[1] + 170), k + (" eternal" if et else "")); i += 1
+    for q, k in enumerate(("yasaka", "kagutsuchi")): sheet.paste(icon(k, 150), (1330 + q * 330, 610), icon(k, 150))
+    sheet.save(os.path.join(HERE, "preview.png"))

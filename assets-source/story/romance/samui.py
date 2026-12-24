@@ -20,7 +20,7 @@ TEXT = {
         ('Bense soğukkanlı kalmayı severim. Gürültü işleri sadece zorlaştırır.', 'I prefer staying cool-headed. Noise only makes things harder.'),
     ],
     'chat_b': [
-        ("Bulut Köyü'nün yüksek tepeleri rüzgarlıdır ama insanın kafasını toplar.", "Cloud Village's high peaks are windy, but they clear your head."),
+        ("Bulut Köyü'nün yüksek tepeleri rüzgârlıdır ama insanın kafasını toplar.", "Cloud Village's high peaks are windy, but they clear your head."),
         ('Görevden dönünce sessizce sıcak çay içmek en iyisi.', 'After a mission, drinking hot tea in quiet is the best part.'),
     ],
     'chat_c': [
@@ -48,8 +48,8 @@ TEXT = {
         ('Evet. Bu yüzüğü takacağım ve hep yanında kalacağım.', "Yes. I'll wear this ring, and I'll stay by your side."),
     ],
     'wedding': [
-        ("Bulut Köyü'nün sisli zirvelerinde, rüzgarın sustuğu taş bir terasta sade bir tören kurulur.", "High on Cloud Village's misty peaks, a quiet ceremony gathers on a stone terrace."),
-        ("Sadece birkaç yakın dost ve Atsui'nin zor tuttuğu gözyaşları vardır.", 'Only a few close friends attend, while Atsui barely holds back his tears.'),
+        ("Bulut Köyü'nün sisli zirvelerinde, rüzgârın sustuğu taş bir terasta sade bir tören yapılıyor.", "High on Cloud Village's misty peaks, a quiet ceremony gathers on a stone terrace."),
+        ("Sadece birkaç yakın dost ve Atsui'nin zor tuttuğu gözyaşları var.", 'Only a few close friends attend, while Atsui barely holds back his tears.'),
         ('Çok söz vermem, %name%. Ama fırtınada da sükunette de sırtını ben kollayacağım.', "I won't make grand speeches, %name%. In storm or calm, I'll watch your back."),
     ],
     'dark_stay': [
@@ -111,14 +111,14 @@ TEXT = {
 # her own three quests (user, 3 Dec 2026: "each romance its own, true to her anime self"; StoryRomance.ALL steps); the quest journal
 JOURNAL = {
     'j1_title': ('Sınır Nöbeti', 'Border Watch'),
-    'j1_story': ('Üç kaçak ninja sınır devriyesine saldırır. Samui, %name% ile omuz omuza karşı koyar.', 'Three rogue ninja rush the border patrol. Samui stands with %name% to meet them.'),
+    'j1_story': ('Üç kaçak ninja sınır devriyesine saldırıyor. Samui, %name% ile omuz omuza karşı koyuyor.', 'Three rogue ninja rush the border patrol. Samui stands with %name% to meet them.'),
     'j1_goal': ('Bulut sınırında saldıran üç kaçak ninjayı yen.', 'Defeat the three rogue ninja attacking at the Cloud border.'),
     'j2_title': ('Sınır Mührü', 'The Border Seal'),
-    'j2_story': ('Devriyenin mühür düzeneği bozulur. Samui nöbette kalıp kristalleri getirmesi için %name%’e güvenir.', "The patrol's sealing gear fails. Samui holds the post and counts on %name% to bring the crystals."),
-    'j2_goal': ('Samui’ye iki Çakra Kristali getir.', 'Bring Samui two Chakra Crystals.'),
+    'j2_story': ('Devriyenin mühür düzeneği bozuldu. Samui nöbette kalıyor, kristalleri senden bekliyor.', "The patrol's sealing gear fails. Samui holds the post and counts on %name% to bring the crystals."),
+    'j2_goal': ('Samui\'ye iki Çakra Kristali getir.', 'Bring Samui two Chakra Crystals.'),
     'j3_title': ('Karda Ayak İzleri', 'Tracks in the Snow'),
-    'j3_story': ('Samui, nöbeti olmadığı bir gün %name% ile karlı bir yere gitmek ister.', 'On her day off, Samui asks %name% to take her somewhere snowy.'),
-    'j3_goal': ('Samui’yle karlı bir bölgeye gidip orada onunla konuş.', 'Travel with Samui to a snowy region and speak to her there.'),
+    'j3_story': ('Samui, nöbeti olmadığı bir gün %name% ile karlı bir yere gitmek istiyor.', 'On her day off, Samui asks %name% to take her somewhere snowy.'),
+    'j3_goal': ('Samui\'yle karlı bir bölgeye gidip orada onunla konuş.', 'Travel with Samui to a snowy region and speak to her there.'),
 }
 NEW = {
     'jealous': [

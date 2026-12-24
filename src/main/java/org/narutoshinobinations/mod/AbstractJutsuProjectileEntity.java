@@ -54,6 +54,13 @@ public abstract class AbstractJutsuProjectileEntity extends Entity {
         return owner;
     }
 
+    /** Sent back the way it came; from now on it is this one's. */
+    void turnBack(LivingEntity by) {
+        owner = by;
+        ownerUuid = by.getUUID();
+        setDeltaMovement(getDeltaMovement().scale(-1));
+    }
+
     @Override
     public void tick() {
         super.tick();

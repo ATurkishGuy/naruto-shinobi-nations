@@ -14,6 +14,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.GameType;
+import net.minecraft.world.phys.Vec3;
 
 /**
  * The server half of the in-game self-test (client/DevSelfTestClient), run only in a development game whose folder
@@ -31,6 +32,216 @@ public final class DevSelfTest {
     public static volatile boolean done;
     public static volatile String targetKey = "", targetName = "";
     private static final List<UUID> CARRIERS = new ArrayList<>();
+
+    private static int swings = 1_000_000;
+
+    /** The Susanoo self-test: anyone's, at any stage, at once. */
+    public static void susanoo(ServerPlayer p, String user, int stage) {
+        if (PlayerSkillData.get(p, SkillType.NINJUTSU) < 1500) PlayerSkillData.setLevel(p, SkillType.NINJUTSU, 1500);
+        PlayerSkillData.restoreChakra(p, 1_000_000);
+        SusanooManager.show(p, user, stage);
+    }
+
+    /** Amaterasu on the sword and the arrows of the one that stands. */
+    public static void susanooFlames(ServerPlayer p) { SusanooManager.entity(p).setBurning(true); }
+
+    /** A patch of Amaterasu so far ahead of him. */
+    public static void blackGround(ServerPlayer p, int off) {
+        for (int x = -4; x <= 4; x++) for (int z = -3; z <= 3; z++) if (x * x + z * z < 15) AmaterasuManager.placeFire(p.serverLevel(), p.blockPosition().offset(x, 0, off + z), off == 0 ? net.minecraft.Util.NIL_UUID : p.getUUID());
+    }
+
+    public static void blackOut(ServerPlayer p) {
+        AmaterasuManager.extinguishAll(p.server, p.getUUID());
+        AmaterasuManager.extinguishAll(p.server, net.minecraft.Util.NIL_UUID);
+        p.clearFire();
+    }
+
+    public static void susanooAway(ServerPlayer p) { SusanooManager.deactivate(p, false); }
+
+    /** One tick of the left button held (or let go), with or without the mountain cut. */
+    public static void susanooSwing(ServerPlayer p, boolean held, boolean cut) {
+        PlayerSkillData.restoreChakra(p, 1_000_000);
+        AvatarCombatManager.acceptInput(p, new AvatarInput(0, 0, p.getYRot(), p.getXRot(), false, held, false, false, swings++, cut));
+    }
+
+    /** One tick of the right button held (or let go): what the Susanoo has in its left hand. */
+    /** Turns him, his own client too, so that the giant's crosshair is on this one. */
+    public static void susanooAim(ServerPlayer p, ServerPlayer foe) {
+        SusanooEntity giant = SusanooManager.entity(p);
+        Vec3 way = foe.getBoundingBox().getCenter().subtract(AvatarCombatManager.aimOrigin(giant, p, giant.stage(), false));
+        p.teleportTo(p.serverLevel(), p.getX(), p.getY(), p.getZ(), p.getYRot(), (float) Math.toDegrees(Math.atan2(-way.y, way.horizontalDistance())));
+    }
+
+    public static void susanooLeft(ServerPlayer p, boolean held) {
+        PlayerSkillData.restoreChakra(p, 1_000_000);
+        AvatarCombatManager.acceptInput(p, new AvatarInput(0, 0, p.getYRot(), p.getXRot(), false, false, false, held, swings++, false));
+    }
+
+    /** A zombie strikes and a skeleton's arrow flies at him from the front; what is left of him and where the arrow goes. */
+    public static void susanooStruck(ServerPlayer p) {
+        ServerLevel level = p.serverLevel();
+        var foe = level.getEntitiesOfClass(net.minecraft.world.entity.Mob.class, p.getBoundingBox().inflate(45)).get(0);
+        float before = p.getHealth();
+        p.invulnerableTime = 0;
+        p.hurt(p.damageSources().mobAttack(foe), 800);
+        var arrow = new net.minecraft.world.entity.projectile.Arrow(level, foe);
+        arrow.setPos(p.getX(), p.getY() + 9, p.getZ() + 12);
+        arrow.setNoGravity(true);
+        arrow.setDeltaMovement(0, 0, -1.5);
+        level.addFreshEntity(arrow);
+        KinshikiCombo.later(p, 8, () -> say("mirror: health " + before + " -> " + p.getHealth() + ", arrow speed " + arrow.getDeltaMovement() + ", its owner " + (arrow.getOwner() == null ? null : arrow.getOwner().getName().getString())));
+    }
+
+    /** An Uchiha with a full Sharingan and no Mangekyou: a survival player who only lacks the last eye. */
+    public static void uchiha(ServerPlayer p) {
+        p.setGameMode(GameType.SURVIVAL);
+        for (SkillType s : SkillType.values()) PlayerSkillData.setLevel(p, s, PlayerSkillData.maximum(p, s));
+        PlayerSkillData.restoreChakra(p, 1_000_000);
+        PlayerShinobiData.setClan(p, ShinobiClan.UCHIHA);
+        PlayerShinobiData.addKekkeiGenkai(p, KekkeiGenkai.SHARINGAN);
+        PlayerJutsuUnlockData.UCHIHA_CLAN_JUTSUS.forEach(j -> PlayerJutsuUnlockData.unlock(p, j));
+        PlayerShinobiData.setJutsuPoints(p, 5000);
+        ModNetworking.syncSkills(p);
+        eyes("at the start", p);
+    }
+
+    public static void eyes(String when, ServerPlayer p) {
+        say(when + ": eyes " + PlayerMangekyouData.getOwnedTypes(p) + ", Mangekyou " + PlayerShinobiData.hasKekkeiGenkai(p, KekkeiGenkai.MANGEKYOU_SHARINGAN) + ", JP " + PlayerShinobiData.getJutsuPoints(p));
+    }
+
+    /** The Uchiha scroll in his hand, used. */
+    public static void useHeld(ServerPlayer p) {
+        p.gameMode.useItem(p, p.level(), p.getMainHandItem(), net.minecraft.world.InteractionHand.MAIN_HAND);
+    }
+
+    private static net.minecraft.world.entity.animal.Wolf wolf;
+
+    /** Bones given by hand until it is his, as anyone tames a wolf. */
+    public static void tameWolf(ServerPlayer p) {
+        ServerLevel level = p.serverLevel();
+        wolf = net.minecraft.world.entity.EntityType.WOLF.create(level);
+        wolf.setPos(p.position().add(1.4, 0, 2.6));
+        wolf.setYRot(180);
+        ShinobiSpawnRules.markManualSpawn(wolf);
+        level.addFreshEntity(wolf);
+        int bones = 0;
+        while (!wolf.isTame() && bones++ < 200) {
+            p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.BONE, 4));
+            p.interactOn(wolf, net.minecraft.world.InteractionHand.MAIN_HAND);
+        }
+        p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, net.minecraft.world.item.ItemStack.EMPTY);
+        say("wolf: tame " + wolf.isTame() + " after " + bones + " bones, on the ground " + wolf.isAlive());
+    }
+
+    /** So many days go by (as when they are slept through), then a husk kills the wolf. */
+    public static void killWolf(ServerPlayer p, int days) {
+        ServerLevel level = p.serverLevel();
+        p.server.overworld().setDayTime(p.server.overworld().getDayTime() + days * 24000L);
+        var husk = net.minecraft.world.entity.EntityType.HUSK.create(level);
+        husk.setPos(wolf.position().add(0, 0, 1.5));
+        husk.setNoAi(true);
+        ShinobiSpawnRules.markManualSpawn(husk);
+        level.addFreshEntity(husk);
+        wolf.hurt(level.damageSources().mobAttack(husk), 100);
+        say("wolf: alive " + wolf.isAlive() + " after " + days + " days");
+        husk.discard();
+        eyes("after the wolf", p);
+    }
+
+    /** A master at a real table with everything the Mangekyou serum needs laid in. */
+    public static void serumTable(ServerPlayer p) {
+        GeneticData.setTitle(p, 3);
+        PlayerSkillData.restoreChakra(p, 1_000_000);
+        if (!(p.containerMenu instanceof AlchemyTableBlock.Menu)) {
+            var at = p.blockPosition().offset(0, 0, 2);
+            p.level().setBlock(at, ModBlocks.ALCHEMY_TABLE.get().defaultBlockState(), 3);
+            p.level().getBlockState(at).use(p.level(), p, net.minecraft.world.InteractionHand.MAIN_HAND, new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(at), net.minecraft.core.Direction.UP, at, false));
+        }
+        var menu = (AlchemyTableBlock.Menu) p.containerMenu;
+        var ings = AlchemyRecipes.byKey("mangekyou_serum").ings();
+        for (int i = 0; i < AlchemyTableBlock.Menu.INPUTS; i++) menu.getSlot(i).set(i < ings.size() ? ings.get(i).icon().get() : net.minecraft.world.item.ItemStack.EMPTY);
+        menu.broadcastChanges();
+    }
+
+    public static void serumBrew(ServerPlayer p) {
+        var menu = (AlchemyTableBlock.Menu) p.containerMenu;
+        menu.clickMenuButton(p, AlchemyTableBlock.Menu.MIX_BUTTON);
+        say("serum: brewed " + menu.getSlot(AlchemyTableBlock.Menu.OUTPUT).getItem().getHoverName().getString() + " " + menu.getSlot(AlchemyTableBlock.Menu.OUTPUT).getItem().getTag());
+    }
+
+    /** Takes it off the table, closes it, drinks. A body that throws it out is cleansed and drinks the next one, brewed the same way. */
+    public static void serumDrink(ServerPlayer p) {
+        for (int tries = 1; tries <= 12; tries++) {
+            if (tries > 1) { serumTable(p); serumBrew(p); }
+            var serum = p.containerMenu.getSlot(AlchemyTableBlock.Menu.OUTPUT).getItem().copy();
+            p.containerMenu.getSlot(AlchemyTableBlock.Menu.OUTPUT).set(net.minecraft.world.item.ItemStack.EMPTY);
+            p.closeContainer();
+            p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, serum);
+            int before = PlayerMangekyouData.getOwnedTypes(p).size();
+            useHeld(p);
+            eyes("serum drunk, try " + tries + ", load " + GeneticData.load(p), p);
+            if (PlayerMangekyouData.getOwnedTypes(p).size() > before) return;
+            GeneticData.addLoad(p, -GeneticData.load(p));
+            p.removeAllEffects();
+        }
+    }
+
+    /** His Mangekyou opened with the eye key. */
+    public static void openEye(ServerPlayer p) {
+        for (int i = 0; i < 6 && !ClanJutsuManager.isMangekyouActive(p); i++) ClanJutsuManager.handleEyeKey(p, i > 0);
+        say("eye open: " + ClanJutsuManager.isMangekyouActive(p));
+    }
+
+    /** Every Mangekyou, all jutsu of them, eyes open on this one's; Susanoo away. */
+    public static void eye(ServerPlayer p, String user, boolean eternal) {
+        SusanooManager.deactivate(p, false);
+        AmaterasuManager.extinguishAll(p.server, p.getUUID());
+        PlayerSkillData.restoreChakra(p, 1_000_000);
+        for (SkillType s : SkillType.values()) if (PlayerSkillData.get(p, s) < 1500) PlayerSkillData.setLevel(p, s, 1500);
+        PlayerShinobiData.setClan(p, ShinobiClan.UCHIHA);
+        PlayerShinobiData.addKekkeiGenkai(p, KekkeiGenkai.SHARINGAN);
+        PlayerShinobiData.addKekkeiGenkai(p, KekkeiGenkai.MANGEKYOU_SHARINGAN);
+        PlayerJutsuUnlockData.MANGEKYOU_JUTSUS.forEach(j -> PlayerJutsuUnlockData.unlock(p, j));
+        if (eternal) PlayerMangekyouData.unlockEternal(p);
+        for (MangekyouType t : MangekyouType.values()) if (t.user().equals(user)) PlayerMangekyouData.setType(p, t);
+        for (int i = 0; i < 6 && !ClanJutsuManager.isMangekyouActive(p); i++) ClanJutsuManager.handleEyeKey(p, i > 0);
+        say("eye " + user + ": " + ClanJutsuManager.isMangekyouActive(p));
+    }
+
+    /** A Mangekyou jutsu the way a player casts it (unlock, eye, chakra). */
+    public static void eyeCast(ServerPlayer p, String jutsu) {
+        PlayerSkillData.restoreChakra(p, 1_000_000);
+        p.getPersistentData().remove("NsnRest_uchiha_" + jutsu);
+        say(jutsu + ": " + JutsuType.fromKey("uchiha_" + jutsu).cast(p));
+    }
+
+    /** Wipes the last ones and stands new foes ahead of him. */
+    public static void foes(ServerPlayer p, net.minecraft.world.entity.EntityType<? extends net.minecraft.world.entity.Mob> type, int n, double off, boolean ai) {
+        ServerLevel level = p.serverLevel();
+        level.getEntitiesOfClass(net.minecraft.world.entity.Mob.class, p.getBoundingBox().inflate(45)).forEach(net.minecraft.world.entity.Entity::discard);
+        for (int i = 0; i < n; i++) {
+            var m = type.create(level);
+            double turn = Math.toRadians(p.getYRot()), side = (i - (n - 1) / 2.0) * 3;
+            double x = p.getX() - Math.sin(turn) * off + Math.cos(turn) * side, z = p.getZ() + Math.cos(turn) * off + Math.sin(turn) * side;
+            m.setPos(x, level.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, (int) Math.floor(x), (int) Math.floor(z)), z);
+            m.setYRot(p.getYRot() + 180);
+            m.setYBodyRot(p.getYRot() + 180);
+            m.setYHeadRot(p.getYRot() + 180);
+            m.setNoAi(!ai);
+            m.setPersistenceRequired();
+            ShinobiSpawnRules.markManualSpawn(m);   // the shinobi world turns other vanilla mobs away
+            m.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH).setBaseValue(4000);
+            m.setHealth(4000);
+            level.addFreshEntity(m);
+        }
+    }
+
+    public static void foesLeft(ServerPlayer p, String when) {
+        StringBuilder line = new StringBuilder(when + ":");
+        for (var m : p.serverLevel().getEntitiesOfClass(net.minecraft.world.entity.Mob.class, p.getBoundingBox().inflate(45)))
+            line.append(' ').append(m.getType().toShortString()).append(' ').append((int) m.getHealth()).append(MangekyouPowers.states(m));
+        say(line + " | he " + p.getHealth() + MangekyouPowers.states(p));
+    }
 
     public static void say(String line) {
         try {

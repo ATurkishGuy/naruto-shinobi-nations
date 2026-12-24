@@ -5,6 +5,17 @@ import java.util.List;
 import java.util.UUID;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.world.level.block.state.properties.RotationSegment;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.FlowerPotBlock;
+import net.minecraft.world.level.block.StandingSignBlock;
+import net.minecraft.world.level.block.entity.SignBlockEntity;
+import net.minecraft.world.level.block.entity.SignText;
+import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
@@ -55,7 +66,17 @@ public final class StorySide {
     private StorySide() {
     }
 
+    /**
+     * "The nameless grave" (17 Dec 2026): his own letter asks it ("Take flowers to Tōru's grave", ch4_return). No giver
+     * and no village: it opens once the letter is read, whatever road follows, and is done where he stands at the Leaf's
+     * nameless grave with three wildflowers (the flowers, his name and Akari's stone are real blocks). Kept out of ALL:
+     * it has no giver to talk to. Scenes side_toru_* in assets-source/story/story_toru.py.
+     */
+    static final Chain TORU = new Chain("toru", null, List.of(new Step("lay", "flowers", 3)));
+    static final int FLOWERS = 3;
+
     static Chain get(String id) {
+        if (TORU.id.equals(id)) return TORU;
         for (Chain c : ALL) if (c.id.equals(id)) return c;
         return null;
     }
@@ -135,16 +156,20 @@ public final class StorySide {
         StoryManager.play(player, "side_" + c.id + "_q" + (q / 2 + 1) + "_done");
     }
 
-    private static void ryo(ServerPlayer player, int count) {
+    static void ryo(ServerPlayer player, int count) {
         ItemStack stack = new ItemStack(ModItems.RYO.get(), count);
         if (!player.getInventory().add(stack)) player.drop(stack, false);
     }
 
-    /** "side:start|c", "side:next|c", "side:kenta" (the boy on the Red Plain) (StoryManager.run). */
+    /** "side:start|c", "side:next|c", "side:kenta|place" (the boy on the Red Plain; no place: here) (StoryManager.run). */
     static void run(ServerPlayer player, String arg) {
-        if (arg.equals("kenta")) {
+        if (arg.startsWith("kenta")) {
             ShinobiVillage home = PlayerNinjaProgressData.village(player);
-            StoryQuest.run(player, "npc", "kenta|" + genin(home == null ? ShinobiVillage.LEAF : home).name() + "|here|who.pupil|still|");
+            StoryQuest.run(player, "npc", "kenta|" + genin(home == null ? ShinobiVillage.LEAF : home).name() + (arg.contains("|") ? arg.substring(arg.indexOf('|')) : "|here") + "|who.pupil|still|");
+            return;
+        }
+        if (arg.startsWith("toru_")) {
+            toruAct(player, arg.substring(5));
             return;
         }
         String[] a = arg.split("\\|");
@@ -185,6 +210,7 @@ public final class StorySide {
     static void tick(ServerPlayer player) {
         if (!StoryManager.data(player).getString("Scene").isEmpty() || !ShinobiDimensions.isShinobiWorld(player.level())) return;
         if (!settled(player)) return;   // errands and the pupil wait until the story has given him a place (not on the road to Konoha)
+        if (toru(player)) return;
         for (Chain c : ALL) {   // a marked place reached: the find is done where he stands
             CompoundTag t = tag(player, c.id);
             int q = t.getInt("Q");
@@ -262,6 +288,139 @@ public final class StorySide {
         player.sendSystemMessage(ModText.text("story.side.pupil.fallen").withStyle(ChatFormatting.DARK_RED));
     }
 
+    // ---------------------------------------------------------------- the nameless grave (TORU)
+
+    /** Every second: the errand opens once his letter is read, and ends at the grave with the flowers. True when a scene began. */
+    private static boolean toru(ServerPlayer player) {
+        CompoundTag t = tag(player, TORU.id);
+        int q = t.getInt("Q");
+        if (q == 0) {
+            String stage = StoryManager.stage(player);
+            if (!storyOn(player) || !(stage.equals("ch4_done") || StoryPanel.chapter(stage) >= 5)) return false;
+            ServerLevel world = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
+            // the Leaf's shrine is the nameless grave; one who never went to the Leaf in chapter 2 has it made now
+            if (StoryManager.World.get(player.getServer()).fragment(world, "leaf") == null) return false;
+            BlockPos grave = StoryPlaces.pos(player, "leaf_grave");
+            if (grave == null) return false;
+            t.putInt("GX", grave.getX());
+            t.putInt("GY", grave.getY());
+            t.putInt("GZ", grave.getZ());
+            t.putInt("Q", 1);   // before the scene: a scene lost to another keeps the errand
+            StoryManager.play(player, "side_toru_intro");
+            return true;
+        }
+        if (q != 1 || !t.contains("GX")) return false;
+        BlockPos grave = new BlockPos(t.getInt("GX"), t.getInt("GY"), t.getInt("GZ"));
+        double dx = player.getX() - grave.getX() - 0.5D, dz = player.getZ() - grave.getZ() - 0.5D;
+        if (dx * dx + dz * dz > 36.0D || Math.abs(player.getY() - grave.getY()) > 8) return false;
+        int have = flowers(player);
+        if (have < FLOWERS) {   // at the grave with empty hands: say what is missing (the graveyard's own poppies count too)
+            if (player.tickCount % 100 < 20) player.displayClientMessage(ModText.text("story.side.toru.need", have, FLOWERS).withStyle(ChatFormatting.GRAY), true);
+            return false;
+        }
+        Direction side = Direction.getNearest(dx, 0, dz);   // the side he stands on: the name faces him
+        t.putInt("Side", side.get2DDataValue());
+        t.putInt("Q", 2);
+        lay(player, grave, side, takeFlowers(player));
+        StoryManager.play(player, "side_toru_grave");
+        return true;
+    }
+
+    static int flowers(ServerPlayer player) {
+        int n = 0;
+        for (ItemStack s : player.getInventory().items) {
+            if (s.is(ItemTags.SMALL_FLOWERS)) n += s.getCount();
+            else if (s.is(StoryMod.FLOWER_BOUQUET.get())) n += FLOWERS * s.getCount();
+        }
+        return n;
+    }
+
+    /** Three wildflowers (or one bouquet) leave his hands; the first flower's block, for the pots. */
+    private static Block takeFlowers(ServerPlayer player) {
+        Block first = Blocks.OXEYE_DAISY;
+        int left = FLOWERS;
+        for (ItemStack s : player.getInventory().items) {
+            if (left <= 0) break;
+            if (!s.is(ItemTags.SMALL_FLOWERS)) continue;
+            if (left == FLOWERS && s.getItem() instanceof BlockItem b) first = b.getBlock();
+            int take = Math.min(left, s.getCount());
+            s.shrink(take);
+            left -= take;
+        }
+        if (left > 0) for (ItemStack s : player.getInventory().items) {
+            if (s.is(StoryMod.FLOWER_BOUQUET.get())) {
+                s.shrink(1);
+                break;
+            }
+        }
+        return first;
+    }
+
+    /** The flowers stay on the grave: two pots, left and right of the stone, where nothing stands yet. */
+    private static void lay(ServerPlayer player, BlockPos grave, Direction side, Block flower) {
+        ServerLevel level = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
+        if (level == null) return;
+        Block pot = ((FlowerPotBlock) Blocks.FLOWER_POT).getFullPotsView().getOrDefault(ForgeRegistries.BLOCKS.getKey(flower), () -> Blocks.POTTED_OXEYE_DAISY).get();
+        for (Direction d : new Direction[]{side.getClockWise(), side.getCounterClockWise()}) {
+            BlockPos at = grave.relative(d);
+            if (level.isEmptyBlock(at)) level.setBlock(at, pot.defaultBlockState(), 3);
+        }
+    }
+
+    /** "side:toru_carve" his name before the stone, "side:toru_akari" a small stone for her beside it, "side:toru_done". */
+    private static void toruAct(ServerPlayer player, String what) {
+        CompoundTag t = tag(player, TORU.id);
+        ServerLevel level = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
+        if (level == null || !t.contains("GX")) return;
+        BlockPos grave = new BlockPos(t.getInt("GX"), t.getInt("GY"), t.getInt("GZ"));
+        Direction side = Direction.from2DDataValue(t.getInt("Side"));
+        switch (what) {
+            case "carve" -> {
+                sign(level, grave.relative(side), side, "Tōru Minase");
+                t.putBoolean("Carved", true);
+            }
+            case "akari" -> {
+                BlockPos stone = StoryManager.World.surface(level, grave.getX() + side.getClockWise().getStepX() * 3, grave.getZ() + side.getClockWise().getStepZ() * 3);
+                if (level.getBlockState(stone.below()).is(Blocks.MOSSY_STONE_BRICK_WALL)) {   // already set (another player's): one stone, one board
+                    t.putBoolean("Akari", true);
+                    return;
+                }
+                if (level.isEmptyBlock(stone)) {
+                    level.setBlock(stone, Blocks.MOSSY_STONE_BRICK_WALL.defaultBlockState(), 3);
+                    level.setBlock(stone.above(), Blocks.POTTED_WHITE_TULIP.defaultBlockState(), 3);
+                }
+                BlockPos front = stone.relative(side);
+                sign(level, StoryManager.World.surface(level, front.getX(), front.getZ()), side, "Akari");
+                t.putBoolean("Akari", true);
+            }
+            case "done" -> {
+                if (!t.getBoolean("Paid")) {
+                    t.putBoolean("Paid", true);
+                    player.sendSystemMessage(ModText.text("story.side.toru.finished").withStyle(ChatFormatting.GOLD));
+                }
+            }
+            default -> {
+            }
+        }
+    }
+
+    /** A standing dark-oak board with a name, read from the side he stands on; waxed, so no one rewrites it. */
+    private static void sign(ServerLevel level, BlockPos at, Direction facing, String name) {
+        if (!level.isEmptyBlock(at) || !level.getBlockState(at.below()).isSolid()) return;
+        level.setBlock(at, Blocks.DARK_OAK_SIGN.defaultBlockState().setValue(StandingSignBlock.ROTATION, RotationSegment.convertToSegment(facing)), 3);
+        if (level.getBlockEntity(at) instanceof SignBlockEntity board) {
+            board.setText(new SignText().setMessage(1, Component.literal(name)), true);
+            board.setWaxed(true);
+            board.setChanged();
+            level.sendBlockUpdated(at, board.getBlockState(), board.getBlockState(), 3);
+        }
+    }
+
+    /** The errand is under way (the playthrough test walks it in a pause of the main story). */
+    static boolean toruOpen(ServerPlayer player) {
+        return tag(player, TORU.id).getInt("Q") == 1;
+    }
+
     // ---------------------------------------------------------------- the journal and the way arrow
 
     /** Where the arrow points for a chain: the marked place of a find, else the one who gives it. */
@@ -269,6 +428,7 @@ public final class StorySide {
         Chain c = get(id);
         if (c == null) return null;
         CompoundTag t = tag(player, id);
+        if (c == TORU) return t.getInt("Q") == 1 && t.contains("GX") ? new BlockPos(t.getInt("GX"), t.getInt("GY"), t.getInt("GZ")) : null;
         if (t.contains("FindX")) return new BlockPos(t.getInt("FindX"), 64, t.getInt("FindZ"));
         if (c.giver != null) return StoryRomance.whereabouts(player, c.giver);
         NarutoNpcEntity kid = giver(player, c, 128);
@@ -278,7 +438,9 @@ public final class StorySide {
     /** Journal rows: "side_<id>|state|step|steps|fallen(0/1)|x|z" for every chain begun (the pupil once he came). */
     static List<String> rows(ServerPlayer player) {
         List<String> out = new ArrayList<>();
-        for (Chain c : ALL) {
+        List<Chain> chains = new ArrayList<>(ALL);
+        chains.add(TORU);
+        for (Chain c : chains) {
             CompoundTag t = tag(player, c.id);
             int q = t.getInt("Q");
             if (q == 0) continue;

@@ -319,7 +319,9 @@ public final class AlchemyMentor {
                 ServerPlayer player = c.get().getSender();
                 if (player == null) return;
                 Entity entity = player.level().getEntity(p.entity);
-                if (entity instanceof NarutoNpcEntity npc && isMentor(npc) && player.distanceToSqr(npc) < 100.0D) choose(player, npc, p.choice);
+                if (entity instanceof NarutoNpcEntity npc && isMentor(npc) && player.distanceToSqr(npc) < 100.0D) {
+                    if (!SlugPath.choose(player, npc, p.choice)) choose(player, npc, p.choice);   // Tsunade is a mentor too: her Slug Path invitation answers first
+                }
                 else if (entity != null && SageTraining.talks(entity) && player.distanceToSqr(entity) < 100.0D) SageTraining.choose(player, entity, p.choice);
             });
             c.get().setPacketHandled(true);

@@ -12,7 +12,7 @@ import net.minecraftforge.common.ForgeHooks;
 public final class AvatarImpactQueue {
     private record Work(ServerPlayer player,long expires,ArrayDeque<BlockPos> positions){}
     private static final Map<ServerLevel,ArrayDeque<Work>> QUEUES=new IdentityHashMap<>();
-    private static final Map<ServerLevel,ArrayDeque<Crater>> CRATERS=new IdentityHashMap<>();
+    private static final Map<ServerLevel,ArrayDeque<Job>> CRATERS=new IdentityHashMap<>();
     /** Dive craters: per tick at most this many positions looked at and this many blocks removed, per level. */
     static final int CRATER_EXAMINE_PER_TICK=4096,CRATER_REMOVE_PER_TICK=512;
     private static final Map<UUID,Long> LAST_ACTION=new HashMap<>();
@@ -47,14 +47,42 @@ public final class AvatarImpactQueue {
         CRATERS.computeIfAbsent(level,l->new ArrayDeque<>()).add(new Crater(owner,level.getGameTime()+60+volume/1024,
                 BlockPos.containing(center),radius,depth,dome,columns));
     }
-    private static final class Crater{
-        final ServerPlayer player;final long expires;final BlockPos origin;final int radius,depth,dome;final List<int[]> columns;
+    /** Work whose blocks are worked out as it goes. */
+    private static abstract class Job{
+        final ServerPlayer player;final long expires;
+        Job(ServerPlayer player,long expires){this.player=player;this.expires=expires;}
+        /** The next position, or null when done. */
+        abstract BlockPos next();
+        /** Not yet: the slash has not come that far. */
+        boolean waits(long now){return false;}
+    }
+    /** SusanooCut's slit: two blocks wide, from over the giant's head to under his feet, all along the way. */
+    public static void cut(ServerLevel level,ServerPlayer owner,Vec3 from,Vec3 way,long actionId){
+        if(Objects.equals(LAST_ACTION.get(owner.getUUID()),actionId))return;
+        LAST_ACTION.put(owner.getUUID(),actionId);
+        var columns=new LinkedHashMap<Long,int[]>();
+        for(double d=0;d<=SusanooCut.LENGTH;d+=.4)for(double side=-.5;side<=.5;side+=.5){
+            int x=net.minecraft.util.Mth.floor(from.x+way.x*d-way.z*side),z=net.minecraft.util.Mth.floor(from.z+way.z*d+way.x*side);
+            columns.putIfAbsent(BlockPos.asLong(x,0,z),new int[]{x,net.minecraft.util.Mth.floor(from.y+way.y*d),z,(int)d});
+        }
+        long start=level.getGameTime();
+        CRATERS.computeIfAbsent(level,l->new ArrayDeque<>()).add(new Job(owner,start+600){
+            final Iterator<int[]> rest=columns.values().iterator();int[] c=rest.next();int y=SusanooCut.ABOVE;
+            @Override boolean waits(long now){return c[3]>(now-start)*SusanooCut.SPEED;}
+            @Override BlockPos next(){
+                if(y<-SusanooCut.BELOW){if(!rest.hasNext())return null;c=rest.next();y=SusanooCut.ABOVE;}
+                return new BlockPos(c[0],c[1]+y--,c[2]);
+            }
+        });
+    }
+    private static final class Crater extends Job{
+        final BlockPos origin;final int radius,depth,dome;final List<int[]> columns;
         int column=-1,y,bottom;
         Crater(ServerPlayer player,long expires,BlockPos origin,int radius,int depth,int dome,List<int[]> columns){
-            this.player=player;this.expires=expires;this.origin=origin;this.radius=radius;this.depth=depth;this.dome=dome;this.columns=columns;
+            super(player,expires);this.origin=origin;this.radius=radius;this.depth=depth;this.dome=dome;this.columns=columns;
         }
         /** Next position top-down in the current column, moving outwards; null when done. */
-        BlockPos next(){
+        @Override BlockPos next(){
             while(column<0||y<bottom){
                 if(++column>=columns.size())return null;
                 int[] c=columns.get(column);double f=Math.sqrt(Math.max(0,1-(c[0]*c[0]+c[1]*c[1])/(double)(radius*radius)));
@@ -63,6 +91,8 @@ public final class AvatarImpactQueue {
             int[] c=columns.get(column);return origin.offset(c[0],y--,c[1]);
         }
     }
+    /** An avatar, or an Ōtsutsuki form (OtsutsukiTechniques). */
+    private static boolean mayBreak(ServerPlayer p){return AvatarCombatManager.eligible(p)||KinshikiForm.kind(p)!=KinshikiForm.NONE;}
     static boolean allowed(ServerLevel level,BlockPos pos){
         if(!level.hasChunkAt(pos)||!ShinobiTerrainProtection.canDamage(level,pos))return false;
         var state=level.getBlockState(pos);
@@ -74,7 +104,7 @@ public final class AvatarImpactQueue {
         int examined=0;
         while(!queue.isEmpty()&&examined<128){
             Work w=queue.remove();ServerPlayer p=w.player;
-            if(p.level()!=level||!p.isAlive()||p.isRemoved()||w.expires<level.getGameTime()||!AvatarCombatManager.eligible(p))continue;
+            if(p.level()!=level||!p.isAlive()||p.isRemoved()||w.expires<level.getGameTime()||!mayBreak(p))continue;
             int slice=Math.min(16,128-examined);
             while(slice-->0&&!w.positions.isEmpty()){
                 BlockPos pos=w.positions.remove();examined++;
@@ -86,13 +116,14 @@ public final class AvatarImpactQueue {
         if(queue.isEmpty())QUEUES.remove(level);
     }
     private static void tickCraters(ServerLevel level){
-        var craters=CRATERS.get(level);if(craters==null)return;
-        int examined=0,removed=0;
+        var craters=CRATERS.get(level);if(craters==null)return;var waiting=new ArrayList<Job>();
+        int examined=0,removed=0;long now=level.getGameTime();
         while(!craters.isEmpty()&&examined<CRATER_EXAMINE_PER_TICK&&removed<CRATER_REMOVE_PER_TICK){
-            Crater c=craters.remove();ServerPlayer p=c.player;
-            if(p.level()!=level||!p.isAlive()||p.isRemoved()||c.expires<level.getGameTime()||!AvatarCombatManager.eligible(p))continue;
+            Job c=craters.remove();ServerPlayer p=c.player;
+            if(p.level()!=level||!p.isAlive()||p.isRemoved()||c.expires<level.getGameTime()||!mayBreak(p))continue;
             int slice=Math.min(1024,CRATER_EXAMINE_PER_TICK-examined);BlockPos pos=null;
-            while(slice-->0&&removed<CRATER_REMOVE_PER_TICK&&(pos=c.next())!=null){
+            if(c.waits(now)){waiting.add(c);continue;}
+            while(slice-->0&&removed<CRATER_REMOVE_PER_TICK&&!c.waits(now)&&(pos=c.next())!=null){
                 examined++;
                 // Flag 2: client update without neighbour cascades, like the True Hands shatter.
                 if(allowed(level,pos)&&ForgeHooks.onBlockBreakEvent(level,p.gameMode.getGameModeForPlayer(),p,pos)!=-1
@@ -100,6 +131,7 @@ public final class AvatarImpactQueue {
             }
             if(pos!=null)craters.add(c);
         }
+        craters.addAll(waiting);
         if(craters.isEmpty())CRATERS.remove(level);
     }
     public static void clear(UUID owner){

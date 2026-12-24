@@ -43,11 +43,19 @@ public final class PerformanceSettings extends SavedData {
     public static final int ABURAME_INSECTS_WARN = 150;
     /** Aburame insect size in percent of the original; look only, costs nothing. */
     public static final String ABURAME_INSECT_SIZE = "aburame_insect_size_percent";
+    /** Kaguya dimension wave radius in blocks; 288 (half the old 576) is both the default and the top (user, 19 Dec 2026). */
+    public static final String KAGUYA_RADIUS = "kaguya_dimension_radius";
     public static final String JUMP_SCARS = "jump_scars";
     public static final String JUMP_HEAL_DAYS = "jump_heal_days";
+    /** 1 (default) = the complete Susanoo's mountain cut splits the land for good; 0 = it only wounds. */
+    public static final String MOUNTAIN_CUT = "mountain_cut_breaks";
+    /** 1 = the first Mangekyou is woken by the death of a long-tamed animal (MangekyouLoss), not bought; 0 (default). */
+    public static final String MANGEKYOU_LOSS = "mangekyou_by_loss";
     public static final Map<String, Spec> SPECS = new LinkedHashMap<>();
     static {
         SPECS.put(CHIBAKU_PHYSICAL, new Spec(0, 1, 0));
+        SPECS.put(MOUNTAIN_CUT, new Spec(0, 1, 1));
+        SPECS.put(MANGEKYOU_LOSS, new Spec(0, 1, 0));
         SPECS.put(JUMP_SCARS, new Spec(0, 1, 1));
         SPECS.put(JUMP_HEAL_DAYS, new Spec(1, 90, 1));
         SPECS.put(TRUE_HANDS_PER_SECOND, new Spec(TRUE_HANDS_MIN, TRUE_HANDS_MAX, TRUE_HANDS_DEFAULT));
@@ -55,6 +63,7 @@ public final class PerformanceSettings extends SavedData {
         SPECS.put(NATIVITY_SPEED, new Spec(25, 400, 100));
         SPECS.put(ABURAME_INSECTS_SHOWN, new Spec(5, 500, 100));
         SPECS.put(ABURAME_INSECT_SIZE, new Spec(50, 500, 100));
+        SPECS.put(KAGUYA_RADIUS, new Spec(32, 288, 288));
     }
     private final Map<String, Integer> values = new LinkedHashMap<>();
 

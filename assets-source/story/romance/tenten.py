@@ -1,7 +1,7 @@
 """Romance dialogue: tenten (written by Gemini 4 Hydrogen, checked by Claude, 2 Dec 2026)."""
 TEXT = {
     'meet': [
-        ('Hey! Bu tarafa yeni gelen yabancısın, değil mi? Duruşundan eski bir savaşçı olduğun belli.', "Hey! You're the newcomer around here, aren't you? Anyone can tell from your stance you're a seasoned fighter."),
+        ('Hey! Buraya yeni gelen yabancı sensin, değil mi? Duruşundan eski bir savaşçı olduğun belli.', "Hey! You're the newcomer around here, aren't you? Anyone can tell from your stance you're a seasoned fighter."),
         ("Ben Tenten, Konoha'nın silah ustasıyım. Parşömenimden tek seferde yüzlerce bıçak çıkarırım!", "I'm Tenten, Konoha's weapons specialist. I can summon hundreds of blades from a single scroll!"),
         ('Belindeki kının dengesi fena değil ama biraz bakım istiyor gibi. Yardım lazımsa buradayım!', "The balance on your scabbard isn't bad, though it looks like it needs care. I'm here if you need a hand!"),
     ],
@@ -48,8 +48,8 @@ TEXT = {
         ('Evet! Bin kere evet! Şimdi getir şu yüzüğü, yoksa ağlamaya başlayacağım.', 'Yes! A thousand times yes! Now put that ring on before I actually start crying.'),
     ],
     'wedding': [
-        ("Konoha'nın eski antrenman sahasının kenarındaki kiraz ağaçlarının altına küçük bir çardak kurulur.", "A small pavilion is set beneath the cherry trees beside Konoha's old training grounds."),
-        ('Silah sandıkları çiçeklerle süslenmiştir; Tenten sade beyaz elbisesiyle her zamankinden parlak gülümser.', 'Weapon crates stand adorned with blossoms; in a simple white dress, Tenten smiles brighter than ever.'),
+        ("Konoha'nın eski antrenman sahasının kenarındaki kiraz ağaçlarının altına küçük bir çardak kuruluyor.", "A small pavilion is set beneath the cherry trees beside Konoha's old training grounds."),
+        ('Silah sandıkları çiçeklerle süslenmiş; Tenten sade beyaz elbisesiyle her zamankinden parlak gülümsüyor.', 'Weapon crates stand adorned with blossoms; in a simple white dress, Tenten smiles brighter than ever.'),
         ('Savaşta da barışta da elini bırakmayacağım, %name%. Artık en güvenli sığınağın benim.', 'In war or in peace, I will never let go of your hand, %name%. From today on, I am your safest harbor.'),
     ],
     'dark_stay': [
@@ -59,7 +59,7 @@ TEXT = {
     ],
     'dark_reject': [
         ('Köylerin küle döndüğünü öğrendim. Bunca insanın ahı üstüne mi kuracaktık hayatımızı?', 'I found out the villages are turning to ash. Was this the foundation we were going to build our lives on?'),
-        ('Bana hep gerçeği sakladın. Seninle yürüdüğüm her adım için kendime kızıyorum.', "You hid the truth from me the whole time. I'm furious with myself for every step I walked beside you."),
+        ('Gerçeği benden hep sakladın. Seninle yürüdüğüm her adım için kendime kızıyorum.', "You hid the truth from me the whole time. I'm furious with myself for every step I walked beside you."),
         ('Bitti, %name%. Yolumuzu ayırıyoruz; bir daha karşıma çıkarsan parşömenimi seni durdurmak için açarım!', "It's over, %name%. We're parting ways—if you cross my path again, I'll unseal my scroll to stop you!"),
     ],
     'dark_c_kill': ('Şimdi işini bitir', 'Strike her down now'),
@@ -70,7 +70,7 @@ TEXT = {
     ],
     'dark_kill_last': ('Güvendiğim... el bu muydu...?', 'Was this... the hand I trusted...?'),
     'dark_leave': [
-        ('Gözlerindeki ışığı bir daha görmek istemiyorum. Elveda...', 'I never want to see that look in your eyes again. Goodbye...'),
+        ('Gözlerindeki o bakışı bir daha görmek istemiyorum. Elveda...', 'I never want to see that look in your eyes again. Goodbye...'),
         ('Tenten arkasını dönüp geceye karışıyor; geride yalnızca rüzgârda savrulan boş bir parşömen kalıyor.', 'Tenten turns away and vanishes into the night; only an empty scroll remains fluttering in the wind.'),
     ],
     'gift_love': ('İşte tam benim tarzım bir hediye! Yeni silahlar ve talimler için bundan iyisi olamazdı, sağ ol!', "Now that's a gift right up my alley! Nothing beats this for new blades and practice—thanks!"),

@@ -101,9 +101,13 @@ public final class StoryManager {
         StoryScenes.Scene scene = StoryScenes.get(id);
         if (scene == null) return;
         data(player).putString("Scene", id);
+        String speaking = StoryQuest.acting;
+        StoryQuest.acting = id;
         for (String action : scene.onShow()) run(player, action);
+        StoryQuest.acting = speaking;
         if (id.startsWith("kage_")) kageComes(player, id.substring(5).split("_")[0]);
         else tagged(player, "kage", 48).forEach(Entity::discard);   // the Kage leaves when the talk moves on
+        if (id.equals("ch1_dream") || id.equals("ch1_end")) moveToNightCamp(player);
         for (NarutoNpcEntity npc : player.serverLevel().getEntitiesOfClass(NarutoNpcEntity.class, player.getBoundingBox().inflate(10),
                 n -> player.getUUID().toString().equals(n.getPersistentData().getString(FOR)) && n.getTarget() == null)) npc.holdTalk(player, 1200);
         send(player, scene);
@@ -178,12 +182,18 @@ public final class StoryManager {
             for (Tag t : data.getList("Choices", Tag.TAG_STRING)) if (t.getAsString().equals(cond.substring(6).replace('=', ':'))) return true;
             return false;
         }
+        if (cond.startsWith("seen:")) {   // seen:scene (any answer once given there)
+            for (Tag t : data.getList("Choices", Tag.TAG_STRING)) if (t.getAsString().startsWith(cond.substring(5) + ":")) return true;
+            return false;
+        }
         if (cond.startsWith("rom:")) return StoryRomance.cond(player, cond.substring(4));
         if (cond.startsWith("flag:")) return flag(player, cond.substring(5));
         if (cond.startsWith("noflag:")) return !flag(player, cond.substring(7));
         return switch (cond) {
             case "no_village" -> PlayerNinjaProgressData.village(player) == null;
             case "has_village" -> PlayerNinjaProgressData.village(player) != null;
+            case "nored" -> !"red".equals(data.getString(StoryPanel.PATH));   // not on the Red Road
+            case "hana_by" -> !tagged(player, "hana", 48).isEmpty();   // Hana hears this
             case "light" -> data.getInt("Light") > data.getInt("Shadow");
             case "shadow" -> data.getInt("Shadow") > data.getInt("Light");
             case "dark" -> data.getInt("Shadow") >= 3;
@@ -201,11 +211,13 @@ public final class StoryManager {
         StoryScenes.Scene scene = StoryScenes.get(sceneId);
         if (scene == null) return;
         data.putString("Scene", "");
-        String next;
+        String next, speaking = StoryQuest.acting;
+        StoryQuest.acting = sceneId;
         if (!scene.choices().isEmpty()) {
             StoryScenes.Choice choice = scene.choice(choiceId);
             if (choice == null || !allowed(player, choice.cond())) {
                 data.putString("Scene", sceneId);
+                StoryQuest.acting = speaking;
                 return;
             }
             record(player, sceneId + ":" + choiceId);
@@ -215,6 +227,7 @@ public final class StoryManager {
             for (String action : scene.after()) run(player, action);
             next = scene.next();
         }
+        StoryQuest.acting = speaking;
         if (!next.isEmpty() && mode(player) == STORY) play(player, next);
         if (data.getString("Scene").isEmpty()) endTalk(player);   // the talk is over: they may move again
     }
@@ -242,13 +255,17 @@ public final class StoryManager {
                 for (int c = Math.max(0, before); c < StoryPanel.chapter(arg); c++) StoryRewards.chapter(player, c);   // each chapter left behind pays once
                 music(player);
             }
-            case "objective" -> data.putString("Objective", arg);
+            case "objective" -> StoryQuest.slot(player).putString("Objective", arg);
             case "flag" -> {
                 if (!flag(player, arg)) {
                     ListTag flags = data.getList("Flags", Tag.TAG_STRING);
                     flags.add(StringTag.valueOf(arg));
                     data.put("Flags", flags);
                 }
+            }
+            case "leaf_keeper_home" -> {
+                data.getList("Flags", Tag.TAG_STRING).removeIf(f -> f.getAsString().equals("wit_away_leaf"));
+                if (tagged(player, "wit_leaf", 40).isEmpty()) spawnWitness(player, "leaf");
             }
             case "light" -> {
                 data.putInt("Light", data.getInt("Light") + Integer.parseInt(arg));
@@ -260,6 +277,7 @@ public final class StoryManager {
             }
             case "rom" -> StoryRomance.run(player, arg);
             case "side" -> StorySide.run(player, arg);
+            case "tale" -> StoryTale.run(player, arg);
             case "name" -> data.putString("Name", arg.equals("own") ? player.getGameProfile().getName() : "");
             case "spawn_hana" -> spawnHana(player);
             case "hana_follow" -> hanaFollows(player);
@@ -294,7 +312,10 @@ public final class StoryManager {
             case "note" -> give(player, note(arg));
             case "watcher" -> watcher(player);
             case "check_crack" -> {
-                if (fragments(player) >= 3 && stage(player).equals("ch2")) play(player, "ch2_crack");
+                if (!stage(player).equals("ch2")) return;
+                if (fragments(player) >= 3) play(player, "ch2_crack");
+                else if (fragments(player) == 1 && !allowed(player, "seen:ch2_fire")) play(player, "ch2_fire");   // a quiet hour by the fire after each light
+                else if (fragments(player) == 2 && !allowed(player, "seen:ch2_lullaby")) play(player, "ch2_lullaby");
             }
             case "y_broken" -> StoryPlaces.home(player.getServer().getLevel(StoryPlaces.YANKI), new BlockPos(0, StoryPlaces.ground(player.getServer().getLevel(StoryPlaces.YANKI), 0), 0), true);
             case "chase" -> {   // the watcher is seen far off: there the chase leads
@@ -355,7 +376,10 @@ public final class StoryManager {
         String pending = data(player).getString("Scene");
         if (!pending.isEmpty() && StoryScenes.get(pending) != null) {
             if (pending.startsWith("kage_")) play(player, pending);   // the Kage must stand there for the talk
-            else send(player, StoryScenes.get(pending));   // only shown again: its actions already ran
+            else {
+                if (pending.equals("ch1_dream") || pending.equals("ch1_end")) moveToNightCamp(player);
+                send(player, StoryScenes.get(pending));   // only shown again: its actions already ran
+            }
             return;
         }
         List<String> lines = objectiveLines(player);
@@ -385,10 +409,15 @@ public final class StoryManager {
 
     /** Where to go now, as lang lines with their arguments ("key|arg|@key"): the armband's journal and the story panel. */
     static List<String> objectiveLines(ServerPlayer player) {
-        String objective = data(player).getString("Objective");
+        CompoundTag data = data(player);
+        String objective = data.getString("Objective");
+        if (objective.equals("wit_night") && data.getString(StoryQuest.GOAL).equals("night|wit_leaf_night|leaf_grave|24")
+                && StoryQuest.isDay(player)) {
+            objective = "wit_night_wait";
+        }
         BlockPos target = target(player);
         String line = "story.objective." + (objective.isEmpty() ? "none" : objective);
-        if (target == null && !objective.isEmpty() && !ShinobiDimensions.isShinobiWorld(player.level()) && !StoryPlaces.isYanki(player.level())) {
+        if (StoryQuest.target(player) == null && !objective.isEmpty() && !ShinobiDimensions.isShinobiWorld(player.level()) && !StoryPlaces.isYanki(player.level())) {
             return List.of("story.objective.elsewhere");   // e.g. respawned in the Overworld: say where the story goes on, not a broken distance
         }
         if (objective.equals("fragment")) {
@@ -409,10 +438,11 @@ public final class StoryManager {
     }
 
     /** Where the current objective lies, if anywhere. */
-    private static BlockPos target(ServerPlayer player) {
+    static BlockPos target(ServerPlayer player) {
         BlockPos goal = StoryQuest.target(player);
         if (goal != null) return goal;
         String stage = stage(player);
+        if (stage.startsWith("ch6_red")) return StoryWar.target(player);
         if (stage.equals("ch1_road")) return World.get(player.getServer()).crossroads;
         if (stage.equals("ch1_travel")) {
             ShinobiMapZones.Zone zone = zone(ShinobiVillage.fromKey(data(player).getString("Target")));
@@ -472,7 +502,7 @@ public final class StoryManager {
         NarutoNpcEntity npc = ModEntities.NARUTO_NPC.get().create(level);
         if (npc == null) return null;
         npc.setVariant(variant);
-        npc.setCustomName(Component.literal(name));
+        if (!name.isEmpty()) npc.setCustomName(Component.literal(name));   // unnamed: the variant's own name, which death messages show
         npc.setCustomNameVisible(true);
         npc.moveTo(at.getX() + 0.5D, at.getY(), at.getZ() + 0.5D, 180.0F, 0.0F);
         npc.getPersistentData().putString(NPC, who);
@@ -482,7 +512,7 @@ public final class StoryManager {
     }
 
     /** Hana, at the cave's mouth; after the first talk she walks with the player (as one of the squad). */
-    private static void spawnHana(ServerPlayer player) {
+    static void spawnHana(ServerPlayer player) {
         if (!tagged(player, "hana", 48).isEmpty()) return;
         BlockPos cave = World.get(player.getServer()).cave;
         BlockPos at = cave == null ? player.blockPosition().offset(0, 0, 3) : cave.offset(1, 0, 3);
@@ -497,6 +527,20 @@ public final class StoryManager {
         for (NarutoNpcEntity hana : tagged(player, "hana", 64)) {
             hana.setNoAi(false);
             hana.assignOrder(player, NarutoNpcEntity.ShinobiOrder.FOLLOW, null);
+        }
+    }
+
+    private static void moveToNightCamp(ServerPlayer player) {
+        String place = "camp_" + data(player).getString("Here");
+        BlockPos camp = StoryPlaces.pos(player, place);
+        if (camp == null || (StoryPlaces.sameLevel(player, place) && camp.equals(player.blockPosition()))) return;
+        List<NarutoNpcEntity> companions = tagged(player, "hana", 160);
+        StoryPlaces.teleport(player, place);
+        BlockPos seat = camp.east();
+        for (NarutoNpcEntity hana : companions) {
+            if (hana.level() != player.level() || hana.getShinobiOrder() != NarutoNpcEntity.ShinobiOrder.FOLLOW) continue;
+            hana.getNavigation().stop();
+            hana.moveTo(seat.getX() + 0.5D, seat.getY(), seat.getZ() + 0.5D, hana.getYRot(), 0);
         }
     }
 
@@ -676,11 +720,14 @@ public final class StoryManager {
     @SubscribeEvent
     public static void tick(TickEvent.PlayerTickEvent event) {
         if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer player) || player.tickCount % 10 != 0) return;
+        player.getPersistentData().putBoolean(VillageBoundaryManager.GUEST, mode(player) == STORY);   // a guest of the villages while the story runs
         if (mode(player) != STORY) return;
         if (player.tickCount > 60 && data(player).getBoolean("Reopen")) {
             data(player).remove("Reopen");
             armband(player);
         }
+        pendingHint(player);
+        resumeLeafWatch(player);
         StoryQuest.tick(player);
         if (duel(player)) clearRing(player);
         for (NarutoNpcEntity npc : player.serverLevel().getEntitiesOfClass(NarutoNpcEntity.class, player.getBoundingBox().inflate(128),
@@ -688,6 +735,8 @@ public final class StoryManager {
         if (!ambient(player).equals(data(player).getString("BgmSent"))) music(player);   // the situation changed: so does the music
         if (player.tickCount % 20 == 0) StoryRomance.tick(player);
         if (player.tickCount % 20 == 10) StorySide.tick(player);
+        if (player.tickCount % 20 == 10) StoryTale.tick(player);
+        StoryTrack.tick(player);
         if (!ShinobiDimensions.isShinobiWorld(player.level())) return;
         CompoundTag data = data(player);
         for (NarutoNpcEntity watcher : tagged(player, "watcher", 64)) {   // the hooded one does not let itself be reached
@@ -697,6 +746,9 @@ public final class StoryManager {
         World w = World.get(player.getServer());
         String stage = data.getString("Stage");
         switch (stage) {
+            case "ch0_hana" -> {   // the first talk is with her: she is always there
+                if (player.tickCount % 100 == 0 && w.cave != null && horizontal(player, w.cave) < 32) spawnHana(player);
+            }
             case "ch0_exit" -> {
                 if (w.cave != null && horizontal(player, w.cave) > 9) play(player, "ch0_ambush");
             }
@@ -705,15 +757,11 @@ public final class StoryManager {
             }
             case "ch1_road" -> {
                 if (w.crossroads != null && horizontal(player, w.crossroads) < 6) play(player, "ch1_crossroads");
-                else heat(player);
             }
             case "ch1_travel" -> {
                 ShinobiMapZones.Zone zone = zone(ShinobiVillage.fromKey(data.getString("Target")));
                 if (zone != null && zone.contains(player.blockPosition())) {
-                    data.putString("Here", data.getString("Target"));
-                    play(player, "kage_" + data.getString("Target"));
-                } else {
-                    heat(player);
+                    arrive(player, data.getString("Target"));
                 }
             }
             case "ch1_done", "ch2" -> {   // (ch1_done: a story begun before chapter 2 existed)
@@ -722,16 +770,17 @@ public final class StoryManager {
                     ShinobiMapZones.Zone zone = zone(ShinobiVillage.fromKey(v));
                     BlockPos frag = w.fragments.get(v);
                     if (!flag(player, "kage_" + v) && zone.contains(player.blockPosition())) {
-                        data.putString("Here", v);
-                        play(player, "kage_" + v);
+                        arrive(player, v);
                         return;
                     }
                     if (flag(player, "kage_" + v) && !flag(player, "frag_" + v) && frag != null && horizontal(player, frag) < 30) {
+                        if (v.equals("leaf")) StoryPlaces.pos(player, "leaf_grave");
                         if (!flag(player, "wit_done_" + v)) {   // the light's witness waits there first, and the light pushes back
                             String goal = data.getString(StoryQuest.GOAL);
                             boolean escort = goal.startsWith("escort|wit_" + v + "|");
-                            if (tagged(player, "wit_" + v, escort ? 160 : 40).isEmpty()) {
-                                StoryQuest.run(player, "npc", "wit_" + v + "|" + WITNESS.get(v) + "|" + v + "_wit|who.wit_" + v + "|still|");
+                            boolean away = v.equals("leaf") && flag(player, "wit_away_leaf");
+                            if (!away && tagged(player, "wit_" + v, escort ? 160 : 40).isEmpty()) {
+                                spawnWitness(player, v);
                                 if (escort) StoryQuest.run(player, "follow", "wit_" + v);   // the escorted witness was lost: back at your side
                             }
                             if (!goal.isEmpty()) {   // one errand at a time: another village's task is still open
@@ -753,7 +802,6 @@ public final class StoryManager {
                         }
                     }
                 }
-                heat(player);
             }
             case "ch2_done" -> play(player, "ch3_begin");   // a story that ended at chapter 2's old end goes on
             case "ch4_done" -> {   // a story saved at chapter 4's old end ("to be continued") goes on to chapter 5
@@ -763,41 +811,65 @@ public final class StoryManager {
                 }
             }
             default -> {
-                heat(player);   // every later goal (chapters 3+, a tracked heroine) warms the seal and shows the way
             }
         }
     }
 
+    /** A talk closed with ESC halts every goal: after 20 s, and then every 20 s, say how to open it again. */
+    private static void pendingHint(ServerPlayer player) {
+        CompoundTag d = data(player);
+        if (d.getString("Scene").isEmpty()) {
+            d.remove("PendingTicks");
+            return;
+        }
+        int t = d.getInt("PendingTicks") + 1;
+        d.putInt("PendingTicks", t);
+        if (t % 400 == 0) player.displayClientMessage(ModText.text("story.pending_hint").withStyle(ChatFormatting.YELLOW), true);
+    }
+
     /** Who waits at each light (HIKAYE_TAM_METIN.md, chapter 2). */
-    private static final java.util.Map<String, String> WITNESS = java.util.Map.of("leaf", "HIRUZEN", "sand", "MATSURI",
+    private static final java.util.Map<String, String> WITNESS = java.util.Map.of("leaf", "LEAF_GENIN", "sand", "MATSURI",
             "mist", "FUGUKI_SUIKAZAN", "cloud", "DODAI", "stone", "ROSHI");
+
+    /** Inside a village whose Kage he hasn't met: a lower ninja meets him at the gate and the guides walk him in (lead goals). */
+    private static void arrive(ServerPlayer player, String v) {
+        data(player).putString("Here", v);
+        if (data(player).getString(StoryQuest.GOAL).startsWith("wait|")) run(player, "nogoal");   // a road scene not yet met stays on the road
+        if (!flag(player, v + "_guided")) play(player, v.equals("leaf") ? "leaf_hinata" : v + "_guide");
+        else if (!data(player).getString(StoryQuest.GOAL).startsWith("lead|")) play(player, "kage_" + v);
+    }
+
+    private static void spawnWitness(ServerPlayer player, String v) {
+        StoryQuest.run(player, "npc", "wit_" + v + "|" + WITNESS.get(v) + "|" + v + "_wit|who.wit_" + v + "|still|");
+    }
+
+    private static void resumeLeafWatch(ServerPlayer player) {
+        if (flag(player, "kage_leaf") && !flag(player, "frag_leaf") && ShinobiDimensions.isShinobiWorld(player.level())) {
+            for (NarutoNpcEntity witness : tagged(player, "wit_leaf", 40)) {
+                if (witness.getVariant() == NarutoNpcVariant.LEAF_GENIN) continue;
+                Component name = witness.getCustomName();
+                boolean visible = witness.isCustomNameVisible();
+                witness.setVariant(NarutoNpcVariant.LEAF_GENIN);
+                witness.setCustomName(name);
+                witness.setCustomNameVisible(visible);
+            }
+        }
+        if (!flag(player, "wit_met_leaf") || flag(player, "wit_done_leaf")) return;
+        CompoundTag data = data(player);
+        String goal = data.getString(StoryQuest.GOAL);
+        // A saved watch or active fight can predate the keeper's departure and the morning scene.
+        boolean oldFight = goal.equals("clear|robber|wit_leaf_done");
+        if (oldFight) data.putString(StoryQuest.GOAL, "clear|robber|wit_leaf_wait");
+        if (!flag(player, "wit_away_leaf") && (oldFight || goal.equals("night|wit_leaf_night|leaf_grave|24")
+                || data.getString("Scene").equals("wit_leaf_night"))) {
+            run(player, "flag:wit_away_leaf");
+        }
+        if (flag(player, "wit_away_leaf")) tagged(player, "wit_leaf", 40).forEach(Entity::discard);
+    }
 
     private static double horizontal(ServerPlayer player, BlockPos pos) {
         double dx = player.getX() - pos.getX() - 0.5D, dz = player.getZ() - pos.getZ() - 0.5D;
         return Math.sqrt(dx * dx + dz * dz);
-    }
-
-    /** The seal warms as the goal comes near: a word over the hotbar and a low hum (no particles). */
-    private static void heat(ServerPlayer player) {
-        if (player.tickCount % 40 != 0) return;
-        BlockPos her = romTarget(player), target = her != null ? her : target(player);
-        if (data(player).getBoolean(StoryPanel.NO_TRACK) || target == null || !ShinobiDimensions.isShinobiWorld(player.level())) {
-            if (data(player).getBoolean("WaySent")) way(player, "", BlockPos.ZERO);
-            return;
-        }
-        String track = data(player).getString(TRACK_ROM);
-        way(player, her == null ? "story.way.main" : track.startsWith("side_") ? "story.side." + track.substring(5) + ".title" : "story.rom." + track + ".name", target);
-        double d = horizontal(player, target);
-        int level = d > 600 ? 0 : d > 250 ? 1 : d > 80 ? 2 : 3;
-        player.displayClientMessage(ModText.text("story.seal." + level).withStyle(level == 3 ? ChatFormatting.RED : level == 2 ? ChatFormatting.GOLD
-                : level == 1 ? ChatFormatting.YELLOW : ChatFormatting.AQUA), true);
-        if (level > 0) player.playNotifySound(SoundEvents.BEACON_AMBIENT, SoundSource.PLAYERS, 0.15F + level * 0.15F, 0.6F + level * 0.2F);
-    }
-
-    /** The small arrow over the screen (user, 3 Dec: "show the way when a quest is picked"): "" clears it. */
-    private static void way(ServerPlayer player, String label, BlockPos pos) {
-        data(player).putBoolean("WaySent", !label.isEmpty());
-        StoryNetworking.CHANNEL.send(PacketDistributor.PLAYER.with(() -> player), new WayPacket(label, pos.getX(), pos.getZ()));
     }
 
     // ---------------------------------------------------------------- the story's music
@@ -816,6 +888,7 @@ public final class StoryManager {
                 || foe(player.getLastHurtMob()) && player.tickCount - player.getLastHurtMobTimestamp() < 200;
         if (fight) return "war";
         if (org.narutoshinobinations.mod.VillageBoundaryManager.villageAt(player.serverLevel(), player.blockPosition()) != null) return "home";
+        if (stage.equals(StoryPanel.INTERLUDE)) return "memory";
         if (stage.startsWith("ch3")) return "stealth";
         if (stage.startsWith("ch1") || stage.equals("ch2") || stage.startsWith("ch4")) return "explore";
         return player.serverLevel().isNight() ? "memory" : "explore";   // later chapters: the roads by day, old memories by night
@@ -853,14 +926,26 @@ public final class StoryManager {
     public static void respawn(PlayerEvent.PlayerRespawnEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
         seal(player);
+        keepsakes(player);
         String memory = data(player).getString("YankiAt");   // fell inside a memory: wake in it again, as strong as then
-        if (mode(player) == STORY && !memory.isEmpty()) {
-            StoryPlaces.teleport(player, memory);
-            StoryQuest.run(player, "yanki", "on");
-        }
+        if (mode(player) != STORY || memory.isEmpty()) return;
+        boolean light = memory.startsWith("y_mem_");
+        if (light && !data(player).getBoolean("MemVisit")) data(player).remove("YankiAt");   // that light's memory is long over
+        else StoryPlaces.teleport(player, memory);
+        if (!light) StoryQuest.run(player, "yanki", "on");
     }
 
     // ---------------------------------------------------------------- events
+
+    /** What the story cannot be found again without: the armband (it reopens a talk) and, once given, the map. */
+    private static void keepsakes(ServerPlayer player) {
+        CompoundTag data = data(player);
+        if (!data.getString("Ended").isEmpty()) return;
+        if (data.getBoolean("ArmbandGiven") && !player.getInventory().contains(new ItemStack(StoryMod.SEALED_ARMBAND.get()))) {
+            give(player, new ItemStack(StoryMod.SEALED_ARMBAND.get()));
+        }
+        if (mode(player) == STORY && StoryPanel.chapter(stage(player)) >= 1) run(player, "give_map");
+    }
 
     @SubscribeEvent
     public static void login(PlayerEvent.PlayerLoggedInEvent event) {
@@ -870,10 +955,8 @@ public final class StoryManager {
             data.putBoolean("ArmbandGiven", true);
             give(player, new ItemStack(StoryMod.SEALED_ARMBAND.get()));
             player.sendSystemMessage(ModText.text("story.armband_received").withStyle(ChatFormatting.RED));
-        } else if (data.getBoolean("ArmbandGiven") && data.getString("Ended").isEmpty()
-                && !player.getInventory().contains(new ItemStack(StoryMod.SEALED_ARMBAND.get()))) {
-            give(player, new ItemStack(StoryMod.SEALED_ARMBAND.get()));   // a lost armband must not lock the story away
-        }
+        } else keepsakes(player);
+        if (StoryScenes.get(data.getString("Scene")) == null) data.putString("Scene", "");   // a scene this version no longer has must not hold every goal
         if (!data.getString("Scene").isEmpty()) data.putBoolean("Reopen", true);   // a talk left open (ESC, logout) comes back once the world is up
         music(player);
         seal(player);
@@ -966,6 +1049,8 @@ public final class StoryManager {
         /** Story places by name (StoryPlaces), and the names of the ones already built. */
         final java.util.Map<String, BlockPos> spots = new java.util.HashMap<>();
         final java.util.Set<String> places = new java.util.HashSet<>();
+        /** Rows of each Yankı clearing already levelled; not saved: a restart levels that one again, to the same height. */
+        final java.util.Map<Integer, Integer> levelled = new java.util.HashMap<>();
 
         /** The Seven Shadows' camp: an old mine camp north of the cave, built the first time it is needed. */
         BlockPos camp(ServerLevel level) {
@@ -1202,16 +1287,14 @@ public final class StoryManager {
 
     // ---------------------------------------------------------------- Hana's map
 
-    /** The heroine the journal follows (TRACK_ROM), "" for the story's own goal. */
+    /** The quest the journal follows: "" the main story, a heroine's id, "side_<id>" or "tale_<id>" (StoryTrack). */
     static final String TRACK_ROM = "TrackRom";
 
-    /** Where the followed heroine is, or null when the journal follows the story. */
+    /** Where the followed quest leads when it is not the main story, else null (the map's second mark). */
     static BlockPos romTarget(ServerPlayer player) {
-        String track = data(player).getString(TRACK_ROM);
-        if (track.startsWith("side_")) return StorySide.target(player, track.substring(5));   // a village errand (StorySide)
-        StoryRomance.Heroine h = StoryRomance.get(data(player).getString(TRACK_ROM));
-        int s = h == null ? StoryRomance.NONE : StoryRomance.stage(player, h.id());
-        return h == null || s < StoryRomance.MET ? null : StoryRomance.whereabouts(player, h);
+        String key = StoryTrack.key(player);
+        StoryTrack.TrackPacket way = key.isEmpty() || key.equals("main") ? null : StoryTrack.packet(player, key);
+        return way == null || way.place() == StoryTrack.NOWHERE ? null : way.at();
     }
 
     /** The marks the story has for this player now: "kind|x|z" (cave, cross, village, kage, frag, done, heart). */
@@ -1338,24 +1421,6 @@ public final class StoryManager {
 
         public static void handle(MusicPacket p, Supplier<NetworkEvent.Context> c) {
             c.get().enqueueWork(() -> ClientHandler.music(p.track, p.mood));
-            c.get().setPacketHandled(true);
-        }
-    }
-
-    public record WayPacket(String label, int x, int z) {
-        public static void encode(WayPacket p, FriendlyByteBuf b) {
-            b.writeUtf(p.label, 96);
-            b.writeVarInt(p.x);
-            b.writeVarInt(p.z);
-        }
-
-        public static WayPacket decode(FriendlyByteBuf b) {
-            return new WayPacket(b.readUtf(96), b.readVarInt(), b.readVarInt());
-        }
-
-        public static void handle(WayPacket p, Supplier<NetworkEvent.Context> c) {
-            c.get().enqueueWork(() -> net.minecraftforge.fml.DistExecutor.unsafeRunWhenOn(net.minecraftforge.api.distmarker.Dist.CLIENT,
-                    () -> () -> org.narutoshinobinations.story.client.StoryWay.set(p.label, p.x, p.z)));
             c.get().setPacketHandled(true);
         }
     }

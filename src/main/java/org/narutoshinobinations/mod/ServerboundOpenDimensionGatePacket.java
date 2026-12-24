@@ -19,7 +19,7 @@ public record ServerboundOpenDimensionGatePacket(String dimensionId) {
         NetworkEvent.Context context = contextSupplier.get();
         context.enqueueWork(() -> {
             ServerPlayer player = context.getSender();
-            if (player != null) {
+            if (player != null && !OtsutsukiPortal.choose(player, packet.dimensionId())) {
                 DimensionGateManager.open(player, packet.dimensionId(), JutsuType.RINNEGAN_DIMENSION_GATE);
             }
         });

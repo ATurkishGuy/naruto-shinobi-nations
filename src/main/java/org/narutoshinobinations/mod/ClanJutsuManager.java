@@ -53,7 +53,6 @@ public final class ClanJutsuManager {
     private static final String COOLDOWN_ROOT = "NarutoShinobiNationsClanCooldowns";
     private static final Set<UUID> BYAKUGAN = new java.util.HashSet<>();
     private static final Set<UUID> SHARINGAN = new java.util.HashSet<>();
-    private static final Set<UUID> CELESTIAL_SIGHT = new java.util.HashSet<>();
     private static final Map<UUID, EyeMode> ACTIVE_EYES = new HashMap<>();
     private static final String SELECTED_EYE_KEY = "NarutoShinobiNationsSelectedEye";
     private static final UUID TOMOE_SPEED_ID = UUID.fromString("60c13273-674f-4ca9-aa44-dd33365155d1");
@@ -62,15 +61,12 @@ public final class ClanJutsuManager {
     private static final Map<UUID, ModifierState> MODIFIERS = new HashMap<>();
     private static final Map<UUID, Long> PHANTOM_PAIN = new HashMap<>();
     private static final Map<UUID, Long> DREAM_BIND = new HashMap<>();
-    private static final Map<UUID, Long> ABSORPTION = new HashMap<>();
     private static final Map<UUID, ObservedJutsu> OBSERVED = new HashMap<>();
     private static final Map<UUID, ObservedJutsu> COPIED = new HashMap<>();
-    private static final Map<UUID, ReceiverHits> RECEIVER_HITS = new HashMap<>();
     private static final List<AreaTask> AREAS = new ArrayList<>();
     private static final List<ComboTask> COMBOS = new ArrayList<>();
     private static final List<ChainTask> CHAINS = new ArrayList<>();
     private static final List<SealTrap> TRAPS = new ArrayList<>();
-    private static final List<PortalTask> PORTALS = new ArrayList<>();
     private static final List<MindPuppetTask> PUPPETS = new ArrayList<>();
     private static final List<HealTask> HEALS = new ArrayList<>();
     private static final List<AnchoredChainTask> ANCHORED_CHAINS = new ArrayList<>();
@@ -91,9 +87,6 @@ public final class ClanJutsuManager {
             JutsuType.UCHIHA_KAMUI_LONG_RANGE,
             JutsuType.UZUMAKI_FOUR_SYMBOL_SPIRAL_SEAL,
             JutsuType.UZUMAKI_ADAMANTINE_CHAIN_PRISON,
-            JutsuType.OTSUTSUKI_CELESTIAL_SIGHT,
-            JutsuType.OTSUTSUKI_CHAKRA_ABSORPTION,
-            JutsuType.OTSUTSUKI_CELESTIAL_JUDGEMENT,
             JutsuType.RINNEGAN_CHIBAKU_TENSEI,
             JutsuType.RINNEGAN_CHIBAKU_TENSEI_2,
             JutsuType.RINNEGAN_SHINRA_TENSEI,
@@ -153,10 +146,6 @@ public final class ClanJutsuManager {
             return MangekyouJutsuManager.start(player, type);
         }
 
-        if (type == JutsuType.OTSUTSUKI_CHAKRA_ABSORPTION) {
-            return OtsutsukiNinjutsuAbsorptionManager.toggle(player, type.chakraCost());
-        }
-
         if (type == JutsuType.UCHIHA_KAMUI_INTANGIBILITY) {
             return KamuiJutsuManager.toggleIntangibility(player, type.chakraCost());
         }
@@ -201,6 +190,14 @@ public final class ClanJutsuManager {
         return true;
     }
 
+    /** The jutsu itself for another line's art (OtsutsukiTechniques), which has its own price and requirements. */
+    static boolean reuse(ServerPlayer player, JutsuType type) {
+        if (!execute(player, type, 1.0F)) return false;
+        playCastSound(player, type);
+        activationVisual(player, type);
+        return true;
+    }
+
     private static boolean execute(ServerPlayer player, JutsuType type, float power) {
         return switch (type) {
             case KURAMA_RED_MIST -> castArea(player, AreaKind.RED_MIST, player.position(), 8.0D, 20 * 6, power);
@@ -231,11 +228,6 @@ public final class ClanJutsuManager {
             case UZUMAKI_CHAKRA_SUPPRESSION_SEAL -> castSuppressionSeal(player);
             case UZUMAKI_FOUR_SYMBOL_SPIRAL_SEAL -> castFourSymbolSeal(player, power);
             case UZUMAKI_ADAMANTINE_CHAIN_PRISON -> castAdamantineChainPrison(player);
-            case OTSUTSUKI_BLACK_RECEIVERS -> castBlackReceivers(player, power);
-            case OTSUTSUKI_SPACE_RIFT -> castSpaceRift(player);
-            case OTSUTSUKI_GRAVITY_PALM -> castGravityPalm(player, power);
-            case OTSUTSUKI_CHAKRA_ABSORPTION -> false;
-            case OTSUTSUKI_CELESTIAL_JUDGEMENT -> castArea(player, AreaKind.CELESTIAL_JUDGEMENT, player.position(), 12.0D, 20 * 8, power);
             default -> false;
         };
     }
@@ -352,7 +344,6 @@ public final class ClanJutsuManager {
             case SHARINGAN_ONE -> JutsuType.UCHIHA_SHARINGAN;
             case SHARINGAN_TWO -> JutsuType.UCHIHA_SHARINGAN_2_TOMOE;
             case SHARINGAN_THREE -> JutsuType.UCHIHA_SHARINGAN_3_TOMOE;
-            case CELESTIAL_SIGHT -> JutsuType.OTSUTSUKI_CELESTIAL_SIGHT;
             default -> null;
         };
         if (policyEye!=null && !AdminContentPolicy.checkJutsu(player,policyEye.key(),true)) return false;
@@ -382,8 +373,6 @@ public final class ClanJutsuManager {
 
         if (eye.isByakuganFamily()) {
             BYAKUGAN.add(id);
-        } else if (eye == EyeMode.CELESTIAL_SIGHT) {
-            CELESTIAL_SIGHT.add(id);
         } else {
             SHARINGAN.add(id);
         }
@@ -392,7 +381,7 @@ public final class ClanJutsuManager {
         play(player, ModSounds.EYE_ACTIVATION.get(), 1.0F, eye.isSharinganFamily() ? 0.85F : 1.12F);
         ParticleOptions particle = eye.isByakuganFamily()
                 ? ModParticles.BLUE_TENKETSU_DOT.get()
-                : eye.isSharinganFamily() ? ModParticles.SHARINGAN_TRACE.get() : ModParticles.COSMIC_DUST.get();
+                : ModParticles.SHARINGAN_TRACE.get();
         particleBurst(player.serverLevel(), particle, player.position().add(0, 1.55D, 0), 38, 0.55D);
 
         if (eye.isSharinganFamily()) {
@@ -427,7 +416,6 @@ public final class ClanJutsuManager {
             case SHARINGAN_ONE -> JutsuType.UCHIHA_SHARINGAN;
             case SHARINGAN_TWO -> JutsuType.UCHIHA_SHARINGAN_2_TOMOE;
             case SHARINGAN_THREE -> JutsuType.UCHIHA_SHARINGAN_3_TOMOE;
-            case CELESTIAL_SIGHT -> JutsuType.OTSUTSUKI_CELESTIAL_SIGHT;
             case MANGEKYOU, RINNEGAN -> null;
         };
 
@@ -454,7 +442,6 @@ public final class ClanJutsuManager {
             case BYAKUGAN -> 150.0D;
             case BYAKUGAN_TWO -> 300.0D;
             case BYAKUGAN_THREE -> 500.0D;
-            case CELESTIAL_SIGHT -> 36.0D;
         };
     }
 
@@ -504,7 +491,6 @@ public final class ClanJutsuManager {
         EyeMode previous = ACTIVE_EYES.remove(id);
         BYAKUGAN.remove(id);
         SHARINGAN.remove(id);
-        CELESTIAL_SIGHT.remove(id);
         player.removeEffect(MobEffects.NIGHT_VISION);
         clearTomoeBuffs(player);
         sendVisual(player, "", 1, 0.0F, 0, 0.0F);
@@ -531,8 +517,6 @@ public final class ClanJutsuManager {
 
     private static List<EyeMode> availableEyes(ServerPlayer player) {
         List<EyeMode> eyes = new ArrayList<>();
-        boolean otsutsukiSight = PlayerShinobiData.hasClan(player, ShinobiClan.OUTSUSUKI)
-                && PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.OTSUTSUKI_CELESTIAL_SIGHT);
 
         if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.HYUGA_BYAKUGAN_3)) {
             eyes.add(EyeMode.BYAKUGAN_THREE);
@@ -540,7 +524,7 @@ public final class ClanJutsuManager {
         if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.HYUGA_BYAKUGAN_2)) {
             eyes.add(EyeMode.BYAKUGAN_TWO);
         }
-        if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.HYUGA_BYAKUGAN) || otsutsukiSight) {
+        if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.HYUGA_BYAKUGAN)) {
             eyes.add(EyeMode.BYAKUGAN);
         }
 
@@ -558,7 +542,6 @@ public final class ClanJutsuManager {
                 && PlayerMangekyouData.rinneganReady(player)) {
             eyes.add(EyeMode.RINNEGAN);
         }
-        if (PlayerJutsuUnlockData.hasUnlocked(player, JutsuType.OTSUTSUKI_CELESTIAL_SIGHT)) eyes.add(EyeMode.CELESTIAL_SIGHT);
         return eyes;
     }
 
@@ -656,17 +639,11 @@ public final class ClanJutsuManager {
         }
         tickToggle(player, BYAKUGAN, JutsuType.HYUGA_BYAKUGAN, 1, 20);
         tickToggle(player, SHARINGAN, JutsuType.UCHIHA_SHARINGAN, 3, 40);
-        tickToggle(player, CELESTIAL_SIGHT, JutsuType.OTSUTSUKI_CELESTIAL_SIGHT, 2, 20);
         if (ACTIVE_EYES.get(id) == EyeMode.MANGEKYOU) {
             PlayerMangekyouData.tickActiveUse(player);
         }
         tickDojutsuInsight(player, ACTIVE_EYES.get(id));
 
-        if (ABSORPTION.getOrDefault(id, 0L) > time && player.tickCount % 20 == 0
-                && !PlayerSkillData.consumeChakra(player, 5)) {
-            ABSORPTION.remove(id);
-            player.displayClientMessage(ModText.text("message.absorption_ended_chakra"), true);
-        }
 
         if (PHANTOM_PAIN.getOrDefault(id, 0L) > time && player.isSprinting() && player.tickCount % 20 == 0) {
             player.hurt(player.damageSources().magic(), 2.0F);
@@ -697,7 +674,6 @@ public final class ClanJutsuManager {
         tickTasks(level, COMBOS);
         tickTasks(level, CHAINS);
         tickTasks(level, TRAPS);
-        tickTasks(level, PORTALS);
         tickTasks(level, PUPPETS);
         tickTasks(level, HEALS);
         tickTasks(level, ANCHORED_CHAINS);
@@ -809,10 +785,6 @@ public final class ClanJutsuManager {
             }
         }
 
-        if (type == JutsuType.OTSUTSUKI_CELESTIAL_SIGHT && player.tickCount % 10 == 0) {
-            revealJutsuEnergy(player);
-        }
-
         if (player.tickCount % 20 == 0 && type != JutsuType.HYUGA_BYAKUGAN) {
             sendVisual(player, visualKey(type), 30, 0.18F, 0, 0.0F);
         }
@@ -839,39 +811,6 @@ public final class ClanJutsuManager {
                 level.sendParticles(ModParticles.RED_ILLUSION_MIST.get(), mob.getX(), mob.getEyeY(), mob.getZ(),
                         6, 0.25D, 0.25D, 0.25D, 0.01D);
             }
-        }
-    }
-
-    private static void revealJutsuEnergy(ServerPlayer player) {
-        double rangeSqr = 36.0D * 36.0D;
-
-        for (AreaTask area : AREAS) {
-            if (area.level == player.serverLevel() && area.center.distanceToSqr(player.position()) <= rangeSqr) {
-                playerParticles(player, ModParticles.COSMIC_DUST.get(), area.center.add(0, 0.25D, 0),
-                        5, Math.min(1.5D, area.radius * 0.12D));
-            }
-        }
-
-        for (SealTrap trap : TRAPS) {
-            if (trap.level == player.serverLevel() && trap.center.distanceToSqr(player.position()) <= rangeSqr) {
-                playerParticles(player, ModParticles.SEAL_CIRCLE_PARTICLE.get(), trap.center, 5, 0.3D);
-            }
-        }
-
-        for (PortalTask portal : PORTALS) {
-            if (portal.level == player.serverLevel()) {
-                if (portal.source.distanceToSqr(player.position()) <= rangeSqr) {
-                    playerParticles(player, ModParticles.SPACE_RIFT_PARTICLE.get(), portal.source.add(0, 1, 0), 4, 0.25D);
-                }
-                if (portal.destination.distanceToSqr(player.position()) <= rangeSqr) {
-                    playerParticles(player, ModParticles.SPACE_RIFT_PARTICLE.get(), portal.destination.add(0, 1, 0), 4, 0.25D);
-                }
-            }
-        }
-
-        for (Projectile projectile : player.serverLevel().getEntitiesOfClass(
-                Projectile.class, player.getBoundingBox().inflate(36.0D), Entity::isAlive)) {
-            playerParticles(player, ModParticles.COSMIC_DUST.get(), projectile.position(), 2, 0.08D);
         }
     }
 
@@ -1153,14 +1092,6 @@ public final class ClanJutsuManager {
         AREAS.removeIf(area -> area.level == player.serverLevel()
                 && area.kind == AreaKind.NIGHTMARE
                 && area.center.distanceToSqr(center) <= 20.0D * 20.0D);
-        AREAS.stream()
-                .filter(area -> area.level == player.serverLevel()
-                        && area.kind == AreaKind.CELESTIAL_JUDGEMENT
-                        && area.center.distanceToSqr(center) <= 20.0D * 20.0D)
-                .forEach(area -> area.expires = Math.min(area.expires, time + 60));
-        PORTALS.removeIf(portal -> portal.level == player.serverLevel()
-                && (portal.source.distanceToSqr(center) <= 12.0D * 12.0D
-                || portal.destination.distanceToSqr(center) <= 12.0D * 12.0D));
         play(player, ModSounds.SEAL_DRAW.get(), 1.3F, 0.72F);
         sendVisual(player, "seal", 25, 0.22F, 12, 0.45F);
         return castArea(player, AreaKind.FOUR_SYMBOL_SEAL, center, 10.0D, 20 * 7, power);
@@ -1200,74 +1131,6 @@ public final class ClanJutsuManager {
         return Math.max(1, (int)Math.round(20.0D * 60.0D * 5.0D * Math.pow(0.5D, steps)));
     }
 
-    private static boolean castBlackReceivers(ServerPlayer player, float power) {
-        LivingEntity target = findTarget(player, 22.0D);
-        Vec3 look = player.getLookAngle().normalize();
-        Vec3 side = look.cross(new Vec3(0, 1, 0)).normalize();
-
-        for (int i = -1; i <= 1; i++) {
-            Vec3 direction = look.add(side.scale(i * 0.11D)).normalize();
-            spawnProjectile(player, direction, "black_receiver", 1.35D, 5.0F * power, 0.12D, target, false);
-        }
-
-        return true;
-    }
-
-    private static boolean castSpaceRift(ServerPlayer player) {
-        Vec3 destination = safeTeleportDestination(player, 18.0D);
-
-        if (destination == null) {
-            player.displayClientMessage(ModText.text("message.no_safe_teleport"), true);
-            return false;
-        }
-
-        Vec3 source = player.position();
-        particleBurst(player.serverLevel(), ModParticles.SPACE_RIFT_PARTICLE.get(), source.add(0, 1, 0), 45, 0.8D);
-        player.teleportTo(destination.x, destination.y, destination.z);
-        particleBurst(player.serverLevel(), ModParticles.COSMIC_DUST.get(), destination.add(0, 1, 0), 45, 0.8D);
-
-        if (player.isShiftKeyDown()) {
-            PORTALS.add(new PortalTask(player.serverLevel(), player.getUUID(), source, destination, player.level().getGameTime() + 60));
-        }
-
-        play(player, ModSounds.SPACE_RIFT.get(), 1.15F, 0.8F);
-        return true;
-    }
-
-    private static boolean castGravityPalm(ServerPlayer player, float power) {
-        Vec3 center = lookPosition(player, 14.0D);
-        boolean pull = player.isShiftKeyDown();
-
-        for (LivingEntity target : player.serverLevel().getEntitiesOfClass(LivingEntity.class,
-                new AABB(center, center).inflate(6.0D), target -> target != player && target.isAlive())) {
-            Vec3 delta = target.position().subtract(center);
-
-            if (delta.lengthSqr() < 0.01D) {
-                delta = player.getLookAngle();
-            }
-
-            Vec3 motion = delta.normalize().scale((pull ? -1.25D : 1.45D) * power);
-            target.setDeltaMovement(target.getDeltaMovement().add(motion.x, 0.32D, motion.z));
-            target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 1));
-            target.hasImpulse = true;
-        }
-
-        if (ModCommonConfig.GRAVITY_PALM_BREAKS_WEAK_BLOCKS.get()) {
-            breakWeakBlocks(player, center, 6.0D);
-        }
-
-        ring(player.serverLevel(), ModParticles.SPACE_RIFT_PARTICLE.get(), center, 6.0D, 48);
-        play(player, ModSounds.IMPACT.get(), 1.2F, pull ? 0.62F : 0.82F);
-        return true;
-    }
-
-    private static boolean castAbsorption(ServerPlayer player) {
-        ABSORPTION.put(player.getUUID(), player.level().getGameTime() + 80);
-        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 80, 2));
-        play(player, ModSounds.SPACE_RIFT.get(), 0.8F, 1.25F);
-        return true;
-    }
-
     private static boolean castArea(ServerPlayer player, AreaKind kind, Vec3 center, double radius, int duration, float power) {
         AREAS.add(new AreaTask(player.serverLevel(), player.getUUID(), kind, center, radius,
                 player.level().getGameTime() + duration, power));
@@ -1293,17 +1156,6 @@ public final class ClanJutsuManager {
                 target.setSecondsOnFire(7);
                 level.sendParticles(ParticleTypes.FLAME, target.getX(), target.getY() + 1, target.getZ(), 35, 0.85D, 0.8D, 0.85D, 0.08D);
                 level.sendParticles(ParticleTypes.LARGE_SMOKE, target.getX(), target.getY() + 1, target.getZ(), 9, 0.65D, 0.6D, 0.65D, 0.035D);
-            }
-            case "black_receiver" -> {
-                applyChakraModifier(target, 100, 0.45D, 1.2D, false);
-                ReceiverHits hits = RECEIVER_HITS.get(target.getUUID());
-                long now = level.getGameTime();
-                int count = hits != null && hits.expiresAt() >= now ? hits.hits() + 1 : 1;
-                RECEIVER_HITS.put(target.getUUID(), new ReceiverHits(count, now + 45));
-
-                if (count >= 3) {
-                    target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 45, 10));
-                }
             }
             case "suppression_seal" -> {
                 boolean otsutsuki = target instanceof ServerPlayer serverPlayer
@@ -1374,24 +1226,6 @@ public final class ClanJutsuManager {
         if (victim instanceof ServerPlayer player) {
             UUID id = player.getUUID();
 
-            if (ABSORPTION.getOrDefault(id, 0L) > time
-                    && event.getSource().getDirectEntity() instanceof AbstractJutsuProjectileEntity) {
-                float absorptionRatio = 0.7F;
-
-                if (event.getSource().getDirectEntity() instanceof ClanProjectileEntity projectile) {
-                    if ("suppression_seal".equals(projectile.variant())) {
-                        absorptionRatio = 0.2F;
-                    } else if ("air_palm".equals(projectile.variant())) {
-                        absorptionRatio = 0.4F;
-                    }
-                }
-
-                float absorbed = event.getAmount() * absorptionRatio;
-                event.setAmount(event.getAmount() - absorbed);
-                PlayerSkillData.restoreChakra(player, Math.max(1, Math.round(absorbed * 3.0F)));
-                particleBurst(player.serverLevel(), ModParticles.SPACE_RIFT_PARTICLE.get(), player.position().add(0, 1, 0), 18, 0.55D);
-            }
-
             if (SHARINGAN.contains(id)
                     && event.getSource().getDirectEntity() instanceof LivingEntity
                     && player.getRandom().nextFloat() < 0.12F) {
@@ -1408,13 +1242,6 @@ public final class ClanJutsuManager {
             if (PlayerShinobiData.hasClan(player, ShinobiClan.OUTSUSUKI)
                     && "fall".equals(event.getSource().getMsgId())) {
                 event.setAmount(event.getAmount() * 0.7F);
-            }
-
-            if (PlayerShinobiData.hasClan(player, ShinobiClan.OUTSUSUKI)
-                    && event.getSource().getDirectEntity() instanceof AbstractJutsuProjectileEntity
-                    && !(event.getSource().getDirectEntity() instanceof ClanProjectileEntity clanProjectile
-                    && ("suppression_seal".equals(clanProjectile.variant()) || "air_palm".equals(clanProjectile.variant())))) {
-                event.setAmount(event.getAmount() * 0.9F);
             }
 
             if (PlayerShinobiData.hasClan(player, ShinobiClan.UZUMAKI)
@@ -1526,10 +1353,8 @@ public final class ClanJutsuManager {
         MODIFIERS.remove(id);
         PHANTOM_PAIN.remove(id);
         DREAM_BIND.remove(id);
-        ABSORPTION.remove(id);
         OBSERVED.remove(id);
         COPIED.remove(id);
-        RECEIVER_HITS.remove(id);
         PALM_CHALLENGES.remove(id);
         PALM_CHALLENGES.entrySet().removeIf(entry -> entry.getValue().target().equals(id));
         ANCHORED_CHAINS.removeIf(task -> task.owner.equals(id) || task.target.equals(id));
@@ -1544,7 +1369,6 @@ public final class ClanJutsuManager {
         COMBOS.removeIf(task -> task.level() == level);
         CHAINS.removeIf(task -> task.level() == level);
         TRAPS.removeIf(task -> task.level() == level);
-        PORTALS.removeIf(task -> task.level() == level);
         PUPPETS.removeIf(task -> task.level() == level);
         HEALS.removeIf(task -> task.level() == level);
         ANCHORED_CHAINS.removeIf(task -> task.level() == level);
@@ -1875,7 +1699,6 @@ public final class ClanJutsuManager {
             case HYUGA -> ModParticles.BLUE_TENKETSU_DOT.get();
             case UCHIHA -> ModParticles.SHARINGAN_TRACE.get();
             case UZUMAKI -> ModParticles.GOLDEN_SEAL_LINE.get();
-            case OUTSUSUKI -> ModParticles.COSMIC_DUST.get();
             case PALESTINE -> ModParticles.OLIVE_LEAF.get();
             case CHINA -> ModParticles.JADE_SPARK.get();
             case TURK -> ModParticles.TURK_WIND.get();
@@ -1933,7 +1756,6 @@ public final class ClanJutsuManager {
         return switch (type) {
             case HYUGA_BYAKUGAN, HYUGA_BYAKUGAN_2, HYUGA_BYAKUGAN_3 -> "byakugan";
             case UCHIHA_SHARINGAN, UCHIHA_SHARINGAN_2_TOMOE, UCHIHA_SHARINGAN_3_TOMOE -> "sharingan";
-            case OTSUTSUKI_CELESTIAL_SIGHT -> "otsutsuki";
             default -> "";
         };
     }
@@ -1942,7 +1764,6 @@ public final class ClanJutsuManager {
         return switch (type) {
             case HYUGA_BYAKUGAN, HYUGA_BYAKUGAN_2, HYUGA_BYAKUGAN_3 -> BYAKUGAN;
             case UCHIHA_SHARINGAN, UCHIHA_SHARINGAN_2_TOMOE, UCHIHA_SHARINGAN_3_TOMOE -> SHARINGAN;
-            case OTSUTSUKI_CELESTIAL_SIGHT -> CELESTIAL_SIGHT;
             default -> throw new IllegalArgumentException("Not a toggle: " + type);
         };
     }
@@ -1953,8 +1774,7 @@ public final class ClanJutsuManager {
                 || type == JutsuType.HYUGA_BYAKUGAN_3
                 || type == JutsuType.UCHIHA_SHARINGAN
                 || type == JutsuType.UCHIHA_SHARINGAN_2_TOMOE
-                || type == JutsuType.UCHIHA_SHARINGAN_3_TOMOE
-                || type == JutsuType.OTSUTSUKI_CELESTIAL_SIGHT;
+                || type == JutsuType.UCHIHA_SHARINGAN_3_TOMOE;
     }
 
     private static ShinobiClan requiredClan(JutsuType type) {
@@ -2009,10 +1829,8 @@ public final class ClanJutsuManager {
         MODIFIERS.entrySet().removeIf(entry -> entry.getValue().expiresAt() <= time);
         PHANTOM_PAIN.entrySet().removeIf(entry -> entry.getValue() <= time);
         DREAM_BIND.entrySet().removeIf(entry -> entry.getValue() <= time);
-        ABSORPTION.entrySet().removeIf(entry -> entry.getValue() <= time);
         OBSERVED.entrySet().removeIf(entry -> entry.getValue().expiresAt() <= time);
         COPIED.entrySet().removeIf(entry -> entry.getValue().expiresAt() <= time);
-        RECEIVER_HITS.entrySet().removeIf(entry -> entry.getValue().expiresAt() <= time);
         PALM_CHALLENGES.entrySet().removeIf(entry -> entry.getValue().expiresAt() <= time);
     }
 
@@ -2032,8 +1850,7 @@ public final class ClanJutsuManager {
         KAITEN,
         PALMS_DOMAIN,
         BARRIER,
-        FOUR_SYMBOL_SEAL,
-        CELESTIAL_JUDGEMENT
+        FOUR_SYMBOL_SEAL
     }
 
     private static final class AreaTask implements LevelTask {
@@ -2073,7 +1890,7 @@ public final class ClanJutsuManager {
                 return false;
             }
 
-            if (kind == AreaKind.KAITEN || kind == AreaKind.BARRIER || kind == AreaKind.PALMS_DOMAIN || kind == AreaKind.CELESTIAL_JUDGEMENT) {
+            if (kind == AreaKind.KAITEN || kind == AreaKind.BARRIER || kind == AreaKind.PALMS_DOMAIN) {
                 center = caster.position();
             }
 
@@ -2081,7 +1898,6 @@ public final class ClanJutsuManager {
                 case RED_MIST, FALSE_REALITY, NIGHTMARE -> ModParticles.RED_ILLUSION_MIST.get();
                 case KAITEN, PALMS_DOMAIN -> ModParticles.BLUE_TENKETSU_DOT.get();
                 case BARRIER, FOUR_SYMBOL_SEAL -> ModParticles.GOLDEN_SEAL_LINE.get();
-                case CELESTIAL_JUDGEMENT -> ModParticles.COSMIC_DUST.get();
             };
 
             if (time % 3 == 0 && kind == AreaKind.KAITEN) {
@@ -2090,7 +1906,7 @@ public final class ClanJutsuManager {
                 ring(level, particle, center, radius, Math.max(18, (int)(radius * 4)));
             }
 
-            if (time % 5 == 0 && (kind == AreaKind.BARRIER || kind == AreaKind.CELESTIAL_JUDGEMENT)) {
+            if (time % 5 == 0 && kind == AreaKind.BARRIER) {
                 dome(level, particle, center, radius, Math.max(24, (int)(radius * 7)));
             }
 
@@ -2108,7 +1924,6 @@ public final class ClanJutsuManager {
                 case FALSE_REALITY -> 12;
                 case NIGHTMARE -> 20;
                 case PALMS_DOMAIN -> 5;
-                case CELESTIAL_JUDGEMENT -> 10;
                 default -> 1;
             };
 
@@ -2128,7 +1943,6 @@ public final class ClanJutsuManager {
                 case PALMS_DOMAIN -> tickPalmsDomain(caster, targets, time);
                 case BARRIER -> tickBarrier(caster, targets);
                 case FOUR_SYMBOL_SEAL -> tickFourSymbol(caster, targets);
-                case CELESTIAL_JUDGEMENT -> tickCelestial(caster, targets, time);
             }
             return true;
         }
@@ -2245,17 +2059,6 @@ public final class ClanJutsuManager {
             }
         }
 
-        private void tickCelestial(ServerPlayer caster, List<LivingEntity> targets, long time) {
-            if (time % 10 != 0) return;
-            for (LivingEntity target : targets) {
-                target.setDeltaMovement(target.getDeltaMovement().add(0, 0.18D, 0));
-                if (time % 20 == 0) {
-                    target.hurt(level.damageSources().playerAttack(caster), 9.0F * power);
-                    level.sendParticles(ModParticles.COSMIC_DUST.get(), target.getX(), target.getY() + 5, target.getZ(), 30, 0.35D, 2.5D, 0.35D, 0.05D);
-                    visualTarget(target, "cosmic", 20, 0.2F);
-                }
-            }
-        }
     }
 
     private static void confuseMob(LivingEntity target, ServerPlayer caster) {
@@ -2403,25 +2206,6 @@ public final class ClanJutsuManager {
         }
     }
 
-    private record PortalTask(ServerLevel level, UUID owner, Vec3 source, Vec3 destination, long expires) implements LevelTask {
-        @Override
-        public boolean tick() {
-            if (level.getGameTime() >= expires) return false;
-            particleBurst(level, ModParticles.SPACE_RIFT_PARTICLE.get(), source.add(0, 1, 0), 5, 0.35D);
-            particleBurst(level, ModParticles.COSMIC_DUST.get(), destination.add(0, 1, 0), 5, 0.35D);
-            ServerPlayer caster = level.getServer().getPlayerList().getPlayer(owner);
-            if (caster == null) return false;
-            for (ServerPlayer player : level.players()) {
-                boolean allowed = player != caster
-                        && (isAlly(caster, player) || ModCommonConfig.ENEMIES_CAN_USE_SPACE_RIFTS.get());
-                if (allowed && player.position().distanceToSqr(source) < 2.0D) {
-                    player.teleportTo(destination.x, destination.y, destination.z);
-                }
-            }
-            return true;
-        }
-    }
-
     private record MindPuppetTask(ServerLevel level, UUID owner, UUID target, long expires, boolean boss) implements LevelTask {
         @Override
         public boolean tick() {
@@ -2462,8 +2246,6 @@ public final class ClanJutsuManager {
     }
     private record ObservedJutsu(JutsuType type, long expiresAt) {
     }
-    private record ReceiverHits(int hits, long expiresAt) {
-    }
     private record PalmChallenge(UUID target, int requiredHits, int hits, long expiresAt) {
     }
 
@@ -2475,8 +2257,7 @@ public final class ClanJutsuManager {
         SHARINGAN_TWO("sharingan_two", "Two-Tomoe Sharingan", 15, 20),
         SHARINGAN_THREE("sharingan_three", "Three-Tomoe Sharingan", 15, 30),
         MANGEKYOU("mangekyou", "Mangekyou Sharingan", 25, 40),
-        RINNEGAN("rinnegan", "Rinnegan", 30, 50),
-        CELESTIAL_SIGHT("celestial_sight", "Celestial Chakra Sight", 20, 60);
+        RINNEGAN("rinnegan", "Rinnegan", 30, 50);
 
         private final String key;
         private final String displayName;
@@ -2500,7 +2281,6 @@ public final class ClanJutsuManager {
                 case SHARINGAN_THREE -> JutsuType.UCHIHA_SHARINGAN_3_TOMOE.displayComponent();
                 case MANGEKYOU -> KekkeiGenkai.MANGEKYOU_SHARINGAN.displayComponent();
                 case RINNEGAN -> KekkeiGenkai.RINNEGAN.displayComponent();
-                case CELESTIAL_SIGHT -> JutsuType.OTSUTSUKI_CELESTIAL_SIGHT.displayComponent();
             };
         }
 
@@ -2522,7 +2302,7 @@ public final class ClanJutsuManager {
                 case SHARINGAN_TWO -> "sharingan_2";
                 case SHARINGAN_THREE -> "sharingan_3";
                 case MANGEKYOU -> "mangekyou";
-                case RINNEGAN, CELESTIAL_SIGHT -> "rinnegan";
+                case RINNEGAN -> "rinnegan";
             };
         }
 
@@ -2534,7 +2314,6 @@ public final class ClanJutsuManager {
                 case UCHIHA_SHARINGAN -> SHARINGAN_ONE;
                 case UCHIHA_SHARINGAN_2_TOMOE -> SHARINGAN_TWO;
                 case UCHIHA_SHARINGAN_3_TOMOE -> SHARINGAN_THREE;
-                case OTSUTSUKI_CELESTIAL_SIGHT -> CELESTIAL_SIGHT;
                 default -> null;
             };
         }

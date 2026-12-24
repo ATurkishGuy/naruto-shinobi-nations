@@ -48,7 +48,7 @@ public final class SageTraining {
 
     // ---------------------------------------------------------------- the record (inside Senjutsu's own)
 
-    static CompoundTag data(ServerPlayer player) {
+    public static CompoundTag data(ServerPlayer player) {
         return Senjutsu.data(player);
     }
 
@@ -185,6 +185,10 @@ public final class SageTraining {
         boolean handled = false;
         if (SnakePath.speaks(target) && !player.isShiftKeyDown()) {
             handled = SnakePath.talk(player, target);
+        } else if (target instanceof NarutoNpcEntity npc && npc.getVariant() == NarutoNpcVariant.JIRAIYA && sparringWith(player, npc)) {
+            // mid-spar he counts as a foe: a right click must not fall through to the village's mission screen
+            player.displayClientMessage(ModText.text("message.sage.spar.start", SPAR_HITS).withStyle(ChatFormatting.GOLD), true);
+            handled = true;
         } else if (target instanceof NarutoNpcEntity npc && npc.getVariant() == NarutoNpcVariant.JIRAIYA && !npc.isHostileTo(player) && !player.isShiftKeyDown()) {
             npc.holdTalk(player, 600);
             talkJiraiya(player, npc);
@@ -365,7 +369,7 @@ public final class SageTraining {
     static void onRelease(ServerPlayer player) {
         if (Senjutsu.path(player) != Senjutsu.Path.TOAD || step(player) != BALANCE || Senjutsu.energy(player) < Senjutsu.MAX_ENERGY) return;
         if (bond(player) < 3) {
-            player.displayClientMessage(ModText.text("message.sage.train.need_bond", 3).withStyle(ChatFormatting.GRAY), true);
+            player.displayClientMessage(ModText.text("message.sage.train.need_bond", 3, SageTraining.bond(player)).withStyle(ChatFormatting.GRAY), true);
             return;
         }
         int n = data(player).getInt("Balance") + 1;
@@ -461,10 +465,14 @@ public final class SageTraining {
     /** Fukasaku springs 4-7 blocks away, as an old toad does. */
     static void hop(SageBeastEntity beast) {
         var random = beast.getRandom();
-        double angle = random.nextDouble() * Math.PI * 2, distance = 4 + random.nextDouble() * 3;
-        int x = (int) Math.floor(beast.getX() + Math.cos(angle) * distance), z = (int) Math.floor(beast.getZ() + Math.sin(angle) * distance);
-        int y = beast.level().getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, x, z);
-        beast.teleportTo(x + 0.5, y, z + 0.5);
+        for (int tries = 0; tries < 12; tries++) {
+            double angle = random.nextDouble() * Math.PI * 2, distance = 4 + random.nextDouble() * 3;
+            int x = (int) Math.floor(beast.getX() + Math.cos(angle) * distance), z = (int) Math.floor(beast.getZ() + Math.sin(angle) * distance);
+            int y = beast.level().getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, x, z);
+            if (Math.abs(y - beast.getY()) > 2) continue;   // never onto a pillar or a roof the sage cannot reach
+            beast.teleportTo(x + 0.5, y, z + 0.5);
+            break;
+        }
         beast.level().playSound(null, beast.blockPosition(), SoundEvents.FROG_LONG_JUMP, SoundSource.NEUTRAL, 1.0F, 1.0F);
     }
 

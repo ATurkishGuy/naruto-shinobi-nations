@@ -108,6 +108,7 @@ public final class SnakePath {
             return true;
         }
         if (SageTraining.daily(player, "TalkDay")) SageTraining.addBond(player, 1);
+        bond = SageTraining.bond(player);   // today's heart counts at once: no "wait" with the hearts already there
         List<String> pages = new ArrayList<>(), choices = new ArrayList<>();
         switch (step) {
             case SageTraining.FEEL -> {

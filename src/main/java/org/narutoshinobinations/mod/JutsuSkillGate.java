@@ -40,7 +40,6 @@ public final class JutsuSkillGate {
             case HYUGA_64_PALMS_DOMAIN -> List.of(dojutsu(160));
             case HYUGA_BYAKUGAN_3 -> List.of(dojutsu(180));
 
-            case OTSUTSUKI_CELESTIAL_SIGHT -> List.of(dojutsu(100));
 
             case RINNEGAN_SHINRA_TENSEI -> List.of(dojutsu(220));
             case RINNEGAN_CHIBAKU_TENSEI -> List.of(dojutsu(260));

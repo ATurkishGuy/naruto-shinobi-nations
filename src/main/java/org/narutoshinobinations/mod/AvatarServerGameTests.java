@@ -205,9 +205,9 @@ public final class AvatarServerGameTests {
             var field=AvatarCombatManager.class.getDeclaredField("STATES");field.setAccessible(true);
             var state=((java.util.Map<UUID,AvatarCombatManager.State>)field.get(null)).get(p.getUUID());long now=h.getLevel().getGameTime();
             state.action.startPunch(now-6);
-            var fist=AvatarCombatManager.class.getDeclaredMethod("fist",net.minecraft.world.entity.Entity.class,net.minecraft.server.level.ServerPlayer.class,int.class,boolean.class,boolean.class,long.class);fist.setAccessible(true);
-            var at=(net.minecraft.world.phys.Vec3)fist.invoke(null,actor,p,0,true,false,6L);
-            state.previousFist=(net.minecraft.world.phys.Vec3)fist.invoke(null,actor,p,0,true,false,5L);
+            var fist=AvatarCombatManager.class.getDeclaredMethod("fist",net.minecraft.world.entity.Entity.class,net.minecraft.server.level.ServerPlayer.class,int.class,boolean.class,AvatarAction.Kind.class,long.class);fist.setAccessible(true);
+            var at=(net.minecraft.world.phys.Vec3)fist.invoke(null,actor,p,0,true,AvatarAction.Kind.LEFT_PUNCH,6L);
+            state.previousFist=(net.minecraft.world.phys.Vec3)fist.invoke(null,actor,p,0,true,AvatarAction.Kind.LEFT_PUNCH,5L);
             // The giant's fist extends outside the tiny empty template and below its floor.
             // Clear only this isolated test's contact corridor, not production collision logic.
             var corridor=new net.minecraft.world.phys.AABB(state.previousFist,at).inflate(2);
@@ -292,8 +292,8 @@ public final class AvatarServerGameTests {
             AvatarCombatManager.acceptInput(p,new AvatarInput(0,0,0,0,false,false,false,false,1));
             var field=AvatarCombatManager.class.getDeclaredField("STATES");field.setAccessible(true);
             var state=((java.util.Map<UUID,AvatarCombatManager.State>)field.get(null)).get(p.getUUID());state.action.startPunch(h.getLevel().getGameTime()-6);
-            var fist=AvatarCombatManager.class.getDeclaredMethod("fist",net.minecraft.world.entity.Entity.class,net.minecraft.server.level.ServerPlayer.class,int.class,boolean.class,boolean.class,long.class);fist.setAccessible(true);
-            var at=(net.minecraft.world.phys.Vec3)fist.invoke(null,actor,p,0,true,false,6L);
+            var fist=AvatarCombatManager.class.getDeclaredMethod("fist",net.minecraft.world.entity.Entity.class,net.minecraft.server.level.ServerPlayer.class,int.class,boolean.class,AvatarAction.Kind.class,long.class);fist.setAccessible(true);
+            var at=(net.minecraft.world.phys.Vec3)fist.invoke(null,actor,p,0,true,AvatarAction.Kind.LEFT_PUNCH,6L);
             state.previousFist=at.add(-100,0,0);target.setPos(at.add(-50,-.5,0));target.setNoAi(true);target.setNoGravity(true);
             h.getLevel().getChunkAt(target.blockPosition());h.assertTrue(h.getLevel().addFreshEntity(target),"Target enters entity index");
             float health=target.getHealth();AvatarCombatManager.tick(h.getLevel());

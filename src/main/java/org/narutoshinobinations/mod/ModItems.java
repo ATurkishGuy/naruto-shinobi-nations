@@ -111,6 +111,29 @@ public class ModItems {
         }
     }
 
+    public static final RegistryObject<Item> KINSHIKI_AXE = ITEMS.register("kinshiki_axe", () -> new KinshikiWeaponItem(KinshikiWeaponItem.Form.AXE));
+    public static final RegistryObject<Item> KINSHIKI_KANABO = ITEMS.register("kinshiki_kanabo", () -> new KinshikiWeaponItem(KinshikiWeaponItem.Form.KANABO));
+    public static final RegistryObject<Item> KINSHIKI_TRIDENT = ITEMS.register("kinshiki_trident", () -> new KinshikiWeaponItem(KinshikiWeaponItem.Form.TRIDENT));
+    public static final RegistryObject<Item> KINSHIKI_FORM = ITEMS.register("kinshiki_form", () -> new KinshikiFormItem(KinshikiForm.KINSHIKI));
+    public static final RegistryObject<Item> KAGUYA_FORM = ITEMS.register("kaguya_form", () -> new KinshikiFormItem(KinshikiForm.KAGUYA));
+    /** The eight later lines' forms and their arts, by item name (OtsutsukiTechniques). */
+    public static final java.util.Map<String, RegistryObject<Item>> OTSUTSUKI = new java.util.LinkedHashMap<>();
+    static {
+        for (int kind = KinshikiForm.MOMOSHIKI; kind <= KinshikiForm.ASURA; kind++) {
+            int form = kind;
+            String id = KinshikiForm.line(kind).key() + "_form";
+            OTSUTSUKI.put(id, ITEMS.register(id, () -> new KinshikiFormItem(form)));
+            for (OtsutsukiTechniques.Art art : OtsutsukiTechniques.Art.values())
+                if (art.line == KinshikiForm.line(kind)) OTSUTSUKI.put(art.id(), ITEMS.register(art.id(), () -> new OtsutsukiArtItem(art)));
+        }
+    }
+    public static final RegistryObject<Item> KAGUYA_ASH_BONES = ITEMS.register("kaguya_ash_bones", KaguyaAshBones::new);
+    public static final RegistryObject<Item> KAGUYA_DIMENSION_SEAL = ITEMS.register("kaguya_dimension_seal", KaguyaDimensionSeal::new);
+    public static final RegistryObject<Item> OTSUTSUKI_PORTAL = ITEMS.register("otsutsuki_portal", OtsutsukiPortal::new);
+    public static final RegistryObject<Item> KAGUYA_HAIR_BIND = ITEMS.register("kaguya_hair_bind", () -> new KaguyaTechnique(KaguyaTechnique.Art.HAIR));
+    public static final RegistryObject<Item> KINSHIKI_SHIELD = ITEMS.register("kinshiki_shield", KinshikiShieldItem::new);
+    public static final RegistryObject<Item> KINSHIKI_ODACHI = ITEMS.register("kinshiki_odachi", () -> new KinshikiWeaponItem(KinshikiWeaponItem.Form.ODACHI));
+
     public static final RegistryObject<Item> SAMEHADA = ITEMS.register(
             "samehada",
             () -> new LegendaryMistSwordItem(LegendaryMistSwordItem.Sword.SAMEHADA)
@@ -209,8 +232,19 @@ public class ModItems {
 
     public static final RegistryObject<Item> HYOTON_SCROLL = ITEMS.register(
             "hyoton_scroll",
-            () -> new HyotonScrollItem(new Item.Properties().stacksTo(1))
+            () -> new KekkeiScrollItem(KekkeiGenkai.HYOTON)
     );
+    /** The other blended natures (ReleaseManager): a scroll each and an item for every jutsu. */
+    public static final Map<KekkeiGenkai, RegistryObject<Item>> RELEASE_SCROLLS = new EnumMap<>(KekkeiGenkai.class);
+    public static final Map<JutsuType, RegistryObject<Item>> RELEASE_JUTSUS = new EnumMap<>(JutsuType.class);
+    static {
+        for (KekkeiGenkai kekkei : KekkeiGenkai.values()) {
+            if (!kekkei.isRelease()) continue;
+            RELEASE_SCROLLS.put(kekkei, ITEMS.register(kekkei.key() + "_scroll", () -> new KekkeiScrollItem(kekkei)));
+            for (JutsuType jutsu : JutsuType.values()) if (jutsu.requiredKekkeiGenkai() == kekkei)
+                RELEASE_JUTSUS.put(jutsu, ITEMS.register(jutsu.key() + "_jutsu", () -> new FireJutsuItem(new Item.Properties().stacksTo(1), jutsu)));
+        }
+    }
 
     public static final RegistryObject<Item> MOKUTON_SCROLL = ITEMS.register(
             "mokuton_scroll",
@@ -235,7 +269,7 @@ public class ModItems {
     );
     public static final RegistryObject<Item> OTSUTSUKI_CLAN_SCROLL = ITEMS.register(
             "otsutsuki_clan_scroll",
-            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.OUTSUSUKI, PlayerJutsuUnlockData.OTSUTSUKI_CLAN_JUTSUS)
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.OUTSUSUKI, java.util.List.of())   // the line decides (ClanJutsuScrollItem)
     );
     public static final RegistryObject<Item> PALESTINE_CLAN_SCROLL = ITEMS.register(
             "palestine_clan_scroll",
@@ -799,6 +833,7 @@ public class ModItems {
             case RINNEGAN -> RINNEGAN_SCROLL.get();
             case MOKUTON -> MOKUTON_SCROLL.get();
             case HYOTON -> HYOTON_SCROLL.get();
+            default -> RELEASE_SCROLLS.get(kekkeiGenkai).get();
         };
     }
 
@@ -828,6 +863,7 @@ public class ModItems {
     }
 
     public static Item itemFor(JutsuType jutsuType) {
+        if (RELEASE_JUTSUS.containsKey(jutsuType)) return RELEASE_JUTSUS.get(jutsuType).get();
         return switch (jutsuType) {
             case FIRE_BURNING_FIELD -> FIRE_BURNING_FIELD_JUTSU.get();
             case FIRE_SEEKING_EMBERS -> FIRE_SEEKING_EMBERS_JUTSU.get();

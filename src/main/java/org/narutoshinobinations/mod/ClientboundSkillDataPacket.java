@@ -23,6 +23,8 @@ public class ClientboundSkillDataPacket {
     private final String rankKey;
     private final boolean hostileNinjaSpawns;
     private final String villageKey;
+    private String lineageKey = "";
+    private boolean eyeByLoss;
 
     public ClientboundSkillDataPacket(
             int availablePoints,
@@ -94,6 +96,20 @@ public class ClientboundSkillDataPacket {
         buffer.writeUtf(packet.rankKey);
         buffer.writeBoolean(packet.hostileNinjaSpawns);
         buffer.writeUtf(packet.villageKey, 16);
+        buffer.writeUtf(packet.lineageKey, 16);
+        buffer.writeBoolean(packet.eyeByLoss);
+    }
+
+    /** The Ōtsutsuki line ("" if none), for the skill screen and the line's eyes. */
+    public ClientboundSkillDataPacket lineage(String key) {
+        lineageKey = key;
+        return this;
+    }
+
+    /** The operator setting: the Mangekyou is not for sale (the scroll says so). */
+    public ClientboundSkillDataPacket eyeByLoss(boolean on) {
+        eyeByLoss = on;
+        return this;
     }
 
     public static ClientboundSkillDataPacket decode(FriendlyByteBuf buffer) {
@@ -159,7 +175,7 @@ public class ClientboundSkillDataPacket {
 
         return new ClientboundSkillDataPacket(availablePoints, chakra, maxChakra, skills, jutsuPoints, clanKey,
                 clans, natureReleases, kekkeiGenkai, unlockedJutsus, missionPoints, rankKey, hostileNinjaSpawns,
-                villageKey);
+                villageKey).lineage(buffer.readUtf(16)).eyeByLoss(buffer.readBoolean());
     }
 
     public static void handle(ClientboundSkillDataPacket packet, Supplier<NetworkEvent.Context> contextSupplier) {
@@ -169,6 +185,8 @@ public class ClientboundSkillDataPacket {
             ClientShinobiData.set(packet.clanKey, packet.clans, packet.jutsuPoints, packet.natureReleases,
                     packet.kekkeiGenkai, packet.unlockedJutsus, packet.missionPoints, packet.rankKey,
                     packet.hostileNinjaSpawns, packet.villageKey);
+            ClientShinobiData.setLineage(packet.lineageKey);
+            ClientShinobiData.eyeByLoss = packet.eyeByLoss;
         });
         context.setPacketHandled(true);
     }

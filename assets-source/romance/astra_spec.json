@@ -1,0 +1,2129 @@
+{
+ "sakura": {
+  "character": "sakura",
+  "outfit_era": "The Last era. The sleeveless crimson tunic, pale shorts, forehead seal and short pink hair create a distinctive postwar medical ninja design.",
+  "palette": {
+   "skin": "#F4C7AC",
+   "skin_shadow": "#D79A86",
+   "hair": "#ED93AB",
+   "hair_shadow": "#B95877",
+   "hair_highlight": "#FFC0CE",
+   "eyes": "#52A780",
+   "eye_dark": "#285D49",
+   "eyebrows": "#A84D65",
+   "outline": "#432D38",
+   "tunic": "#B52542",
+   "tunic_shadow": "#78162D",
+   "tunic_highlight": "#DF405A",
+   "trim": "#F3E6DA",
+   "shorts": "#E7D9CE",
+   "shorts_shadow": "#BDAFA7",
+   "gloves": "#332D38",
+   "sandals": "#292733",
+   "metal": "#AEBBC5",
+   "headband": "#9F233A",
+   "seal": "#72468E",
+   "mouth": "#AD6268"
+  },
+  "hair": [
+   {
+    "name": "crown",
+    "shape": "Rounded, center-parted bob cap",
+    "attach": "head",
+    "box": [
+     -4.4,
+     5.5,
+     -4.3,
+     8.8,
+     3.1,
+     8.7
+    ],
+    "notes": "All hair boxes use minimum-corner [x,y,z,w,h,d] coordinates relative to the head bottom-center. Positive X is the character's left, positive Y is up, negative Z is forward. Body-attached boxes use the same coordinates in the bind pose. Build the crown from 7 stepped cubes, narrowing the uppermost layer."
+   },
+   {
+    "name": "back_bob",
+    "shape": "Short layered curtain with outward-facing tips",
+    "attach": "head",
+    "box": [
+     -4.3,
+     -2.1,
+     2.8,
+     8.6,
+     9.2,
+     2.0
+    ],
+    "notes": "Use 8 overlapping vertical locks. Alternate endpoints by 0.5–1 px and rotate the lowest tips outward by 12 degrees."
+   },
+   {
+    "name": "right_cheek_lock",
+    "shape": "Narrow curved side lock",
+    "attach": "head",
+    "box": [
+     -4.65,
+     -0.7,
+     -3.9,
+     1.5,
+     7.3,
+     3.0
+    ],
+    "notes": "Three segments taper from 1.5 to 0.7 px. Keep the eye unobstructed."
+   },
+   {
+    "name": "left_cheek_lock",
+    "shape": "Narrow curved side lock",
+    "attach": "head",
+    "box": [
+     3.15,
+     -0.9,
+     -3.9,
+     1.5,
+     7.5,
+     3.0
+    ],
+    "notes": "Mirror the opposite lock with a slightly longer pointed end."
+   }
+  ],
+  "bangs": "Six separated pink locks forming an open central V. Two short inner locks end at face row 2, two intermediate locks at row 3 and two outer locks at row 5. Face rows are counted from the top of the 8 px face. Leave the forehead diamond fully visible.",
+  "face": {
+   "eyes": "Green almond-shaped eyes, approximately 2.1 x 1.35 px each, spanning rows 4–5. Dark upper lash line, darker green upper iris and a tiny pale highlight.",
+   "eyebrows": "Thin dusty-rose brows with gently angled inner ends.",
+   "marks": "Small violet diamond centered between rows 2 and 3. Approximately 0.85 px wide and 1.1 px tall.",
+   "mouth": "Short muted rose line at row 7 with a subtle confident upward corner."
+  },
+  "upper_body": [
+   {
+    "piece": "Sleeveless fitted tunic",
+    "color": "#B52542",
+    "geometry": "From y=13.0 to 23.8. Width 7.7 px at shoulders, 6.5 px at waist and 7.6 px at hem. Depth 4.3–4.8 px. Use three gently stepped torso sections with narrow side bevel cubes."
+   },
+   {
+    "piece": "Standing collar",
+    "color": "#B52542",
+    "geometry": "Height 1.6 px, width 5.8 px and depth 4.6 px. Split at center front with a 0.35 px opening."
+   },
+   {
+    "piece": "Front closure and piping",
+    "color": "#F3E6DA",
+    "geometry": "Fine 0.3 px vertical trim from collar to waist. Continue around the lower edge and arm openings."
+   },
+   {
+    "piece": "Lower tunic panels",
+    "color": "#B52542",
+    "geometry": "Four slightly flared panels extending from y=14 to 9.5. Separate front and rear panels for leg clearance."
+   },
+   {
+    "piece": "Fingerless gloves",
+    "color": "#332D38",
+    "geometry": "Cover the hands and lowest 2.5 px of each forearm. Add a raised 0.4 px cuff and exposed fingertips."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Pale fitted shorts",
+    "color": "#E7D9CE",
+    "geometry": "Extend 4.7 px below hips to y=7.3. Separate left and right leg shells with a 0.35 px folded hem."
+   },
+   {
+    "piece": "Exposed lower thighs and knees",
+    "color": "#F4C7AC",
+    "geometry": "Visible between shorts and footwear, approximately y=5.2–7.3."
+   },
+   {
+    "piece": "Dark shin-high ninja sandals",
+    "color": "#292733",
+    "geometry": "Extend from y=0 to 5.2. Open toes, 0.55 px soles, narrow ankle sections and slightly wider upper cuffs."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Red forehead protector worn as a hairband",
+    "method": "cubes",
+    "placement": "Across the crown behind the bangs, approximately local y=6.6–7.8. Add a thin silver plate."
+   },
+   {
+    "item": "Leaf symbol and metal rivets",
+    "method": "paint",
+    "placement": "Centered on the forehead protector plate."
+   },
+   {
+    "item": "White Haruno circle",
+    "method": "paint",
+    "placement": "Centered on the upper back of the tunic, approximately 3.4 px diameter."
+   },
+   {
+    "item": "Strength of a Hundred Seal",
+    "method": "paint",
+    "placement": "Center forehead."
+   },
+   {
+    "item": "Small ninja equipment pouch",
+    "method": "cubes",
+    "placement": "Rear right hip, approximately 2.8 x 2.2 x 1.3 px."
+   }
+  ],
+  "silhouette_key": [
+   "Short pink bob with outward-pointing ends",
+   "Sleeveless crimson high-collared tunic with flared panels",
+   "Pale shorts above tall dark ninja sandals"
+  ]
+ },
+ "hinata": {
+  "character": "hinata",
+  "outfit_era": "The Last era. Long indigo hair, a lavender hooded jacket and pale Byakugan eyes preserve her familiar appearance while giving her a mature postwar design.",
+  "palette": {
+   "skin": "#F3D1BC",
+   "skin_shadow": "#D3A594",
+   "hair": "#272741",
+   "hair_shadow": "#16172B",
+   "hair_highlight": "#46476B",
+   "eyes": "#DAD9EC",
+   "eye_dark": "#A6A4C8",
+   "eyebrows": "#34334E",
+   "outline": "#29263A",
+   "jacket": "#B8A4D8",
+   "jacket_shadow": "#8271A9",
+   "jacket_highlight": "#D8C9EB",
+   "hood_lining": "#E8E2E4",
+   "undershirt": "#45415E",
+   "pants": "#292A41",
+   "pants_shadow": "#191B2D",
+   "sandals": "#29283B",
+   "headband": "#41435E",
+   "metal": "#ACB8C7",
+   "mouth": "#B77478"
+  },
+  "hair": [
+   {
+    "name": "rounded_crown",
+    "shape": "Smooth dark indigo cap",
+    "attach": "head",
+    "box": [
+     -4.45,
+     5.3,
+     -4.35,
+     8.9,
+     3.25,
+     8.9
+    ],
+    "notes": "Use 8 stepped cubes with a broad, softly rounded top. Maintain a nearly symmetrical outline."
+   },
+   {
+    "name": "upper_back_hair",
+    "shape": "Broad straight curtain covering the back of the head",
+    "attach": "head",
+    "box": [
+     -4.4,
+     -2.8,
+     2.8,
+     8.8,
+     10.1,
+     2.1
+    ],
+    "notes": "Build 6 overlapping locks. Keep the sides vertical and the center slightly fuller."
+   },
+   {
+    "name": "lower_back_hair",
+    "shape": "Long straight curtain tapering to the upper hips",
+    "attach": "body",
+    "box": [
+     -4.15,
+     -12.7,
+     2.65,
+     8.3,
+     11.8,
+     2.3
+    ],
+    "notes": "Use 9–12 long narrow cubes in two depth layers. Narrow the bottom to 6.4 px. Stagger the tips by up to 1.2 px. Give this section a separate hair child bone."
+   },
+   {
+    "name": "right_face_frame",
+    "shape": "Straight hime-cut side lock",
+    "attach": "head",
+    "box": [
+     -4.6,
+     -3.2,
+     -3.9,
+     1.65,
+     9.7,
+     2.75
+    ],
+    "notes": "Use four segments with a clean horizontal lower edge close to the shoulder."
+   },
+   {
+    "name": "left_face_frame",
+    "shape": "Straight hime-cut side lock",
+    "attach": "head",
+    "box": [
+     2.95,
+     -3.2,
+     -3.9,
+     1.65,
+     9.7,
+     2.75
+    ],
+    "notes": "Mirror the opposite side. Curve inward by 0.35 px near the jaw."
+   }
+  ],
+  "bangs": "Seven nearly vertical blunt-cut locks across the forehead. The center five end around row 3, with the outer two extending to row 4. Use a shallow central separation and a gently irregular lower edge.",
+  "face": {
+   "eyes": "Large pale lavender-white Byakugan eyes, approximately 2.25 x 1.5 px each across rows 4–5. Use a faint lavender iris boundary without a dark pupil. Add an indigo upper lash line.",
+   "eyebrows": "Fine, almost horizontal indigo brows partly concealed by the fringe.",
+   "marks": "No permanent facial markings. Reserve the temple veins for a separate activated Byakugan texture.",
+   "mouth": "Small soft rose line centered on row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Lavender hooded jacket",
+    "color": "#B8A4D8",
+    "geometry": "Closed jacket from y=12.1 to 23.7. Width 8.5 px at shoulders, 7.6 px at waist and 8.3 px at hem. Depth approximately 5.1 px. Use gently rounded stepped panels."
+   },
+   {
+    "piece": "Pale hood",
+    "color": "#E8E2E4",
+    "geometry": "Layered U-shaped hood behind neck and around shoulders, y=20.4–24.4. Width 8.8 px and rear projection 1.3 px. Leave a channel for long hair."
+   },
+   {
+    "piece": "Dark undershirt",
+    "color": "#45415E",
+    "geometry": "Visible as a small high-neck triangular inset above the zipper from y=21.5 to 24."
+   },
+   {
+    "piece": "Long jacket sleeves",
+    "color": "#B8A4D8",
+    "geometry": "Full-length sleeves with 4.35 px upper width, 3.8 px forearm width and slightly gathered cuffs. Use three sections per arm."
+   },
+   {
+    "piece": "Pale cuffs and zipper trim",
+    "color": "#D8C9EB",
+    "geometry": "Cuffs 0.8 px tall. Narrow 0.3 px center-front closure running to the hem."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Dark fitted shinobi trousers",
+    "color": "#292A41",
+    "geometry": "Extend 9.4 px below hips to y=2.6. Width approximately 3.8 px per thigh tapering to 3.2 px per calf."
+   },
+   {
+    "piece": "Open-toed ninja sandals",
+    "color": "#29283B",
+    "geometry": "From y=0 to 2.9 with a 0.55 px sole, raised heel and broad instep strap."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Leaf forehead protector worn around the neck",
+    "method": "cubes",
+    "placement": "Dark cloth band around collar, silver plate approximately 3.7 x 1.3 x 0.25 px at front."
+   },
+   {
+    "item": "Leaf engraving",
+    "method": "paint",
+    "placement": "On the neck protector plate."
+   },
+   {
+    "item": "Jacket zipper pull",
+    "method": "cubes",
+    "placement": "Small silver rectangle near upper chest."
+   },
+   {
+    "item": "Byakugan activation veins",
+    "method": "paint",
+    "placement": "Optional alternate texture around both temples."
+   }
+  ],
+  "silhouette_key": [
+   "Long straight indigo curtain reaching the hips",
+   "Blunt fringe and symmetrical shoulder-length face locks",
+   "Soft lavender jacket with a pale hood"
+  ]
+ },
+ "ino": {
+  "character": "ino",
+  "outfit_era": "The Last-inspired postwar outfit. The long platinum ponytail, sweeping fringe and purple layered ninja outfit are her strongest identifiers. A matching undershirt provides continuous torso coverage.",
+  "palette": {
+   "skin": "#F4CCAE",
+   "skin_shadow": "#D69F87",
+   "hair": "#EBD998",
+   "hair_shadow": "#BA995B",
+   "hair_highlight": "#FFF1BA",
+   "eyes": "#71BAD2",
+   "eye_dark": "#396D91",
+   "eyebrows": "#AD8B51",
+   "outline": "#443747",
+   "top": "#785192",
+   "top_shadow": "#4D3268",
+   "top_highlight": "#A278BB",
+   "undershirt": "#49365D",
+   "skirt": "#694583",
+   "skirt_shadow": "#442D5C",
+   "mesh": "#51465D",
+   "bandages": "#E8DFD0",
+   "sandals": "#342C40",
+   "hair_tie": "#654080",
+   "metal": "#C7CDD2",
+   "mouth": "#B96879"
+  },
+  "hair": [
+   {
+    "name": "swept_crown",
+    "shape": "Smooth hair swept backward into a high tie",
+    "attach": "head",
+    "box": [
+     -4.35,
+     5.1,
+     -4.2,
+     8.7,
+     3.4,
+     8.7
+    ],
+    "notes": "Use 7 angled slabs converging toward the rear crown. Expose the left temple."
+   },
+   {
+    "name": "ponytail_root",
+    "shape": "Raised cylindrical-looking stepped hair bundle",
+    "attach": "head",
+    "box": [
+     -1.8,
+     5.5,
+     3.4,
+     3.6,
+     3.5,
+     3.8
+    ],
+    "notes": "Use four overlapping cubes with a narrower purple tie. Angle the upper bundle backward by 25 degrees."
+   },
+   {
+    "name": "ponytail_upper",
+    "shape": "Thick high ponytail arch",
+    "attach": "head",
+    "box": [
+     -2.1,
+     -2.5,
+     4.7,
+     4.2,
+     10.2,
+     3.2
+    ],
+    "notes": "Create a rounded arch in 5 sections. Increase rearward projection near the top and curve inward toward the shoulders."
+   },
+   {
+    "name": "ponytail_lower",
+    "shape": "Long narrowing ponytail reaching below the waist",
+    "attach": "body",
+    "box": [
+     -1.9,
+     -14.5,
+     3.4,
+     3.8,
+     13.8,
+     3.0
+    ],
+    "notes": "Use 8 staggered locks on a separate ponytail bone. Taper to a 1 px tip with a slight sideways sweep."
+   },
+   {
+    "name": "right_sweeping_lock",
+    "shape": "Long diagonal fringe covering the right eye",
+    "attach": "head",
+    "box": [
+     -4.65,
+     -1.2,
+     -4.85,
+     6.3,
+     8.7,
+     1.3
+    ],
+    "notes": "Build 5 overlapping rotated strips sweeping from the upper left forehead toward the right cheek. Preserve a pointed end."
+   }
+  ],
+  "bangs": "One dominant diagonal fringe composed of five connected locks. Begin at the character's left upper forehead, cross the center at row 3, obscure the right eye at rows 4–5 and finish beside the right jaw below row 8. Add one narrow secondary strand at the right temple.",
+  "face": {
+   "eyes": "Bright blue eyes approximately 2.15 x 1.35 px. Give the visible left eye a strong dark upper lash and a pale cyan highlight. Retain the hidden eye in the texture.",
+   "eyebrows": "Fine golden-brown brows with a confident outer arch.",
+   "marks": "No permanent facial markings. Keep the uncovered cheek clear.",
+   "mouth": "Muted pink line with one slightly raised corner at row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Dark fitted undershirt",
+    "color": "#49365D",
+    "geometry": "Continuous torso layer from y=12 to 24. Width 7.2 px and depth 4.3 px."
+   },
+   {
+    "piece": "Purple sleeveless high-collared top",
+    "color": "#785192",
+    "geometry": "From y=15.5 to 23.8. Width 7.8 px at shoulders tapering to 6.7 px at lower edge. Add shallow stepped side seams."
+   },
+   {
+    "piece": "Raised collar",
+    "color": "#785192",
+    "geometry": "Height 1.7 px and width 5.5 px with a center-front opening."
+   },
+   {
+    "piece": "Forearm guards",
+    "color": "#694583",
+    "geometry": "Cover the lower 4.3 px of each forearm. Narrow toward the wrists with a 0.45 px raised rim."
+   },
+   {
+    "piece": "Upper-arm mesh",
+    "color": "#51465D",
+    "geometry": "Paint a restrained diagonal mesh pattern on the upper arm texture."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Purple wrap skirt",
+    "color": "#694583",
+    "geometry": "Extend 5.3 px below hips to y=6.7. Use six overlapping tapered panels, width 8.1 px at waist and 9.2 px at hem. Split the panels onto skirt child bones."
+   },
+   {
+    "piece": "Dark inner shorts",
+    "color": "#49365D",
+    "geometry": "Extend 4.8 px below hips to y=7.2, fully underneath the wrap skirt."
+   },
+   {
+    "piece": "Thigh bandages",
+    "color": "#E8DFD0",
+    "geometry": "A 1.5 px band around the right thigh immediately below the skirt. Paint two diagonal wrap seams."
+   },
+   {
+    "piece": "Ninja sandals",
+    "color": "#342C40",
+    "geometry": "From y=0 to 3.2. Open toes, 0.5 px soles and slim ankle cuffs."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Purple ponytail tie",
+    "method": "cubes",
+    "placement": "Around the high ponytail root, approximately 2.8 x 1.2 x 2.5 px."
+   },
+   {
+    "item": "Small hoop earrings",
+    "method": "cubes",
+    "placement": "One 0.3 px thick stepped hoop beneath each ear."
+   },
+   {
+    "item": "Fine mesh and skirt seams",
+    "method": "paint",
+    "placement": "Upper arms, undershirt and wrap skirt edges."
+   },
+   {
+    "item": "Hip equipment pouch",
+    "method": "cubes",
+    "placement": "Small rectangular pouch on the rear left hip."
+   }
+  ],
+  "silhouette_key": [
+   "Very long high platinum-blonde ponytail",
+   "Large diagonal fringe concealing one eye",
+   "Purple sleeveless collar and matching wrap skirt"
+  ]
+ },
+ "konan": {
+  "character": "konan",
+  "outfit_era": "Classic Akatsuki appearance retained as a legacy design. Konan died before the Fourth Shinobi War and has no canonical postwar outfit. Her blue-purple bob, paper flower and cloud cloak provide the clearest recognition.",
+  "palette": {
+   "skin": "#EAC5B1",
+   "skin_shadow": "#C39184",
+   "hair": "#62659B",
+   "hair_shadow": "#383B69",
+   "hair_highlight": "#9294C5",
+   "eyes": "#C9934C",
+   "eye_dark": "#80502C",
+   "eyebrows": "#41436E",
+   "eyeshadow": "#79608E",
+   "outline": "#282436",
+   "cloak": "#24232D",
+   "cloak_shadow": "#12131C",
+   "cloak_highlight": "#393746",
+   "cloak_lining": "#9F2637",
+   "cloud": "#C73543",
+   "cloud_outline": "#EFE6DA",
+   "undersuit": "#373442",
+   "paper": "#F4F0E9",
+   "paper_shadow": "#BFC3CF",
+   "metal": "#B5BBC8",
+   "sandals": "#292632",
+   "mouth": "#915967"
+  },
+  "hair": [
+   {
+    "name": "rounded_crown",
+    "shape": "Asymmetrical blue-purple bob cap",
+    "attach": "head",
+    "box": [
+     -4.5,
+     5.1,
+     -4.3,
+     9.0,
+     3.4,
+     8.8
+    ],
+    "notes": "Build 7 stepped sections with slightly greater volume on the flower side."
+   },
+   {
+    "name": "back_bob",
+    "shape": "Rounded bob ending above the cloak collar",
+    "attach": "head",
+    "box": [
+     -4.35,
+     -1.4,
+     2.7,
+     8.7,
+     8.5,
+     2.3
+    ],
+    "notes": "Use 7 thick locks. Turn the lower edges inward to avoid the collar."
+   },
+   {
+    "name": "right_side_lock",
+    "shape": "Long tapered cheek lock",
+    "attach": "head",
+    "box": [
+     -4.7,
+     -1.9,
+     -4.0,
+     1.9,
+     8.5,
+     3.2
+    ],
+    "notes": "Three pointed sections, thicker below the paper flower."
+   },
+   {
+    "name": "left_side_lock",
+    "shape": "Short outward-curving cheek lock",
+    "attach": "head",
+    "box": [
+     3.05,
+     -1.1,
+     -3.8,
+     1.7,
+     7.6,
+     3.0
+    ],
+    "notes": "Create a subtle outward flick near the lower jaw."
+   },
+   {
+    "name": "rear_tufts",
+    "shape": "Short angular outward-pointing ends",
+    "attach": "head",
+    "box": [
+     -4.8,
+     -1.5,
+     1.0,
+     9.6,
+     3.0,
+     3.7
+    ],
+    "notes": "Use four individual tapered cubes angled outward by 15–25 degrees."
+   }
+  ],
+  "bangs": "Six irregular triangular locks swept toward the character's left. The longest central lock reaches row 4 between the eyes. Two shorter locks stop at row 2 and the outer locks frame the temples down to row 5.",
+  "face": {
+   "eyes": "Narrow amber eyes approximately 2.1 x 1.15 px at rows 4–5. Strong dark upper lashes with a thin violet eyeshadow strip.",
+   "eyebrows": "Fine blue-purple brows with a restrained inward angle.",
+   "marks": "A small silver labret piercing centered immediately beneath the lower lip.",
+   "mouth": "Short straight muted mauve line on row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Akatsuki cloak torso",
+    "color": "#24232D",
+    "geometry": "Closed, loose-fitting outer shell from y=12 to 24. Shoulder width 9.0 px, waist width 8.2 px and depth 5.3 px. Use shallow front and side panels."
+   },
+   {
+    "piece": "Oversized standing collar",
+    "color": "#24232D",
+    "geometry": "From y=22.6 to 26.0. Width 8.0 px, depth 6.2 px. Build separate front-left, front-right, side and rear pieces with a central face opening."
+   },
+   {
+    "piece": "Crimson collar lining",
+    "color": "#9F2637",
+    "geometry": "Thin 0.25 px inner collar strips exposed around the opening."
+   },
+   {
+    "piece": "Wide cloak sleeves",
+    "color": "#24232D",
+    "geometry": "Full arm length. Start at 4.6 px width and widen to 5.1 px at the cuffs. Use three gently angled sections per arm."
+   },
+   {
+    "piece": "Red sleeve lining",
+    "color": "#9F2637",
+    "geometry": "Inset 0.35 px crimson rim around each sleeve opening."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Long cloak skirt",
+    "color": "#24232D",
+    "geometry": "Extend 9.8 px below hips to y=2.2. Width increases from 8.4 to 11.2 px. Build eight individually angled panels with front and rear splits for walking."
+   },
+   {
+    "piece": "Crimson inner skirt",
+    "color": "#9F2637",
+    "geometry": "Use narrow inner strips along the front opening and hem. Avoid a solid block between both legs."
+   },
+   {
+    "piece": "Dark shinobi trousers",
+    "color": "#373442",
+    "geometry": "Extend 9.7 px below hips to y=2.3. Mostly concealed beneath the cloak."
+   },
+   {
+    "piece": "Open-toed sandals",
+    "color": "#292632",
+    "geometry": "From y=0 to 2.6 with dark soles and exposed toes."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "White origami paper flower",
+    "method": "cubes",
+    "placement": "Character's right temple, centered near local [-4.2,6.5,-2.8]. Overall size approximately 3.8 x 3.8 x 2.2 px. Use 10–14 thin rotated petals in two rings and a folded central cube."
+   },
+   {
+    "item": "Red Akatsuki clouds with white borders",
+    "method": "paint",
+    "placement": "Distribute asymmetric clouds across the chest, sleeves, back and lower cloak. Keep the main front cloud at least 3.5 px wide."
+   },
+   {
+    "item": "Lip piercing",
+    "method": "paint",
+    "placement": "Small silver mark beneath the mouth."
+   },
+   {
+    "item": "Akatsuki ring",
+    "method": "paint",
+    "placement": "Right middle finger."
+   },
+   {
+    "item": "Loose paper sheets",
+    "method": "cubes",
+    "placement": "Optional ability-state accessory bone with several 1.5 x 2.2 x 0.12 px white sheets near the shoulders."
+   }
+  ],
+  "silhouette_key": [
+   "Large folded white paper flower at the right temple",
+   "Short angular blue-purple bob",
+   "Ankle-length black cloud cloak with an oversized collar"
+  ]
+ },
+ "temari": {
+  "character": "temari",
+  "outfit_era": "Late Shippuden and early postwar Sand kunoichi design. Four spiky ponytails, a dark kimono-inspired outfit, red sash and giant folding fan make her immediately recognizable.",
+  "palette": {
+   "skin": "#EDBE9F",
+   "skin_shadow": "#C98D73",
+   "hair": "#DFC16D",
+   "hair_shadow": "#AC853F",
+   "hair_highlight": "#FFE298",
+   "eyes": "#579B8B",
+   "eye_dark": "#2B5E57",
+   "eyebrows": "#967137",
+   "outline": "#373033",
+   "kimono": "#343345",
+   "kimono_shadow": "#20202F",
+   "kimono_highlight": "#504D65",
+   "inner_collar": "#D3C3B0",
+   "sash": "#AB3542",
+   "sash_shadow": "#712330",
+   "mesh": "#504651",
+   "sandals": "#292734",
+   "headband": "#35323F",
+   "metal": "#AEB7BF",
+   "fan_paper": "#E6D9BC",
+   "fan_ribs": "#453542",
+   "fan_moons": "#755187",
+   "fan_handle": "#312631",
+   "mouth": "#A9615E"
+  },
+  "hair": [
+   {
+    "name": "tight_crown",
+    "shape": "Short swept-back blonde hair",
+    "attach": "head",
+    "box": [
+     -4.35,
+     4.9,
+     -4.2,
+     8.7,
+     3.6,
+     8.6
+    ],
+    "notes": "Use 6 broad cubes with directional texture lines converging toward the four ties."
+   },
+   {
+    "name": "upper_right_ponytail",
+    "shape": "Spiky upward-outward ponytail",
+    "attach": "head",
+    "box": [
+     -8.4,
+     5.3,
+     0.4,
+     5.3,
+     5.3,
+     4.2
+    ],
+    "notes": "Use 6 tapered spikes radiating from a narrow tie near [-3.6,6.6,2.0]. Angle the central spike 35 degrees outward."
+   },
+   {
+    "name": "upper_left_ponytail",
+    "shape": "Spiky upward-outward ponytail",
+    "attach": "head",
+    "box": [
+     3.1,
+     5.3,
+     0.4,
+     5.3,
+     5.3,
+     4.2
+    ],
+    "notes": "Mirror the upper right ponytail with slight variation in the spike endpoints."
+   },
+   {
+    "name": "lower_right_ponytail",
+    "shape": "Spiky horizontal and downward ponytail",
+    "attach": "head",
+    "box": [
+     -8.0,
+     -1.2,
+     0.7,
+     4.9,
+     5.8,
+     4.4
+    ],
+    "notes": "Use 5 pointed locks spreading outward and 20 degrees downward. Leave a visible gap below the upper ponytail."
+   },
+   {
+    "name": "lower_left_ponytail",
+    "shape": "Spiky horizontal and downward ponytail",
+    "attach": "head",
+    "box": [
+     3.1,
+     -1.2,
+     0.7,
+     4.9,
+     5.8,
+     4.4
+    ],
+    "notes": "Mirror the lower right ponytail. Preserve the four-point silhouette from the front."
+   },
+   {
+    "name": "nape",
+    "shape": "Short tightly gathered rear hair",
+    "attach": "head",
+    "box": [
+     -3.9,
+     -0.3,
+     2.9,
+     7.8,
+     6.2,
+     1.8
+    ],
+    "notes": "Use three simple sections to connect the four ponytail roots."
+   }
+  ],
+  "bangs": "Five short pointed blonde locks with a loose central part. Most stop at rows 2–3. Two tapered temple strands reach row 5. Keep the eyebrows and forehead protector area readable.",
+  "face": {
+   "eyes": "Narrow teal-green eyes approximately 2.15 x 1.1 px with pronounced black upper eyelids and sharp outer corners.",
+   "eyebrows": "Golden-brown, slightly angled downward toward the center.",
+   "marks": "No permanent facial markings.",
+   "mouth": "Small asymmetric confident line on row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Crossed dark kimono top",
+    "color": "#343345",
+    "geometry": "From y=12.2 to 23.9. Width 8.4 px at shoulders, 7.0 px at waist and depth 4.9 px. Build an overlapping diagonal front flap."
+   },
+   {
+    "piece": "Pale inner collar",
+    "color": "#D3C3B0",
+    "geometry": "Two 0.55 px diagonal strips forming a shallow V between y=20.6 and 24."
+   },
+   {
+    "piece": "Short wide sleeves",
+    "color": "#343345",
+    "geometry": "Extend 5.3 px down each arm. Width 4.7 px at shoulders and 5.1 px at openings. Slightly flare the lower edges."
+   },
+   {
+    "piece": "Red waist obi",
+    "color": "#AB3542",
+    "geometry": "From y=12.3 to 15.5. Width 8.1 px and depth 5.3 px. Use three horizontal overlapping folds."
+   },
+   {
+    "piece": "Forearm mesh guards",
+    "color": "#504651",
+    "geometry": "Cover approximately 4.5 px of each forearm with a painted mesh texture and solid dark wrist edging."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Dark kimono skirt",
+    "color": "#343345",
+    "geometry": "Extend 6.5 px below hips to y=5.5. Use six flared panels increasing from 8.4 to 10.2 px total width. Add a diagonal wrap edge."
+   },
+   {
+    "piece": "Dark inner shorts",
+    "color": "#20202F",
+    "geometry": "Extend 5.2 px below hips to y=6.8."
+   },
+   {
+    "piece": "Mesh leg sections",
+    "color": "#504651",
+    "geometry": "Visible between y=3.2 and 5.5. Paint a sparse diagonal pattern."
+   },
+   {
+    "piece": "Sand ninja sandals",
+    "color": "#292734",
+    "geometry": "From y=0 to 3.4 with broad instep straps and a 0.6 px sole."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Giant folded iron fan",
+    "method": "cubes",
+    "placement": "Separate fan bone diagonally across the back from the character's lower right hip toward the upper left shoulder. Length 25 px, width 4.8 px at the broad end, 1.7 px at the handle and depth 1.7 px. Use 9–13 tapered rib and edge cubes."
+   },
+   {
+    "item": "Open fan combat variant",
+    "method": "cubes",
+    "placement": "Optional alternate fan bone with 11 radial ribs and thin paper panels spanning approximately 30 px. Hide the folded variant when active."
+   },
+   {
+    "item": "Three purple moons",
+    "method": "paint",
+    "placement": "Across the open fan paper, with the outermost circle partially visible on the folded version."
+   },
+   {
+    "item": "Sand forehead protector",
+    "method": "cubes",
+    "placement": "Around the neck above the kimono collar with a 3.7 px wide metal plate."
+   },
+   {
+    "item": "Sand symbol",
+    "method": "paint",
+    "placement": "Engraved on the neck protector."
+   },
+   {
+    "item": "Four dark hair ties",
+    "method": "cubes",
+    "placement": "One narrow band at each ponytail root."
+   },
+   {
+    "item": "Obi knot",
+    "method": "cubes",
+    "placement": "Rear waist, approximately 3.5 x 2.3 x 1.5 px, offset slightly to clear the fan."
+   }
+  ],
+  "silhouette_key": [
+   "Four widely separated spiky blonde ponytails",
+   "Giant diagonal folding fan extending above the shoulder",
+   "Dark flared kimono silhouette divided by a broad red obi"
+  ]
+ },
+ "mei": {
+  "character": "mei",
+  "outfit_era": "Fifth Mizukage ceremonial combat outfit from the war and immediate postwar period. Long auburn hair, a one-eye fringe and a blue floor-length dress retain her recognizable adult appearance with a higher, modest neckline.",
+  "palette": {
+   "skin": "#F0C2A6",
+   "skin_shadow": "#CF947D",
+   "hair": "#A85134",
+   "hair_shadow": "#71321F",
+   "hair_highlight": "#D47C50",
+   "eyes": "#68A87B",
+   "eye_dark": "#326040",
+   "eyebrows": "#783820",
+   "outline": "#432A2B",
+   "dress": "#315986",
+   "dress_shadow": "#1C365C",
+   "dress_highlight": "#507EAD",
+   "collar": "#D9E3E8",
+   "mesh": "#393849",
+   "belt": "#B9BDC7",
+   "belt_shadow": "#777E93",
+   "leggings": "#303044",
+   "sandals": "#292938",
+   "hair_tie": "#45435B",
+   "metal": "#BBC5CE",
+   "mouth": "#AF4D58"
+  },
+  "hair": [
+   {
+    "name": "voluminous_crown",
+    "shape": "Thick auburn crown with a high side part",
+    "attach": "head",
+    "box": [
+     -4.7,
+     5.0,
+     -4.4,
+     9.4,
+     3.8,
+     9.1
+    ],
+    "notes": "Use 8 soft stepped slabs. Raise the part slightly on the character's left."
+   },
+   {
+    "name": "upper_back_waves",
+    "shape": "Broad thick wavy rear hair",
+    "attach": "head",
+    "box": [
+     -4.85,
+     -3.4,
+     2.4,
+     9.7,
+     10.9,
+     3.1
+    ],
+    "notes": "Use 7 overlapping locks, alternating outward and inward angles by 8–14 degrees."
+   },
+   {
+    "name": "lower_back_waves",
+    "shape": "Long loose waves reaching the upper thighs",
+    "attach": "body",
+    "box": [
+     -5.0,
+     -15.2,
+     2.6,
+     10.0,
+     13.8,
+     3.5
+    ],
+    "notes": "Use 12–16 segmented locks in three depth layers. Create two broad S-curves and several shorter pointed ends. Use a separate rear hair bone."
+   },
+   {
+    "name": "right_eye_fringe",
+    "shape": "Heavy diagonal fringe covering the right eye",
+    "attach": "head",
+    "box": [
+     -4.9,
+     -1.4,
+     -5.0,
+     6.5,
+     9.2,
+     1.6
+    ],
+    "notes": "Build five overlapping strips. Curve across the forehead and descend in front of the right cheek."
+   },
+   {
+    "name": "right_front_wave",
+    "shape": "Long thick curled shoulder lock",
+    "attach": "body",
+    "box": [
+     -5.3,
+     -10.0,
+     -3.8,
+     3.0,
+     10.7,
+     2.5
+    ],
+    "notes": "Use 5 sections curving outward over the right shoulder and inward near the waist."
+   },
+   {
+    "name": "left_front_wave",
+    "shape": "Narrower shoulder-length auburn wave",
+    "attach": "body",
+    "box": [
+     2.8,
+     -7.4,
+     -3.4,
+     2.5,
+     8.1,
+     2.2
+    ],
+    "notes": "Use 4 sections with an outward curl at the end. Preserve the visible left side of the face."
+   },
+   {
+    "name": "rear_top_tuft",
+    "shape": "Raised tied-back hair loop",
+    "attach": "head",
+    "box": [
+     -1.8,
+     6.4,
+     2.1,
+     3.6,
+     3.3,
+     3.4
+    ],
+    "notes": "Build a small raised bundle and two curved ends to suggest gathered upper hair."
+   }
+  ],
+  "bangs": "A dominant right-eye-covering fringe composed of five broad overlapping locks. Start near the upper left forehead, cross row 3, cover the right eye and continue past the jaw. Two shorter auburn locks frame the exposed left temple.",
+  "face": {
+   "eyes": "Green almond-shaped eyes with dark green upper irises, approximately 2.2 x 1.3 px. The left eye remains fully exposed. Add a fine dark upper lash line.",
+   "eyebrows": "Auburn brows with a smooth mature arch.",
+   "marks": "No permanent facial markings. Use restrained warm shading beside the nose and beneath the fringe.",
+   "mouth": "Defined muted red lipstick approximately 1.9 px wide on row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "High mesh underlayer",
+    "color": "#393849",
+    "geometry": "Opaque dark base from y=19.5 to 24, with a sparse painted mesh pattern across the upper chest and shoulders."
+   },
+   {
+    "piece": "Blue wrap bodice",
+    "color": "#315986",
+    "geometry": "From y=12.2 to 22.7. Width 8.3 px across the upper torso, 7.2 px at the waist and depth 4.8–5.2 px. Use a continuous gently shaped front panel with diagonal wrap folds."
+   },
+   {
+    "piece": "Pale folded neckline",
+    "color": "#D9E3E8",
+    "geometry": "Two broad 0.7 px diagonal bands forming a shallow overlapping V above y=20."
+   },
+   {
+    "piece": "Long blue sleeves",
+    "color": "#315986",
+    "geometry": "Begin just below the shoulders. Width 4.2 px at upper arm and 4.9 px at lower cuff. Use softly flared forearm sections."
+   },
+   {
+    "piece": "Pale sash",
+    "color": "#B9BDC7",
+    "geometry": "Wrap around y=12.3–14.6. Width 8.3 px and depth 5.5 px. Add two overlapping diagonal folds."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Long blue dress",
+    "color": "#315986",
+    "geometry": "Extend 10.2 px below hips to y=1.8. Use eight tapered skirt panels increasing from 8.5 to 11.3 px total width. Create a controlled side opening beginning 6.5 px below the hips."
+   },
+   {
+    "piece": "Dark inner leggings",
+    "color": "#303044",
+    "geometry": "Extend 9.5 px below hips to y=2.5, visible through the side opening during movement."
+   },
+   {
+    "piece": "Dark open-toed sandals",
+    "color": "#292938",
+    "geometry": "From y=0 to 2.6. Use a modest raised heel, 0.55 px sole and slim instep straps."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Upper hair tie",
+    "method": "cubes",
+    "placement": "Small dark band beneath the raised rear hair loop."
+   },
+   {
+    "item": "Sash knot and tails",
+    "method": "cubes",
+    "placement": "At the left rear waist. Use a compact 2.4 px knot with two downward-pointing folded tails."
+   },
+   {
+    "item": "Fishnet texture",
+    "method": "paint",
+    "placement": "Upper underlayer and exposed shoulder sections."
+   },
+   {
+    "item": "Mizukage hat",
+    "method": "cubes",
+    "placement": "Optional ceremonial variant on a separate head child bone. Hide it in the standard combat appearance to preserve the hair silhouette."
+   }
+  ],
+  "silhouette_key": [
+   "Extremely long voluminous auburn waves",
+   "Heavy diagonal fringe concealing the right eye",
+   "Long blue wrap dress with wide sleeves and a pale sash"
+  ]
+ },
+ "tsunade": {
+  "character": "tsunade",
+  "outfit_era": "Classic Fifth Hokage outfit retained into the postwar period. The green haori, blonde twin tails, violet forehead diamond and dark sash are the clearest identifiers.",
+  "palette": {
+   "skin": "#F0C2A1",
+   "skin_shadow": "#CF967C",
+   "hair": "#E2C77B",
+   "hair_shadow": "#B28D47",
+   "hair_highlight": "#FFE5A0",
+   "eyes": "#A86F36",
+   "eye_dark": "#694222",
+   "eyebrows": "#95723C",
+   "outline": "#43322E",
+   "haori": "#719558",
+   "haori_shadow": "#466439",
+   "haori_highlight": "#97B876",
+   "blouse": "#B9B5A9",
+   "blouse_shadow": "#8B877F",
+   "trim": "#50494B",
+   "sash": "#46434E",
+   "sash_shadow": "#292732",
+   "pants": "#34333F",
+   "sandals": "#292731",
+   "seal": "#69438F",
+   "necklace": "#3D8F86",
+   "necklace_cord": "#493D38",
+   "back_circle": "#D9CBB0",
+   "back_kanji": "#514136",
+   "mouth": "#AE6263"
+  },
+  "hair": [
+   {
+    "name": "center_part_crown",
+    "shape": "Smooth blonde crown with a distinct central part",
+    "attach": "head",
+    "box": [
+     -4.45,
+     5.0,
+     -4.25,
+     8.9,
+     3.55,
+     8.7
+    ],
+    "notes": "Use 8 broad stepped slabs divided into two swept-back halves. Leave a narrow central part line."
+   },
+   {
+    "name": "back_hair",
+    "shape": "Gathered low rear hair",
+    "attach": "head",
+    "box": [
+     -4.25,
+     -1.8,
+     2.7,
+     8.5,
+     8.5,
+     2.2
+    ],
+    "notes": "Create 5 converging sections leading to two separate low hair ties."
+   },
+   {
+    "name": "right_tail_root",
+    "shape": "Low gathered ponytail root",
+    "attach": "head",
+    "box": [
+     -4.6,
+     -3.2,
+     1.9,
+     2.9,
+     4.9,
+     3.0
+    ],
+    "notes": "Use a narrow root and two widening sections below the tie."
+   },
+   {
+    "name": "left_tail_root",
+    "shape": "Low gathered ponytail root",
+    "attach": "head",
+    "box": [
+     1.7,
+     -3.2,
+     1.9,
+     2.9,
+     4.9,
+     3.0
+    ],
+    "notes": "Mirror the opposite root."
+   },
+   {
+    "name": "right_long_tail",
+    "shape": "Long gently curved blonde ponytail",
+    "attach": "body",
+    "box": [
+     -5.2,
+     -13.6,
+     2.0,
+     3.4,
+     11.9,
+     3.0
+    ],
+    "notes": "Build 7 overlapping sections with a slight outward bow, then taper toward the waist. Attach to a separate right hair bone."
+   },
+   {
+    "name": "left_long_tail",
+    "shape": "Long gently curved blonde ponytail",
+    "attach": "body",
+    "box": [
+     1.8,
+     -13.6,
+     2.0,
+     3.4,
+     11.9,
+     3.0
+    ],
+    "notes": "Mirror the right tail with a 0.4 px difference in tip height."
+   },
+   {
+    "name": "right_front_lock",
+    "shape": "Long parted face-framing strand",
+    "attach": "head",
+    "box": [
+     -4.65,
+     -4.0,
+     -4.15,
+     2.1,
+     10.9,
+     2.5
+    ],
+    "notes": "Use 4 narrowing sections curving around the cheek toward the collar."
+   },
+   {
+    "name": "left_front_lock",
+    "shape": "Long parted face-framing strand",
+    "attach": "head",
+    "box": [
+     2.55,
+     -4.0,
+     -4.15,
+     2.1,
+     10.9,
+     2.5
+    ],
+    "notes": "Mirror the right front lock. Keep the central forehead open."
+   }
+  ],
+  "bangs": "Four broad center-parted locks sweeping away from the forehead. The two inner locks follow the forehead edges to row 3. The outer locks descend alongside the eyes and continue below the jaw. Preserve a clear central forehead area at least 3 px wide.",
+  "face": {
+   "eyes": "Warm amber-brown almond-shaped eyes, approximately 2.2 x 1.3 px at rows 4–5. Use a dark brown top lash with a golden lower iris.",
+   "eyebrows": "Thin golden-brown brows with assertive angled inner ends.",
+   "marks": "Prominent violet diamond centered on the forehead at rows 2–3, approximately 1.0 x 1.35 px. Optional alternate texture for activated seal lines.",
+   "mouth": "Defined muted rose line approximately 1.8 px wide."
+  },
+  "upper_body": [
+   {
+    "piece": "Light gray crossed blouse",
+    "color": "#B9B5A9",
+    "geometry": "From y=12.5 to 23.7. Width 8.3 px at shoulders, 7.4 px at waist and depth 4.8–5.3 px. Use a single continuous covered front with subtle stepped shaping and crossed lapels."
+   },
+   {
+    "piece": "Dark blouse edging",
+    "color": "#50494B",
+    "geometry": "Two 0.5 px diagonal trim bands forming a modest V-shaped wrap with the overlap centered near y=20."
+   },
+   {
+    "piece": "Open green haori",
+    "color": "#719558",
+    "geometry": "Shoulder width 9.3 px and depth 5.8 px. Build a rear panel, two side panels and two narrow hanging front lapels. Leave a 4.3 px opening at the upper front."
+   },
+   {
+    "piece": "Loose haori sleeves",
+    "color": "#719558",
+    "geometry": "Extend approximately 8.2 px down the arms. Width 4.7 px at shoulders increasing to 5.4 px at the openings. Add broad folded cuffs."
+   },
+   {
+    "piece": "Wide dark waist sash",
+    "color": "#46434E",
+    "geometry": "From y=12.0 to 15.5. Width 8.2 px and depth 5.5 px. Build three horizontal bands and a subtle central overlap."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Hanging green haori panels",
+    "color": "#719558",
+    "geometry": "Extend 8.5 px below hips to y=3.5. Use a broad split rear panel, side panels and two narrower front tails. Slightly widen toward the hem to 10.5 px."
+   },
+   {
+    "piece": "Dark cropped trousers",
+    "color": "#34333F",
+    "geometry": "Extend 8.4 px below hips to y=3.6. Each thigh is approximately 4.0 px wide, tapering to 3.5 px at the calf cuffs."
+   },
+   {
+    "piece": "Dark open-toed sandals",
+    "color": "#292731",
+    "geometry": "From y=0 to 2.4. Use a 0.6 px sole, slightly raised heel and two broad straps."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Strength of a Hundred Seal",
+    "method": "paint",
+    "placement": "Center forehead. Keep the violet diamond strongly contrasted with the skin."
+   },
+   {
+    "item": "Green crystal necklace",
+    "method": "cubes",
+    "placement": "Optional classic accessory centered at y=20.7. Use a 0.7 x 1.3 x 0.5 px green pendant with a narrower lower tip."
+   },
+   {
+    "item": "Necklace cord",
+    "method": "paint",
+    "placement": "Thin dark V-shaped line above the pendant."
+   },
+   {
+    "item": "Gambling kanji inside a pale circle",
+    "method": "paint",
+    "placement": "Large centered 賭 emblem on the haori back, approximately 5.6 px in diameter."
+   },
+   {
+    "item": "Low ponytail ties",
+    "method": "cubes",
+    "placement": "Two narrow bands behind the lower sides of the head."
+   }
+  ],
+  "silhouette_key": [
+   "Center-parted blonde hair with two long low ponytails",
+   "Large open green haori with wide sleeves",
+   "Light crossed blouse above a broad dark waist sash"
+  ]
+ },
+ "tenten": {
+  "character": "tenten",
+  "outfit_era": "Late Shippuden and The Last-inspired weapons specialist outfit. Twin buns, Chinese-style fastening, red accents and a large sealing scroll emphasize her signature equipment.",
+  "palette": {
+   "skin": "#F1C5A5",
+   "skin_shadow": "#D29A7D",
+   "hair": "#51352D",
+   "hair_shadow": "#2C201F",
+   "hair_highlight": "#805344",
+   "eyes": "#80533B",
+   "eye_dark": "#472F25",
+   "eyebrows": "#51352D",
+   "outline": "#352525",
+   "blouse": "#E8DFD1",
+   "blouse_shadow": "#BEB3AA",
+   "blouse_highlight": "#FFF5E5",
+   "trim": "#A6353C",
+   "trim_shadow": "#70232B",
+   "pants": "#81383D",
+   "pants_shadow": "#55262F",
+   "belt": "#49373B",
+   "gloves": "#3B333A",
+   "sandals": "#302B33",
+   "headband": "#3C3742",
+   "metal": "#B5BFC6",
+   "scroll_paper": "#DED0AE",
+   "scroll_red": "#AE3940",
+   "scroll_wood": "#71513A",
+   "scroll_ink": "#3C3431",
+   "mouth": "#AB6460"
+  },
+  "hair": [
+   {
+    "name": "gathered_crown",
+    "shape": "Dark brown fitted cap with a central part",
+    "attach": "head",
+    "box": [
+     -4.35,
+     5.1,
+     -4.2,
+     8.7,
+     3.4,
+     8.6
+    ],
+    "notes": "Use 6 broad stepped cubes with the painted strand direction flowing toward the buns."
+   },
+   {
+    "name": "rear_hair",
+    "shape": "Tightly gathered nape hair",
+    "attach": "head",
+    "box": [
+     -4.1,
+     -0.2,
+     2.9,
+     8.2,
+     6.8,
+     1.7
+    ],
+    "notes": "Use 4 simple overlapping sections. Keep the neck and scroll visible."
+   },
+   {
+    "name": "right_bun",
+    "shape": "Round braided hair bun",
+    "attach": "head",
+    "box": [
+     -6.3,
+     6.2,
+     0.3,
+     4.1,
+     4.2,
+     4.3
+    ],
+    "notes": "Use 7–9 cubes to form a stepped sphere. Add two thin rotated wrap strips for a coiled appearance."
+   },
+   {
+    "name": "left_bun",
+    "shape": "Round braided hair bun",
+    "attach": "head",
+    "box": [
+     2.2,
+     6.2,
+     0.3,
+     4.1,
+     4.2,
+     4.3
+    ],
+    "notes": "Mirror the right bun. Keep both buns approximately equal in height and size."
+   },
+   {
+    "name": "right_temple_lock",
+    "shape": "Short tapered cheek strand",
+    "attach": "head",
+    "box": [
+     -4.45,
+     0.4,
+     -3.95,
+     1.3,
+     5.8,
+     2.0
+    ],
+    "notes": "Three slim sections ending beside the lower cheek."
+   },
+   {
+    "name": "left_temple_lock",
+    "shape": "Short tapered cheek strand",
+    "attach": "head",
+    "box": [
+     3.15,
+     0.4,
+     -3.95,
+     1.3,
+     5.8,
+     2.0
+    ],
+    "notes": "Mirror the opposite side."
+   }
+  ],
+  "bangs": "Five short, lightly separated brown locks. Two sweep outward from the center to row 2, two frame the temples to row 4 and a small central strand ends at row 3. Allow the forehead protector to remain readable.",
+  "face": {
+   "eyes": "Warm brown eyes approximately 2.0 x 1.25 px at rows 4–5. Rounded inner corners and a slightly raised outer lash.",
+   "eyebrows": "Dark brown, straight with gently lifted outer ends.",
+   "marks": "No permanent facial markings.",
+   "mouth": "Small warm rose smile on row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Chinese-style cream blouse",
+    "color": "#E8DFD1",
+    "geometry": "From y=12 to 23.8. Width 8.0 px at shoulders, 7.2 px at waist and 8.2 px at lower hem. Depth approximately 4.8 px."
+   },
+   {
+    "piece": "Mandarin collar",
+    "color": "#A6353C",
+    "geometry": "Height 1.5 px, width 5.6 px and depth 4.5 px. Provide a narrow opening at center front."
+   },
+   {
+    "piece": "Asymmetrical red piping",
+    "color": "#A6353C",
+    "geometry": "A 0.35 px trim strip descending from the collar diagonally toward the character's right, then vertically to the hem."
+   },
+   {
+    "piece": "Cream sleeves",
+    "color": "#E8DFD1",
+    "geometry": "Extend approximately 7.4 px down each arm. Width 4.2 px at shoulders and 4.7 px at the openings."
+   },
+   {
+    "piece": "Red sleeve cuffs",
+    "color": "#A6353C",
+    "geometry": "Raised bands approximately 0.7 px tall at the sleeve ends."
+   },
+   {
+    "piece": "Dark fingerless gloves",
+    "color": "#3B333A",
+    "geometry": "Cover the hands and lower 3.5 px of the forearms."
+   },
+   {
+    "piece": "Equipment belt",
+    "color": "#49373B",
+    "geometry": "Wrap around y=12–13.4 with a 0.4 px raised rectangular buckle."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Loose red trousers",
+    "color": "#81383D",
+    "geometry": "Extend 9.0 px below hips to y=3.0. Width 4.25 px per thigh, 4.4 px near knees and 3.1 px at gathered ankles."
+   },
+   {
+    "piece": "Dark ankle wraps",
+    "color": "#3B333A",
+    "geometry": "From y=2.0 to 3.7 with two painted horizontal seams."
+   },
+   {
+    "piece": "Shinobi sandals",
+    "color": "#302B33",
+    "geometry": "From y=0 to 2.4. Open toes and 0.55 px dark soles."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Large sealing scroll",
+    "method": "cubes",
+    "placement": "Diagonal across the back from lower left hip to upper right shoulder. Length 18.5 px and diameter 4.3 px. Use a stepped octagonal body, red bands near each end and projecting wooden caps."
+   },
+   {
+    "item": "Scroll seals and ink lines",
+    "method": "paint",
+    "placement": "On the pale scroll body between the red bands."
+   },
+   {
+    "item": "Leaf forehead protector",
+    "method": "cubes",
+    "placement": "Across the forehead around local y=5.2–6.8, with a silver front plate approximately 4.2 px wide."
+   },
+   {
+    "item": "Leaf engraving",
+    "method": "paint",
+    "placement": "Centered on the protector."
+   },
+   {
+    "item": "Chinese frog closures",
+    "method": "cubes",
+    "placement": "Three short red horizontal closures along the asymmetrical blouse seam."
+   },
+   {
+    "item": "Small weapon scrolls",
+    "method": "cubes",
+    "placement": "Two miniature scroll cylinders approximately 1.1 x 3.7 x 1.1 px attached to the left belt."
+   }
+  ],
+  "silhouette_key": [
+   "Two large symmetrical dark brown hair buns",
+   "Cream Chinese-style blouse with red trim and loose red trousers",
+   "Large cylindrical sealing scroll carried diagonally across the back"
+  ]
+ },
+ "shizune": {
+  "character": "shizune",
+  "outfit_era": "Classic medical assistant outfit retained during the postwar period. A short black bob, dark navy kimono and pale sash distinguish her from armored Leaf shinobi.",
+  "palette": {
+   "skin": "#EFC4A9",
+   "skin_shadow": "#CE9781",
+   "hair": "#24232C",
+   "hair_shadow": "#101117",
+   "hair_highlight": "#434353",
+   "eyes": "#48434A",
+   "eye_dark": "#28242C",
+   "eyebrows": "#302D35",
+   "outline": "#28242D",
+   "kimono": "#30344A",
+   "kimono_shadow": "#1D2033",
+   "kimono_highlight": "#484E68",
+   "inner_collar": "#D4D7DB",
+   "sash": "#A7A9B2",
+   "sash_shadow": "#727582",
+   "inner_leggings": "#272A3B",
+   "sandals": "#262633",
+   "pouch": "#665B54",
+   "metal": "#B4BEC4",
+   "mouth": "#A75F62"
+  },
+  "hair": [
+   {
+    "name": "smooth_crown",
+    "shape": "Rounded black bob cap",
+    "attach": "head",
+    "box": [
+     -4.4,
+     5.2,
+     -4.25,
+     8.8,
+     3.3,
+     8.7
+    ],
+    "notes": "Use 7 broad stepped sections. Keep the top gently rounded and relatively flat."
+   },
+   {
+    "name": "rear_bob",
+    "shape": "Straight shoulder-length black bob",
+    "attach": "head",
+    "box": [
+     -4.4,
+     -3.1,
+     2.7,
+     8.8,
+     10.2,
+     2.2
+    ],
+    "notes": "Build 7 slightly overlapping locks. Turn the bottom inward by 0.4 px and vary the endpoints by less than 0.7 px."
+   },
+   {
+    "name": "right_side",
+    "shape": "Smooth jaw-framing curtain",
+    "attach": "head",
+    "box": [
+     -4.65,
+     -2.6,
+     -3.7,
+     1.7,
+     9.1,
+     4.0
+    ],
+    "notes": "Use four sections curving inward beneath the jaw."
+   },
+   {
+    "name": "left_side",
+    "shape": "Smooth jaw-framing curtain",
+    "attach": "head",
+    "box": [
+     2.95,
+     -2.6,
+     -3.7,
+     1.7,
+     9.1,
+     4.0
+    ],
+    "notes": "Mirror the right side with a subtle opening near the ear."
+   }
+  ],
+  "bangs": "Six neat black fringe locks with a slightly off-center part. Three short central locks end at rows 2–3. The outer locks descend to row 4 and blend into the sides. Keep both eyebrows partly visible.",
+  "face": {
+   "eyes": "Dark charcoal-brown eyes approximately 2.05 x 1.35 px with a small gray reflection. Soft rounded outer corners.",
+   "eyebrows": "Thin black brows with a gentle inner lift.",
+   "marks": "No permanent facial markings. Minimal warm shading beneath the fringe.",
+   "mouth": "Small neutral rose line at row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Dark navy wrap kimono",
+    "color": "#30344A",
+    "geometry": "From y=12.2 to 23.8. Width 8.3 px at shoulders, 7.3 px at waist and depth 4.9 px. Build a continuous rear shell and two overlapping front panels."
+   },
+   {
+    "piece": "Pale inner collar",
+    "color": "#D4D7DB",
+    "geometry": "Two 0.55 px crossed strips forming a shallow V from y=24 to 20.5."
+   },
+   {
+    "piece": "Wide three-quarter sleeves",
+    "color": "#30344A",
+    "geometry": "Extend 8.0 px down each arm. Start at 4.4 px wide and flare to 5.2 px near the openings."
+   },
+   {
+    "piece": "Pale obi",
+    "color": "#A7A9B2",
+    "geometry": "From y=12.2 to 15.5. Width 8.2 px and depth 5.4 px. Use two broad overlapping folded bands."
+   },
+   {
+    "piece": "Hidden senbon launcher cuff",
+    "color": "#1D2033",
+    "geometry": "Small compact 2.8 px forearm guard beneath the right sleeve. Leave only a narrow dark rim exposed."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Long navy kimono skirt",
+    "color": "#30344A",
+    "geometry": "Extend 9.7 px below hips to y=2.3. Use six gently flared panels, increasing from 8.4 to 10.1 px total width. Include an overlapping diagonal front seam."
+   },
+   {
+    "piece": "Dark inner leggings",
+    "color": "#272A3B",
+    "geometry": "Extend 9.8 px below hips to y=2.2. Mostly concealed by the kimono."
+   },
+   {
+    "piece": "Simple dark sandals",
+    "color": "#262633",
+    "geometry": "From y=0 to 2.5. Use 0.5 px soles and broad open-toed straps."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Rear obi knot",
+    "method": "cubes",
+    "placement": "Centered on the rear waist. Approximately 3.8 x 2.5 x 1.7 px with two folded side loops."
+   },
+   {
+    "item": "Medical supply pouch",
+    "method": "cubes",
+    "placement": "Small brown rectangular pouch on the rear right waist with a raised flap."
+   },
+   {
+    "item": "Senbon launcher details",
+    "method": "paint",
+    "placement": "Two tiny silver slots on the right forearm cuff."
+   },
+   {
+    "item": "Tonton companion",
+    "method": "cubes",
+    "placement": "Optional separate companion model or held-item bone. Keep the standard character silhouette unobstructed."
+   }
+  ],
+  "silhouette_key": [
+   "Smooth shoulder-length black bob",
+   "Long dark navy kimono with wide three-quarter sleeves",
+   "Broad pale gray waist obi and matching crossed collar"
+  ]
+ },
+ "karin": {
+  "character": "karin",
+  "outfit_era": "Late Shippuden and early postwar Taka-inspired outfit. Red hair, rectangular glasses and a lavender uniform give her a distinct silhouette. The jacket is lengthened for continuous torso coverage.",
+  "palette": {
+   "skin": "#F2C7AE",
+   "skin_shadow": "#D59683",
+   "hair": "#B82C39",
+   "hair_shadow": "#781624",
+   "hair_highlight": "#E75554",
+   "eyes": "#BC383D",
+   "eye_dark": "#70212D",
+   "eyebrows": "#8F2632",
+   "outline": "#44242E",
+   "glasses": "#4B2837",
+   "lens_highlight": "#D9DDEB",
+   "jacket": "#AC9ACD",
+   "jacket_shadow": "#79669F",
+   "jacket_highlight": "#D0BEE8",
+   "undershirt": "#373143",
+   "shorts": "#35313F",
+   "shorts_shadow": "#211F2C",
+   "stockings": "#454051",
+   "belt": "#615078",
+   "sandals": "#292634",
+   "metal": "#B5BEC8",
+   "mouth": "#B45A65"
+  },
+  "hair": [
+   {
+    "name": "asymmetric_crown",
+    "shape": "Deep red side-parted cap",
+    "attach": "head",
+    "box": [
+     -4.5,
+     5.0,
+     -4.35,
+     9.0,
+     3.65,
+     8.9
+    ],
+    "notes": "Use 7 slabs with the part offset toward the character's right. Keep one side smooth and the other visibly layered."
+   },
+   {
+    "name": "upper_back_hair",
+    "shape": "Straight upper curtain with uneven side volume",
+    "attach": "head",
+    "box": [
+     -4.45,
+     -2.4,
+     2.7,
+     8.9,
+     9.7,
+     2.4
+    ],
+    "notes": "Build 7 vertical sections with short outward flicks on the character's left."
+   },
+   {
+    "name": "lower_back_hair",
+    "shape": "Long straight red hair with jagged lower tips",
+    "attach": "body",
+    "box": [
+     -4.2,
+     -13.3,
+     2.5,
+     8.4,
+     12.6,
+     2.8
+    ],
+    "notes": "Use 10–12 locks with narrow triangular-looking stepped ends. Stagger endpoints by 1–2 px."
+   },
+   {
+    "name": "right_straight_lock",
+    "shape": "Long smooth face-framing strand",
+    "attach": "head",
+    "box": [
+     -4.65,
+     -4.2,
+     -4.1,
+     1.8,
+     10.9,
+     2.4
+    ],
+    "notes": "Use 4 straight sections. Let the lower portion descend toward the right shoulder."
+   },
+   {
+    "name": "left_spiky_side",
+    "shape": "Uneven outward-facing side spikes",
+    "attach": "head",
+    "box": [
+     3.0,
+     -2.1,
+     -3.5,
+     2.9,
+     8.1,
+     5.4
+    ],
+    "notes": "Use 5 pointed tufts projecting 0.8–1.4 px beyond the smooth side. Angle them outward by 20–35 degrees."
+   },
+   {
+    "name": "left_front_lock",
+    "shape": "Short asymmetric cheek strand",
+    "attach": "head",
+    "box": [
+     2.7,
+     -1.3,
+     -4.15,
+     1.7,
+     7.8,
+     2.2
+    ],
+    "notes": "Taper below the glasses. Keep the red frames and eyes visible."
+   }
+  ],
+  "bangs": "Five diagonal red locks swept toward the character's left. The main lock crosses the upper forehead to row 3. Two narrow tips reach row 4 above the glasses. Maintain a clear 0.25 px separation from the upper glasses frame.",
+  "face": {
+   "eyes": "Crimson eyes approximately 2.0 x 1.25 px on rows 4–5. Use darker red upper irises and strong black outer lashes.",
+   "eyebrows": "Thin dark red brows with expressive upward outer angles.",
+   "marks": "Dark rectangular glasses with a narrow central bridge. Optional subtle healed bite-mark texture on the forearms for a lore-specific variant.",
+   "mouth": "Short muted red line with a slightly raised corner on row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Dark undershirt",
+    "color": "#373143",
+    "geometry": "Continuous base from y=12 to 23.8, approximately 7.3 px wide and 4.3 px deep."
+   },
+   {
+    "piece": "Lavender zip-front jacket",
+    "color": "#AC9ACD",
+    "geometry": "From y=12.1 to 23.8. Width 8.0 px at shoulders, 7.0 px at waist and 7.7 px at the lower edge. Depth 4.8 px."
+   },
+   {
+    "piece": "High open collar",
+    "color": "#AC9ACD",
+    "geometry": "From y=22.0 to 24.9. Two upright angular flaps and a rear collar, with a 2.5 px center opening."
+   },
+   {
+    "piece": "Long lavender sleeves",
+    "color": "#AC9ACD",
+    "geometry": "Full-length sleeves with a 4.2 px upper-arm width, 3.8 px forearm width and narrow 0.65 px cuffs."
+   },
+   {
+    "piece": "Dark waist belt",
+    "color": "#615078",
+    "geometry": "Wrap around y=12–13.4. Width 7.9 px and depth 5.1 px."
+   },
+   {
+    "piece": "Center zipper",
+    "color": "#B5BEC8",
+    "geometry": "Narrow 0.25 px central strip ending at the bottom of the jacket."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Dark fitted shorts",
+    "color": "#35313F",
+    "geometry": "Extend 4.8 px below hips to y=7.2. Separate leg shells with a 0.4 px folded hem."
+   },
+   {
+    "piece": "Dark thigh-high stockings",
+    "color": "#454051",
+    "geometry": "From y=1.7 to 7.0. Use a narrow darker upper band and tapered calves."
+   },
+   {
+    "piece": "Open-toed ninja sandals",
+    "color": "#292634",
+    "geometry": "From y=0 to 2.5 with a 0.55 px sole and narrow ankle straps."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Rectangular glasses",
+    "method": "cubes",
+    "placement": "Front of the face near local z=-4.35. Each frame approximately 2.8 x 1.8 px with 0.2 px thick rims. Use eight rim strips, a central bridge and two thin temple arms."
+   },
+   {
+    "item": "Lens reflections",
+    "method": "paint",
+    "placement": "Small pale diagonal highlights at the outer upper corners. Keep the central lenses clear."
+   },
+   {
+    "item": "Jacket zipper pull",
+    "method": "cubes",
+    "placement": "Tiny silver rectangular tab beneath the collar."
+   },
+   {
+    "item": "Small utility pouch",
+    "method": "cubes",
+    "placement": "Rear left hip, approximately 2.6 x 2.0 x 1.3 px."
+   }
+  ],
+  "silhouette_key": [
+   "Long vivid red hair with asymmetric spiky side locks",
+   "Strong rectangular dark glasses",
+   "Lavender high-collared jacket above dark shorts and stockings"
+  ]
+ },
+ "samui": {
+  "character": "samui",
+  "outfit_era": "Fourth War Cloud kunoichi uniform retained for the immediate postwar period. The pale blonde bob, gray wrap jacket, white sash and short sword communicate her mature, reserved appearance. The wrap is closed higher for modest coverage.",
+  "palette": {
+   "skin": "#F0C6AC",
+   "skin_shadow": "#D19B84",
+   "hair": "#EBDD9D",
+   "hair_shadow": "#B9A361",
+   "hair_highlight": "#FFF1C2",
+   "eyes": "#789BAA",
+   "eye_dark": "#405F70",
+   "eyebrows": "#A48A50",
+   "outline": "#39343C",
+   "jacket": "#A3A6AC",
+   "jacket_shadow": "#707580",
+   "jacket_highlight": "#CACCD0",
+   "undershirt": "#343640",
+   "trim": "#E6E6DD",
+   "sash": "#E1DFD5",
+   "sash_shadow": "#A9A8A4",
+   "skirt": "#3D404C",
+   "skirt_shadow": "#242732",
+   "leggings": "#474954",
+   "guards": "#D3D4D2",
+   "sandals": "#2B2E38",
+   "sword_sheath": "#49434A",
+   "sword_wrap": "#B8A78B",
+   "metal": "#BBC4CA",
+   "mouth": "#A95F64"
+  },
+  "hair": [
+   {
+    "name": "smooth_blonde_crown",
+    "shape": "Rounded pale blonde bob cap",
+    "attach": "head",
+    "box": [
+     -4.55,
+     5.0,
+     -4.3,
+     9.1,
+     3.6,
+     8.9
+    ],
+    "notes": "Use 8 broad stepped sections and a slightly off-center part. Keep the top smooth and substantial."
+   },
+   {
+    "name": "rear_bob",
+    "shape": "Thick blunt bob ending at the shoulders",
+    "attach": "head",
+    "box": [
+     -4.6,
+     -3.3,
+     2.6,
+     9.2,
+     10.5,
+     2.6
+    ],
+    "notes": "Use 8 broad vertical locks with a nearly horizontal lower edge. Curve the bottom inward toward the neck."
+   },
+   {
+    "name": "right_face_curtain",
+    "shape": "Straight thick jaw-length side section",
+    "attach": "head",
+    "box": [
+     -4.8,
+     -2.8,
+     -4.0,
+     2.0,
+     9.5,
+     4.0
+    ],
+    "notes": "Use four stepped sections with a sharp lower bevel and inward bend."
+   },
+   {
+    "name": "left_face_curtain",
+    "shape": "Slightly longer blunt side section",
+    "attach": "head",
+    "box": [
+     2.8,
+     -3.2,
+     -4.0,
+     2.0,
+     9.9,
+     4.0
+    ],
+    "notes": "Mirror the opposite side with a 0.4 px longer end."
+   },
+   {
+    "name": "outer_bob_layers",
+    "shape": "Softly flared outer hair edges",
+    "attach": "head",
+    "box": [
+     -4.95,
+     -2.9,
+     -0.5,
+     9.9,
+     4.2,
+     4.8
+    ],
+    "notes": "Use separate thin side pieces only. Create two small outward bevels at shoulder height without filling the central space."
+   }
+  ],
+  "bangs": "Six pale blonde locks separated into two broad sections. The left-swept center group reaches row 3. The outer locks reach row 5 beside the eyes. Keep both eyes visible and the central forehead partly exposed.",
+  "face": {
+   "eyes": "Cool gray-blue eyes approximately 2.15 x 1.1 px at rows 4–5. Straight upper eyelids, subdued highlights and slightly lowered outer corners create a calm expression.",
+   "eyebrows": "Fine muted golden-brown brows with a nearly horizontal shape.",
+   "marks": "No permanent facial markings. Use minimal shading beneath the fringe.",
+   "mouth": "Short neutral muted rose line on row 7."
+  },
+  "upper_body": [
+   {
+    "piece": "Dark high-coverage undershirt",
+    "color": "#343640",
+    "geometry": "Continuous base from y=12 to 23.8. Width 7.5 px and depth 4.6 px."
+   },
+   {
+    "piece": "Gray Cloud wrap jacket",
+    "color": "#A3A6AC",
+    "geometry": "From y=12.2 to 23.8. Width 8.5 px at shoulders, 7.5 px at waist and depth 4.9–5.3 px. Build a continuous covered front with two overlapping diagonal lapels and gentle side bevels."
+   },
+   {
+    "piece": "Pale lapel trim",
+    "color": "#E6E6DD",
+    "geometry": "Two 0.6 px bands crossing near y=20.2. Continue the outer band toward the opposite side of the waist."
+   },
+   {
+    "piece": "Short gray sleeves",
+    "color": "#A3A6AC",
+    "geometry": "Extend 4.2 px down each arm. Width 4.5 px, with a slightly wider folded hem."
+   },
+   {
+    "piece": "White waist sash",
+    "color": "#E1DFD5",
+    "geometry": "From y=12.0 to 15.0. Width 8.5 px and depth 5.6 px. Use three layered diagonal bands with a compact side knot."
+   },
+   {
+    "piece": "Pale forearm guards",
+    "color": "#D3D4D2",
+    "geometry": "Cover the lowest 4.7 px of each forearm. Build three slightly overlapping horizontal sections with dark seams."
+   }
+  ],
+  "lower_body": [
+   {
+    "piece": "Dark wrap skirt",
+    "color": "#3D404C",
+    "geometry": "Extend 5.8 px below hips to y=6.2. Use six broad tapered panels increasing from 8.6 to 9.8 px total width, with a diagonal overlapping front."
+   },
+   {
+    "piece": "Dark fitted inner shorts",
+    "color": "#242732",
+    "geometry": "Extend 5.0 px below hips to y=7.0, fully underneath the skirt."
+   },
+   {
+    "piece": "Dark shin coverings",
+    "color": "#474954",
+    "geometry": "From y=1.5 to 5.3. Taper from 3.7 px upper width to 3.2 px at the ankles."
+   },
+   {
+    "piece": "Cloud shinobi sandals",
+    "color": "#2B2E38",
+    "geometry": "From y=0 to 2.5 with broad instep straps, exposed toes and 0.6 px soles."
+   }
+  ],
+  "accessories": [
+   {
+    "item": "Short sword and scabbard",
+    "method": "cubes",
+    "placement": "Separate weapon bone at the left rear hip, angled diagonally upward. Scabbard length 10.5 px, width 1.3 px and depth 1.1 px. Add a 3.2 px wrapped handle, small rectangular guard and metal end cap."
+   },
+   {
+    "item": "Sword grip wrapping",
+    "method": "paint",
+    "placement": "Alternating diagonal tan and dark bands along the sword handle."
+   },
+   {
+    "item": "Cloud forehead protector worn as an arm band",
+    "method": "cubes",
+    "placement": "Upper arm immediately below the sleeve, with a curved-looking three-section cloth band and a 2.7 x 1.4 px metal plate."
+   },
+   {
+    "item": "Cloud village engraving",
+    "method": "paint",
+    "placement": "Centered on the arm protector plate."
+   },
+   {
+    "item": "White sash knot",
+    "method": "cubes",
+    "placement": "Right side of the waist with two short folded cloth tails, clearing the sword on the opposite side."
+   }
+  ],
+  "silhouette_key": [
+   "Thick pale blonde blunt shoulder-length bob",
+   "Gray wrap jacket divided by a broad white sash",
+   "Dark short wrap skirt, pale forearm guards and hip-mounted sword"
+  ]
+ }
+}

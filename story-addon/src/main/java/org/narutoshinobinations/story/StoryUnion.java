@@ -164,9 +164,22 @@ public final class StoryUnion {
 
     // ---------------------------------------------------------------- panel actions
 
+    /** The summit's fight is on. (The flag alone is not enough: in saves from before 23 Dec 2026 a task could overwrite the fight's goal.) */
+    static boolean summitRuns(ServerPlayer player) {
+        return StoryManager.data(player).getString(StoryQuest.GOAL).startsWith("clear|summit_foe|");
+    }
+
+    /** The one goal slot holds the summit's fight or a council request: no task may take it. */
+    private static boolean busy(ServerPlayer player) {
+        if (!summitRuns(player) && !StoryManager.data(player).getString(REQ).endsWith("|active")) return false;
+        player.displayClientMessage(ModText.text("story.rec.busy").withStyle(ChatFormatting.GRAY), true);
+        return true;
+    }
+
     static void start(ServerPlayer player, String id) {
         CompoundTag data = StoryManager.data(player);
         if (!open(player) || !TASKS.contains(id) || !data.getString("Scene").isEmpty() || taskState(player, id).equals("done")) return;
+        if (data.getString(ACTIVE).isEmpty() && busy(player)) return;
         if (!data.getString(ACTIVE).isEmpty() && !data.getString(ACTIVE).equals(id)) {
             player.displayClientMessage(ModText.text("story.rec.busy").withStyle(ChatFormatting.GRAY), true);
             return;
@@ -196,7 +209,7 @@ public final class StoryUnion {
     /** help|village: a village still under 70 after its three tasks: one more help, as often as needed. */
     static void help(ServerPlayer player, String village) {
         CompoundTag data = StoryManager.data(player);
-        if (!open(player) || !canHelp(player, village) || !data.getString("Scene").isEmpty() || !data.getString(ACTIVE).isEmpty()) return;
+        if (!open(player) || !canHelp(player, village) || !data.getString("Scene").isEmpty() || !data.getString(ACTIVE).isEmpty() || busy(player)) return;
         data.putString(ACTIVE, "help_" + village);
         StoryManager.play(player, "uh_" + village + "_start");
     }
@@ -226,7 +239,7 @@ public final class StoryUnion {
     static void summit(ServerPlayer player) {
         CompoundTag data = StoryManager.data(player);
         if (!open(player) || !summitReady(player) || !data.getString("Scene").isEmpty() || VillageUnion.leads(player)
-                || !data.getString(ACTIVE).isEmpty() || StoryManager.flag(player, "summit_started")) return;
+                || !data.getString(ACTIVE).isEmpty() || summitRuns(player)) return;
         StoryManager.play(player, "summit_begin");
     }
 
@@ -263,22 +276,29 @@ public final class StoryUnion {
     private static final List<NarutoNpcVariant> KAGE = List.of(NarutoNpcVariant.TSUNADE, NarutoNpcVariant.GAARA, NarutoNpcVariant.MEI,
             NarutoNpcVariant.RAIKAGE, NarutoNpcVariant.ONOKI);
 
-    /** kages_come: the five real Kage stand in a ring at the Crossroads for the summit. */
+    /** kages_come: the five real Kage take their places at the table at the Crossroads. */
     static void kagesCome(ServerPlayer player) {
         ServerLevel level = player.getServer().getLevel(ShinobiDimensions.SHINOBI_WORLD);
-        BlockPos c = StoryManager.World.get(player.getServer()).crossroads;
-        if (level == null || c == null) return;
+        BlockPos seat = StoryPlaces.pos(player, "summit");
+        if (level == null || seat == null) return;
+        BlockPos c = seat.offset(6, 0, 0);   // the middle of the table
+        player.lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, c.above().getCenter());
         for (int i = 0; i < KAGE.size(); i++) {
-            double a = Math.PI * 2 * i / KAGE.size();
-            BlockPos at = StoryManager.World.surface(level, (int) (c.getX() + Math.cos(a) * 5), (int) (c.getZ() + Math.sin(a) * 5));
+            BlockPos at = seat.offset(StoryPlaces.SUMMIT_SEATS[i][0], 0, StoryPlaces.SUMMIT_SEATS[i][1]);
             NarutoNpcEntity kage = NarutoNpcPopulationManager.bringUnique(level, KAGE.get(i), at);
             if (kage == null) continue;
             kage.getPersistentData().putString(StoryManager.NPC, "summit_kage");
             kage.getPersistentData().putString(StoryManager.FOR, player.getUUID().toString());
             kage.setInvulnerable(true);
             kage.setTarget(null);
+            kage.setNoAi(true);   // seated until the attack (rise)
             kage.lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, c.getCenter());
         }
+    }
+
+    /** The hardliners attack: the seated Kage get up and fight. */
+    static void rise(ServerPlayer player) {
+        for (NarutoNpcEntity kage : StoryManager.tagged(player, "summit_kage", 64)) kage.setNoAi(false);
     }
 
     /** kages_home: the summit is over; each Kage goes back to their village, untouched by the story. */

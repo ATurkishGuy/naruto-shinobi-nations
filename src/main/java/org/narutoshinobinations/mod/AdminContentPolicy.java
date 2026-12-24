@@ -68,7 +68,7 @@ public final class AdminContentPolicy extends SavedData {
             case UCHIHA -> PlayerJutsuUnlockData.UCHIHA_CLAN_JUTSUS;
             case HYUGA -> PlayerJutsuUnlockData.HYUGA_CLAN_JUTSUS;
             case UZUMAKI -> PlayerJutsuUnlockData.UZUMAKI_CLAN_JUTSUS;
-            case OUTSUSUKI -> PlayerJutsuUnlockData.OTSUTSUKI_CLAN_JUTSUS;
+            case OUTSUSUKI -> OtsutsukiLineage.allJutsus();
             case KURAMA -> PlayerJutsuUnlockData.KURAMA_CLAN_JUTSUS;
             case PALESTINE -> PlayerJutsuUnlockData.PALESTINE_CLAN_JUTSUS;
             case CHINA -> PlayerJutsuUnlockData.CHINA_CLAN_JUTSUS;
@@ -239,6 +239,12 @@ public final class AdminContentPolicy extends SavedData {
         boolean affected = category.equals("jutsu") && PlayerJutsuUnlockData.hasUnlockedKey(p,key)
                 || category.equals("clan") && PlayerShinobiData.getOwnedClans(p).contains(ShinobiClan.fromKey(key));
         if (!affected) return;
+        stopJutsus(p);
+        if (!jutsuAllowed(p,JutsuType.UCHIHA_IZANAGI.key())) p.getPersistentData().putBoolean("NarutoShinobiNationsIzanagiActive",false);
+    }
+
+    /** Whatever jutsu they have running ends, whoever or whatever ends it. */
+    static void stopJutsus(ServerPlayer p) {
         ClanJutsuManager.clearTransientState(p);
         HeritageClanJutsuManager.clearPlayer(p);
         LegacySkillJutsuManager.onPlayerDeath(p);
@@ -246,9 +252,8 @@ public final class AdminContentPolicy extends SavedData {
         WindReleaseManager.deactivate(p,false);
         WoodReleaseManager.clearPlayer(p);
         HyotonManager.clearPlayer(p);
+        ReleaseManager.clearPlayer(p);
         KamuiJutsuManager.deactivate(p,false);
-        OtsutsukiNinjutsuAbsorptionManager.clearPlayer(p);
-        if (!jutsuAllowed(p,JutsuType.UCHIHA_IZANAGI.key())) p.getPersistentData().putBoolean("NarutoShinobiNationsIzanagiActive",false);
         for (ServerLevel level:p.server.getAllLevels()) {
             List<TrueSeveralThousandHandsEntity> handsToStop=new ArrayList<>();
             for (Entity e:level.getAllEntities()) if (e instanceof TrueSeveralThousandHandsEntity hands

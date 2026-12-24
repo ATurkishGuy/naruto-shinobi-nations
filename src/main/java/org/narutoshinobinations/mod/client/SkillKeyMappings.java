@@ -103,7 +103,11 @@ public class SkillKeyMappings {
     );
 
     /** True while the key bound to this mapping is physically held, whatever screen code ran before. */
+    /** The self-test holds a combo key this way (GLFW cannot be told a key is down). */
+    public static KeyMapping testHeld;
+
     public static boolean held(KeyMapping mapping) {
+        if (mapping == testHeld) return true;
         InputConstants.Key key = mapping.getKey();
         if (key.getValue() == InputConstants.UNKNOWN.getValue() || !mapping.getKeyModifier().isActive(mapping.getKeyConflictContext())) return false;   // Ctrl+K is not K
         long window = net.minecraft.client.Minecraft.getInstance().getWindow().getWindow();

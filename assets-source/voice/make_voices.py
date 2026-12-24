@@ -1,7 +1,7 @@
 """Every voiced character's Japanese lines, made with a locally running VOICEVOX engine (user, 3 Dec 2026: "the words
 don't matter, the feeling does; at least 20 different lines per character so it never grates").
 
-Run (with VOICEVOX open, engine on 127.0.0.1:50021):  python assets-source/voice/make_voices.py
+Run (with VOICEVOX open, engine on 127.0.0.1:50021):  python assets-source/voice/make_voices.py [speaker ...]   (names: only those)
 Writes story-addon/src/main/resources/assets/naruto_shinobi_nations_story/sounds/voice/<speaker>/<emotion>_<n>.ogg,
 the matching "voice.<speaker>.<emotion>" entries of that add-on's sounds.json (StoryVoice plays them), and
 assets-source/voice/credits.txt (the VOICEVOX characters used: their terms ask for "VOICEVOX:<name>" in the credits).
@@ -71,14 +71,14 @@ CAST = {
     "whisper": (["ユーレイちゃん"], False, -0.06, 0.9, 0.8),   # the Whisper is Akari: her own voice, always whispered
     "toru": (["玄野武宏"], True, 0.0, 1.05, 1.2),
     "raijin": (["白上虎太郎", "玄野武宏"], True, -0.02, 1.1, 1.3),
-    "kage_leaf": (["青山龍星"], True, 0.0, 0.96, 1.1),
+    "kage_leaf": (["No.7"], False, -0.04, 1.0, 1.15),   # the Hokage is Tsunade (client/StoryScreen portrait tsunade.png): her voice
     "kage_sand": (["剣崎雌雄", "玄野武宏"], True, -0.03, 0.95, 1.0),
-    "kage_mist": (["雀松朱司", "青山龍星"], True, 0.0, 0.97, 1.0),
+    "kage_mist": (["九州そら"], False, -0.01, 0.95, 1.15),   # the Mizukage is Mei (portrait mei.png): her voice
     "kage_cloud": (["麒ヶ島宗麟", "青山龍星"], True, -0.05, 0.94, 1.1),
-    "kage_stone": (["ちび式じい", "青山龍星"], True, -0.02, 0.95, 1.0),   # the Tsuchikage: a small old man (the Leaf's Kage has 青山龍星)
+    "kage_stone": (["ちび式じい", "青山龍星"], True, -0.02, 0.95, 1.0),   # the Tsuchikage: a small old man
 }
 WHISPERED = {"whisper": "ささやき", "akari_ghost": None}   # the Whisper always whispers
-CALM = {"mei": "セクシー", "samui": "低血圧", "hinata": "おちつき"}   # the style a voice speaks in when nothing stirs her
+CALM = {"mei": "セクシー", "kage_mist": "セクシー", "samui": "低血圧", "hinata": "おちつき"}   # the style a voice speaks in when nothing stirs her
 
 
 def call(path, body=None, **query):
@@ -107,10 +107,14 @@ def main():
     sounds_path = os.path.join(ASSETS, "sounds.json")
     with open(sounds_path, encoding="utf-8") as f:
         sounds = json.load(f)
-    sounds = {k: v for k, v in sounds.items() if not k.startswith("voice.")}
-    credits = set()
+    only = set(sys.argv[1:])   # e.g. "kage_leaf kage_mist": remake just these
+    sounds = {k: v for k, v in sounds.items() if not k.startswith("voice.") or (only and k.split(".")[1] not in only)}
+    credits_path = os.path.join(os.path.dirname(__file__), "credits.txt")
+    credits = {c[len("VOICEVOX:"):] for c in open(credits_path, encoding="utf-8").read().splitlines() if c} if only and os.path.exists(credits_path) else set()
     rnd = random.Random(7)
     for speaker, (names, male, pitch, speed, inton) in CAST.items():
+        if only and speaker not in only:
+            continue
         name, styles, first = styles_of(speakers, names)
         if name is None:
             print("skip", speaker, "- none of", names, "in this engine")
@@ -146,7 +150,7 @@ def main():
         print("%-12s %-10s %d lines" % (speaker, name, total))
     with open(sounds_path, "w", encoding="utf-8") as f:
         json.dump(sounds, f, ensure_ascii=False, indent=2)
-    with open(os.path.join(os.path.dirname(__file__), "credits.txt"), "w", encoding="utf-8") as f:
+    with open(credits_path, "w", encoding="utf-8") as f:
         f.write("\n".join("VOICEVOX:" + c for c in sorted(credits)) + "\n")
     print("credits:", ", ".join(sorted(credits)))
 

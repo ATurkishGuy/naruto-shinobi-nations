@@ -22,6 +22,7 @@ public record ServerboundAdminPanelPacket(String category,String key,String mode
                 if (changed && (p.key.equals(PerformanceSettings.JUMP_SCARS) || p.key.equals("reset"))) {
                     JumpScars.clearIfDisabled(player.server);
                 }
+                if (changed && (p.key.equals(PerformanceSettings.MANGEKYOU_LOSS) || p.key.equals("reset"))) player.server.getPlayerList().getPlayers().forEach(ModNetworking::syncSkills);
                 player.sendSystemMessage(ModText.text(changed ? "admin.performance.changed" : "admin.content.rejected"));
             } else if (!p.category.equals("request")) {
                 boolean changed = data.change(player,p.category,p.key,p.mode,p.revision);

@@ -160,6 +160,7 @@ final class ItachiMoveSet {
             c.sound(center, ModSounds.FLAME_CAST.get(), 0.70F, 0.75F);
             RosterJutsuFxEntity visual = c.visual(FLAME_MODEL, Shape.DISC, center.add(0, 0.01, 0),
                     c.geometry().direction(), new Vec3(4.5, 1.25, 4.5), 60, false);
+            JutsuModelEntity.at(c.level(), "ots_blackfield", center, (float) RADIUS, 60);
             JutsuEffectManager.startNpcZone(c.level(), new JutsuEffectManager.NpcZone(c.owner().getUUID(),
                     c.encounterId(), center, RADIUS, ZONE_HEIGHT, c.now(), c.now() + 60, 15, visual, c.token(), Flames::pulse));
             return Result.RELEASED;

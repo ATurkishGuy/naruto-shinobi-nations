@@ -7,6 +7,7 @@ import java.util.UUID;
 import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.phys.Vec3;
 import net.minecraftforge.common.util.FakePlayer;
 import net.minecraftforge.gametest.GameTestHolder;
@@ -23,6 +24,19 @@ public final class StoryGameTests {
         FakePlayer player = new FakePlayer(h.getLevel(), new GameProfile(UUID.randomUUID(), name));
         player.moveTo(h.absoluteVec(new Vec3(2.5, 2, 2.5)));
         return player;
+    }
+
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void leafGraveyardKeepsTheShrineFootprint(GameTestHelper h) {
+        BlockPos grave = h.absolutePos(new BlockPos(2, 2, 2));
+        h.setBlock(new BlockPos(2, 2, 2), Blocks.MOSSY_STONE_BRICKS);
+        h.setBlock(new BlockPos(3, 1, 2), Blocks.MOSSY_COBBLESTONE);
+        h.assertTrue(StoryPlaces.graveyardGround(h.getLevel(), grave, grave.getX(), grave.getZ()) == null,
+                "The nameless grave's column is reserved");
+        BlockPos foot = h.absolutePos(new BlockPos(3, 1, 2));
+        h.assertTrue(StoryPlaces.graveyardGround(h.getLevel(), grave, foot.getX(), foot.getZ()) == null,
+                "The stones at the grave's foot are reserved");
+        h.succeed();
     }
 
     @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
@@ -61,6 +75,7 @@ public final class StoryGameTests {
         StoryManager.answer(player, "ch0_raijin_down", "spare");
         h.assertTrue(StoryManager.flag(player, "raijin_spared") && StoryManager.data(player).getInt("Light") == 1, "Sparing Raijin: a flag and a point of light");
         StoryManager.answer(player, "ch0_spared", "");
+        StoryManager.answer(player, "ch0_camp", "go");
         StoryManager.answer(player, "ch0_end", "");
         h.assertTrue(StoryManager.stage(player).equals("ch1_road") && StoryManager.holdsStartItems(player), "Chapter 1; the start scrolls still wait");
         h.succeed();
@@ -145,6 +160,231 @@ public final class StoryGameTests {
         StoryManager.data(player).putLong("PanelAt", -100);
         StoryPanel.act(player, "no_such_action");
         h.assertFalse(StoryPanel.packet(player).track(), "An unknown action changes nothing");
+        h.succeed();
+    }
+
+    /** Chapter 3 flows into the interlude and on to 4; it counts as chapter 3; what was done there is remembered; an old save is not sent back. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void theInterludeStandsBetweenThreeAndFour(GameTestHelper h) {
+        FakePlayer player = player(h, "Fener");
+        net.minecraft.nbt.CompoundTag data = StoryManager.data(player);
+        data.putInt("Mode", StoryManager.STORY);
+        data.putString("Stage", "ch3");
+        data.putString("Scene", "ch3_end");
+        StoryManager.answer(player, "ch3_end", "");
+        h.assertTrue(data.getString("Scene").equals("ch3b_begin"), "Chapter 3's end leads into the interlude");
+        StoryManager.run(player, "stage:" + StoryPanel.INTERLUDE);
+        StoryPanel.PanelPacket p = StoryPanel.packet(player);
+        h.assertTrue(p.chapter() == 3 && p.interlude() == 1 && !p.chapterDone() && p.objective().get(0).equals("story.panel.voice.3b"), "Still chapter 3, its own page");
+        StoryManager.run(player, "if:flag:lullaby>flag:wrong");
+        StoryManager.run(player, "if:noflag:lullaby&noflag:vigil_hum>flag:right");
+        h.assertTrue(StoryManager.flag(player, "right") && !StoryManager.flag(player, "wrong"), "\"if\" runs its action only when the condition holds");
+        data.putString("Scene", "ch3b_quarrel");
+        StoryManager.answer(player, "ch3b_quarrel", "hum");
+        h.assertTrue(data.getString("Scene").equals("ch3b_quarrel"), "Who never finished the tune cannot hum it");
+        data.putString("Scene", "ch3b_end");
+        StoryManager.answer(player, "ch3b_end", "");
+        h.assertTrue(data.getString("Scene").equals("ch4_begin"), "The interlude leads on to chapter 4");
+        FakePlayer old = player(h, "EskiKayit");   // past chapter 3 before the interlude existed
+        StoryManager.data(old).putInt("Mode", StoryManager.STORY);
+        StoryManager.data(old).putString("Stage", "ch4");
+        StoryManager.data(old).putString("Scene", "ch4_emi");
+        StoryManager.answer(old, "ch4_emi", "field");
+        h.assertTrue(StoryManager.data(old).getString("Scene").equals("ch4_emi_end") && StoryPanel.packet(old).interlude() == 0, "An old save goes on as it always did");
+        for (String[] want : new String[][]{{"emi_promise", "ch4_emi_found"}, {"emi_pocket", "ch4_emi_pocket"}}) {
+            FakePlayer now = player(h, "Emi_" + want[0]);
+            StoryManager.data(now).putInt("Mode", StoryManager.STORY);
+            StoryManager.run(now, "flag:" + want[0]);
+            StoryManager.data(now).putString("Scene", "ch4_emi");
+            StoryManager.answer(now, "ch4_emi", "field");
+            h.assertTrue(StoryManager.data(now).getString("Scene").equals(want[1]), "Emi remembers: " + want[0]);
+        }
+        h.succeed();
+    }
+
+    /** The user's rule (23 Dec): the player must never get stuck. A duel's foe who is gone comes back; no goal waits for a stopped clock. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void noDuelOrHourCanHoldTheStory(GameTestHelper h) {
+        FakePlayer player = player(h, "Takilmaz");
+        net.minecraft.nbt.CompoundTag data = StoryManager.data(player);
+        data.putInt("Mode", StoryManager.STORY);
+        StoryQuest.run(player, "wave", "hothead|CLOUD_CHUNIN|1|3|floor:ch3b_draw_down|who.hothead");
+        h.assertTrue(data.getString(StoryQuest.GOAL).startsWith("duel|hothead|") && StoryQuest.target(player) != null, "A duel is a goal, with a place to go back to");
+        StoryManager.tagged(player, "hothead", 64).forEach(net.minecraft.world.entity.Entity::discard);
+        player.tickCount = 100;
+        StoryQuest.tick(player);
+        var back = StoryManager.tagged(player, "hothead", 64);
+        h.assertTrue(back.size() == 1 && data.getString(StoryQuest.GOAL).startsWith("duel|"), "The lost foe is back: " + back.size());
+        StoryQuest.tick(player);
+        h.assertTrue(StoryManager.tagged(player, "hothead", 64).size() == 1, "And only one of him");
+        back.get(0).hurt(player.damageSources().playerAttack(player), 10000.0F);
+        h.assertTrue(back.get(0).isAlive(), "No blow can kill a duel's foe (he kneels at his floor once his player is on the server)");
+        back.forEach(net.minecraft.world.entity.Entity::discard);
+        var slain = StoryManager.World.get(player.getServer()).slain;
+        String shiro = org.narutoshinobinations.mod.NarutoNpcVariant.DAIGO_ARASHIBA.key();
+        boolean dead = !slain.add(shiro);
+        StoryQuest.run(player, "wave", "shiro|DAIGO_ARASHIBA|1|3|floor:ch3_shiro_down|who.shiro");
+        StoryQuest.tick(player);
+        if (!dead) slain.remove(shiro);
+        h.assertTrue(data.getString("Scene").equals("ch3_shiro_down"), "A foe who can never come again is passed over");
+        data.putString("Scene", "");
+        data.putString("Stage", "ch3");
+        data.putString("Objective", "fight");
+        StoryQuest.tick(player);
+        h.assertTrue(data.getString("Scene").equals("ch3_shiro"), "An old save whose duel lost its foe hears the call again");
+        data.putString("Stage", "ch6_red_campaign");
+        data.putString(StoryQuest.GOAL, "");
+        data.putString(StoryWar.RAID, "sand");
+        h.assertTrue(StoryManager.target(player) != null, "A raid walked away from can be found again");
+        h.assertTrue(StoryManager.objectiveLines(player).equals(java.util.List.of("story.objective.elsewhere")), "From another world: the way back to the Shinobi World, not a distance");
+        data.remove(StoryWar.RAID);
+        h.assertTrue(StoryManager.target(player) == null, "Between raids the war waits for the player's choice");
+        var clock = player.level().getGameRules().getRule(net.minecraft.world.level.GameRules.RULE_DAYLIGHT);
+        boolean was = clock.get();
+        clock.set(false, player.getServer());
+        data.putString("Scene", "");
+        StoryQuest.run(player, "goal", "nextnight|ch5_night");
+        StoryQuest.tick(player);
+        boolean errand = StoryRomance.stepDone(player, "pupil", new net.minecraft.nbt.CompoundTag(), StorySide.get("pupil").steps().get(0), null)
+                && StoryRomance.stepDone(player, "pupil", new net.minecraft.nbt.CompoundTag(), StorySide.get("pupil").steps().get(3), null);
+        clock.set(was, player.getServer());
+        h.assertTrue(errand, "Nor does an errand wait for its hour");
+        h.assertTrue(data.getString("Scene").equals("ch5_night"), "With the clock stopped the night comes at once");
+        h.succeed();
+    }
+
+    /** A light's memory once over never catches the player again (death used to wake them in it for good); chapter 4's past takes back who left it by another door. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void noMemoryKeepsThePlayer(GameTestHelper h) {
+        FakePlayer player = player(h, "Hatira");
+        net.minecraft.nbt.CompoundTag data = StoryManager.data(player);
+        data.putInt("Mode", StoryManager.STORY);
+        data.putString("ReturnDim", player.level().dimension().location().toString());
+        data.putLong("ReturnPos", player.blockPosition().asLong());
+        data.putBoolean("MemVisit", true);
+        data.putString("YankiAt", "y_mem_leaf");
+        h.assertTrue(StoryQuest.memoryRescue(data, true).isEmpty(), "A memory being lived is left alone");
+        StoryQuest.run(player, "memory_back", "");
+        h.assertTrue(!data.contains("YankiAt") && !data.getBoolean("MemVisit"), "Back in the world, nothing of the memory holds on");
+        data.putString("YankiAt", "y_mem_leaf");   // as an old save has it
+        h.assertTrue(StoryQuest.memoryRescue(data, true).equals("home"), "Caught in there: sent home");
+        StoryManager.respawn(new net.minecraftforge.event.entity.player.PlayerEvent.PlayerRespawnEvent(player, false));
+        h.assertTrue(!data.contains("YankiAt") && data.getInt("Face") != 2, "Death wakes the player in the world");
+        data.putString("YankiAt", "y_hill");
+        h.assertTrue(StoryQuest.memoryRescue(data, false).equals("inside") && StoryQuest.memoryRescue(data, true).isEmpty(), "Chapter 4's past, left another way: back in");
+        h.succeed();
+    }
+
+    /** A memory readied in the background stands complete, and no single step holds the server for long. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 1200, batch = "story")
+    public static void yankiIsReadiedInTheBackground(GameTestHelper h) {
+        var server = h.getLevel().getServer();
+        StoryManager.World w = StoryManager.World.get(server);
+        w.places.remove("yanki3_3");
+        w.levelled.remove(3);
+        long[] worst = {0};
+        h.onEachTick(() -> {
+            if (w.places.contains("yanki3_3")) return;
+            long t = System.nanoTime();
+            StoryPlaces.warm(server);
+            worst[0] = Math.max(worst[0], System.nanoTime() - t);
+        });
+        h.succeedWhen(() -> {
+            h.assertTrue(w.places.contains("yanki3_3"), "The memory is built");
+            var l = server.getLevel(StoryPlaces.YANKI);
+            h.assertTrue(l.getBlockState(new net.minecraft.core.BlockPos(610, StoryPlaces.ground(l, 600) - 1, 10)).is(net.minecraft.world.level.block.Blocks.GRASS_BLOCK), "Its clearing is level");
+            h.assertTrue(worst[0] < 1_000_000_000L, "Longest step: " + worst[0] / 1_000_000 + " ms");
+        });
+    }
+
+    /** Coming home from Yankı takes the past's strength, not the player's own potions. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void yankiLeavesOwnPotions(GameTestHelper h) {
+        FakePlayer player = player(h, "Iksir");
+        var speed = net.minecraft.world.effect.MobEffects.MOVEMENT_SPEED;
+        var shield = net.minecraft.world.effect.MobEffects.DAMAGE_RESISTANCE;
+        var boost = net.minecraft.world.effect.MobEffects.DAMAGE_BOOST;
+        player.addEffect(new net.minecraft.world.effect.MobEffectInstance(speed, 9000, 1));   // stronger than the past's
+        player.addEffect(new net.minecraft.world.effect.MobEffectInstance(shield, 9000, 0));   // weaker: hidden meanwhile
+        StoryQuest.power(player);
+        h.assertTrue(player.getEffect(shield).getAmplifier() == 1 && player.hasEffect(boost), "The past's strength");
+        StoryQuest.weaken(player);
+        h.assertTrue(player.getEffect(speed) != null && player.getEffect(speed).getAmplifier() == 1, "The stronger potion stays");
+        h.assertTrue(player.getEffect(shield) != null && player.getEffect(shield).getAmplifier() == 0, "The weaker one comes back");
+        h.assertTrue(!player.hasEffect(boost), "The past's strength is gone");
+        h.succeed();
+    }
+
+    /** The summit's fight and a council request keep the goal slot; a summit an old save lost can be called again. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void noTaskCanLoseTheSummit(GameTestHelper h) {
+        FakePlayer player = player(h, "Zirve");
+        net.minecraft.nbt.CompoundTag data = StoryManager.data(player);
+        data.putInt("Mode", StoryManager.STORY);
+        data.putString("Stage", "ch6_white");
+        data.putString(StoryPanel.PATH, "white");
+        h.assertTrue(StoryUnion.open(player), "The White Road's page is open");
+        String fight = "clear|summit_foe|summit_end", task = StoryUnion.TASKS.get(0);
+        data.putString(StoryQuest.GOAL, fight);
+        StoryUnion.start(player, task);
+        h.assertTrue(data.getString(StoryQuest.GOAL).equals(fight) && data.getString(StoryUnion.ACTIVE).isEmpty() && data.getString("Scene").isEmpty(), "No task during the summit's fight");
+        data.putString(StoryQuest.GOAL, "collect|minecraft:bread*1|ureq_leaf_give_done");
+        data.putString(StoryUnion.REQ, "leaf_give|active");
+        StoryUnion.start(player, task);
+        h.assertTrue(data.getString(StoryUnion.ACTIVE).isEmpty() && data.getString("Scene").isEmpty(), "Nor over a council request");
+        data.remove(StoryUnion.REQ);
+        data.remove(StoryQuest.GOAL);
+        for (String v : StoryUnion.VILLAGES) StoryUnion.addTrust(player, v, 100);
+        net.minecraft.nbt.CompoundTag decided = new net.minecraft.nbt.CompoundTag();
+        for (String c : StoryUnion.CARDS) decided.putString(c, "o1");
+        data.put(StoryUnion.DECISIONS, decided);
+        StoryManager.run(player, "flag:summit_started");
+        data.putString(StoryQuest.GOAL, fight);
+        StoryUnion.summit(player);
+        h.assertTrue(data.getString("Scene").isEmpty(), "Not twice at once");
+        data.remove(StoryQuest.GOAL);
+        StoryUnion.summit(player);
+        h.assertTrue(data.getString("Scene").equals("summit_begin"), "The lost summit begins again");
+        StoryUnion.start(player, task);
+        h.assertTrue(data.getString(StoryUnion.ACTIVE).isEmpty(), "And no task between its scenes");
+        h.succeed();
+    }
+
+    /** The armband and the map: lost in a death, in hand again on waking, never two. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void lostKeepsakesComeBackOnRespawn(GameTestHelper h) {
+        FakePlayer player = player(h, "Emanet");
+        net.minecraft.nbt.CompoundTag data = StoryManager.data(player);
+        data.putInt("Mode", StoryManager.STORY);
+        data.putBoolean("ArmbandGiven", true);
+        for (String stage : new String[]{"ch0_exit", "ch1_road", "ch3b"}) {
+            data.putString("Stage", stage);
+            StoryManager.respawn(new net.minecraftforge.event.entity.player.PlayerEvent.PlayerRespawnEvent(player, false));
+            h.assertTrue(player.getInventory().countItem(StoryMod.SEALED_ARMBAND.get()) == 1
+                    && player.getInventory().countItem(StoryMod.STORY_MAP.get()) == (stage.equals("ch0_exit") ? 0 : 1), "In hand at " + stage);
+        }
+        h.succeed();
+    }
+
+    /** Hana gone before the first talk is put back, once; a waiting scene that this version no longer has is let go at login. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void lostHanaAndLostSceneDoNotHoldTheStory(GameTestHelper h) {
+        FakePlayer player = player(h, "Kayip");
+        StoryManager.spawnHana(player);
+        StoryManager.spawnHana(player);
+        h.assertTrue(StoryManager.tagged(player, "hana", 48).size() == 1, "Never two of her");
+        StoryManager.tagged(player, "hana", 48).forEach(net.minecraft.world.entity.Entity::discard);
+        StoryManager.spawnHana(player);
+        h.assertTrue(StoryManager.tagged(player, "hana", 48).size() == 1, "Gone, and back");
+        StoryManager.tagged(player, "hana", 48).forEach(net.minecraft.world.entity.Entity::discard);
+        net.minecraft.nbt.CompoundTag data = StoryManager.data(player);
+        data.putInt("Mode", StoryManager.STORY);
+        data.putString("Stage", "ch3");
+        for (String scene : new String[]{"a_scene_of_an_older_version", "ch3b_quarrel"}) {
+            data.putString("Scene", scene);
+            StoryManager.login(new net.minecraftforge.event.entity.player.PlayerEvent.PlayerLoggedInEvent(player));
+            h.assertTrue(data.getString("Scene").equals(scene.startsWith("ch3b") ? scene : ""), "After login: " + scene);
+        }
         h.succeed();
     }
 
@@ -338,6 +578,35 @@ public final class StoryGameTests {
     }
 
     @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void aDayGoalWaitsForMorning(GameTestHelper h) {
+        FakePlayer player = player(h, "Sabah");
+        StoryManager.data(player).putInt("Mode", StoryManager.STORY);
+        String goal = "day|ch0_spared|here|24";
+        long previousTime = h.getLevel().getDayTime();
+        try {
+            h.getLevel().setDayTime(6000L);
+            StoryQuest.run(player, "goal", goal);
+            StoryQuest.tick(player);
+            h.assertTrue(StoryManager.data(player).getString(StoryQuest.GOAL).equals(goal)
+                    && StoryManager.data(player).getString("Scene").isEmpty(), "The day goal needs a night first");
+
+            h.getLevel().setDayTime(15000L);
+            StoryQuest.run(player, "goal", goal);
+            StoryQuest.tick(player);
+            h.assertTrue(StoryManager.data(player).getString(StoryQuest.GOAL).equals(goal)
+                    && StoryManager.data(player).getString("Scene").isEmpty(), "The day goal is still open at night");
+
+            h.getLevel().setDayTime(24000L);
+            StoryQuest.tick(player);
+            h.assertTrue(StoryManager.data(player).getString(StoryQuest.GOAL).isEmpty()
+                    && StoryManager.data(player).getString("Scene").equals("ch0_spared"), "Morning completes the day goal");
+        } finally {
+            h.getLevel().setDayTime(previousTime);
+        }
+        h.succeed();
+    }
+
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
     public static void thePupilWaitsForACalmMoment(GameTestHelper h) {
         FakePlayer player = player(h, "Sakin");
         StoryManager.data(player).putString(StoryQuest.GOAL, "reach|field|18|ch3_field");
@@ -505,6 +774,85 @@ public final class StoryGameTests {
         h.assertTrue(alone, "Just the two of them: the choice is there");
         h.assertTrue(seen, "Another shinobi nearby: no one dies in front of a witness");
         h.succeed();
+    }
+
+    /** A tale taken on runs beside the main story in its own slot, and the journal's pick decides what is followed (StoryTrack). */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void aTaleRunsBesideTheMainQuest(GameTestHelper h) {
+        FakePlayer player = player(h, "Izci");
+        var data = StoryManager.data(player);
+        data.putInt("Mode", StoryManager.STORY);
+        data.putString("Stage", "ch2");
+        data.putString("Objective", "wit_build");
+        data.putString(StoryQuest.GOAL, "collect|minecraft:stone_bricks*24|wit_stone_build");
+        h.assertTrue(StoryTrack.key(player).equals("main"), "The story is followed at first");
+        StoryQuest.acting = "tale_soup_intro";
+        StoryManager.run(player, "tale:start");
+        StoryManager.run(player, "tale:log|honest");
+        StoryManager.run(player, "goal:collect|minecraft:potato*3,minecraft:brown_mushroom*2|tale_soup_gift");
+        StoryManager.run(player, "objective:tale_soup_gather");
+        StoryQuest.acting = "";
+        h.assertTrue(data.getString(StoryQuest.GOAL).contains("stone_bricks") && data.getString("Objective").equals("wit_build"), "The main goal stays as it was");
+        h.assertTrue(StoryTale.state(player, "soup") == StoryTale.OPEN && StoryTrack.key(player).equals("tale_soup"), "The new quest is open and followed");
+        h.assertTrue(StoryTrack.packet(player).counts().contains("item|minecraft:potato|0|3"), "Its progress is counted: " + StoryTrack.packet(player));
+        StoryTrack.pick(player, "tale_mothers");
+        h.assertTrue(StoryTrack.key(player).equals("tale_soup"), "A quest that is not open cannot be followed");
+        StoryTrack.pick(player, "main");
+        h.assertTrue(StoryTrack.key(player).equals("main") && StoryTrack.packet(player).counts().contains("item|minecraft:stone_bricks|0|24"), "Back to the story");
+        StoryTrack.pick(player, "");
+        h.assertTrue(StoryTrack.key(player).isEmpty() && StoryTrack.packet(player).key().isEmpty(), "Nothing followed");
+        StoryTrack.pick(player, "tale_soup");
+        player.getInventory().add(new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.POTATO, 3));
+        player.getInventory().add(new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.BROWN_MUSHROOM, 2));
+        StoryQuest.tick(player);
+        h.assertTrue(data.getString("Scene").equals("tale_soup_gift") && StoryTale.tag(player, "soup").getString(StoryQuest.GOAL).isEmpty(), "The gathered goods end the tale's goal");
+        h.assertTrue(data.getString(StoryQuest.GOAL).contains("stone_bricks"), "The main goal is still open");
+        StoryQuest.acting = "tale_soup_one";
+        StoryManager.run(player, "tale:done");
+        StoryQuest.acting = "";
+        h.assertTrue(StoryTale.state(player, "soup") == StoryTale.DONE && StoryTrack.key(player).equals("main"), "Done: the way leads to the story again");
+        data.putString(StoryQuest.GOAL, "nextnight|ch5_night");
+        h.assertTrue(StoryTrack.waits(player, "main").equals("night"), "A goal that needs the night can be waited for");
+        h.succeed();
+    }
+
+    /** Every tale: a real giver, and no road through its scenes that stops before its end. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "story")
+    public static void everyTaleReachesItsEnd(GameTestHelper h) {
+        for (StoryTale.Tale t : StoryTale.ALL) {
+            NarutoNpcVariant.valueOf(t.variant());
+            java.util.Deque<String> open = new java.util.ArrayDeque<>(java.util.List.of("tale_" + t.id() + "_intro"));
+            java.util.Set<String> seen = new java.util.HashSet<>(open);
+            boolean ends = false;
+            while (!open.isEmpty()) {
+                StoryScenes.Scene s = StoryScenes.get(open.pop());
+                h.assertTrue(s != null, t.id() + ": a scene is missing");
+                boolean done = s.after().contains("tale:done");
+                ends |= done;
+                java.util.List<java.util.List<String>> roads = new java.util.ArrayList<>();
+                if (s.choices().isEmpty()) roads.add(leads(s.next(), s.after()));
+                for (StoryScenes.Choice c : s.choices()) if (!(s.id().endsWith("_intro") && c.id().equals("no"))) roads.add(leads(c.next(), c.actions()));
+                boolean epilogue = s.id().endsWith("_last") || s.id().endsWith("_none");
+                for (var to : roads) {
+                    h.assertTrue(done || epilogue || !to.isEmpty(), s.id() + " leads nowhere");
+                    for (String next : to) if (seen.add(next)) open.add(next);
+                }
+            }
+            h.assertTrue(ends, t.id() + " can be finished");
+        }
+        h.succeed();
+    }
+
+    private static java.util.List<String> leads(String next, java.util.List<String> actions) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        if (next != null && !next.isEmpty()) out.add(next);
+        for (String a : actions) {
+            String[] p = a.substring(a.indexOf(':') + 1).split("\\|");
+            if (a.startsWith("play:")) out.add(p[0]);
+            if (a.startsWith("branch:")) out.addAll(java.util.List.of(p[1], p[2]));
+            if (a.startsWith("goal:")) for (String part : p) if (part.startsWith("tale_")) out.add(part);
+        }
+        return out;
     }
 
     private record CompoundTagView(net.minecraft.nbt.CompoundTag tag) {

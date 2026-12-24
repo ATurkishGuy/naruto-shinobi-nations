@@ -201,11 +201,17 @@ public class ClientModEvents {
                     ResourceLocation.fromNamespaceAndPath(NarutoShinobiNationsMod.MOD_ID, "fill"),
                     (stack, level, entity, seed) -> org.narutoshinobinations.mod.AlchemyItems.EmptySyringeItem.fill(stack) / 3.0F);
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.JUTSU_WATER.get(), RenderType.translucent());
-            ItemBlockRenderTypes.setRenderLayer(ModBlocks.AMATERASU_FIRE.get(), RenderType.cutout());
+            ItemBlockRenderTypes.setRenderLayer(ModBlocks.AMATERASU_FIRE.get(), RenderType.cutoutMipped());
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.WAR_FIRE.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.BUNK_BED.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.FUIN_GATE.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.FUIN_SEAL.get(), RenderType.cutout());
+            ItemProperties.register(ModItems.OTSUTSUKI_CLAN_SCROLL.get(),   // the scroll wears the player's own line octagon
+                    ResourceLocation.fromNamespaceAndPath(NarutoShinobiNationsMod.MOD_ID, "lineage"),
+                    (stack, level, entity, seed) -> {
+                        org.narutoshinobinations.mod.OtsutsukiLineage line = org.narutoshinobinations.mod.OtsutsukiLineage.fromKey(org.narutoshinobinations.mod.ClientShinobiData.lineageKey());
+                        return line == null ? 0.0F : (line.ordinal() + 1) / 10.0F;
+                    });
             ItemProperties.register(ModItems.MISTWOOD_LONGBOW.get(),
                     ResourceLocation.fromNamespaceAndPath("minecraft", "pull"),
                     (stack, level, entity, seed) -> entity == null || entity.getUseItem() != stack

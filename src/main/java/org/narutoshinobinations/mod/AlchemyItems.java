@@ -217,6 +217,8 @@ public final class AlchemyItems {
     /** What a serum grants, and how much of a body's genetic resistance it fills. */
     public enum SerumKind {
         CLAN("clan", 100), SHARINGAN("sharingan", 80), MOKUTON("mokuton", 150), RINNEGAN("rinnegan", 300),
+        /** One more Mangekyou for a body that has the Sharingan, with its jutsu; made with a Mutagen, so it can mutate even when it takes. */
+        MANGEKYOU("mangekyou", 200),
         /** Blood Cleansing: takes the newest injected clan out again (part 7); only into oneself. */
         CLEANSE("cleanse", 0);
 
@@ -320,6 +322,8 @@ public final class AlchemyItems {
                 case SHARINGAN -> PlayerShinobiData.hasKekkeiGenkai(patient, KekkeiGenkai.SHARINGAN) ? "already_kekkei" : null;
                 case MOKUTON -> PlayerShinobiData.hasKekkeiGenkai(patient, KekkeiGenkai.MOKUTON) ? "already_kekkei" : null;
                 case RINNEGAN -> PlayerShinobiData.hasKekkeiGenkai(patient, KekkeiGenkai.RINNEGAN) ? "already_kekkei" : null;
+                case MANGEKYOU -> !PlayerShinobiData.hasKekkeiGenkai(patient, KekkeiGenkai.SHARINGAN) ? "needs_sharingan"
+                        : PlayerMangekyouData.getOwnedTypes(patient).size() == MangekyouType.values().length ? "already_kekkei" : null;
                 case CLEANSE -> null;   // handled above
             };
             if (already == null && kind == SerumKind.CLAN
@@ -340,6 +344,7 @@ public final class AlchemyItems {
                 case SHARINGAN -> PlayerShinobiData.addKekkeiGenkai(patient, KekkeiGenkai.SHARINGAN);
                 case MOKUTON -> PlayerShinobiData.addKekkeiGenkai(patient, KekkeiGenkai.MOKUTON);
                 case RINNEGAN -> PlayerShinobiData.addKekkeiGenkai(patient, KekkeiGenkai.RINNEGAN);
+                case MANGEKYOU -> PlayerMangekyouData.awaken(patient) != null;
                 case CLEANSE -> false;
             };
             int percent = (int) Math.round(chance * 100);
@@ -353,6 +358,16 @@ public final class AlchemyItems {
                     }
                 }
                 if (kind == SerumKind.RINNEGAN) GeneticData.setBloodRinnegan(patient);
+                if (kind == SerumKind.MANGEKYOU) {
+                    MangekyouType eye = PlayerMangekyouData.getType(patient);
+                    for (JutsuType jutsu : eye.mangekyouJutsus()) {
+                        if (!PlayerJutsuUnlockData.unlock(patient, jutsu)) continue;
+                        ItemStack item = new ItemStack(ModItems.itemFor(jutsu));
+                        if (!patient.getInventory().add(item)) patient.drop(item, false);
+                    }
+                    patient.sendSystemMessage(ModText.text("message.alchemy.new_eye", eye.displayComponent()).withStyle(ChatFormatting.RED));
+                    if (patient.getRandom().nextFloat() < AlchemyMutations.OVERLOAD_CHANCE) AlchemyMutations.mutate(patient);
+                }
                 if (kind == SerumKind.CLAN) GeneticData.recordTransfer(patient, clan);   // settles from 50% (part 6)
                 patient.level().playSound(null, patient.blockPosition(), SoundEvents.PLAYER_LEVELUP, SoundSource.PLAYERS, 0.6F, 0.6F);
                 patient.sendSystemMessage(ModText.text("message.alchemy.taken", what, percent).withStyle(ChatFormatting.GREEN));

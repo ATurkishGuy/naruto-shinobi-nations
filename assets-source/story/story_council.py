@@ -23,10 +23,10 @@ GIVE = {
     "stone": ("Maden galerisinin dikmeleri çürümüş. Biri ezilmeden kereste lazım.", "The mine gallery's props have rotted. We need timber before someone is crushed."),
 }
 FIGHT = {
-    "leaf": ("Batı kapısında köyü tanımayan haydutlar dolaşıyor. Birlik'in onlara bir şey söylemesi gerek.", "Bandits who don't know the village are prowling the west gate. The Union must tell them something."),
+    "leaf": ("Batı kapısında köyü tanımayan haydutlar dolaşıyor. Birliğin onlara bir şey söylemesi gerek.", "Bandits who don't know the village are prowling the west gate. The Union must tell them something."),
     "sand": ("Kervan yolunda dört kaçak ninja. Tüccarlar yola çıkamıyor.", "Four rogue ninja on the caravan road. The merchants can't set out."),
     "mist": ("Eski savaştan kalma bir çete, limanda haraç topluyor.", "A gang left over from the old war is collecting tribute at the harbour."),
-    "cloud": ("Dağ geçidinde yolcuları soyuyorlar. Bunu Birlik'in Kage'si bitirsin istedim.", "They rob travellers at the mountain pass. I wanted the Union's Kage to end it."),
+    "cloud": ("Dağ geçidinde yolcuları soyuyorlar. Bunu Birliğin Kage'si bitirsin istedim.", "They rob travellers at the mountain pass. I wanted the Union's Kage to end it."),
     "stone": ("Ocağın yanında kaçaklar kamp kurmuş. Taş'ın gençleri onlara yetmez.", "Rogues have camped by the quarry. The Stone's young ones are no match for them."),
 }
 GUARD = {
@@ -45,8 +45,8 @@ DONE = {
 AKARI = {
     "leaf_give": ("Bugün bir çocuğu güldürdün. Ben de gülerdim, biliyor musun. Sen eve gelince. ...Neyse. Senden nefret ediyorum.",
                   "You made a child laugh today. I used to laugh too, you know. When you came home. ...Never mind. I hate you."),
-    "mist_guard": ("Bu limanda bir gece bekledin. Ben bir yıl bekledim. ...Ama bu gece, bir an, yanımda biri varmış gibi geldi.",
-                   "You waited one night at this harbour. I waited a year. ...But tonight, for a moment, it felt like someone was beside me."),
+    "mist_guard": ("Bu limanda bir gece bekledin. Ben aylarca bekledim. ...Ama bu gece, bir an, yanımda biri varmış gibi geldi.",
+                   "You waited one night at this harbour. I waited for months. ...But tonight, for a moment, it felt like someone was beside me."),
     "stone_fight": ("Onları korudun. Keşke... Hayır. Bunu söylemeyeceğim.", "You protected them. If only... No. I won't say it."),
     "sand_guard": ("Annem geceleri kapının önünde otururdu. Senin oturduğun gibi. Bunu bilmeni istemedim.",
                    "Mother used to sit by the door at night. The way you're sitting now. I didn't want you to know that."),
@@ -57,7 +57,7 @@ AKARI = {
 
 def add(scene, L, C, OBJECTIVES, EXTRA):
     for v, (kage_tr, kage_en, item, (item_tr, item_en)) in VILLAGES.items():
-        letter = L("narrator", f"Meclisten bir mektup. Mühür {kage_tr}'nin.", f"A letter from the council. The seal is {kage_en}'s.")
+        letter = L("narrator", f"Meclisten bir mektup. Mühürde {kage_tr} imzası var.", f"A letter from the council. The seal is {kage_en}'s.")
         for kind, words in (("give", GIVE), ("fight", FIGHT), ("guard", GUARD)):
             rid = f"{v}_{kind}"
             tr, en = words[v]
@@ -78,8 +78,8 @@ def add(scene, L, C, OBJECTIVES, EXTRA):
                 done.append(L("akari_ghost", *AKARI[rid]))
             scene(f"ureq_{rid}_done", done, music="home", after=["ureq_done"])
         scene(f"ureq_{v}_fight_go", [
-            L("narrator", "Ağaçların arasında hareket var. Dört kişi. Seni görünce silahlarına uzanıyorlar.",
-              "Movement among the trees. Four of them. They reach for their weapons when they see you."),
+            L("narrator", "İleride hareket var. Dört kişi. Seni görünce silahlarına uzanıyorlar.",
+              "Movement up ahead. Four of them. They reach for their weapons when they see you."),
         ], music="tension", after=["wave:ureq_foe|ROGUE_NINJA|4|5", f"goal:clear|ureq_foe|ureq_{v}_fight_done", "objective:ureq_fight_now"])
 
     OBJECTIVES.update({

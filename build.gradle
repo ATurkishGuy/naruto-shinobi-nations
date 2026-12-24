@@ -154,8 +154,34 @@ tasks.named('processResources', ProcessResources).configure {
             mod_authors: mod_authors, mod_description: mod_description,
     ]
     inputs.properties replaceProperties
-    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
-        expand replaceProperties + [project: project]
+    // Gradle's own copy writes all 5200 files (420 MB, half of it the world template) again whenever one picture changes: a
+    // minute before every launch (22 Dec 2026). Only what changed is copied, and what is gone from the source is deleted.
+    setActions([])
+    doLast {
+        var expanded = ['META-INF/mods.toml', 'pack.mcmeta']
+        var out = destinationDir.toPath()
+        var kept = new HashSet<String>()
+        int copied = 0
+        source.visit { file ->
+            if (file.directory) return
+            kept.add(file.path)
+            var from = file.file.toPath()
+            var to = out.resolve(file.path)
+            java.nio.file.Files.createDirectories(to.parent)
+            if (file.path in expanded) {
+                to.toFile().setText(new groovy.text.SimpleTemplateEngine().createTemplate(from.toFile().getText('UTF-8'))
+                        .make(replaceProperties + [project: project]).toString(), 'UTF-8')
+                return
+            }
+            if (java.nio.file.Files.exists(to) && java.nio.file.Files.size(to) == file.size
+                    && java.nio.file.Files.getLastModifiedTime(to).toMillis() == java.nio.file.Files.getLastModifiedTime(from).toMillis()) return
+            java.nio.file.Files.copy(from, to, java.nio.file.StandardCopyOption.REPLACE_EXISTING, java.nio.file.StandardCopyOption.COPY_ATTRIBUTES)
+            copied++
+        }
+        fileTree(destinationDir).visit { file ->
+            if (!file.directory && !(file.path in kept)) java.nio.file.Files.delete(file.file.toPath())
+        }
+        logger.lifecycle("processResources: ${copied} of ${kept.size()} files changed")
     }
 }
 

@@ -19,7 +19,11 @@ public final class SusanooManager {
     private static final int MAX_STAGE = 6;
     private static final int[] ACTIVATION_COST = {0, 650, 900, 1300, 1900, 2800, 4200};
     private static final int[] MAINTENANCE_COST = {0, 8, 16, 30, 50, 80, 120};
+    /** Chakra a second while black flames burn on his weapons. */
+    static final int FLAMES_PER_SECOND = 40;
     private static final float[] MAX_ABSORPTION_PER_HIT = {0.0F, 6.0F, 12.0F, 22.0F, 38.0F, 64.0F, 110.0F};
+    /** A big ordinary hit is stopped by this share where that is more than the flat amount (user, 23 Dec 2026). */
+    static final float[] SHARE = {0, .1F, .2F, .3F, .45F, .6F, .75F};
     private static final float[] CHAKRA_PER_DAMAGE = {0.0F, 12.0F, 10.0F, 8.0F, 6.0F, 5.0F, 4.0F};
     private static final Map<UUID, SusanooEntity> ACTIVE = new HashMap<>();
     private static final Map<UUID, FlightState> FLIGHT_STATES = new HashMap<>();
@@ -35,6 +39,10 @@ public final class SusanooManager {
             return;
         }
 
+        if (player.getPersistentData().getLong(KaguyaAshBones.SUSANOO_ASHED) > player.level().getGameTime()) {   // turned to dust by Kaguya's bones
+            player.displayClientMessage(ModText.text("message.kaguya.susanoo_ashed"), true);
+            return;
+        }
         if (WoodHumanManager.active(player)!=null || PlayerBijuuData.activeStage(player)>0 || player.isPassenger()) {
             player.displayClientMessage(net.minecraft.network.chat.Component.translatable("message.avatar.other_form"),true);
             return;
@@ -46,7 +54,7 @@ public final class SusanooManager {
 
         SusanooEntity active = activeEntity(player);
         if (active != null) {
-            if (active.stage() >= PlayerJutsuUnlockData.getUnlockedSusanooStage(player)) {
+            if (active.stage() >= unlockedStage(player)) {
                 player.displayClientMessage(ModText.text(
                         "message.susanoo.stage_locked", active.stage() + 1
                 ), true);
@@ -59,12 +67,34 @@ public final class SusanooManager {
         if (!JutsuType.UCHIHA_SUSANOO.hasRequirements(player, true, false)) {
             return;
         }
-        if (PlayerJutsuUnlockData.getUnlockedSusanooStage(player) < 1) {
+        if (unlockedStage(player) < 1) {
             player.displayClientMessage(ModText.text("message.susanoo.not_unlocked"), true);
             return;
         }
 
         MangekyouJutsuManager.start(player, JutsuType.UCHIHA_SUSANOO);
+    }
+
+    /** Indra's line, in his form (OtsutsukiTechniques): a stage a press up to the fifth, no other eye asked for. */
+    static boolean indra(ServerPlayer player, boolean off) {
+        if (off) {
+            deactivate(player, true);
+            return true;
+        }
+        if (player.getPersistentData().getLong(KaguyaAshBones.SUSANOO_ASHED) > player.level().getGameTime()) {
+            player.displayClientMessage(ModText.text("message.kaguya.susanoo_ashed"), true);
+            return false;
+        }
+        if (WoodHumanManager.active(player) != null || PlayerBijuuData.activeStage(player) > 0 || player.isPassenger()) {
+            player.displayClientMessage(net.minecraft.network.chat.Component.translatable("message.avatar.other_form"), true);
+            return false;
+        }
+        return advance(player, 0);
+    }
+
+    private static int unlockedStage(ServerPlayer player) {
+        int own = PlayerJutsuUnlockData.getUnlockedSusanooStage(player);
+        return KinshikiForm.kind(player) == KinshikiForm.INDRA && OtsutsukiArts.unlocked(player, OtsutsukiTechniques.Art.INDRA_SUSANOO.action()) ? MAX_STAGE : own;
     }
 
     /** Called after the normal three-second Mangekyou preparation and its prepaid chakra cost. */
@@ -76,7 +106,7 @@ public final class SusanooManager {
         if (!JutsuType.UCHIHA_SUSANOO.hasRequirements(player, true, false)) {
             return false;
         }
-        int unlockedStage = PlayerJutsuUnlockData.getUnlockedSusanooStage(player);
+        int unlockedStage = unlockedStage(player);
         if (unlockedStage < 1) {
             player.displayClientMessage(ModText.text("message.susanoo.not_unlocked"), true);
             return false;
@@ -131,6 +161,30 @@ public final class SusanooManager {
         }
 
         PlayerSkillData.drainChakra(player, cost);
+        if (entity.burning()) {
+            if (PlayerSkillData.getChakra(player) > FLAMES_PER_SECOND) PlayerSkillData.drainChakra(player, FLAMES_PER_SECOND);
+            else flames(player);
+        }
+    }
+
+    /** Kagutsuchi cast inside Sasuke's Susanoo (third stage and up): Amaterasu on its sword and arrows, cast again it goes out. False: not his. */
+    static boolean flames(ServerPlayer player) {
+        SusanooEntity entity = activeEntity(player);
+        if (entity == null || entity.stage() < 3 || !entity.variant().equals("sasuke")) return false;
+        boolean on = !entity.burning();
+        if (on && !PlayerSkillData.consumeChakra(player, JutsuType.UCHIHA_KAGUTSUCHI.chakraCost())) {
+            player.displayClientMessage(ModText.text("message.not_enough_chakra"), true);
+            return true;
+        }
+        entity.setBurning(on);
+        player.displayClientMessage(on ? ModText.text("message.susanoo.flames_on", FLAMES_PER_SECOND) : ModText.text("message.susanoo.flames_off"), true);
+        player.serverLevel().playSound(null, player.blockPosition(), on ? ModSounds.FLAME_CAST.get() : SoundEvents.FIRE_EXTINGUISH, SoundSource.PLAYERS, 1.8F, on ? 0.5F : 0.6F);
+        return true;
+    }
+
+    static boolean burning(ServerPlayer player) {
+        SusanooEntity entity = activeEntity(player);
+        return entity != null && entity.burning();
     }
 
     public static boolean handleLivingHurt(LivingHurtEvent event) {
@@ -141,7 +195,7 @@ public final class SusanooManager {
             return false;
         }
 
-        float remaining = absorbDamage(player, event.getAmount());
+        float remaining = YataMirror.turnsAway(player, event.getSource(), event.getAmount()) ? 0 : absorbDamage(player, event.getAmount());
         if (remaining <= 0.001F) {
             event.setCanceled(true);
         } else {
@@ -155,7 +209,7 @@ public final class SusanooManager {
             return false;
         }
 
-        float remaining = absorbDamage(owner, amount);
+        float remaining = YataMirror.turnsAway(owner, source, amount) ? 0 : absorbDamage(owner, amount);
         if (remaining > 0.001F && owner.isAlive()) {
             PENETRATING_DAMAGE.add(owner.getUUID());
             try {
@@ -167,6 +221,42 @@ public final class SusanooManager {
         return true;
     }
 
+    /** User, 23 Dec 2026: the sixth stage lives through a Ten-Tails bomb charged to 80%, above that it dies; every other bomb hurts far less;
+     *  the lower stages in steps below it. The strongest bomb each stage lives through: */
+    private static final float[] BOMB_LIMIT = {0, BijuuBombPower.damage(0.25, false), BijuuBombPower.damage(0.6, false), BijuuBombPower.damage(1, false),
+            BijuuBombPower.damage(0.15, true), BijuuBombPower.damage(0.4, true), BijuuBombPower.damage(0.8, true)};
+    private static final Map<UUID, Float> BOMB_LOSS = new HashMap<>();
+
+    static boolean withstandsBomb(ServerPlayer player, float damage) {
+        int stage = stage(player);
+        return stage > 0 && damage <= BOMB_LIMIT[stage];
+    }
+
+    /** The share of the maximum health a bomb of this strength costs: 90% for the strongest one its stage withstands. */
+    static float bombShare(int stage, float damage, double falloff) {
+        return (float) (0.9 * damage / BOMB_LIMIT[stage] * falloff);
+    }
+
+    static boolean takeBomb(ServerPlayer player, DamageSource source, float damage, double falloff) {
+        int stage = stage(player);
+        float loss = bombShare(stage, damage, falloff) * player.getMaxHealth();
+        BOMB_LOSS.put(player.getUUID(), loss);
+        PENETRATING_DAMAGE.add(player.getUUID());
+        try {
+            return player.hurt(source, loss);
+        } finally {
+            PENETRATING_DAMAGE.remove(player.getUUID());
+            BOMB_LOSS.remove(player.getUUID());
+            absorbDamage(player, MAX_ABSORPTION_PER_HIT[stage]);   // the shield still pays its chakra
+        }
+    }
+
+    /** Last word on a withstood bomb: no attacker's bonus on top. */
+    static void settleBomb(net.minecraftforge.event.entity.living.LivingDamageEvent event) {
+        Float loss = BOMB_LOSS.get(event.getEntity().getUUID());
+        if (loss != null) event.setAmount(Math.min(event.getAmount(), loss));
+    }
+
     public static void deactivate(ServerPlayer player, boolean showMessage) {
         AvatarCombatManager.clear(player.getUUID());
         WoodHumanDragonEntity.releasePlayer(player.getUUID());
@@ -175,12 +265,26 @@ public final class SusanooManager {
             entity.discard();
         }
         restoreFlight(player);
+        stride(player, 0);
 
         if (showMessage && entity != null) {
             player.displayClientMessage(ModText.text("message.susanoo.deactivated"), true);
             player.serverLevel().playSound(null, player.blockPosition(), SoundEvents.BEACON_DEACTIVATE,
                     SoundSource.PLAYERS, 0.9F, 0.65F);
         }
+    }
+
+    /** The two that stand on legs of their own step wider and higher than their owner (as the Bijuu forms do). */
+    private static void stride(ServerPlayer player, int stage) {
+        UUID id = UUID.fromString("6f1c2f0e-52b8-4a0b-9d55-7a5e5a4e0006");
+        var speed = player.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MOVEMENT_SPEED);
+        var step = player.getAttribute(net.minecraftforge.common.ForgeMod.STEP_HEIGHT_ADDITION.get());
+        speed.removeModifier(id);
+        step.removeModifier(id);
+        if (stage < 5) return;
+        var add = net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.ADDITION;
+        speed.addTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(id, "Susanoo stride", stage == 6 ? 0.25 : 0.1, add));
+        step.addTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(id, "Susanoo step", stage == 6 ? 4 : 1, add));
     }
 
     public static boolean isActive(ServerPlayer player) {
@@ -200,10 +304,21 @@ public final class SusanooManager {
         return MAINTENANCE_COST[Mth.clamp(stage, 1, MAX_STAGE)];
     }
 
+    /** For the tests: whoever's Susanoo, at once and unpaid. */
+    static SusanooEntity show(ServerPlayer player, String user, int stage) {
+        deactivate(player, false);
+        SusanooEntity entity = SusanooEntity.create(player.serverLevel(), player, stage);
+        entity.setVariant(user);
+        stride(player, stage);
+        player.serverLevel().addFreshEntity(entity);
+        ACTIVE.put(player.getUUID(), entity);
+        return entity;
+    }
+
     private static boolean advance(ServerPlayer player, int prepaidChakra) {
         SusanooEntity entity = activeEntity(player);
         int currentStage = entity == null ? 0 : entity.stage();
-        int unlockedStage = PlayerJutsuUnlockData.getUnlockedSusanooStage(player);
+        int unlockedStage = unlockedStage(player);
         if (currentStage >= MAX_STAGE) {
             player.displayClientMessage(ModText.text("message.susanoo.maximum_stage"), true);
             return true;
@@ -240,6 +355,7 @@ public final class SusanooManager {
             entity.setStage(nextStage);
         }
 
+        stride(player, nextStage);
         if (nextStage == MAX_STAGE) {
             grantStageSixFlight(player);
         }
@@ -254,6 +370,10 @@ public final class SusanooManager {
         return true;
     }
 
+    static float shielded(int stage, float hit) {
+        return Math.min(hit, Math.max(MAX_ABSORPTION_PER_HIT[stage], hit * SHARE[stage]));
+    }
+
     private static float absorbDamage(ServerPlayer player, float incomingDamage) {
         SusanooEntity entity = activeEntity(player);
         if (entity == null || incomingDamage <= 0.0F) {
@@ -261,7 +381,7 @@ public final class SusanooManager {
         }
 
         int stage = entity.stage();
-        float attemptedAbsorption = Math.min(incomingDamage, MAX_ABSORPTION_PER_HIT[stage]);
+        float attemptedAbsorption = shielded(stage, incomingDamage);
         float chakraPerDamage = CHAKRA_PER_DAMAGE[stage];
         int chakraNeeded = Math.max(1, Mth.ceil(attemptedAbsorption * chakraPerDamage));
         int drained = PlayerSkillData.drainChakra(player, chakraNeeded);

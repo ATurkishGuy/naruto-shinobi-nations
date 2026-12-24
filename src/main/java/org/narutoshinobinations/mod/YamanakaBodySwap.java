@@ -190,12 +190,12 @@ public final class YamanakaBodySwap {
         player.stopRiding();
         player.stopUsingItem();
         KamuiJutsuManager.deactivate(player, false);
-        OtsutsukiNinjutsuAbsorptionManager.clearPlayer(player);
         ChakraWalkManager.deactivate(player, false);
         WindReleaseManager.deactivate(player, false);
         SusanooManager.deactivate(player, false);
         WoodReleaseManager.clearPlayer(player);
         HyotonManager.clearPlayer(player);
+        ReleaseManager.clearPlayer(player);
         TsukuyomiManager.clearPlayer(player, true);
         ClanJutsuManager.clearTransientState(player);
         HeritageClanJutsuManager.clearPlayer(player);

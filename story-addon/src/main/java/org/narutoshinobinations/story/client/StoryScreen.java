@@ -350,7 +350,7 @@ public final class StoryScreen extends Screen {
             case "kage_mist" -> "mei.png";
             case "kage_cloud" -> "raikage.png";
             case "kage_stone" -> "onoki.png";
-            case "wit_leaf", "oldkage" -> "hiruzen.png";
+            case "oldkage" -> "hiruzen.png";
             case "wit_sand" -> "matsuri.png";
             case "wit_mist" -> "fuguki_suikazan.png";
             case "wit_cloud" -> "dodai.png";
@@ -359,9 +359,22 @@ public final class StoryScreen extends Screen {
             case "sayo" -> "miori_kamizuru.png";
             case "akari" -> "haruka_uzumori.png";
             case "toru" -> "renjiro_kagemori.png";
-            case "child", "pupil" -> "leaf_genin.png";
-            case "fujin", "robber", "bandit", "pirate", "raider", "saboteur", "shadow", "shadow2" -> "rogue_ninja_2.png";
-            case "guard" -> "cloud_jonin.png";
+            case "child", "pupil", "wit_leaf" -> "leaf_genin.png";
+            case "fujin", "robber", "bandit", "pirate", "raider", "saboteur", "shadow", "shadow2", "looter" -> "rogue_ninja_2.png";
+            case "guard", "hothead" -> "cloud_jonin.png";
+            case "nanami" -> "moegi_kazamatsuri.png";
+            case "emi" -> "meiha_suzukaze.png";
+            case "kenji" -> "genzan_iwagane.png";
+            case "shiro" -> "daigo_arashiba.png";
+            case "iwao" -> "ebizo.png";
+            case "yui" -> "hotaru.png";
+            case "tatsuo" -> "sazanami_hozuki.png";
+            case "renzo" -> "hozan_fuma.png";
+            case "cook_leaf" -> "chiriku.png";
+            case "cook_cloud" -> "urakaku.png";
+            case "deserter" -> "tetsuma_sarutobi.png";
+            case "kiyo" -> "ayame_kaguya.png";
+            case "tomoe" -> "natsuhi.png";
             case "rec_shizune" -> "leaf_jonin.png";
             default -> who.startsWith("guard_") ? who.substring(6) + "_jonin.png" : who.startsWith("rec_") ? who.substring(4) + ".png" : who.startsWith("ut@") ? who.split("@")[1] + ".png" : "anbu.png";
         };
@@ -388,8 +401,14 @@ public final class StoryScreen extends Screen {
     @Override
     public void onClose() {
         StoryMusic.cover("");
-        if (voice != null) Minecraft.getInstance().getSoundManager().stop(voice);
         super.onClose();
+    }
+
+    /** Also when the next scene's screen replaces this one (setScreen calls removed, not onClose): two voices never overlap. */
+    @Override
+    public void removed() {
+        if (voice != null) Minecraft.getInstance().getSoundManager().stop(voice);
+        super.removed();
     }
 
     @Override

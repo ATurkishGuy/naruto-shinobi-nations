@@ -120,7 +120,7 @@ ADD = {'sakura': {'anniv': [('Bugün tam bir hafta oldu, %name%. Nöbet çizelge
                      ('Yarın yine bakarım onlara. Şimdi otur da günün nasıl geçti, anlat.', "I'll look at them tomorrow. Sit down and tell me how your day went.")],
             'date1_ask': [('Gece olunca yanıma gel, %name%. Bir şogi tahtası buldum. İki kişilik planım var.', "Come see me after dark, %name%. I found a shogi board. I've got plans for two."),
                           ('Taşları ben dizerim. İlk hamle senin, kıymetini bil.', "I'll set up the pieces. First move's yours, so make it count.")],
-            'date1_done': [('O taşı oraya koyacağına emin misin? Al elini çekme hemen, iyi düşün.', 'You sure you want that piece there? Keep your hand on it a second and think it through.'),
+            'date1_done': [('O taşı oraya koyacağına emin misin? Elini hemen çekme, iyi düşün.', 'You sure you want that piece there? Keep your hand on it a second and think it through.'),
                            ('Hah, güzel hamle. Bir el daha oynarız. Bu gece seni erkenden göndermeye niyetim yok.',
                             "Hah, good move. We'll play another round. I'm in no hurry to send you home tonight.")],
             'date2_ask': [('Çöle benimle gelir misin, %name%? Kum tepelerinden birine çıkıp oturalım.', "Will you come out to the desert with me, %name%? Let's climb a dune and sit for a while."),

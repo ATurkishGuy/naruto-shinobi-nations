@@ -700,12 +700,12 @@ CARDS = {
     "capital": dict(
         title=("Merkezin Yeri", "The Seat of Government"),
         lines=[
-            ("narrator", "Yaprak hazır binalarını sunuyor. Taş, Beş Yol Kavşağı'nda tarafsız bir merkez kurulmasını istiyor.", "The Leaf offers its existing buildings. The Stone proposes a neutral centre at the Crossroads of Five Paths."),
+            ("narrator", "Yaprak hazır binalarını sunuyor. Taş, Beş Yol Kavşağı'nda tarafsız bir merkez kurulmasını istiyor.", "The Leaf offers its existing buildings. The Stone proposes a neutral centre at the Crossroads of the Five Roads."),
             ("you", "Başkent olacak yer, öteki yerleşimlerin sahibi olmayacak.", "The capital will not own the other settlements."),
         ],
         options=[
             dict(tr='"İlk başkent Yaprak olsun; mevcut binaları kullanalım."', en='"Make the Leaf the first capital and use its existing buildings."', trust={"leaf": 15, "stone": -5}),
-            dict(tr='"Beş Yol Kavşağı\'nda yeni bir merkez kuralım."', en='"Build a new centre at the Crossroads of Five Paths."', trust={"stone": 15, "leaf": -5}),
+            dict(tr='"Beş Yol Kavşağı\'nda yeni bir merkez kuralım."', en='"Build a new centre at the Crossroads of the Five Roads."', trust={"stone": 15, "leaf": -5}),
         ],
     ),
     "banner": dict(
@@ -734,7 +734,7 @@ CARDS = {
 
 SUMMIT = dict(
     begin=[
-        ("narrator", "Beş Yol Kavşağı. Rüzgâr, masanın üstündeki beş belgenin köşelerini kaldırıyor. Uzakta yavaş bir ezgi duyuluyor.", "The Crossroads of Five Paths. Wind lifts the corners of five documents on the table. A slow melody sounds in the distance."),
+        ("narrator", "Beş Yol Kavşağı. Rüzgâr, masanın üstündeki beş belgenin köşelerini kaldırıyor. Uzakta yavaş bir ezgi duyuluyor.", "The Crossroads of the Five Roads. Wind lifts the corners of five documents on the table. A slow melody sounds in the distance."),
         ("narrator", "Tsunade, Gaara ve Mei yerlerini alıyor. Raikage ile Ōnoki karşılarına oturuyor. Masanın başındaki sandalye sana ayrılmış.", "Tsunade, Gaara and Mei take their places. The Raikage and Ōnoki sit opposite them. The seat at the head is reserved for you."),
         ("narrator", "Görev kayıtları ve on iki karar önlerinde duruyor. Kimse adını sormuyor. Yaptığın işi biliyorlar.", "The task records and twelve decisions lie before them. No one asks your name. They know your work."),
         ("you", "Bugün imzalarsak, yarın anlaşamadığımızda da aynı masaya döneceğiz.", "If we sign today, we'll return to this table when we disagree tomorrow."),

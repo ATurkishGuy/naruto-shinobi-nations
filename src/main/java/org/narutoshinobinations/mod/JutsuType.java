@@ -647,11 +647,11 @@ public enum JutsuType {
     ),
     UCHIHA_IZANAGI(
             "uchiha_izanagi",
-            "Mangekyou: Izanagi",
+            "Uchiha: Izanagi",
             "Toggle a forbidden safeguard that consumes 100 Chakra each second and rewrites your next death.",
             0,
             null,
-            KekkeiGenkai.MANGEKYOU_SHARINGAN,
+            KekkeiGenkai.SHARINGAN,
             SkillType.DOJUTSU,
             800,
             true
@@ -719,42 +719,6 @@ public enum JutsuType {
             "Uzumaki: Adamantine Chain Prison",
             "Locks one target to the ground in visible chains for five minutes.",
             120
-    ),
-    OTSUTSUKI_CELESTIAL_SIGHT(
-            "otsutsuki_celestial_sight",
-            "Otsutsuki: Celestial Chakra Sight",
-            "Toggle cosmic combat sight that reveals entities, seals, and jutsu traces.",
-            20
-    ),
-    OTSUTSUKI_BLACK_RECEIVERS(
-            "otsutsuki_black_receivers",
-            "Otsutsuki: Black Receivers",
-            "Launches three black receivers that bind and suppress chakra.",
-            45
-    ),
-    OTSUTSUKI_SPACE_RIFT(
-            "otsutsuki_space_rift",
-            "Otsutsuki: Space Rift",
-            "Teleports to a safe point or leaves a brief allied portal while crouching.",
-            55
-    ),
-    OTSUTSUKI_GRAVITY_PALM(
-            "otsutsuki_gravity_palm",
-            "Otsutsuki: Gravity Palm",
-            "Repels enemies, or pulls them inward while crouching.",
-            60
-    ),
-    OTSUTSUKI_CHAKRA_ABSORPTION(
-            "otsutsuki_chakra_absorption",
-            "Otsutsuki: Chakra Absorption",
-            "Raises a short shield that absorbs energy-based jutsu.",
-            35
-    ),
-    OTSUTSUKI_CELESTIAL_JUDGEMENT(
-            "otsutsuki_celestial_judgement",
-            "Otsutsuki: Celestial Judgement",
-            "Creates a cosmic domain of lifting force and descending energy beams.",
-            130
     ),
     MEDICAL_DELICATE_EXTRACTION(
             "medical_delicate_extraction", "Medical Jutsu: Delicate Illness Extraction",
@@ -1443,7 +1407,145 @@ public enum JutsuType {
             2600, null, KekkeiGenkai.HYOTON, SkillType.NINJUTSU, 600, true),
     HYOTON_ENDLESS_WINTER("hyoton_endless_winter", "Ice Release: Endless Winter",
             "Turns a 512-block wide area into a snowy land of ice spikes; enemies inside lose 60% of their speed and jump and take cold damage.",
-            14720, null, KekkeiGenkai.HYOTON, SkillType.NINJUTSU, 1100, true);
+            14720, null, KekkeiGenkai.HYOTON, SkillType.NINJUTSU, 1100, true),
+    YOTON_MELTING_APPARITION("yoton_melting_apparition", "Lava Release: Melting Apparition",
+            "Spits a falling fan of molten lava; it burns whoever it hits and leaves burning pools that slow and scorch.",
+            180, null, KekkeiGenkai.YOTON, SkillType.NINJUTSU, 50, true),
+    YOTON_QUICKLIME("yoton_quicklime", "Lava Release: Quicklime Congealing",
+            "A stream of quicklime sets around whoever it hits and holds them in place for six seconds.",
+            320, null, KekkeiGenkai.YOTON, SkillType.NINJUTSU, 200, true),
+    YOTON_SCORCHING_ROCKS("yoton_scorching_rocks", "Lava Release: Scorching Stream Rock",
+            "A volley of ten molten boulders that burst where they land.",
+            700, null, KekkeiGenkai.YOTON, SkillType.NINJUTSU, 450, true),
+    YOTON_RASENSHURIKEN("yoton_rasenshuriken", "Lava Release: Lava Rasenshuriken",
+            "A spinning shuriken of wind and lava that cuts through everyone in its way and ends in a huge eruption.",
+            2600, null, KekkeiGenkai.YOTON, SkillType.NINJUTSU, 900, true),
+    FUTTON_CORROSIVE_MIST("futton_corrosive_mist", "Boil Release: Skilled Mist",
+            "A cloud of acid mist ahead of you: it eats armour, blinds, slows and burns for nine seconds.",
+            260, null, KekkeiGenkai.FUTTON, SkillType.NINJUTSU, 100, true),
+    FUTTON_STEAM_ARMOR("futton_steam_armor", "Boil Release: Steam Armour",
+            "For 30 seconds steam drives your body: speed, strength and a high jump; whoever comes close or strikes you is scalded.",
+            600, null, KekkeiGenkai.FUTTON, SkillType.NINJUTSU, 350, true),
+    FUTTON_GEYSERS("futton_geysers", "Boil Release: Boiling Geysers",
+            "The ground boils and geysers burst out under every enemy around the spot you look at.",
+            1100, null, KekkeiGenkai.FUTTON, SkillType.NINJUTSU, 700, true),
+    RANTON_LASER_CIRCUS("ranton_laser_circus", "Storm Release: Laser Circus",
+            "Fourteen beams of light bend through the air after your enemies.",
+            300, null, KekkeiGenkai.RANTON, SkillType.NINJUTSU, 100, true),
+    RANTON_THUNDER_CLOUD("ranton_thunder_cloud", "Storm Release: Thunder Cloud Inner Wave",
+            "A storm cloud gathers over the spot you look at and strikes whoever is under it.",
+            900, null, KekkeiGenkai.RANTON, SkillType.NINJUTSU, 450, true),
+    RANTON_BLACK_PANTHER("ranton_black_panther", "Storm Release: Black Panther",
+            "A panther of black lightning runs your target down and bursts on it.",
+            1400, null, KekkeiGenkai.RANTON, SkillType.NINJUTSU, 800, true),
+    BAKUTON_LANDMINE_FIST("bakuton_landmine_fist", "Explosion Release: Landmine Fist",
+            "One stride and a fist that explodes on whoever it meets.",
+            200, null, KekkeiGenkai.BAKUTON, SkillType.NINJUTSU, 75, true),
+    BAKUTON_GROUND_BLAST("bakuton_ground_blast", "Explosion Release: Ground Blast",
+            "Explosions race away from you along the ground.",
+            550, null, KekkeiGenkai.BAKUTON, SkillType.NINJUTSU, 350, true),
+    BAKUTON_EXPLOSION_WAVE("bakuton_explosion_wave", "Explosion Release: Explosion Wave",
+            "Three rings of explosions spread out from where you stand.",
+            1500, null, KekkeiGenkai.BAKUTON, SkillType.NINJUTSU, 750, true),
+    SHAKUTON_SCORCH_ORBS("shakuton_scorch_orbs", "Scorch Release: Scorch Orbs",
+            "For 30 seconds three small suns circle you and fly at whoever comes near, drying them out.",
+            450, null, KekkeiGenkai.SHAKUTON, SkillType.NINJUTSU, 150, true),
+    SHAKUTON_STEAMING_MURDER("shakuton_steaming_murder", "Scorch Release: Extremely Steaming Murder",
+            "Four orbs close in on the target you look at and boil the water out of the body.",
+            750, null, KekkeiGenkai.SHAKUTON, SkillType.NINJUTSU, 450, true),
+    SHAKUTON_SCORCHING_SUN("shakuton_scorching_sun", "Scorch Release: Scorching Sun",
+            "Raise a great sun and throw it; it withers whoever it passes and bursts over a wide area.",
+            2600, null, KekkeiGenkai.SHAKUTON, SkillType.NINJUTSU, 900, true),
+    JITON_IRON_DRIZZLE("jiton_iron_drizzle", "Magnet Release: Iron Sand Drizzle",
+            "Forty needles of iron sand rain on the spot you look at.",
+            280, null, KekkeiGenkai.JITON, SkillType.NINJUTSU, 100, true),
+    JITON_SAND_SHIELD("jiton_sand_shield", "Magnet Release: Shield of Sand",
+            "For 30 seconds the sand meets every attack by itself, until it has taken 150 damage.",
+            600, null, KekkeiGenkai.JITON, SkillType.NINJUTSU, 300, true),
+    JITON_SAND_COFFIN("jiton_sand_coffin", "Magnet Release: Sand Binding Coffin",
+            "The sand closes on the target you look at, holds it and crushes it.",
+            850, null, KekkeiGenkai.JITON, SkillType.NINJUTSU, 500, true),
+    JITON_IRON_WORLD("jiton_iron_world", "Magnet Release: Iron Sand: World Method",
+            "A ball of iron sand rises over the spot and bursts into spikes that run everything below through.",
+            2600, null, KekkeiGenkai.JITON, SkillType.NINJUTSU, 950, true),
+    SHOTON_HEXAGONAL_SHURIKEN("shoton_hexagonal_shuriken", "Crystal Release: Hexagonal Shuriken",
+            "Twelve spinning crystal shuriken that shatter where they hit.",
+            220, null, KekkeiGenkai.SHOTON, SkillType.NINJUTSU, 75, true),
+    SHOTON_CRYSTAL_PRISON("shoton_crystal_prison", "Crystal Release: Crystal Prison",
+            "The target you look at is locked in crystal for five seconds; then it shatters.",
+            650, null, KekkeiGenkai.SHOTON, SkillType.NINJUTSU, 350, true),
+    SHOTON_CRYSTAL_FIELD("shoton_crystal_field", "Crystal Release: Crystal Field",
+            "Crystal thorns grow out of the ground all around you and impale whoever stands there.",
+            1000, null, KekkeiGenkai.SHOTON, SkillType.NINJUTSU, 600, true),
+    SHOTON_CRYSTAL_DRAGON("shoton_crystal_dragon", "Crystal Release: Tearing Crystal Dragon",
+            "A dragon of crystal rises and falls on your target.",
+            2000, null, KekkeiGenkai.SHOTON, SkillType.NINJUTSU, 850, true),
+    JINTON_DETACHMENT_CUBE("jinton_detachment_cube", "Dust Release: Detachment of the Primitive World",
+            "A cube closes on your target; whoever is inside when it bursts becomes dust. A boss takes a very heavy hit instead.",
+            2500, null, KekkeiGenkai.JINTON, SkillType.NINJUTSU, 800, true),
+    JINTON_DETACHMENT_BEAM("jinton_detachment_beam", "Dust Release: Detachment: Cylinder",
+            "The same dust as a beam sixty blocks long.",
+            4000, null, KekkeiGenkai.JINTON, SkillType.NINJUTSU, 1200, true),
+    JINTON_GREAT_CUBE("jinton_great_cube", "Dust Release: Detachment: Great Cube",
+            "A cube 26 blocks wide erases whoever and whatever is in it.",
+            8000, null, KekkeiGenkai.JINTON, SkillType.NINJUTSU, 2000, true),
+    SWIFT_SHADOWLESS_FLIGHT("swift_shadowless_flight", "Swift Release: Shadowless Flight",
+            "Too fast for a shadow: cuts through up to eight enemies around the one you look at and ends behind the last.",
+            350, null, KekkeiGenkai.SWIFT, SkillType.NINJUTSU, 150, true),
+    SWIFT_SONIC_STEP("swift_sonic_step", "Swift Release: Sonic Step",
+            "A step of up to 26 blocks; the thunderclap you leave behind tears up everyone along the way.",
+            600, null, KekkeiGenkai.SWIFT, SkillType.NINJUTSU, 400, true),
+    SWIFT_HUNDRED_AFTERIMAGES("swift_hundred_afterimages", "Swift Release: Hundred Afterimages",
+            "For 20 seconds the next eight attacks hit only an afterimage, and you stand behind the attacker.",
+            1500, null, KekkeiGenkai.SWIFT, SkillType.NINJUTSU, 800, true),
+    KOTON_PLASMA_LANCES("koton_plasma_lances", "Plasma Release: Plasma Lances",
+            "Six lances of plasma go through everyone in line and burst where they stop.",
+            350, null, KekkeiGenkai.KOTON, SkillType.NINJUTSU, 150, true),
+    KOTON_CLOSING_HALO("koton_closing_halo", "Plasma Release: Closing Halo",
+            "A ring of plasma closes around the spot you look at: whoever touches it is burned and thrown back inside.",
+            900, null, KekkeiGenkai.KOTON, SkillType.NINJUTSU, 450, true),
+    KOTON_SKY_PILLAR("koton_sky_pillar", "Plasma Release: Pillar of the Sky",
+            "For six seconds a pillar of plasma falls from the sky and follows where you look.",
+            2600, null, KekkeiGenkai.KOTON, SkillType.NINJUTSU, 900, true),
+    UCHIHA_KOTOAMATSUKAMI("uchiha_kotoamatsukami", "Mangekyou: Kotoamatsukami",
+            "For a minute the one you look at fights for you without ever knowing it.",
+            4000, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.GENJUTSU, 900, true),
+    UCHIHA_HINOKAGUTSUCHI("uchiha_hinokagutsuchi", "Mangekyou: Hinokagutsuchi",
+            "A crescent of black flame flies through everyone in its way and leaves Amaterasu burning behind it.",
+            1200, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 700, true),
+    UCHIHA_KAGUTSUCHI("uchiha_kagutsuchi", "Mangekyou: Kagutsuchi",
+            "Seven spears of shaped black flame; whoever they hit burns with Amaterasu.",
+            800, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 700, true),
+    UCHIHA_YASAKA_MAGATAMA("uchiha_yasaka_magatama", "Mangekyou: Yasaka Magatama",
+            "A rain of great chakra magatama falls where you look.",
+            1200, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 700, true),
+    UCHIHA_MARKED_WEAPONS("uchiha_marked_weapons", "Mangekyou: Marked Weapons",
+            "Ten blades bearing your mark fly by your will, through the target and back again.",
+            500, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 600, true),
+    UCHIHA_GRAVITY_ORBS("uchiha_gravity_orbs", "Mangekyou: Gravity Orbs",
+            "Three spheres pull everyone near them in, crush them and burst.",
+            900, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 700, true),
+    UCHIHA_BROTHERS_BOND("uchiha_brothers_bond", "Mangekyou: Brother's Bond",
+            "For a minute you take the deadly blow of an ally near you upon yourself.",
+            600, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 600, true),
+    UCHIHA_SUPPRESSION("uchiha_suppression", "Mangekyou: Suppression",
+            "Enemies around you kneel for eight seconds: no step, no blow, no jutsu.",
+            1000, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.GENJUTSU, 700, true),
+    UCHIHA_IZANAMI("uchiha_izanami", "Mangekyou: Izanami",
+            "The one you look at lives the same five seconds again and again; only the wounds stay.",
+            1500, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.GENJUTSU, 800, true),
+    UCHIHA_FORESIGHT("uchiha_foresight", "Mangekyou: Foresight",
+            "For six seconds you see every attack coming and dodge it.",
+            1000, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 700, true),
+    UCHIHA_EYE_LIGHTNING("uchiha_eye_lightning", "Mangekyou: Eye Lightning",
+            "Twelve quick bolts strike where you look; each explodes and does eight times the damage of common lightning.",
+            1800, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 800, true),
+    UCHIHA_BLOOD_WRATH("uchiha_blood_wrath", "Mangekyou: Blood Wrath",
+            "For 30 seconds the less health you have the harder you hit, up to three times, and a quarter of the damage you deal heals you.",
+            800, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 700, true),
+    UCHIHA_QUELL("uchiha_quell", "Mangekyou: Quelling Eye",
+            "Puts out every running jutsu of everyone else around you.",
+            2000, null, KekkeiGenkai.MANGEKYOU_SHARINGAN, SkillType.DOJUTSU, 800, true);
 
     private final String key;
     private final String displayName;
@@ -1548,8 +1650,7 @@ public enum JutsuType {
                 || this == HYUGA_BYAKUGAN_3
                 || this == UCHIHA_SHARINGAN
                 || this == UCHIHA_SHARINGAN_2_TOMOE
-                || this == UCHIHA_SHARINGAN_3_TOMOE
-                || this == OTSUTSUKI_CELESTIAL_SIGHT;
+                || this == UCHIHA_SHARINGAN_3_TOMOE;
     }
 
     public boolean isKageBunshin() {
@@ -1764,6 +1865,16 @@ public enum JutsuType {
         }
 
         JutsuCooldownManager.start(player, this);
+
+        if (requiredKekkeiGenkai != null && requiredKekkeiGenkai.isRelease()) {
+            if (!ReleaseManager.cast(player, this)) {
+                PlayerSkillData.restoreChakra(player, chakraCost);
+                return false;
+            }
+            player.displayClientMessage(ModText.text("message.jutsu_used", displayComponent()), true);
+            ClanJutsuManager.recordObservedJutsu(player, this);
+            return true;
+        }
 
         switch (this) {
             case HYOTON_ICE_SENBON, HYOTON_ICE_SPEARS,
@@ -2399,6 +2510,20 @@ public enum JutsuType {
         serverLevel.sendParticles(ParticleTypes.CLOUD, player.getX() + direction.x, player.getEyeY(), player.getZ() + direction.z, 24, 0.25D, 0.12D, 0.25D, 0.08D);
         serverLevel.playSound(null, player.blockPosition(), SoundEvents.PLAYER_ATTACK_SWEEP, SoundSource.PLAYERS, 1.1F, 1.55F);
         player.displayClientMessage(ModText.text("message.jutsu_used", displayComponent()), true);
+    }
+
+    /** The jutsu itself for another line's art (OtsutsukiTechniques), which has its own price and requirements. */
+    boolean reuse(ServerPlayer player) {
+        switch (this) {
+            case CHIDORI -> SignatureJutsuManager.startChidori(player);
+            case RASENGAN -> SignatureJutsuManager.startRasengan(player);
+            case HEALING_MIST -> castHealingMist(player);
+            case TORNADO_FIELD -> castTornadoField(player);
+            case RINNEGAN_SHINRA_TENSEI_2 -> castShinraTensei(player, 2);
+            default -> { return false; }
+        }
+        ClanJutsuManager.playJutsuSound(player, this);
+        return true;
     }
 
     private void castTornadoField(ServerPlayer player) {

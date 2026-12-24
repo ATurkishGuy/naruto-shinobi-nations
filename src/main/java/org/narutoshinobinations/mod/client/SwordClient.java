@@ -34,7 +34,6 @@ import org.narutoshinobinations.mod.LegendaryMistSwordItem;
 import org.narutoshinobinations.mod.LegendaryMistSwordItem.Style;
 import org.narutoshinobinations.mod.LegendaryMistSwordItem.Sword;
 import org.narutoshinobinations.mod.NarutoShinobiNationsMod;
-import org.joml.Matrix3f;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
 
@@ -191,9 +190,8 @@ public final class SwordClient {
     }
 
     private static void set(ModelPart part, Quaternionf rotation, Vector3f pivot) {
-        // back to the part's own angles (it turns z, then y, then x); JOML 1.10.5's getEulerAnglesZYX does not round-trip
-        Matrix3f m = new Matrix3f().set(rotation);
-        part.setRotation((float) Math.atan2(m.m12, m.m22), (float) Math.asin(Mth.clamp(-m.m02, -1, 1)), (float) Math.atan2(m.m01, m.m00));
+        Vector3f angles = ShinobiJumpPose.eulerZYX(rotation, new Vector3f());   // back to the part's own angles
+        part.setRotation(angles.x, angles.y, angles.z);
         part.setPos(pivot.x, pivot.y, pivot.z);
     }
 

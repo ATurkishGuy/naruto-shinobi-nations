@@ -54,6 +54,11 @@ public final class JumpKnees {
         set(armor.leftArm, 0);
     }
 
+    /** The bend set on a part this frame (a knee: positive folds back; an arm: minus the elbow fold). */
+    static float bend(ModelPart part) {
+        return BENDS.getOrDefault(part, 0F);
+    }
+
     private static void elbow(ModelPart part, float bend) {
         HINGES.put(part, ELBOW);
         set(part, -bend);

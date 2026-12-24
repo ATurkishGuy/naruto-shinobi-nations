@@ -36,11 +36,20 @@ public class ModCreativeTabs {
                         output.accept(ModItems.RINNEGAN_SCROLL.get());
                         output.accept(ModItems.MOKUTON_SCROLL.get());
                         output.accept(ModItems.HYOTON_SCROLL.get());
+                        ModItems.RELEASE_SCROLLS.values().forEach(item -> output.accept(item.get()));
                         output.accept(ModItems.KURAMA_CLAN_SCROLL.get());
                         output.accept(ModItems.HYUGA_CLAN_SCROLL.get());
                         output.accept(ModItems.UCHIHA_CLAN_SCROLL.get());
                         output.accept(ModItems.UZUMAKI_CLAN_SCROLL.get());
                         output.accept(ModItems.OTSUTSUKI_CLAN_SCROLL.get());
+                        // cheapest first, as OtsutsukiArts lists them
+                        output.accept(ModItems.KAGUYA_HAIR_BIND.get());
+                        output.accept(ModItems.KAGUYA_ASH_BONES.get());
+                        output.accept(ModItems.KINSHIKI_FORM.get());
+                        output.accept(ModItems.OTSUTSUKI_PORTAL.get());
+                        output.accept(ModItems.KAGUYA_FORM.get());
+                        output.accept(ModItems.KAGUYA_DIMENSION_SEAL.get());
+                        ModItems.OTSUTSUKI.values().forEach(item -> output.accept(item.get()));
                         output.accept(ModItems.PALESTINE_CLAN_SCROLL.get());
                         output.accept(ModItems.CHINA_CLAN_SCROLL.get());
                         output.accept(ModItems.TURK_CLAN_SCROLL.get());
@@ -63,6 +72,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.HYOTON_BLACK_EAGLE_WINGS_JUTSU.get());
                         output.accept(ModItems.HYOTON_DEMONIC_ICE_MIRRORS_JUTSU.get());
                         output.accept(ModItems.HYOTON_ENDLESS_WINTER_JUTSU.get());
+                        ModItems.RELEASE_JUTSUS.values().forEach(item -> output.accept(item.get()));
                         output.accept(ModItems.WOOD_WORLD_OF_TREES_WALL_JUTSU.get());
                         output.accept(ModItems.WOOD_NATIVITY_WORLD_TREES_JUTSU.get());
                         output.accept(ModItems.WOOD_TREE_BIND_JUTSU.get());
@@ -129,6 +139,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.FLYING_RAIJIN_KUNAI.get());
                         output.accept(ModItems.MISTWOOD_LONGBOW.get());
                         output.accept(ModItems.SAMEHADA.get());
+                        output.accept(ModItems.KINSHIKI_AXE.get());   // the Otsutsuki arts are in the jutsu tab (user, 19 Dec 2026)
                         output.accept(ModItems.KUBIKIRIBOCHO.get());
                         output.accept(ModItems.KIBA_BLADES.get());
                         output.accept(ModItems.HIRAMEKAREI.get());

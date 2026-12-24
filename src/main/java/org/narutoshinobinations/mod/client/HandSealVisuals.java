@@ -102,6 +102,7 @@ public final class HandSealVisuals {
 
     private static boolean runEligible(AbstractClientPlayer player) {
         if (!humanoid(player) || !ClientHandSealData.narutoRun(player.getUUID())
+                || org.narutoshinobinations.mod.KinshikiForm.kaguya(player)   // Kaguya runs upright, arms in her sleeves (user, 19 Dec)
                 || player.isSpectator() || player.isSwimming() || player.isInWaterOrBubble()
                 || player.isFallFlying() || player.isPassenger() || player.isSleeping()
                 || player.swinging || player.isUsingItem() || player.isBlocking()) return false;

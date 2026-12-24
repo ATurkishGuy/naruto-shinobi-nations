@@ -12,13 +12,21 @@ import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.resources.ResourceLocation;
 import org.joml.Matrix3f;
 import org.joml.Matrix4f;
+import net.minecraft.util.Mth;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.phys.Vec3;
 import org.narutoshinobinations.mod.BijuuBombEntity;
+import org.narutoshinobinations.mod.BijuuEntity;
+import org.narutoshinobinations.mod.BijuuManager;
+import org.narutoshinobinations.mod.BijuuType;
 import org.narutoshinobinations.mod.NarutoShinobiNationsMod;
 
 /** Full-bright 3D sphere used for the anime-style growing Bijuu Bomb core. */
 public final class BijuuBombRenderer extends EntityRenderer<BijuuBombEntity> {
     private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath(
             NarutoShinobiNationsMod.MOD_ID, "textures/entity/bijuu/bijuu_bomb_core.png");
+
+    private static final ResourceLocation WHITE = ResourceLocation.fromNamespaceAndPath("minecraft", "textures/misc/white.png");
 
     public BijuuBombRenderer(EntityRendererProvider.Context context) {
         super(context);
@@ -28,15 +36,54 @@ public final class BijuuBombRenderer extends EntityRenderer<BijuuBombEntity> {
     @Override public void render(BijuuBombEntity entity, float yaw, float partialTick, PoseStack pose,
                                  MultiBufferSource buffer, int light) {
         pose.pushPose();
+        if (entity.isCharging()) atTheJaws(entity, partialTick, pose);
         float pulse = 1.0F + (float) Math.sin((entity.tickCount + partialTick) * 0.36F) * 0.045F;
         float radius = entity.visualRadius() * pulse;
         pose.scale(radius, radius, radius);
         pose.mulPose(Axis.YP.rotationDegrees((entity.tickCount + partialTick) * 4.0F));
         pose.mulPose(Axis.XP.rotationDegrees(-8.0F));
-        VertexConsumer consumer = buffer.getBuffer(RenderType.entityTranslucentEmissive(TEXTURE));
+        VertexConsumer consumer = buffer.getBuffer(RenderType.entityTranslucent(TEXTURE));   // writes depth, or the clouds behind are drawn across it
         sphere(consumer, pose.last(), 14, 22, 255, 255, 255, 246);
         pose.popPose();
+        if (entity.isCharging()) {   // red and blue beads of chakra spiral in and are swallowed by the ball
+            pose.pushPose();
+            atTheJaws(entity, partialTick, pose);
+            VertexConsumer beads = buffer.getBuffer(RenderType.entityTranslucentEmissive(WHITE));
+            float time = entity.tickCount + partialTick;
+            for (int i = 0; i < 26; i++) {
+                float life = ((time * 0.045F + i * 0.6180F) % 1.0F), far = radius + (1.0F - life) * (2.2F + radius * 1.6F);
+                double turn = i * 2.4D + life * 3.2D, up = Math.asin(((i * 0.7548D) % 1.0D) * 2.0D - 1.0D);
+                float bead = (0.10F + radius * 0.055F) * Math.min(1.0F, life * 5.0F);
+                pose.pushPose();
+                pose.translate(Math.cos(turn) * Math.cos(up) * far, Math.sin(up) * far, Math.sin(turn) * Math.cos(up) * far);
+                pose.scale(bead, bead, bead);
+                boolean red = (i & 1) == 0;
+                sphere(beads, pose.last(), 5, 7, red ? 255 : 40, red ? 40 : 90, red ? 50 : 255, 235);
+                pose.popPose();
+            }
+            pose.popPose();
+        }
         super.render(entity, yaw, partialTick, pose, buffer, light);
+    }
+
+    /** The server's place is late and knows no drawn body: hang it at the jaws as this frame shows them. */
+    private static void atTheJaws(BijuuBombEntity ball, float partial, PoseStack pose) {
+        BijuuType type;
+        int stage;
+        float yaw;
+        var holder = ball.holder();
+        if (holder instanceof BijuuEntity beast) {
+            type = beast.bijuuType();
+            stage = beast.usesPartialForm() ? 3 : 4;
+            yaw = Mth.rotLerp(partial, beast.yBodyRotO, beast.yBodyRot);
+        } else if (holder instanceof Player player && ClientBijuuData.get(player.getId()) != null && ClientBijuuData.get(player.getId()).type() != null) {
+            type = ClientBijuuData.get(player.getId()).type();
+            stage = ball.formStage();
+            yaw = stage >= 4 ? Mth.rotLerp(partial, player.yRotO, player.getYRot()) : Mth.rotLerp(partial, player.yBodyRotO, player.yBodyRot);
+        } else return;
+        Vec3 ahead = Vec3.directionFromRotation(0, yaw);
+        Vec3 way = BijuuManager.beforeMouth(BijuuManager.mouth(type, stage, holder.getPosition(partial), ahead), stage, ahead, ball.visualRadius()).subtract(ball.getPosition(partial));
+        pose.translate(way.x, way.y, way.z);
     }
 
     /** Unit sphere; the vertex colour tints the texture (Chibaku reuses it nearly black). */

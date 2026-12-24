@@ -14,8 +14,8 @@ import software.bernie.geckolib.renderer.layer.BlockAndItemGeoLayer;
 /** GeckoLib NPC renderer: the shared shinobi model, the held weapon on the right hand, technique transforms. */
 public class NarutoNpcRenderer extends GeoEntityRenderer<NarutoNpcEntity> {
     private static final net.minecraft.resources.ResourceLocation ITACHI_EYES = asset("textures/entity/eyes/mangekyou_itachi_tsukuyomi.png");
-    private static final net.minecraft.resources.ResourceLocation ITACHI_RIB_TEXTURE = asset("textures/entity/avatars/susanoo_1_itachi.png");
-    private static final net.minecraft.resources.ResourceLocation ITACHI_RIB_MODEL = asset("geo/avatars/susanoo_1.geo.json");
+    private static final net.minecraft.resources.ResourceLocation ITACHI_RIB_TEXTURE = asset("textures/entity/avatars/itachi_ribs.png");
+    private static final net.minecraft.resources.ResourceLocation ITACHI_RIB_MODEL = asset("geo/avatars/itachi_ribs.geo.json");
     private static software.bernie.geckolib.cache.object.BakedGeoModel cachedRibModel;
     private static java.util.List<RibQuad> ribMesh = java.util.List.of();
     private static final org.joml.Vector3f ribMin = new org.joml.Vector3f();

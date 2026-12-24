@@ -220,7 +220,7 @@ public final class SlugPath {
     /** Step 2: an empty hand on someone hurt (not a hostile) gives them natural energy as healing; three of them. */
     static boolean healTouch(ServerPlayer player, LivingEntity wounded) {
         if (SageTraining.bond(player) < 3) {
-            player.displayClientMessage(ModText.text("message.sage.train.need_bond", 3).withStyle(ChatFormatting.GRAY), true);
+            player.displayClientMessage(ModText.text("message.sage.train.need_bond", 3, SageTraining.bond(player)).withStyle(ChatFormatting.GRAY), true);
             return true;
         }
         if (wounded.getHealth() >= wounded.getMaxHealth() || wounded instanceof net.minecraft.world.entity.monster.Enemy) {

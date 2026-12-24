@@ -2,7 +2,7 @@
 TEXT = {
     'meet': [
         ('Ş-şey... Merhaba. Adımlarınız çok sessizdi, neredeyse fark edemiyordum.', "U-um... Hello. Your footsteps were so quiet, I almost didn't notice you."),
-        ("Ben Konoha'dan Hinata Hyuga. Buralarda pek yabancı görmeyiz.", "I'm Hinata Hyuga of the Leaf. We don't see many strangers around here."),
+        ("Ben Hinata Hyuga. Köyde herkes kolunuzdaki mühürden söz ediyor.", "I'm Hinata Hyuga. Everyone in the village is talking about the seal on your arm."),
         ('Yüzünüzde eski savaşların yorgunluğu var... Umarım iyisinizdir.', "You carry the weariness of old battles... I hope you're doing alright."),
     ],
     'meet_c_warm': ('İyiyim, sorduğun için teşekkürler. Adım %name%.', "I'm alright, thanks for asking. I'm %name%."),
@@ -73,13 +73,13 @@ TEXT = {
         ('Beni bağışladığını sanma. Bir sonraki karşılaşmamızda sana acımayacağım.', "Don't think you've spared me. Next time we meet, I won't hold back."),
         ('Hinata arkasına bile bakmadan sisin içine karışıp gözden kayboluyor.', 'Without glancing back once, Hinata steps into the mist and vanishes from sight.'),
     ],
-    'gift_love': ('İnanmıyorum, en sevdiğim bu! Ş-şey, kokusu bile içimi mutlu etmeye yetti!', "I can't believe it—this is my favorite! U-um, even the scent is enough to make me happy!"),
+    'gift_love': ('İnanmıyorum, en sevdiğim bu! Ş-şey, kokusu bile içimi ısıttı!', "I can't believe it—this is my favorite! U-um, even the scent is enough to make me happy!"),
     'gift_like': ('Benim için mi getirdin? Çok naziksin, gerçekten çok beğendim.', "Did you bring this for me? You're so kind—I really like it."),
     'gift_neutral': ('Teşekkür ederim, düşünmen bile benim için çok değerli.', 'Thank you. Even just the thought means a great deal to me.'),
     'gift_dislike': ('Ş-şey... Bunu kabul edemem, sanırım yanlışlıkla çantana karışmış.', "U-um... I can't take this. I think it must have slipped into your bag by mistake."),
     'gift_bouquet': ('Sekiz farklı çiçek... Hepsi bir arada ne kadar zarif duruyor! Bunu ömrümce saklarım.', "Eight different flowers... They look so graceful together! I'll treasure this forever."),
     'gift_wait': ('Bugün zaten hediye verdin, %name%. Daha fazlası beni mahcup eder.', 'You already gave me a gift today, %name%. Any more would embarrass me.'),
-    'follow': ('Tabii, seninle gelirim. Arkanda gözün kalmasın, %name%.', "Of course, I'll come with you. You won't have to watch your back alone, %name%."),
+    'follow': ('Tabii, seninle gelirim. Arkan bana emanet, %name%.', "Of course, I'll come with you. You won't have to watch your back alone, %name%."),
     'stay': ('Tamam, burada beklerim. Lütfen kendine dikkat et.', "Alright, I'll wait right here. Please be careful."),
     'hurt': ('Aah! %name%, dur—neden bana saldırıyorsun?!', 'Ah! %name%, stop—why are you attacking me?!'),
     'q1_ask': [

@@ -1,5 +1,6 @@
 package org.narutoshinobinations.mod;
 
+import java.util.Arrays;
 import java.util.EnumMap;
 import java.util.HashSet;
 import java.util.List;
@@ -109,30 +110,9 @@ public class PlayerJutsuUnlockData {
             JutsuType.RINNEGAN_UNIVERSAL_SHINRA_TENSEI,
             JutsuType.RINNEGAN_UNIVERSAL_CHIBAKU_TENSEI
     );
-    public static final List<JutsuType> OBITO_MANGEKYOU_JUTSUS = List.of(
-            JutsuType.UCHIHA_KAMUI_TOUCH,
-            JutsuType.UCHIHA_KAMUI_INTANGIBILITY,
-            JutsuType.UCHIHA_KAMUI_LONG_RANGE
-    );
-    public static final List<JutsuType> SASUKE_MANGEKYOU_JUTSUS = List.of(
-            JutsuType.UCHIHA_AMATERASU_GROUND,
-            JutsuType.UCHIHA_AMATERASU_TARGET
-    );
-    public static final List<JutsuType> MADARA_MANGEKYOU_JUTSUS = List.of(
-            JutsuType.UCHIHA_IZANAGI
-    );
-    public static final List<JutsuType> ITACHI_MANGEKYOU_JUTSUS = List.of(
-            JutsuType.UCHIHA_TSUKUYOMI
-    );
-    public static final List<JutsuType> MANGEKYOU_JUTSUS = List.of(
-            JutsuType.UCHIHA_AMATERASU_GROUND,
-            JutsuType.UCHIHA_AMATERASU_TARGET,
-            JutsuType.UCHIHA_KAMUI_TOUCH,
-            JutsuType.UCHIHA_KAMUI_INTANGIBILITY,
-            JutsuType.UCHIHA_KAMUI_LONG_RANGE,
-            JutsuType.UCHIHA_IZANAGI,
-            JutsuType.UCHIHA_TSUKUYOMI
-    );
+    /** Every eye's jutsu (which eye has which: MangekyouType). */
+    public static final List<JutsuType> MANGEKYOU_JUTSUS = Arrays.stream(MangekyouType.values())
+            .flatMap(type -> type.mangekyouJutsus().stream()).distinct().toList();
     public static final List<String> SUSANOO_STAGE_KEYS = List.of(
             "susanoo_stage_1",
             "susanoo_stage_2",
@@ -168,7 +148,8 @@ public class PlayerJutsuUnlockData {
             JutsuType.UCHIHA_SHURIKEN_PREDICTION,
             JutsuType.UCHIHA_EYE_CONTACT_GENJUTSU,
             JutsuType.UCHIHA_GREAT_FIREBALL,
-            JutsuType.UCHIHA_COPY_JUTSU
+            JutsuType.UCHIHA_COPY_JUTSU,
+            JutsuType.UCHIHA_IZANAGI
     );
     public static final List<JutsuType> UZUMAKI_CLAN_JUTSUS = List.of(
             JutsuType.UZUMAKI_CHAKRA_CHAIN,
@@ -178,14 +159,6 @@ public class PlayerJutsuUnlockData {
             JutsuType.UZUMAKI_CHAKRA_SUPPRESSION_SEAL,
             JutsuType.UZUMAKI_FOUR_SYMBOL_SPIRAL_SEAL,
             JutsuType.UZUMAKI_ADAMANTINE_CHAIN_PRISON
-    );
-    public static final List<JutsuType> OTSUTSUKI_CLAN_JUTSUS = List.of(
-            JutsuType.OTSUTSUKI_CELESTIAL_SIGHT,
-            JutsuType.OTSUTSUKI_BLACK_RECEIVERS,
-            JutsuType.OTSUTSUKI_SPACE_RIFT,
-            JutsuType.OTSUTSUKI_GRAVITY_PALM,
-            JutsuType.OTSUTSUKI_CHAKRA_ABSORPTION,
-            JutsuType.OTSUTSUKI_CELESTIAL_JUDGEMENT
     );
     public static final List<JutsuType> PALESTINE_CLAN_JUTSUS = List.of(
             JutsuType.PALESTINE_OLIVE_LEAF_CUTTING_WIND,
@@ -497,6 +470,16 @@ public class PlayerJutsuUnlockData {
         return jutsus;
     }
 
+    /** Takes keys out of the save as they are written (also ones no jutsu has any more); returns those that were there. */
+    static java.util.List<String> removeRawKeys(ServerPlayer player, java.util.Set<String> keys) {
+        ListTag list = getOrCreateData(player).getList(JUTSUS_KEY, Tag.TAG_STRING);
+        java.util.List<String> removed = new java.util.ArrayList<>();
+        for (int i = list.size() - 1; i >= 0; i--) {
+            if (keys.contains(list.getString(i))) removed.add(list.remove(i).getAsString());
+        }
+        return removed;
+    }
+
     public static JutsuType nextLocked(ServerPlayer player, List<JutsuType> jutsus) {
         for (JutsuType jutsuType : jutsus) {
             if (!hasUnlocked(player, jutsuType)) {
@@ -594,6 +577,16 @@ public class PlayerJutsuUnlockData {
         putCosts(costs, LIGHTNING_RELEASE_JUTSUS, 25, 90, 200, 450);
         putCosts(costs, KAGE_BUNSHIN_JUTSUS, 40, 140, 450, 1200);
         putCosts(costs, HYOTON_JUTSUS, 50, 100, 225, 325, 800, 1100);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.YOTON), 50, 150, 400, 900);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.FUTTON), 75, 300, 650);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.RANTON), 75, 400, 750);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.BAKUTON), 60, 300, 700);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.SHAKUTON), 120, 400, 900);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.JITON), 75, 250, 450, 950);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.SHOTON), 60, 300, 550, 850);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.JINTON), 800, 1400, 2500);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.SWIFT), 120, 350, 750);
+        putCosts(costs, kekkeiJutsus(KekkeiGenkai.KOTON), 120, 400, 900);
         putCosts(costs, MOKUTON_JUTSUS, 50, 100, 150, 225, 325, 450, 600, 800, 1100, 3000, 5000);
         putCosts(costs, RINNEGAN_JUTSUS, 400, 600, 900, 1400, 2000, 2800, 5000, 7500);
         costs.put(JutsuType.RINNEGAN_AMENOTEJIKARA, 2200);
@@ -603,13 +596,25 @@ public class PlayerJutsuUnlockData {
         costs.put(JutsuType.UCHIHA_KAMUI_TOUCH, 800);
         costs.put(JutsuType.UCHIHA_KAMUI_INTANGIBILITY, 1300);
         costs.put(JutsuType.UCHIHA_KAMUI_LONG_RANGE, 2000);
-        costs.put(JutsuType.UCHIHA_IZANAGI, 1800);
         costs.put(JutsuType.UCHIHA_TSUKUYOMI, 1800);
+        costs.put(JutsuType.UCHIHA_KOTOAMATSUKAMI, 2400);
+        costs.put(JutsuType.UCHIHA_HINOKAGUTSUCHI, 2000);
+        costs.put(JutsuType.UCHIHA_KAGUTSUCHI, 1600);
+        costs.put(JutsuType.UCHIHA_YASAKA_MAGATAMA, 2000);
+        costs.put(JutsuType.UCHIHA_MARKED_WEAPONS, 1500);
+        costs.put(JutsuType.UCHIHA_GRAVITY_ORBS, 1800);
+        costs.put(JutsuType.UCHIHA_BROTHERS_BOND, 1500);
+        costs.put(JutsuType.UCHIHA_SUPPRESSION, 1800);
+        costs.put(JutsuType.UCHIHA_IZANAMI, 2200);
+        costs.put(JutsuType.UCHIHA_FORESIGHT, 1800);
+        costs.put(JutsuType.UCHIHA_EYE_LIGHTNING, 2400);
+        costs.put(JutsuType.UCHIHA_BLOOD_WRATH, 1800);
+        costs.put(JutsuType.UCHIHA_QUELL, 2200);
         putCosts(costs, KURAMA_CLAN_JUTSUS, 30, 65, 110, 170, 250, 360, 520);
         putCosts(costs, HYUGA_CLAN_JUTSUS, 30, 70, 120, 180, 260, 400, 600, 850);
-        putCosts(costs, UCHIHA_CLAN_JUTSUS, 30, 75, 140, 150, 225, 300, 400);
+        putCosts(costs, UCHIHA_CLAN_JUTSUS, 30, 75, 140, 150, 225, 300, 400, 1800);
         putCosts(costs, UZUMAKI_CLAN_JUTSUS, 30, 70, 120, 180, 270, 400, 600);
-        putCosts(costs, OTSUTSUKI_CLAN_JUTSUS, 50, 110, 190, 300, 420, 650);
+        OtsutsukiLineage.putCosts(costs);
         putCosts(costs, PALESTINE_CLAN_JUTSUS, 5, 10, 20, 40, 80, 160, 320, 640, 1280);
         putCosts(costs, CHINA_CLAN_JUTSUS, 5, 10, 20, 40, 80, 160, 320, 640);
         putCosts(costs, TURK_CLAN_JUTSUS, 5, 10, 20, 40, 80, 160, 320);
@@ -626,6 +631,11 @@ public class PlayerJutsuUnlockData {
         putCosts(costs, LEE_TAIJUTSU_JUTSUS,
                 10, 25, 50, 75, 100, 125, 150, 200, 225, 250, 275, 300, 400, 500, 750, 1000);
         return Map.copyOf(costs);
+    }
+
+    /** All its jutsu, in the order they are learned. */
+    static List<JutsuType> kekkeiJutsus(KekkeiGenkai kekkei) {
+        return Arrays.stream(JutsuType.values()).filter(j -> j.requiredKekkeiGenkai() == kekkei).toList();
     }
 
     private static void putCosts(Map<JutsuType, Integer> costs, List<JutsuType> jutsus, int... values) {
