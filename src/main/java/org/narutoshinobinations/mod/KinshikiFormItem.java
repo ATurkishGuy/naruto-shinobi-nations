@@ -43,6 +43,7 @@ public class KinshikiFormItem extends Item {
             SEAL_ACTION = NarutoShinobiNationsMod.MOD_ID + ":kaguya_dimension_seal";
 
     static void registerSlotActions() {
+        ShinobiAddonRegistry.registerSlotAction(Karma.ACTION, "item.naruto_shinobi_nations.karma", (sp, ctrl) -> Karma.toggle(sp));
         for (int kind = KinshikiForm.KINSHIKI; kind <= KinshikiForm.ASURA; kind++) {
             int form = kind;
             String action = formAction(KinshikiForm.line(kind));
@@ -79,8 +80,8 @@ public class KinshikiFormItem extends Item {
 
     /** Her line and in her form, or the reason shown. */
     static boolean kaguyaReady(ServerPlayer sp) {
-        if (KaguyaAshBones.lineage(sp) && KinshikiForm.kaguya(sp)) return true;
-        sp.displayClientMessage(ModText.text(KaguyaAshBones.lineage(sp) ? "message.kaguya.need_form" : "message.kaguya.not_line").withStyle(ChatFormatting.RED), true);
+        if (KaguyaAshBones.lineage(sp) && Karma.kind(sp) == KinshikiForm.KAGUYA) return true;
+        sp.displayClientMessage(ModText.text(KaguyaAshBones.lineage(sp) ? "message.karma.need_open" : "message.kaguya.not_line", OtsutsukiLineage.KAGUYA.shortName()).withStyle(ChatFormatting.RED), true);
         return false;
     }
 

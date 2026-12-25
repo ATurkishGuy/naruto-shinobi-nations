@@ -154,11 +154,12 @@ public final class ShinobiDispatchManager {
         }
         level.playSound(null, commander.blockPosition(), SoundEvents.PHANTOM_FLAP, SoundSource.NEUTRAL, 1.0F, 1.2F);
         MissionTemplate template = MissionTemplate.fromKey(entry.getString("Template"));
+        if (template == null) template = pickTemplate(NinjaRank.valueOf(entry.getString("Rank").toUpperCase(java.util.Locale.ROOT)), commander.getRandom());   // sent out before the missions changed
         String who = String.join(", ", names);
-        if (success && template != null) {
-            int ryo = PlayerMissionData.reward(commander, template, 2);
+        if (success) {
+            PlayerMissionData.Paid paid = PlayerMissionData.reward(commander, template, 2);
             commander.sendSystemMessage(ModText.text("message.dispatch.success", who,
-                    ModText.text("mission." + template.key()), template.missionPoints(), ryo));
+                    ModText.text("mission." + template.key()), paid.missionPoints(), paid.ryo()));
         } else {
             commander.sendSystemMessage(ModText.text("message.dispatch.failed", who));
         }

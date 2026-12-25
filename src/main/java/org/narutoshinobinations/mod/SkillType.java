@@ -4,12 +4,12 @@ import java.util.Locale;
 import net.minecraft.network.chat.MutableComponent;
 
 public enum SkillType {
-    NINJUTSU("ninjutsu", "Ninjutsu"),
+    NINJUTSU("ninjutsu", "Ninjutsu", 200_000),
     TAIJUTSU("taijutsu", "Taijutsu", 1000),
-    DOJUTSU("dojutsu", "Dojutsu"),
-    GENJUTSU("genjutsu", "Genjutsu"),
-    FUINJUTSU("fuinjutsu", "Fuinjutsu"),
-    SENJUTSU("senjutsu", "Senjutsu"),
+    DOJUTSU("dojutsu", "Dojutsu", 200_000),
+    GENJUTSU("genjutsu", "Genjutsu", 200_000),
+    FUINJUTSU("fuinjutsu", "Fuinjutsu", 200_000),
+    SENJUTSU("senjutsu", "Senjutsu", 200_000),
     MEDICAL_JUTSU("medical_jutsu", "Medical Jutsu", 12000),
     SPEED("speed", "Speed", 300),
     JUMP("jump", "Jump", 100),
@@ -17,16 +17,12 @@ public enum SkillType {
     TRANSFORMATION_JUMP("transformation_jump", "Transformation Jump", 250),
     /** Trained on top of the clan's inborn genetic resistance (alchemy, PLAN_SIMYA_DNA.md); 4 SP + 4 JP a level. */
     GENETIC_RESISTANCE("genetic_resistance", "Genetic Resistance", 200),
-    BUG_CAPACITY("bug_capacity", "Insect Capacity"),
+    BUG_CAPACITY("bug_capacity", "Insect Capacity", 200_000),
     BUG_REGEN("bug_regen", "Insect Regeneration", 2000);
 
     private final String key;
     private final String displayName;
     private final int maximum;
-
-    SkillType(String key, String displayName) {
-        this(key, displayName, Integer.MAX_VALUE);
-    }
 
     SkillType(String key, String displayName, int maximum) {
         this.key = key;

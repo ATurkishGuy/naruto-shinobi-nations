@@ -87,14 +87,10 @@ public final class MirageCloneEntity extends Entity {
         setDeltaMovement(mirroredMotion.x, ownerMotion.y, mirroredMotion.z);
 
         if (!level().isClientSide && level() instanceof ServerLevel serverLevel) {
-            serverLevel.sendParticles(ModParticles.MIRAGE_DUST.get(), getX(), getY() + 0.9D, getZ(),
-                    2, 0.18D, 0.45D, 0.18D, 0.01D);
             boolean struck = serverLevel.getEntitiesOfClass(LivingEntity.class, getBoundingBox().inflate(1.2D),
                             candidate -> candidate != living && candidate.isAlive())
                     .stream().anyMatch(candidate -> candidate.getAttackAnim(0.0F) > 0.05F);
             if (struck) {
-                serverLevel.sendParticles(ModParticles.MIRAGE_HEAT.get(), getX(), getY() + 0.9D, getZ(),
-                        18, 0.45D, 0.8D, 0.45D, 0.04D);
                 discard();
             }
         }

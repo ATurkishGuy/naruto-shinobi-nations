@@ -261,7 +261,7 @@ final class ReleaseFx {
                 pen.light(Y, s * 2.4F * in, pen.rim(), 0.9F);
             }
             case "dustcube" -> {   // clear walls, bright edges, the ball in the middle that goes off
-                float in = out(t / 7), r = s / 2 * in;
+                float in = out(t / Math.max(7, s * 0.8F)), r = s / 2 * in;   // a great cube grows for over a second
                 Vec3[] c = new Vec3[8];
                 for (int i = 0; i < 8; i++) c[i] = new Vec3((i & 1) == 0 ? -r : r, (i & 2) == 0 ? -r : r, (i & 4) == 0 ? -r : r);
                 int[][] walls = {{0, 1, 3, 2}, {4, 5, 7, 6}, {0, 1, 5, 4}, {2, 3, 7, 6}, {0, 2, 6, 4}, {1, 3, 7, 5}};

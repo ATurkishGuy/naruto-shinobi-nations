@@ -304,6 +304,10 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
     public boolean isShadowClone() { return shadowCloneLife > 0; }
     boolean wasLoadedFromNpcSave() { return loadedFromNpcSave; }
     boolean wasManuallySpawned() { return manualNpcSpawn; }
+    /** The world's own Madara (or any named one), not one hired or called to a duel: the world keeps count of it. */
+    private boolean isTheOne() {
+        return getVariant().unique() && !ShinobiHire.isHired(this) && !ArmorMaster.isFoe(this);
+    }
     /** Hunger, 0-20 like a player's (see tickFoodAndRest). */
     public int food() {
         return getPersistentData().contains("NsnFood") ? getPersistentData().getInt("NsnFood") : 20;
@@ -581,6 +585,12 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
     public void holdTalk(Player player, int ticks) {
         getPersistentData().putUUID("NsnTalkTo", player.getUUID());
         getPersistentData().putLong("NsnTalkUntil", level().getGameTime() + ticks);
+    }
+
+    /** A piece of Katsuyu on the shoulders steers nobody (the game would switch off the walking of a ridden mob). */
+    @Override
+    public LivingEntity getControllingPassenger() {
+        return null;
     }
 
     /** A story character (the story add-on): placed by hand, no population or unique limit, kept. */
@@ -1348,11 +1358,6 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
         return variants.get(Math.floorMod(PlayerNinjaProgressData.trackerSelection(player), variants.size()));
     }
 
-    private long armorDay = -1L;
-    /** The game day this shinobi last gave a piece of its armor. */
-    long armorDay() { return armorDay; }
-    void setArmorDay(long day) { armorDay = day; }
-
     /** What it shows in an armor slot: what it wears, else (drawn only) its own set. */
     /** What is drawn on it: only what it really wears (its set is put on it for real, see {@link #dressInOwnSet}). */
     public ItemStack displayArmor(EquipmentSlot slot) {
@@ -1432,7 +1437,7 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
             discard();   // its contract is over: back to its organisation
             return;
         }
-        if (!level().isClientSide && !isShadowClone() && getVariant().unique() && !ShinobiHire.isHired(this)
+        if (!level().isClientSide && !isShadowClone() && isTheOne()
                 && tickCount % 100 == 0 && level() instanceof ServerLevel serverLevel) {
             NarutoWorldData.get(serverLevel).updatePosition(getVariant(), getUUID(), blockPosition());
         }
@@ -2210,7 +2215,7 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
             poofShadowClone();
             return;
         }
-        if (!level().isClientSide && getVariant().unique() && !ShinobiHire.isHired(this)
+        if (!level().isClientSide && isTheOne()
                 && level() instanceof ServerLevel serverLevel) {
             NarutoWorldData.get(serverLevel).markDead(getVariant(), getUUID(), blockPosition());
         }
@@ -2234,7 +2239,7 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
             naturalShinobiSpawn = false;
         }
         super.die(source);
-        if (dead && getVariant().unique() && !ShinobiHire.isHired(this) && level() instanceof ServerLevel killedLevel) {   // not cancelled: killed
+        if (dead && isTheOne() && level() instanceof ServerLevel killedLevel) {   // not cancelled: killed
             java.util.UUID tracked = NarutoWorldData.get(killedLevel).uuid(getVariant());
             if (tracked == null || tracked.equals(getUUID())) NarutoWorldData.get(killedLevel.getServer().overworld()).markKilled(getVariant());
         }
@@ -2261,7 +2266,7 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
             super.remove(reason);
             return;
         }
-        if (!level().isClientSide && getVariant().unique() && !ShinobiHire.isHired(this)
+        if (!level().isClientSide && isTheOne()
                 && level() instanceof ServerLevel serverLevel
                 && reason != RemovalReason.UNLOADED_TO_CHUNK
                 && reason != RemovalReason.UNLOADED_WITH_PLAYER
@@ -2283,11 +2288,11 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
     protected void dropCustomDeathLoot(DamageSource source, int looting, boolean recentlyHit) {
         super.dropCustomDeathLoot(source, looting, recentlyHit);
         ItemStack sword = legendarySwordFor(getVariant());
-        if (!sword.isEmpty() && level() instanceof ServerLevel world && ShinobiWorldSettingsData.get(world)
+        if (!sword.isEmpty() && !ArmorMaster.isFoe(this) && level() instanceof ServerLevel world && ShinobiWorldSettingsData.get(world)
                 .claimLegendarySword(net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(sword.getItem()).getPath())) {
             spawnAtLocation(sword); // there is one of each in a world
         }
-        ShinobiArmorSet.dropOnDeath(this, source);
+        if (source.getEntity() instanceof ServerPlayer killer) ArmorMaster.dropOnDeath(this, killer);
         for (int slot = 0; slot < bag.getContainerSize(); slot++) {
             ItemStack carried = bag.removeItemNoUpdate(slot);
             if (!carried.isEmpty()) spawnAtLocation(carried);
@@ -2374,7 +2379,6 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
         if (!homeVillage.isEmpty()) tag.putString("HomeVillage", homeVillage);
         if (villageWorker) tag.putBoolean("VillageWorker", true);
         if (nightWatch) tag.putBoolean("NightWatch", true);
-        if (armorDay >= 0) tag.putLong("ArmorDay", armorDay);
         if (orderPosition != null) tag.putLong("OrderPosition", orderPosition.asLong());
         if (isShadowClone()) {
             tag.putBoolean("ShadowClone", true);
@@ -2433,7 +2437,6 @@ public class NarutoNpcEntity extends PathfinderMob implements GeoEntity {
         workZone = tag.getInt("WorkZone");
         villageWorker = tag.getBoolean("VillageWorker");
         nightWatch = tag.getBoolean("NightWatch");
-        armorDay = tag.contains("ArmorDay") ? tag.getLong("ArmorDay") : -1L;
         // workers hired before they belonged to the village: they now work for it
         if (isWorker() && commanderUuid != null && !homeVillage.isEmpty()) {
             commanderUuid = null;

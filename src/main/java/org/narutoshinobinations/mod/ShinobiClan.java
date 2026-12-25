@@ -24,7 +24,15 @@ public enum ShinobiClan {
     YAMANAKA("yamanaka_clan", "Yamanaka Clan"),
     SEWISH_PARODY("sewish_parody_clan", "Sewish Parody Clan"),
     /** Explosion Release as Deidara uses it (PLAN_DEIDARA_KLANI.md). */
-    DEIDARA("deidara_clan", "Deidara Clan");
+    DEIDARA("deidara_clan", "Deidara Clan"),
+    EGYPT("egypt_clan", "Egyptian Clan"),
+    IRAN("iran_clan", "Iranian Clan"),
+    MEXICO("mexico_clan", "Mexican Clan"),
+    GREECE("greece_clan", "Greek Clan"),
+    KOREA("korea_clan", "Korean Clan"),
+    IRAQ("iraq_clan", "Iraqi Clan"),
+    FINLAND("finland_clan", "Finnish Clan"),
+    GHANA("ghana_clan", "Ghanaian Clan");
 
     private final String key;
     private final String displayName;
@@ -57,7 +65,7 @@ public enum ShinobiClan {
         }
         ShinobiClan[] common = {
                 UCHIHA, SENJU, UZUMAKI, HYUGA, LEE, NAMIKAZE, KURAMA,
-                PALESTINE, CHINA, TURK, ENGLISH, GERMANY, RUSSIA, SPAIN, NARA, ABURAME, YAMANAKA, DEIDARA
+                PALESTINE, CHINA, TURK, ENGLISH, GERMANY, RUSSIA, SPAIN, EGYPT, IRAN, MEXICO, GREECE, KOREA, IRAQ, FINLAND, GHANA, NARA, ABURAME, YAMANAKA, DEIDARA
         };
         if (ShinobiAddonRegistry.isClanAvailable(SEWISH_PARODY)
                 && random.nextInt(common.length + 1) == common.length) {
@@ -70,7 +78,7 @@ public enum ShinobiClan {
         if (random.nextInt(35) == 0) return OUTSUSUKI;
         ShinobiClan[] common = {
                 UCHIHA, SENJU, UZUMAKI, HYUGA, LEE, NAMIKAZE, KURAMA,
-                PALESTINE, CHINA, TURK, ENGLISH, GERMANY, RUSSIA, SPAIN, NARA, ABURAME, YAMANAKA, DEIDARA
+                PALESTINE, CHINA, TURK, ENGLISH, GERMANY, RUSSIA, SPAIN, EGYPT, IRAN, MEXICO, GREECE, KOREA, IRAQ, FINLAND, GHANA, NARA, ABURAME, YAMANAKA, DEIDARA
         };
         return common[random.nextInt(common.length)];
     }

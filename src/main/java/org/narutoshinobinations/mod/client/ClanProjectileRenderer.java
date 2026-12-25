@@ -26,8 +26,6 @@ public class ClanProjectileRenderer extends EntityRenderer<ClanProjectileEntity>
     private static final ResourceLocation OLIVE_LEAF_TEXTURE = texture("textures/entity/heritage/olive_leaf_projectile.png");
     private static final ResourceLocation HEALING_OLIVE_LEAF_TEXTURE = texture("textures/entity/heritage/healing_olive_leaf_projectile.png");
     private static final ResourceLocation JADE_NEEDLE_TEXTURE = texture("textures/entity/heritage/jade_needle_projectile.png");
-    private static final ResourceLocation STEPPE_FANG_TEXTURE = texture("textures/entity/heritage/steppe_wind_fang_projectile.png");
-    private static final ResourceLocation SPIRIT_WOLF_TEXTURE = texture("textures/entity/heritage/spirit_wolf_projectile.png");
     private static final ResourceLocation AZURE_DRAGON_TEXTURE = texture("textures/entity/heritage/azure_dragon_projectile.png");
     private static final ResourceLocation ASENA_ORB_TEXTURE = texture("textures/entity/heritage/asena_celestial_orb.png");
     private static final ResourceLocation MIST_NEEDLE_TEXTURE = texture("textures/entity/heritage/mist_needle_projectile.png");
@@ -50,6 +48,7 @@ public class ClanProjectileRenderer extends EntityRenderer<ClanProjectileEntity>
             MultiBufferSource buffer,
             int packedLight
     ) {
+        if (ClanProjectileEntity.modelled(entity.variant())) return;   // drawn as its own model riding on it (JutsuModelEntity)
         poseStack.pushPose();
         String variant = entity.variant();
         ResourceLocation texture = variantTexture(variant);
@@ -281,8 +280,6 @@ public class ClanProjectileRenderer extends EntityRenderer<ClanProjectileEntity>
             case "olive_leaf_1", "olive_leaf_2", "olive_leaf_3" -> OLIVE_LEAF_TEXTURE;
             case "healing_olive_leaf", "supreme_healing_olive_leaf" -> HEALING_OLIVE_LEAF_TEXTURE;
             case "jade_needle" -> JADE_NEEDLE_TEXTURE;
-            case "steppe_wind_fang" -> STEPPE_FANG_TEXTURE;
-            case "spirit_wolf" -> SPIRIT_WOLF_TEXTURE;
             case "azure_dragon" -> AZURE_DRAGON_TEXTURE;
             case "asena_celestial_orb" -> ASENA_ORB_TEXTURE;
             case "greywind_needle_1", "greywind_needle_2", "greywind_needle_3", "greywind_needle_4" -> MIST_NEEDLE_TEXTURE;
@@ -307,8 +304,6 @@ public class ClanProjectileRenderer extends EntityRenderer<ClanProjectileEntity>
             case "olive_leaf_1", "olive_leaf_2", "olive_leaf_3" -> 0.32F;
             case "healing_olive_leaf", "supreme_healing_olive_leaf" -> 0.34F;
             case "jade_needle" -> 0.10F;
-            case "steppe_wind_fang" -> 0.72F;
-            case "spirit_wolf" -> 0.92F;
             case "azure_dragon" -> 1.25F;
             case "asena_celestial_orb" -> 1.18F;
             case "greywind_needle_1", "greywind_needle_2", "greywind_needle_3", "greywind_needle_4" -> 0.11F;
@@ -326,8 +321,6 @@ public class ClanProjectileRenderer extends EntityRenderer<ClanProjectileEntity>
             case "olive_leaf_1", "olive_leaf_2", "olive_leaf_3" -> 0.18F;
             case "healing_olive_leaf", "supreme_healing_olive_leaf" -> 0.22F;
             case "jade_needle" -> 0.62F;
-            case "steppe_wind_fang" -> 0.38F;
-            case "spirit_wolf" -> 0.72F;
             case "azure_dragon" -> 0.82F;
             case "asena_celestial_orb" -> 1.18F;
             case "greywind_needle_1", "greywind_needle_2", "greywind_needle_3", "greywind_needle_4" -> 0.58F;
@@ -342,7 +335,7 @@ public class ClanProjectileRenderer extends EntityRenderer<ClanProjectileEntity>
             case "suppression_seal" -> 12.0F;
             case "olive_leaf_1", "olive_leaf_2", "olive_leaf_3" -> 24.0F;
             case "healing_olive_leaf", "supreme_healing_olive_leaf" -> 12.0F;
-            case "jade_needle", "steppe_wind_fang", "spirit_wolf", "azure_dragon" -> 0.0F;
+            case "jade_needle", "azure_dragon" -> 0.0F;
             case "greywind_needle_1", "greywind_needle_2", "greywind_needle_3", "greywind_needle_4", "mistwood_arrow" -> 0.0F;
             default -> 3.0F;
         };

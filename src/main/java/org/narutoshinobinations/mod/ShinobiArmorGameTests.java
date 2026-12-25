@@ -100,6 +100,101 @@ public final class ShinobiArmorGameTests {
         h.succeed();
     }
 
+    private static FakePlayer ninja(GameTestHelper h) {
+        FakePlayer p = new FakePlayer(h.getLevel(), new GameProfile(UUID.randomUUID(), "ArmorNinja"));
+        p.moveTo(h.absolutePos(new BlockPos(2, 2, 2)).getCenter());
+        PlayerNinjaProgressData.setVillage(p, ShinobiVillage.LEAF);
+        return p;
+    }
+
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "armor_ways")
+    public static void theVillageGivesTheRanksSetOnce(GameTestHelper h) {
+        h.assertTrue(ArmorMaster.due(ShinobiVillage.LEAF, NinjaRank.ACADEMY_STUDENT, null).isEmpty(), "A student gets nothing");
+        h.assertTrue(ArmorMaster.due(ShinobiVillage.MIST, NinjaRank.ANBU, null).equals(java.util.List.of(ShinobiArmorSet.MIST_JONIN, ShinobiArmorSet.ANBU)), "ANBU");
+        h.assertTrue(ArmorMaster.due(ShinobiVillage.SAND, NinjaRank.KAGE, null).contains(ShinobiArmorSet.KAZEKAGE), "The office brings the robe");
+        h.assertTrue(ArmorMaster.due(null, NinjaRank.KAGE, BuiltInOrganization.AKATSUKI).equals(java.util.List.of(ShinobiArmorSet.AKATSUKI)), "The cloak");
+        for (ShinobiVillage village : ShinobiVillage.values()) for (NinjaRank rank : NinjaRank.values()) ArmorMaster.due(village, rank, null); // never throws
+        FakePlayer p = ninja(h);
+        PlayerNinjaProgressData.addMissionPoints(p, NinjaRank.CHUNIN.requiredMissionPoints());
+        p.tickCount = 7;
+        ArmorMaster.tick(p);
+        h.assertTrue(ArmorCheck.pieces(p, ShinobiArmorSet.LEAF_CHUNIN) == 4, "Promoted: the whole set");
+        p.getInventory().clearContent();
+        ArmorMaster.tick(p);
+        h.assertTrue(ArmorCheck.pieces(p, ShinobiArmorSet.LEAF_CHUNIN) == 0, "Only once");
+        h.assertTrue(ArmorMaster.way(p, ShinobiArmorSet.LEAF_CHUNIN) == ArmorMaster.Way.BUY && ArmorMaster.way(p, ShinobiArmorSet.LEAF_JONIN) == ArmorMaster.Way.RANK
+                && ArmorMaster.way(p, ShinobiArmorSet.HOKAGE) == ArmorMaster.Way.KAGE && ArmorMaster.way(p, ShinobiArmorSet.RAIKAGE) == null, "What the master says of each");
+        h.assertTrue(ArmorMaster.order(p, ShinobiArmorSet.LEAF_CHUNIN, ArmorItem.Type.BOOTS).equals("ryo"), "Lost, but no Ryo");
+        p.getInventory().add(new ItemStack(ModItems.RYO.get(), 50));
+        h.assertTrue(ArmorMaster.order(p, ShinobiArmorSet.LEAF_CHUNIN, ArmorItem.Type.BOOTS).equals("done")
+                && ArmorCheck.pieces(p, ShinobiArmorSet.LEAF_CHUNIN) == 1 && NarutoNpcEntity.countRyo(p) == 2, "Bought again for 48 Ryo");
+        h.assertTrue(ArmorMaster.order(p, ShinobiArmorSet.HOKAGE, ArmorItem.Type.BOOTS).equals("not_yet"), "The robe is not for sale");
+        h.succeed();
+    }
+
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "armor_ways")
+    public static void charactersLeaveClothAndTheMasterSews(GameTestHelper h) {
+        FakePlayer p = ninja(h);
+        NarutoNpcEntity npc = ModEntities.NARUTO_NPC.get().create(h.getLevel());
+        npc.moveTo(p.position());
+        npc.setVariant(NarutoNpcVariant.MADARA);
+        ArmorMaster.dropOnDeath(npc, p);
+        npc.setVariant(NarutoNpcVariant.KAKASHI);   // the player's own village
+        ArmorMaster.dropOnDeath(npc, p);
+        npc.setVariant(NarutoNpcVariant.ITACHI);
+        ArmorMaster.dropOnDeath(npc, p);
+        var drops = h.getLevel().getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class, p.getBoundingBox().inflate(3));
+        h.assertTrue(drops.size() == 1 && ArmorClothItem.set(drops.get(0).getItem()) == ShinobiArmorSet.ITACHI && drops.get(0).getItem().getCount() == 3,
+                "Only Itachi leaves cloth, three scraps: " + drops);
+        drops.forEach(net.minecraft.world.entity.Entity::discard);
+        p.getInventory().add(ArmorClothItem.of(ShinobiArmorSet.ITACHI, 3));
+        p.getInventory().add(new ItemStack(ModItems.RYO.get(), 64));
+        h.assertTrue(ArmorMaster.order(p, ShinobiArmorSet.ITACHI, ArmorItem.Type.CHESTPLATE).equals("cloth"), "Three scraps are no chestplate");
+        h.assertTrue(ArmorMaster.order(p, ShinobiArmorSet.ITACHI, ArmorItem.Type.HELMET).equals("ryo") && ArmorClothItem.count(p, ShinobiArmorSet.ITACHI) == 3,
+                "Too little Ryo: the cloth stays");
+        for (int i = 0; i < 3; i++) p.getInventory().add(new ItemStack(ModItems.RYO.get(), 64));
+        h.assertTrue(ArmorMaster.order(p, ShinobiArmorSet.ITACHI, ArmorItem.Type.HELMET).equals("done") && ArmorClothItem.count(p, ShinobiArmorSet.ITACHI) == 1
+                && ArmorCheck.pieces(p, ShinobiArmorSet.ITACHI) == 1 && NarutoNpcEntity.countRyo(p) == 16, "Two scraps and 240 Ryo");
+        h.succeed();
+    }
+
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 20, batch = "armor_duel")
+    public static void theDuelIsFoughtAlone(GameTestHelper h) {
+        ServerLevel level = h.getLevel();
+        FakePlayer p = ninja(h);
+        h.assertTrue(ArmorMaster.way(p, ShinobiArmorSet.MADARA) == ArmorMaster.Way.TRIAL, "Madara's armour is won in a duel");
+        h.assertTrue(ArmorMaster.order(p, ShinobiArmorSet.MADARA, ArmorItem.Type.HELMET).equals("trial_start"), "The field is found in land nobody has walked yet");
+        MissionTemplate far = java.util.Arrays.stream(MissionTemplate.values()).max(java.util.Comparator.comparingInt(MissionTemplate::minimumDistance)).orElseThrow();
+        h.assertTrue(PlayerMissionData.createTargetPosition(p, net.minecraft.core.BlockPos.ZERO, far).distSqr(p.blockPosition()) > 400, "A mission's far target is not at one's feet");
+        net.minecraft.nbt.CompoundTag tag = new net.minecraft.nbt.CompoundTag();
+        tag.putString("Set", "madara");
+        tag.putInt("X", p.getBlockX());
+        tag.putInt("Z", p.getBlockZ());
+        tag.putString("Dim", level.dimension().location().toString());
+        PlayerNinjaProgressData.armor(p).put("Trial", tag);
+        boolean killed = NarutoWorldData.get(level.getServer().overworld()).wasKilled(NarutoNpcVariant.MADARA);
+        p.tickCount = 7;
+        ArmorMaster.tick(p);
+        h.assertTrue(tag.hasUUID("Foe") && level.getEntity(tag.getUUID("Foe")) instanceof NarutoNpcEntity, "Madara is there");
+        NarutoNpcEntity foe = (NarutoNpcEntity) level.getEntity(tag.getUUID("Foe"));
+        var other = net.minecraft.world.entity.EntityType.ZOMBIE.create(level);
+        var meddling = new net.minecraftforge.event.entity.living.LivingAttackEvent(foe, foe.damageSources().mobAttack(other), 5);
+        net.minecraftforge.common.MinecraftForge.EVENT_BUS.post(meddling);
+        var own = new net.minecraftforge.event.entity.living.LivingAttackEvent(foe, foe.damageSources().playerAttack(p), 5);
+        ArmorMaster.onAttack(own);
+        h.assertTrue(meddling.isCanceled() && !own.isCanceled(), "Nobody else may touch him");
+        UUID id = foe.getUUID();
+        foe.hurt(foe.damageSources().genericKill(), Float.MAX_VALUE);
+        h.assertTrue(!foe.isAlive() && NarutoWorldData.get(level.getServer().overworld()).wasKilled(NarutoNpcVariant.MADARA) == killed,
+                "The world's own Madara is not counted dead");
+        ArmorMaster.won(p, UUID.randomUUID());
+        h.assertTrue(ArmorCheck.pieces(p, ShinobiArmorSet.MADARA) == 0, "Another's death wins nothing");
+        ArmorMaster.won(p, id);
+        h.assertTrue(ArmorCheck.pieces(p, ShinobiArmorSet.MADARA) == 4 && ArmorMaster.way(p, ShinobiArmorSet.MADARA) == ArmorMaster.Way.BUY, "Won: the whole set");
+        foe.discard();
+        h.succeed();
+    }
+
     @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 60, batch = "armor_repair_areas")
     public static void repairSkipsUntouchableColumns(GameTestHelper h) {
         ServerLevel level = h.getLevel();

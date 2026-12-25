@@ -36,6 +36,14 @@ public final class MissionManager {
         return true;
     }
 
+    /** A shinobi of the player's own village, above them in rank and not under their command: this one has missions to give. */
+    static boolean offersWork(ServerPlayer player, NarutoNpcEntity npc) {
+        ShinobiVillage village = PlayerNinjaProgressData.village(player);
+        return village != null && VillageAffiliation.of(npc.getVariant()) == village && npc.getVariant() != NarutoNpcVariant.MISSION_BROKER
+                && !npc.isOwnedBy(player) && !npc.isShadowClone()
+                && effectiveNpcRank(player, npc).ordinal() > PlayerNinjaProgressData.rank(player).ordinal();
+    }
+
     public static void handleSelection(ServerPlayer player, NarutoNpcEntity npc,
                                        ServerboundNpcInteractionPacket.Action action, String missionKey) {
         ShinobiVillage playerVillage = PlayerNinjaProgressData.village(player);

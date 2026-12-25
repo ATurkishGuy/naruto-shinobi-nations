@@ -78,6 +78,10 @@ public final class NpcMoveSetGameTests {
                     if (h.getLevel().setChunkForced(x, z, true)) ARENA_TICKETS.add(new ChunkPos(x, z));
                 }
             }
+            // A forced chunk takes a moment before its entities can be looked up; a cast started sooner is refused.
+            long giveUp = net.minecraft.Util.getMillis() + 20_000;
+            h.getLevel().getServer().managedBlock(() -> net.minecraft.Util.getMillis() > giveUp || ChunkPos.rangeClosed(first, last)
+                    .allMatch(c -> h.getLevel().isPositionEntityTicking(c.getWorldPosition())));
             // Vertical separation keeps long lanes in the empty template from touching other test arenas.
             for (int x = -6; x <= 21; x++) {
                 for (int z = -6; z <= 9; z++) {
@@ -121,7 +125,8 @@ public final class NpcMoveSetGameTests {
             enable();
             h.assertTrue(controller().requestForTest(id), "could not start " + id
                     + " at " + npc.position() + " toward " + target.position()
-                    + " (legal=" + npc.canUseMoveSetAgainst(target) + ", sight=" + NpcCombatHit.eyes(npc, target) + ")");
+                    + " (legal=" + npc.canUseMoveSetAgainst(target) + ", sight=" + NpcCombatHit.eyes(npc, target)
+                    + ", found=" + (h.getLevel().getEntity(npc.getUUID()) == npc) + "/" + (h.getLevel().getEntity(target.getUUID()) == target) + ")");
         }
 
         void look(boolean towardNpc) {

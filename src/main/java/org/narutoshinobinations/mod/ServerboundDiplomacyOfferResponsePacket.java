@@ -16,13 +16,29 @@ public record ServerboundDiplomacyOfferResponsePacket(String sourceKey, VillageR
         c.get().enqueueWork(()->{ServerPlayer player=c.get().getSender();if(player!=null)process(player,p);
         });c.get().setPacketHandled(true);}
     public static int reviewFromChat(ServerPlayer player,String payload){
-        String[] parts=payload.split(":",3);if(parts.length!=3)return 0;
+        // the village's own key may hold a colon (custom:<id>): cut from the right
+        int last=payload.lastIndexOf(':'),middle=last<0?-1:payload.lastIndexOf(':',last-1);if(middle<0)return 0;
+        String[] parts={payload.substring(0,middle),payload.substring(middle+1,last),payload.substring(last+1)};
         ShinobiVillage source=ShinobiVillage.fromKey(parts[0]);VillageRelation relation;
         try{relation=VillageRelation.valueOf(parts[1].toUpperCase(java.util.Locale.ROOT));}
         catch(IllegalArgumentException ex){return 0;}
         Decision decision="review_accept".equals(parts[2])?Decision.REVIEW_ACCEPT:
                 "review_reject".equals(parts[2])?Decision.REVIEW_REJECT:null;
-        if(source==null||decision==null)return 0;
+        if(decision==null)return 0;
+        DiplomacyVillageRef own=DiplomacyVillageRef.forPlayer(player),from=DiplomacyVillageRef.resolve(player.serverLevel(),parts[0]);
+        if(own!=null&&from!=null&&!(own.isEstablished()&&from.isEstablished())){
+            boolean accept=decision==Decision.REVIEW_ACCEPT;
+            boolean done=own.isActiveKage(player)&&DynamicVillageDiplomacyData.get(player.serverLevel())
+                    .answer(from.key(),own.key(),relation,accept,player.getServer().overworld().getGameTime());
+            if(!done){player.sendSystemMessage(ModText.text("message.diplomacy.offer_expired"));return 0;}
+            String text=accept?"message.diplomacy.confirmed":"message.diplomacy.rejected_confirmed";
+            player.sendSystemMessage(ModText.text(text,from.displayComponent()));
+            java.util.UUID asked=from.activePlayerKage(player.serverLevel());
+            ServerPlayer asker=asked==null?null:player.getServer().getPlayerList().getPlayer(asked);
+            if(asker!=null)asker.sendSystemMessage(ModText.text(text,own.displayComponent()));
+            ModNetworking.syncVillageManagement(player,from.key());return 1;
+        }
+        if(source==null)return 0;
         process(player,new ServerboundDiplomacyOfferResponsePacket(source.key(),relation,decision));return 1;
     }
     private static void process(ServerPlayer player,ServerboundDiplomacyOfferResponsePacket p){

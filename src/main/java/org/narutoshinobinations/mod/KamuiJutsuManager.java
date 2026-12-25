@@ -131,7 +131,7 @@ public final class KamuiJutsuManager {
                 end,
                 search,
                 entity -> entity != player && !entity.isSpectator(),
-                (float) eye.distanceToSqr(end)
+                0.3F
         );
         return hit == null ? null : hit.getEntity();
     }
@@ -387,8 +387,8 @@ public final class KamuiJutsuManager {
         AABB search = player.getBoundingBox().expandTowards(look.scale(range)).inflate(livingOnly ? 1.0D : 1.6D);
         EntityHitResult hit = ProjectileUtil.getEntityHitResult(
                 player.level(), player, eye, end, search,
-                entity -> entity != player && !entity.isSpectator() && (!livingOnly || entity instanceof LivingEntity),
-                (float)(range * range)
+                entity -> entity != player && !entity.isSpectator() && (!livingOnly || entity instanceof LivingEntity && player.hasLineOfSight(entity)),
+                0.3F
         );
         if (hit != null) {
             return hit.getEntity();

@@ -30,6 +30,14 @@ public final class ClanSkillAffinity {
             case GERMANY -> skillType == SkillType.NINJUTSU || skillType == SkillType.FUINJUTSU ? 2 : 1;
             case RUSSIA -> skillType == SkillType.NINJUTSU || skillType == SkillType.GENJUTSU ? 2 : 1;
             case SPAIN -> skillType == SkillType.NINJUTSU || skillType == SkillType.TAIJUTSU ? 2 : 1;
+            case EGYPT -> skillType == SkillType.NINJUTSU || skillType == SkillType.GENJUTSU ? 2 : 1;
+            case IRAN -> skillType == SkillType.NINJUTSU || skillType == SkillType.TAIJUTSU ? 2 : 1;
+            case MEXICO -> skillType == SkillType.NINJUTSU || skillType == SkillType.TAIJUTSU ? 2 : 1;
+            case GREECE -> skillType == SkillType.NINJUTSU || skillType == SkillType.TAIJUTSU ? 2 : 1;
+            case KOREA -> skillType == SkillType.NINJUTSU || skillType == SkillType.GENJUTSU ? 2 : 1;
+            case IRAQ -> skillType == SkillType.NINJUTSU || skillType == SkillType.TAIJUTSU ? 2 : 1;
+            case FINLAND -> skillType == SkillType.NINJUTSU || skillType == SkillType.MEDICAL_JUTSU ? 2 : 1;
+            case GHANA -> skillType == SkillType.NINJUTSU || skillType == SkillType.FUINJUTSU ? 2 : 1;
             case NARA -> skillType == SkillType.NINJUTSU || skillType == SkillType.FUINJUTSU ? 2 : 1;
             case ABURAME -> skillType == SkillType.NINJUTSU ? 2 : 1;
             case DEIDARA -> skillType == SkillType.NINJUTSU ? 2 : 1;

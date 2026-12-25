@@ -7,7 +7,7 @@ import net.minecraft.world.entity.Entity;
 import net.minecraftforge.network.NetworkEvent;
 
 public record ServerboundNpcInteractionPacket(int entityId, Action action, String missionKey) {
-    public enum Action { ACCEPT_MISSION, FOLLOW, STOP_FOLLOW, REQUEST_ARMOR, RENAME, ALCHEMY }
+    public enum Action { ACCEPT_MISSION, FOLLOW, STOP_FOLLOW, ARMOR_MASTER, RENAME, ALCHEMY }
 
     public static void encode(ServerboundNpcInteractionPacket packet, FriendlyByteBuf buffer) {
         buffer.writeVarInt(packet.entityId);
@@ -29,8 +29,8 @@ public record ServerboundNpcInteractionPacket(int entityId, Action action, Strin
                 if (AlchemyMentor.isMentor(npc)) AlchemyMentor.open(player, npc);
                 return;
             }
-            if (packet.action == Action.REQUEST_ARMOR) {
-                ShinobiArmorSet.request(player, npc);
+            if (packet.action == Action.ARMOR_MASTER) {
+                if (ArmorMaster.isMaster(npc) && !npc.isHostileTo(player)) ArmorMaster.open(player, npc);
                 return;
             }
             if (packet.action == Action.RENAME) {

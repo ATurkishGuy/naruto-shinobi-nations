@@ -249,6 +249,7 @@ public final class HyotonManager {
             last = now;
             if (hit != null) {
                 LivingEntity victim = (LivingEntity) hit.getEntity();
+                victim.invulnerableTime = 0;   // every needle of a volley counts
                 if (victim.hurt(caster.damageSources().indirectMagic(model, caster), damage)) slow(victim, 32, 0);
                 sound(caster.serverLevel(), hit.getLocation(), SoundEvents.GLASS_HIT, 1.4F);
                 model.discard();
@@ -270,7 +271,7 @@ public final class HyotonManager {
             for (int index = 0; index < count; index++) {
                 double spread = index - (count - 1) * 0.5;
                 Vec3 direction = caster.getLookAngle().yRot((float) (spread * 0.052));
-                fire(caster.getEyePosition().add(direction.scale(0.35)), direction.scale(1.65), 3, SENBON_LIFE);
+                fire(caster.getEyePosition().add(direction.scale(0.35)), direction.scale(1.65), 9, SENBON_LIFE);
             }
         }
 
@@ -323,7 +324,7 @@ public final class HyotonManager {
                 for (LivingEntity target : level.getEntitiesOfClass(LivingEntity.class,
                         new AABB(burst.add(-0.8, 0, -0.8), burst.add(0.8, 2.6, 0.8)), entity -> hostile(caster, entity))) {
                     if (hit.add(target.getUUID())) {
-                        target.hurt(level.damageSources().indirectMagic(null, caster), 7);
+                        target.hurt(level.damageSources().indirectMagic(null, caster), 45);
                         target.setDeltaMovement(target.getDeltaMovement().add(0, 0.45, 0));
                         target.hurtMarked = true;
                     }
@@ -353,7 +354,7 @@ public final class HyotonManager {
         boolean tick(int tick) {
             if (cell.isRemoved() || !valid(caster, target) || tick > SAFETY_LIMIT) return false;
             if (tick >= 8) contain(target, center, 1.0 * cell.scale());
-            if (tick % 40 == 8) target.hurt(cold(caster, cell), 2);
+            if (tick % 40 == 8) target.hurt(cold(caster, cell), 20);
             if (!(target instanceof Player) && tick % 30 == 0) cell.damageIce(4);   // a creature claws at the ice
             return true;
         }
@@ -398,7 +399,7 @@ public final class HyotonManager {
             Vec3 side = heading.yRot((float) (Math.PI / 2));
             for (int index = 0; index < 2; index++) {
                 Vec3 from = under.add(side.scale((level.random.nextDouble() - 0.5) * 3.2)).add(heading.scale(level.random.nextDouble() * 1.5));
-                fire(from, heading.scale(0.25).add(0, -1.15, 0), 4, 40);
+                fire(from, heading.scale(0.25).add(0, -1.15, 0), 10, 40);
             }
             if (age % 8 == 0) sound(level, under, SoundEvents.AMETHYST_CLUSTER_BREAK, 1.5F);
         }
@@ -512,7 +513,7 @@ public final class HyotonManager {
             burst--;
             Vec3 look = caster.getLookAngle();
             Vec3 from = caster.getEyePosition().add(look.scale(0.6));
-            fire(from, look.yRot((level.random.nextFloat() - 0.5F) * 0.06F).scale(1.7), 5, 30);
+            fire(from, look.yRot((level.random.nextFloat() - 0.5F) * 0.06F).scale(1.7), 10, 30);
             sound(level, from, SoundEvents.AMETHYST_BLOCK_CHIME, 1.35F + burst * 0.08F);
         }
 
@@ -615,7 +616,7 @@ public final class HyotonManager {
                 for (LivingEntity enemy : level.getEntitiesOfClass(LivingEntity.class, area, e -> hostile(caster, e)
                         && e.position().subtract(middle).horizontalDistanceSqr() <= (double) radius * radius)) {
                     enemy.addEffect(new MobEffectInstance(HyotonChill.CHILL.get(), 14, 0, false, false, true), caster);
-                    if (tick % 40 == 1) enemy.hurt(level.damageSources().indirectMagic(null, caster), 3);
+                    if (tick % 40 == 1) enemy.hurt(level.damageSources().indirectMagic(null, caster), 12);
                 }
             }
             return tick < duration;

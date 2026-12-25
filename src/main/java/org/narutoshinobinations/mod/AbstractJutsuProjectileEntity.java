@@ -164,7 +164,8 @@ public abstract class AbstractJutsuProjectileEntity extends Entity {
         LivingEntity ownerEntity = getOwnerEntity();
 
         if (ownerEntity instanceof ServerPlayer serverPlayer) {
-            target.hurt(level.damageSources().playerAttack(serverPlayer), damage());
+            if (OtsutsukiTechniques.ninjutsu(this)) target.hurt(level.damageSources().playerAttack(serverPlayer), damage());
+            else NinjutsuPower.plain(() -> target.hurt(level.damageSources().playerAttack(serverPlayer), damage()));   // shuriken, arrows
         } else if (ownerEntity instanceof Mob mob) {
             target.hurt(level.damageSources().mobAttack(mob), damage());
         } else {

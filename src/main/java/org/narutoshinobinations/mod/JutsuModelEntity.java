@@ -133,7 +133,48 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
 
     /** Models worn on someone, turned with their body (Hyoton wings, Kinshiki's ring). */
     private boolean bodyFacing() {
-        return kind().equals(HyotonManager.WINGS) || kind().equals("kinshiki_ring") || kind().equals("ots_avatar");
+        return kind().equals(HyotonManager.WINGS) || kind().equals("kinshiki_ring") || kind().equals("ots_avatar") || kind().startsWith("turk_nazar")
+                || kind().startsWith("nation_") && !flier();
+    }
+
+    /** The nation clans' models that point where they fly; the rest of them stand or are worn (assets-source/nations). */
+    private boolean flier() {
+        return switch (kind()) {
+            case "nation_ps_leaf", "nation_ps_anka", "nation_en_arrow", "nation_ru_needle", "nation_cn_azure", "nation_eg_sunbolt", "nation_ir_arash", "nation_gr_bolt", "nation_kr_foxfire", "nation_kr_cannonball" -> true;
+            default -> false;
+        };
+    }
+
+    /** Height of a flying model's middle in blocks at scale 1: it is lowered by this and pitches about it. */
+    public double middle() {
+        return switch (kind()) {
+            case "nation_cn_azure" -> 4.75D;
+            case "nation_ps_anka" -> 4.6D;
+            default -> 0.5D;
+        };
+    }
+
+    public boolean lowered() {
+        return flier() || kind().equals(STAFF);
+    }
+
+    /** Sun Wukong's staff: its scale is its length in blocks, and it points where its holder looks. */
+    public static final String STAFF = "nation_cn_staff";
+
+    /** Koschei's egg: whoever strikes it hard enough breaks it. */
+    static final String EGG = "nation_ru_egg";
+
+    /** Drawn instead of the one who wears it. */
+    public boolean hidesWearer() {
+        return switch (kind()) {
+            case "nation_cn_stone", "nation_cn_fly", "nation_es_cid", "nation_mx_jaguar" -> true;
+            default -> false;
+        };
+    }
+
+    /** A growing model (the staff). */
+    void scale(float scale) {
+        entityData.set(SCALE, scale);
     }
 
     /** A flying model through a Dimension Gate (OtsutsukiPortal): its motion turned this much about the vertical. */
@@ -275,6 +316,11 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
             double range = scale() + 64.0D;
             return distance < range * range;
         }
+        if (kind.startsWith("turk_")) return distance < 128.0D * 128.0D;
+        if (kind.startsWith("nation_")) {   // the great sanctuary's arches are hundreds of blocks tall
+            double range = Math.max(128.0D, 16.0D * scale());
+            return distance < range * range;
+        }
         if (kind.startsWith("ots_")) return distance < 256.0D * 256.0D;
         if (!kind.startsWith("hyoton_")) return super.shouldRenderAtSqrDistance(distance);
         double reach = kind.equals(HyotonManager.WINTER) ? 140 : 96;
@@ -321,7 +367,10 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
             }
         } else if (followed != null && followed.isAlive()) {
             setPos(followed.position());
-            if (bodyFacing()) {
+            if (kind().equals(STAFF)) {
+                setYRot(followed.getYRot());
+                setXRot(followed.getXRot());
+            } else if (bodyFacing()) {
                 setYRot(followed instanceof net.minecraft.world.entity.LivingEntity living ? living.yBodyRot : followed.getYRot());
                 setXRot(0);
             } else {
@@ -362,8 +411,13 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
         double radius = switch (kind()) {
             case HyotonManager.WINTER -> 136;
             case HyotonManager.WINGS -> 4.5;
+            case "turk_demir_dag", "turk_demir_dag_erimis", "turk_tug", "turk_nazar", "turk_nazar_catlak" -> 14;
+            case "turk_kurt" -> 9;
+            case "turk_ok" -> 6;
             case "kaguya_dust", "kaguya_dust_lump" -> 6;   // the ash rises and drifts
-            default -> kind().startsWith("ots_") ? 3 : 2;
+            case "nation_cn_azure" -> 25;
+            case STAFF -> 2;
+            default -> kind().startsWith("nation_") ? 14 : kind().startsWith("ots_") ? 3 : 2;
         };
         return getBoundingBox().inflate(radius * scale());
     }
@@ -413,7 +467,7 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
 
     @Override
     public boolean isPickable() {
-        return kind().equals(HyotonManager.PRISON) || kind().equals(HyotonManager.MIRROR);
+        return kind().equals(HyotonManager.PRISON) || kind().equals(HyotonManager.MIRROR) || kind().equals(EGG);
     }
 
     @Override
@@ -445,7 +499,9 @@ public class JutsuModelEntity extends Entity implements GeoEntity {
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
         controllers.add(new AnimationController<>(this, "loop", 0, state -> {
-            if (kind().startsWith("hyoton_") || kind().startsWith("kinshiki_") || kind().startsWith("kaguya_") || kind().startsWith("ots_")) {
+            if (kind().startsWith("hyoton_") || kind().startsWith("kinshiki_") || kind().startsWith("kaguya_") || kind().startsWith("ots_") || kind().startsWith("turk_") || kind().startsWith("nation_")) {
+                if (kind().equals("nation_mx_jaguar") && followed() instanceof net.minecraft.world.entity.LivingEntity wearer && !wearer.walkAnimation.isMoving())
+                    return state.setAndContinue(RawAnimation.begin().thenLoop("animation.nation_mx_jaguar.idle"));
                 return state.setAndContinue(RawAnimation.begin().thenPlay("animation." + kind() + ".active"));
             }
             if (isFallingClay()) return software.bernie.geckolib.core.object.PlayState.STOP;   // a doll lying still

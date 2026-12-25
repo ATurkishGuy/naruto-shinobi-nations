@@ -16,7 +16,39 @@ public final class DynamicVillageDiplomacyData extends SavedData {
     private final Map<String, Long> warStartedAt = new HashMap<>();
     private final Map<String, Long> allianceStartedAt = new HashMap<>();
     private final Map<String, Long> insultCooldowns = new HashMap<>();
+    /** A treaty laid before a village a player rules; it waits for their answer (one of each kind from each village). */
+    record Offer(String from, String to, VillageRelation desired, int days) {}
+    private final java.util.List<Offer> offers = new java.util.ArrayList<>();
     private boolean legacyMigrationComplete;
+
+    void createOffer(String from, String to, VillageRelation desired, int days) {
+        offers.removeIf(o -> o.from.equals(from) && o.to.equals(to) && o.desired == desired);
+        offers.add(new Offer(from, to, desired, days));
+        setDirty();
+    }
+
+    java.util.List<Offer> offersFor(String village) {
+        return offers.stream().filter(o -> o.to.equals(village)).toList();
+    }
+
+    void clearOffers(String first, String second) {
+        if (offers.removeIf(o -> pairKey(o.from, o.to).equals(pairKey(first, second)))) setDirty();
+    }
+
+    /** The ruler's answer; false when the offer is gone or a young war still forbids it. */
+    boolean answer(String from, String to, VillageRelation desired, boolean accept, long now) {
+        Offer offer = offers.stream().filter(o -> o.from.equals(from) && o.to.equals(to) && o.desired == desired).findFirst().orElse(null);
+        if (offer == null) return false;
+        if (accept && relation(from, to) == VillageRelation.WAR && relationLockRemaining(from, to, now) > 0L) return false;
+        offers.remove(offer);
+        setDirty();
+        if (!accept) return true;
+        clearOffers(from, to);
+        if (desired == VillageRelation.ALLIANCE) formAlliance(from, to, now);
+        else if (desired == VillageRelation.NON_AGGRESSION) formNonAggression(from, to, now, offer.days);
+        else setRelation(from, to, desired);
+        return true;
+    }
 
     public static DynamicVillageDiplomacyData get(ServerLevel level) {
         ServerLevel storageLevel = level.getServer().overworld();
@@ -124,7 +156,8 @@ public final class DynamicVillageDiplomacyData extends SavedData {
 
     public void removeVillage(String villageKey) {
         if (villageKey == null || villageKey.isBlank()) return;
-        boolean changed = relations.keySet().removeIf(pair -> containsVillage(pair, villageKey));
+        boolean changed = offers.removeIf(o -> o.from.equals(villageKey) || o.to.equals(villageKey));
+        changed |= relations.keySet().removeIf(pair -> containsVillage(pair, villageKey));
         changed |= scores.keySet().removeIf(pair -> containsVillage(pair, villageKey));
         changed |= nonAggressionUntil.keySet().removeIf(pair -> containsVillage(pair, villageKey));
         changed |= warStartedAt.keySet().removeIf(pair -> containsVillage(pair, villageKey));
@@ -151,6 +184,16 @@ public final class DynamicVillageDiplomacyData extends SavedData {
         CompoundTag relationTag = new CompoundTag();
         relations.forEach((key, value) -> relationTag.putString(key, value.name()));
         tag.put("Relations", relationTag);
+        net.minecraft.nbt.ListTag offerTags = new net.minecraft.nbt.ListTag();
+        for (Offer o : offers) {
+            CompoundTag offer = new CompoundTag();
+            offer.putString("From", o.from);
+            offer.putString("To", o.to);
+            offer.putString("Desired", o.desired.name());
+            offer.putInt("Days", o.days);
+            offerTags.add(offer);
+        }
+        tag.put("Offers", offerTags);
         writeInts(tag, "Scores", scores);
         writeLongs(tag, "NonAggressionUntil", nonAggressionUntil);
         writeLongs(tag, "WarStartedAt", warStartedAt);
@@ -159,12 +202,16 @@ public final class DynamicVillageDiplomacyData extends SavedData {
         return tag;
     }
 
-    private static DynamicVillageDiplomacyData load(CompoundTag tag) {
+    static DynamicVillageDiplomacyData load(CompoundTag tag) {
         DynamicVillageDiplomacyData data = new DynamicVillageDiplomacyData();
         data.legacyMigrationComplete = tag.getBoolean("LegacyMigrationComplete");
         CompoundTag relationTag = tag.getCompound("Relations");
         relationTag.getAllKeys().forEach(key ->
                 data.relations.put(key, VillageRelation.fromName(relationTag.getString(key))));
+        for (var raw : tag.getList("Offers", net.minecraft.nbt.Tag.TAG_COMPOUND)) {
+            CompoundTag offer = (CompoundTag) raw;
+            data.offers.add(new Offer(offer.getString("From"), offer.getString("To"), VillageRelation.fromName(offer.getString("Desired")), offer.getInt("Days")));
+        }
         readInts(tag, "Scores", data.scores);
         readLongs(tag, "NonAggressionUntil", data.nonAggressionUntil);
         readLongs(tag, "WarStartedAt", data.warStartedAt);

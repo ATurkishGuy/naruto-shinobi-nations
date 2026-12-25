@@ -94,7 +94,7 @@ public final class SusanooManager {
 
     private static int unlockedStage(ServerPlayer player) {
         int own = PlayerJutsuUnlockData.getUnlockedSusanooStage(player);
-        return KinshikiForm.kind(player) == KinshikiForm.INDRA && OtsutsukiArts.unlocked(player, OtsutsukiTechniques.Art.INDRA_SUSANOO.action()) ? MAX_STAGE : own;
+        return Karma.kind(player) == KinshikiForm.INDRA && OtsutsukiArts.unlocked(player, OtsutsukiTechniques.Art.INDRA_SUSANOO.action()) ? MAX_STAGE : own;
     }
 
     /** Called after the normal three-second Mangekyou preparation and its prepaid chakra cost. */

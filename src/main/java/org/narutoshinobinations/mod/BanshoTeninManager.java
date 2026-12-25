@@ -94,8 +94,8 @@ public final class BanshoTeninManager {
         AABB search = caster.getBoundingBox().expandTowards(look.scale(range)).inflate(3.0D);
         EntityHitResult result = ProjectileUtil.getEntityHitResult(
                 caster.level(), caster, eye, end, search,
-                entity -> entity instanceof LivingEntity living && isBasicTarget(caster, living),
-                (float) (range * range)
+                entity -> entity instanceof LivingEntity living && isBasicTarget(caster, living) && caster.hasLineOfSight(living),
+                0.3F
         );
         if (result != null && result.getEntity() instanceof LivingEntity living) {
             return living;

@@ -82,6 +82,7 @@ public class SageBeastEntity extends PathfinderMob implements GeoEntity {
     }
 
     private static final RawAnimation IDLE = RawAnimation.begin().thenLoop("animation.summon.idle");
+    private static final RawAnimation PERCH = RawAnimation.begin().thenLoop("animation.summon.perch");   // on somebody's shoulder
     private static final RawAnimation WALK = RawAnimation.begin().thenLoop("animation.summon.walk");
     private static final RawAnimation ATTACK = RawAnimation.begin().thenPlay("animation.summon.attack");
 
@@ -140,7 +141,11 @@ public class SageBeastEntity extends PathfinderMob implements GeoEntity {
 
     /** Summoned by this player for this many ticks (0: for good). */
     public void summon(Player by, int ticks) {
-        owner = by.getUUID();
+        summon(by.getUUID(), ticks);
+    }
+
+    void summon(UUID by, int ticks) {
+        owner = by;
         until = ticks > 0 ? level().getGameTime() + ticks : 0;
     }
 
@@ -165,6 +170,11 @@ public class SageBeastEntity extends PathfinderMob implements GeoEntity {
             setPos(p.getX() + Math.cos(yaw) * side, p.getY() + (p.isCrouching() ? 1.12D : 1.45D), p.getZ() + Math.sin(yaw) * side);
             setYRot(p.yBodyRot);
             yBodyRot = yHeadRot = p.yBodyRot;
+        } else if (getVehicle() instanceof net.minecraft.world.entity.LivingEntity host && kind == Kind.KATSUYU_SMALL) {   // over the right shoulder, on a player and a ninja alike
+            double yaw = Math.toRadians(host.yBodyRot);
+            setPos(host.getX() - Math.cos(yaw) * 0.36D, host.getY() + host.getBbHeight() * (host.isCrouching() ? 0.62D : 0.78D), host.getZ() - Math.sin(yaw) * 0.36D);
+            setYRot(host.yBodyRot);
+            yBodyRot = yHeadRot = host.yBodyRot;
         }
     }
 
@@ -250,7 +260,7 @@ public class SageBeastEntity extends PathfinderMob implements GeoEntity {
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
-        controllers.add(new AnimationController<>(this, "move", 5, state -> state.setAndContinue(state.isMoving() ? WALK : IDLE)));
+        controllers.add(new AnimationController<>(this, "move", 5, state -> state.setAndContinue(isPassenger() && kind.family() != Family.SNAKE ? PERCH : state.isMoving() ? WALK : IDLE)));
         controllers.add(new AnimationController<>(this, "action", 2, state -> PlayState.CONTINUE).triggerableAnim("attack", ATTACK));
     }
 

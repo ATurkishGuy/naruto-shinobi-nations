@@ -24,7 +24,7 @@ import org.narutoshinobinations.mod.NarutoShinobiNationsMod;
  */
 final class OtsutsukiFx {
     /** Drawn by GeckoLib from their own files instead. */
-    static final java.util.Set<String> MODELS = java.util.Set.of("ots_hound", "ots_pheasant", "ots_serpent", "ots_avatar", "ots_fist", "ots_panther", "ots_crystaldragon");
+    static final java.util.Set<String> MODELS = java.util.Set.of("ots_hound", "ots_pheasant", "ots_serpent", "ots_avatar", "ots_fist", "ots_vacuumfist", "ots_panther", "ots_crystaldragon");
     static final RenderType FLOW = glow("ots_flow"), GLOW = glow("ots_glow"), CORE = glow("ots_core"), SEAL = glow("ots_seal"),
             CUBE = solid("ots_cube"), STONE = solid("ots_stone"), DARK = solid("ots_core");
     /** Bright middle, rim. */

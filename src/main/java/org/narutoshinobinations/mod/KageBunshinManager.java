@@ -190,7 +190,7 @@ public final class KageBunshinManager {
     }
 
     private static void removeExistingShadowClones(ServerLevel level, UUID ownerId) {
-        for (Entity entity : level.getAllEntities()) {
+        for (Entity entity : com.google.common.collect.Lists.newArrayList(level.getAllEntities())) {
             if (entity instanceof WoodCloneEntity clone
                     && clone.isShadowClone()
                     && ownerId.equals(clone.getOwnerUUID())) {

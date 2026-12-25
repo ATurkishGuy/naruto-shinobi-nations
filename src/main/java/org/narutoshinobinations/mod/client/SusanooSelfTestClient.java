@@ -20,7 +20,7 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import org.narutoshinobinations.mod.DevSelfTest;
 import org.narutoshinobinations.mod.NarutoShinobiNationsMod;
 
-/** Self-test modes "susanoo" (stages, blows, weapons), "susanoosword" (every way of fighting, side and own eyes), "susanoocut" (flight, own eyes, the mountain cut on real ground), "mangekyou" (each eye, each power), "susanooleft" (bow, shuriken, mirror), "mangekyouwake" (third line "fresh": the eye by loss, the serum) and "amaterasu" (the flames, the big mirror). */
+/** Self-test modes "susanoo" (stages, blows, weapons), "susanoosword" (every way of fighting, side and own eyes), "susanoocut" (flight, own eyes, the mountain cut on real ground), "mangekyou" (each eye, each power), "susanooleft" (bow, shuriken, mirror), "uchiha" (all of the clan's in one go, named on screen, at a pace to watch), "mangekyouwake" (third line "fresh": the eye by loss, the serum) and "amaterasu" (the flames, the big mirror). */
 @Mod.EventBusSubscriber(modid = NarutoShinobiNationsMod.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public final class SusanooSelfTestClient {
     private static final int FLOOR = 200;
@@ -45,6 +45,8 @@ public final class SusanooSelfTestClient {
         DevSelfTestClient.ADDON_MODES.put("amaterasu", (stage, mc, server) -> step(stage, mc, server, "amaterasu"));
         DevSelfTestClient.ADDON_MODES.put("galleryforms", (stage, mc, server) -> step(stage, mc, server, "galleryforms"));
         DevSelfTestClient.ADDON_MODES.put("gallery", (stage, mc, server) -> step(stage, mc, server, "gallery"));
+        DevSelfTestClient.ADDON_MODES.put("gallerychibaku", (stage, mc, server) -> step(stage, mc, server, "gallerychibaku"));
+        DevSelfTestClient.ADDON_MODES.put("uchiha", (stage, mc, server) -> step(stage, mc, server, "uchiha"));
         DevSelfTestClient.ADDON_MODES.put("mangekyou", (stage, mc, server) -> step(stage, mc, server, "mangekyou"));
     }
 
@@ -245,6 +247,37 @@ public final class SusanooSelfTestClient {
         for (String user : new String[] {"itachi", "sasuke", "madara", "shisui"}) add(p -> { DevSelfTest.eye(p, user, false); look(p, 0, .7, 1.64, 1.64); }, 20, "gal_eye_" + user);
     }
 
+    /** The physical Chibaku Tensei over the mountain at sunset: its climb, the rocks in the air, the packed sphere. */
+    private static void chibaku() {
+        SCENES.clear();
+        Vec3[] from = {new Vec3(80, 60, -45), new Vec3(115, 40, 30), new Vec3(75, 12, -20), new Vec3(100, 75, 100)};
+        Vec3 at = new Vec3(0, 50, 60);
+        add(p -> {
+            home = p.position();
+            p.serverLevel().setDayTime(11800);
+            p.getAbilities().mayfly = p.getAbilities().flying = true;   // the ground under him goes too
+            p.onUpdateAbilities();
+            org.narutoshinobinations.mod.PerformanceSettings.get(p.server).change(org.narutoshinobinations.mod.PerformanceSettings.CHIBAKU_PHYSICAL, "1");
+            clear(p, from[0], at);
+        }, 200, "chi_before");
+        add(p -> {
+            var level = p.serverLevel();
+            int x = Mth.floor(home.x), z = Mth.floor(home.z) + 60;
+            org.narutoshinobinations.mod.ChibakuTenseiManager.start(level, p, null, new Vec3(home.x, level.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, x, z), home.z + 60), 2);
+        }, 50, "chi_climb");
+        for (int t = 0; t < 60; t++) {
+            Vec3 eye = from[t % from.length];
+            add(p -> clear(p, eye, at), 16, "chi_" + String.format("%02d", t) + "_cam" + t % from.length);
+        }
+    }
+
+    /** The camera there, from his place at the start, never in the ground. */
+    private static void clear(ServerPlayer p, Vec3 from, Vec3 at) {
+        Vec3 eye = home.add(from), to = home.add(at);
+        eye = new Vec3(eye.x, Math.max(eye.y, p.serverLevel().getHeight(Heightmap.Types.MOTION_BLOCKING, Mth.floor(eye.x), Mth.floor(eye.z)) + 3), eye.z);
+        view(p, eye.subtract(p.position()), to.subtract(p.position()));
+    }
+
     /** One item's own tooltip, large and still. */
     private static void tooltip(net.minecraft.world.item.ItemStack stack) {
         Minecraft.getInstance().execute(() -> Minecraft.getInstance().setScreen(new net.minecraft.client.gui.screens.Screen(net.minecraft.network.chat.Component.empty()) {
@@ -337,8 +370,93 @@ public final class SusanooSelfTestClient {
     }
 
 
+    /** What is being shown, over the hotbar (mode "uchiha"). */
+    private static boolean watch;
+    private static net.minecraft.network.chat.Component caption;
+    private static int shown;
+
+    private static void name(net.minecraft.network.chat.Component what) {
+        int n = ++shown;
+        add(p -> caption = net.minecraft.network.chat.Component.literal(n + ".  ").append(what), 1, null);
+    }
+
+    private static net.minecraft.network.chat.Component whose(String user, String then) {
+        var eye = java.util.Arrays.stream(org.narutoshinobinations.mod.MangekyouType.values()).filter(t -> t.user().equals(user)).findFirst().orElseThrow();
+        return org.narutoshinobinations.mod.JutsuType.UCHIHA_SUSANOO.displayComponent().copy().append(" - ").append(eye.displayComponent()).append(then);
+    }
+
+    private static void captioned(net.minecraftforge.event.TickEvent.ClientTickEvent event) {
+        Minecraft mc = Minecraft.getInstance();
+        if (caption != null && mc.player != null && mc.player.tickCount % 10 == 0) mc.gui.setOverlayMessage(caption, false);
+    }
+
+    /** Everything of the clan: the Sharingan's, each eye with its powers, the Susanoo. */
+    private static void uchiha() {
+        SCENES.clear();
+        watch = true;
+        shown = 0;
+        net.minecraftforge.common.MinecraftForge.EVENT_BUS.addListener(SusanooSelfTestClient::captioned);
+        var npc = org.narutoshinobinations.mod.ModEntities.NARUTO_NPC.get();
+        var golem = EntityType.IRON_GOLEM;
+        add(DevSelfTest::uchiha, 20, null);
+        power("itachi", "great_fireball", golem, 3, 14, false, 130, 12, 20, 50, 60, 70, 85);
+        power("itachi", "shuriken_prediction", golem, 3, 14, false, 130, 10, 3, 8, 14, 40);
+        power("itachi", "eye_contact_genjutsu", npc, 1, 7, false, 120, 8, 4, 20, 50);
+        power("itachi", "izanagi", golem, 1, 8, false, 40, 6, 62);
+        add(p -> { DevSelfTest.say("izanagi: dies at " + p.getHealth()); p.invulnerableTime = 0; p.hurt(p.damageSources().magic(), 100000); DevSelfTest.say("izanagi: alive " + p.isAlive() + ", health " + p.getHealth()); }, 6, "pow_izanagi_saved");
+        add(p -> { }, 50, null);
+
+        face("obito");
+        power("obito", "kamui_touch", npc, 1, 1.3, false, 90, 6, 40, 62, 66, 74);
+        power("obito", "kamui_long_range", npc, 1, 14, false, 130, 12, 40, 62, 66, 74);
+        power("obito", "kamui_intangibility", npc, 1, 6, false, 40, 6, 30, 70);
+        add(p -> DevSelfTest.eyeCast(p, "kamui_intangibility"), 70, null);   // solid again
+        face("sasuke");
+        power("sasuke", "amaterasu_ground", golem, 3, 9, false, 130, 12, 62, 70, 110);
+        power("sasuke", "amaterasu_target", golem, 1, 9, false, 130, 10, 62, 70, 110);
+        power("sasuke", "kagutsuchi", golem, 3, 14, false, 130, 12, 44, 47, 50, 56);
+        face("itachi");
+        power("itachi", "tsukuyomi", npc, 1, 9, true, 120, 9, 40, 64, 110);
+        face("madara");
+        power("madara", "yasaka_magatama", golem, 3, 16, false, 125, 20, 46, 54, 62, 74);
+        rest(true);
+
+        float[] high = {0, 4, 8, 10.5F, 12.5F, 20, 84};
+        String[] stages = {"", "itachi", "shisui", "sasuke", "madara", "itachi", "madara"};
+        for (int s = 1; s <= 6; s++) {
+            int n = s;
+            name(whose(stages[n], "  " + n + "/6"));
+            add(p -> { DevSelfTest.foes(p, npc, 0, 1, false); DevSelfTest.susanoo(p, stages[n], n); look(p, 25, high[n] * 1.75 + 2, high[n] * .6, high[n] * .5); }, n == 6 ? 90 : 50, "uch_stage_" + n);
+        }
+        for (String user : new String[] {"itachi", "sasuke", "madara", "obito", "shisui", "izuna", "fugaku", "indra", "shin", "sarada", "naori", "naka", "rai", "baru", "hagoromo"}) {
+            name(whose(user, ""));
+            add(p -> { DevSelfTest.susanoo(p, user, 5); if (user.equals("sasuke")) DevSelfTest.susanooFlames(p); look(p, 60, 42, 13, 10); }, 30, "uch_of_" + user);
+            for (int t = 0; t <= 46; t++) add(p -> DevSelfTest.susanooSwing(p, true, false), 1, t == 14 || t == 32 ? "uch_blow_" + user + "_" + t : null);
+            add(p -> DevSelfTest.susanooSwing(p, false, false), 14, null);
+        }
+        for (String user : new String[] {"sasuke", "obito", "itachi"}) {
+            boolean mirror = user.equals("itachi");
+            name(whose(user, mirror ? "  (Yata)" : ""));
+            add(p -> { pitch = mirror ? 0 : 29; DevSelfTest.susanoo(p, user, 5); DevSelfTest.foes(p, golem, 3, 22, false); look(p, mirror ? 40 : 75, 40, 16, 11); }, 40, null);
+            for (int t = 0; t <= 44; t++) { int at = t; add(p -> DevSelfTest.susanooLeft(p, at < (mirror ? 36 : 3)), 1, t == 12 || t == 18 || t == 26 ? "uch_left_" + user + "_" + t : null); }
+            add(p -> { DevSelfTest.foesLeft(p, "left " + user); pitch = 0; }, 30, null);
+        }
+        name(whose("madara", "  6/6, Ctrl"));
+        add(p -> { DevSelfTest.foes(p, npc, 0, 1, false); DevSelfTest.susanoo(p, "madara", 6); view(p, new Vec3(-120, 80, 25), new Vec3(0, 38, 45)); }, 90, "uch_cut_ready");
+        for (int t = 0; t < 40; t++) { boolean first = t == 0; add(p -> DevSelfTest.susanooSwing(p, false, first), 1, t == 13 || t == 20 || t == 32 ? "uch_cut_" + t : null); }
+        add(p -> DevSelfTest.susanooSwing(p, false, false), 60, null);
+        add(p -> { caption = null; DevSelfTest.susanooAway(p); }, 10, null);
+    }
+
+    /** His eye from close by. */
+    private static void face(String user) {
+        name(java.util.Arrays.stream(org.narutoshinobinations.mod.MangekyouType.values()).filter(t -> t.user().equals(user)).findFirst().orElseThrow().displayComponent());
+        add(p -> { DevSelfTest.eye(p, user, false); look(p, 0, 1.1, 1.66, 1.64); }, 40, "eye_" + user);
+    }
+
     private static void power(String user, String jutsu, EntityType<? extends net.minecraft.world.entity.Mob> foe, int n, double off, boolean ai, double angle, double far, int... shots) {
-        add(p -> { DevSelfTest.eye(p, user, false); DevSelfTest.foes(p, foe, n, off, ai); look(p, angle, far, far * .4, 1.5); }, 10, null);
+        if (watch) name(org.narutoshinobinations.mod.JutsuType.fromKey("uchiha_" + jutsu).displayComponent());
+        add(p -> { DevSelfTest.eye(p, user, false); DevSelfTest.foes(p, foe, n, off, ai); look(p, angle, far, far * .4, 1.5); }, watch ? 30 : 10, null);
         add(p -> DevSelfTest.eyeCast(p, jutsu), 1, null);
         int at = 1;
         for (int t : shots) { add(p -> { }, t - at, "pow_" + jutsu + "_" + t); at = t; }
@@ -352,18 +470,35 @@ public final class SusanooSelfTestClient {
         add(p -> Minecraft.getInstance().execute(() -> Minecraft.getInstance().setScreen(new PerformanceSettingsScreen(null))), 30, "settings");
         add(p -> Minecraft.getInstance().execute(() -> Minecraft.getInstance().setScreen(null)), 5, null);
         var golem = EntityType.IRON_GOLEM;
-        power("indra", "hinokagutsuchi", golem, 3, 14, false, 130, 14, 44, 48, 54, 64);
         power("sasuke", "kagutsuchi", golem, 3, 14, false, 130, 12, 44, 47, 50, 56);
         power("madara", "yasaka_magatama", golem, 3, 16, false, 125, 20, 46, 54, 62, 74);
+        rest(false);
+    }
+
+    /** The powers of the eyes of 1.7.0. */
+    private static void rest(boolean faces) {
+        var golem = EntityType.IRON_GOLEM;
+        if (faces) face("indra");
+        power("indra", "hinokagutsuchi", golem, 3, 14, false, 130, 14, 44, 48, 54, 64);
+        if (faces) face("shin");
         power("shin", "marked_weapons", golem, 1, 12, false, 140, 11, 10, 17, 24, 32, 44);
+        if (faces) face("sarada");
         power("sarada", "gravity_orbs", EntityType.HUSK, 5, 14, false, 130, 16, 46, 60, 80, 100, 118);
+        if (faces) face("rai");
         power("rai", "eye_lightning", golem, 3, 16, false, 130, 16, 5, 8, 14, 22, 34);
+        if (faces) face("shisui");
         power("shisui", "kotoamatsukami", EntityType.HUSK, 3, 8, true, 120, 13, 44, 70, 110);
+        if (faces) face("naori");
         power("naori", "izanami", golem, 1, 9, true, 120, 12, 44, 90, 142, 146);
+        if (faces) face("fugaku");
         power("fugaku", "suppression", org.narutoshinobinations.mod.ModEntities.NARUTO_NPC.get(), 3, 7, true, 40, 11, 44, 60, 120);
+        if (faces) face("naka");
         power("naka", "foresight", EntityType.HUSK, 3, 3, true, 60, 8, 10, 30, 60);
+        if (faces) face("baru");
         power("baru", "blood_wrath", golem, 1, 4, false, 60, 7, 5, 9, 26);
+        if (faces) face("izuna");
         power("izuna", "brothers_bond", golem, 1, 4, false, 60, 7, 5, 9);
+        if (faces) face("hagoromo");
         power("hagoromo", "quell", golem, 1, 8, false, 130, 26, 5, 8, 12);
     }
 
@@ -371,12 +506,14 @@ public final class SusanooSelfTestClient {
         boolean gallery = mode.startsWith("gallery"), cut = gallery || mode.equals("susanoocut");
         switch (stage) {
             case 1000 -> {
-                mc.options.hideGui = !mode.equals("mangekyouwake");
+                mc.options.hideGui = !mode.equals("mangekyouwake") && !mode.equals("uchiha");
                 mc.options.setCameraType(CameraType.FIRST_PERSON);
                 mc.options.fov().set(60);
                 mc.options.renderDistance().set(cut ? 20 : 16);
                 if (mode.equals("mangekyou")) eyes();
+                else if (mode.equals("uchiha")) uchiha();
                 else if (mode.equals("galleryforms")) forms();
+                else if (mode.equals("gallerychibaku")) chibaku();
                 else if (gallery) gallery();
                 else if (mode.equals("susanoosword")) swords();
                 else if (mode.equals("amaterasu")) amaterasu();
@@ -386,7 +523,7 @@ public final class SusanooSelfTestClient {
                 server.execute(() -> {
                     ServerPlayer p = server.getPlayerList().getPlayers().get(0);
                     // the cut may not touch village land: a mountain in the plain overworld
-                    var level = cut || mode.equals("amaterasu") ? server.overworld() : p.serverLevel();
+                    var level = cut || mode.equals("amaterasu") || mode.equals("uchiha") ? server.overworld() : p.serverLevel();
                     var peak = cut ? level.findClosestBiome3d(b -> b.is(net.minecraft.world.level.biome.Biomes.STONY_PEAKS) || b.is(net.minecraft.world.level.biome.Biomes.JAGGED_PEAKS) || b.is(net.minecraft.world.level.biome.Biomes.FROZEN_PEAKS), BlockPos.ZERO, 6400, 64, 64) : null;
                     BlockPos spot = peak == null ? p.blockPosition() : peak.getFirst().north(70);
                     DevSelfTest.say("ground: " + peak);

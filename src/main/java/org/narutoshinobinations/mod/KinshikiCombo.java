@@ -197,9 +197,9 @@ public final class KinshikiCombo {
         boolean allowed = net.minecraftforge.common.ForgeHooks.onPlayerAttackTarget(player, target);
         striking = false;
         if (!allowed) return;
-        damage *= 2 * (1 + 0.4F * tai(player));   // up to +40% at full taijutsu
+        float blow = damage * 2 * (1 + 0.4F * tai(player));   // up to +40% at full taijutsu
         target.invulnerableTime = 0;   // a combo's blows come faster than the usual half second
-        if (target.hurt(player.damageSources().playerAttack(player), damage)) {
+        if (NinjutsuPower.plain(() -> target.hurt(player.damageSources().playerAttack(player), blow))) {
             Vec3 away = target.position().subtract(player.position()).multiply(1, 0, 1);
             if (away.lengthSqr() < 1.0E-4) away = player.getLookAngle().multiply(1, 0, 1);
             away = away.normalize();

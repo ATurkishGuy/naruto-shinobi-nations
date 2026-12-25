@@ -7,9 +7,16 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.PolarBear;
 import net.minecraft.world.level.Level;
+import software.bernie.geckolib.animatable.GeoEntity;
+import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.core.animation.AnimatableManager;
+import software.bernie.geckolib.core.animation.AnimationController;
+import software.bernie.geckolib.core.animation.RawAnimation;
+import software.bernie.geckolib.util.GeckoLibUtil;
 
 /** A real, grounded Siberian bear summon using vanilla bear locomotion and animations. */
-public final class MorozBearEntity extends PolarBear {
+public final class MorozBearEntity extends PolarBear implements GeoEntity {
+    private final AnimatableInstanceCache geoCache = GeckoLibUtil.createInstanceCache(this);
     private static final String OWNER_KEY = "MorozBearOwner";
     private UUID abilityOwner;
 
@@ -54,5 +61,17 @@ public final class MorozBearEntity extends PolarBear {
         super.readAdditionalSaveData(tag);
         if (tag.hasUUID(OWNER_KEY)) abilityOwner = tag.getUUID(OWNER_KEY);
         setInvulnerable(true);
+    }
+
+    @Override
+    public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
+        controllers.add(new AnimationController<>(this, "body", 4, state -> state.setAndContinue(RawAnimation.begin()
+                .thenLoop(getX() == xo && getZ() == zo ? "animation.nation_ru_bear.idle" : "animation.nation_ru_bear.run")))
+                .triggerableAnim("bite", RawAnimation.begin().thenPlay("animation.nation_ru_bear.bite")));
+    }
+
+    @Override
+    public AnimatableInstanceCache getAnimatableInstanceCache() {
+        return geoCache;
     }
 }

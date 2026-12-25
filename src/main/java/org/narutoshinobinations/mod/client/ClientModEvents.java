@@ -34,6 +34,7 @@ public class ClientModEvents {
         event.register((stack, layer) -> layer != 1 ? -1 : org.narutoshinobinations.mod.GeneticData.color(stack.hasTag()
                         ? org.narutoshinobinations.mod.ShinobiClan.fromKey(stack.getTag().getString("Clan")) : null),
                 ModItems.BLOOD_SAMPLE.get(), ModItems.DNA_ESSENCE.get(), ModItems.DNA_SERUM.get());
+        event.register(org.narutoshinobinations.mod.ArmorClothItem::color, ModItems.ARMOR_CLOTH.get());
     }
 
     @SubscribeEvent
@@ -81,10 +82,11 @@ public class ClientModEvents {
         event.registerEntityRenderer(ModEntities.CLAN_PROJECTILE.get(), ClanProjectileRenderer::new);
         event.registerEntityRenderer(ModEntities.MIRAGE_CLONE.get(), MirageCloneRenderer::new);
         event.registerEntityRenderer(ModEntities.ASENA_WOLF.get(), AsenaWolfRenderer::new);
-        event.registerEntityRenderer(ModEntities.WHITE_HART.get(), WhiteHartRenderer::new);
+        event.registerEntityRenderer(ModEntities.WHITE_HART.get(), context -> new NationBeastRenderer<>(context, "nation_en_hart", 0.2F, 0.8F));
         ModEntities.SAGE_BEASTS.forEach((kind, type) -> event.registerEntityRenderer(type.get(), context -> new SageBeastRenderer(context, kind)));
-        event.registerEntityRenderer(ModEntities.MOROZ_BEAR.get(), MorozBearRenderer::new);
-        event.registerEntityRenderer(ModEntities.CHINA_CELESTIAL_DRAGON.get(), ChinaCelestialDragonRenderer::new);
+        event.registerEntityRenderer(ModEntities.MOROZ_BEAR.get(), context -> new NationBeastRenderer<>(context, "nation_ru_bear", 0.21F, 0.9F));
+        event.registerEntityRenderer(ModEntities.ENKIDU.get(), context -> new NationBeastRenderer<>(context, "nation_iq_enkidu", 0.36F, 0.5F));
+        event.registerEntityRenderer(ModEntities.CHINA_CELESTIAL_DRAGON.get(), context -> new NationBeastRenderer<>(context, "nation_cn_celestial", 0.5F, 3.0F));
         event.registerEntityRenderer(ModEntities.NARUTO_NPC.get(), NarutoNpcRenderer::new);
         event.registerEntityRenderer(ModEntities.SHINOBI_CIVILIAN.get(), ShinobiCivilianRenderer::new);
         event.registerEntityRenderer(ModEntities.NINJA_TECHNIQUE.get(), NinjaTechniqueProjectileRenderer::new);
@@ -134,8 +136,6 @@ public class ClientModEvents {
         event.registerLayerDefinition(EuropeanJutsuModel.LAYER, EuropeanJutsuModel::createBodyLayer);
         event.registerLayerDefinition(HeritageTrioJutsuModel.LAYER, HeritageTrioJutsuModel::createBodyLayer);
         event.registerLayerDefinition(RussianMorozutonFxModel.LAYER, RussianMorozutonFxModel::createBodyLayer);
-        event.registerLayerDefinition(ChinaCelestialDragonModel.LAYER, ChinaCelestialDragonModel::createBodyLayer);
-        event.registerLayerDefinition(WhiteHartModel.LAYER, WhiteHartModel::createBodyLayer);
     }
 
     @SubscribeEvent
@@ -149,6 +149,7 @@ public class ClientModEvents {
                 playerRenderer.addLayer(new HandSealFingerLayer(playerRenderer));
                 playerRenderer.addLayer(new MutationLayer(playerRenderer));
                 playerRenderer.addLayer(new SageMarksLayer(playerRenderer));
+                playerRenderer.addLayer(new KarmaLayer(playerRenderer));
             }
         }
     }
@@ -206,7 +207,7 @@ public class ClientModEvents {
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.BUNK_BED.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.FUIN_GATE.get(), RenderType.cutout());
             ItemBlockRenderTypes.setRenderLayer(ModBlocks.FUIN_SEAL.get(), RenderType.cutout());
-            ItemProperties.register(ModItems.OTSUTSUKI_CLAN_SCROLL.get(),   // the scroll wears the player's own line octagon
+            for (var worn : java.util.List.of(ModItems.OTSUTSUKI_CLAN_SCROLL, ModItems.KARMA)) ItemProperties.register(worn.get(),   // the scroll and the Karma wear the player's own line octagon
                     ResourceLocation.fromNamespaceAndPath(NarutoShinobiNationsMod.MOD_ID, "lineage"),
                     (stack, level, entity, seed) -> {
                         org.narutoshinobinations.mod.OtsutsukiLineage line = org.narutoshinobinations.mod.OtsutsukiLineage.fromKey(org.narutoshinobinations.mod.ClientShinobiData.lineageKey());

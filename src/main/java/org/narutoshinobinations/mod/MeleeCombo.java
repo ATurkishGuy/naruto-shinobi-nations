@@ -112,7 +112,10 @@ public final class MeleeCombo {
         if (foe != null) {
             teleport(player, foe, spot);
             data.putLong(FLICKER, now);
-            foe.hurt(player.damageSources().playerAttack(player), (float) player.getAttributeValue(Attributes.ATTACK_DAMAGE));
+            {
+                LivingEntity struck = foe;
+                NinjutsuPower.plain(() -> struck.hurt(player.damageSources().playerAttack(player), (float) player.getAttributeValue(Attributes.ATTACK_DAMAGE)));
+            }
         }
     }
 

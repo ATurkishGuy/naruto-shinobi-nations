@@ -150,7 +150,7 @@ public final class VillageDiplomacyData extends SavedData {
     public boolean acceptOffer(ShinobiVillage proposer, ShinobiVillage target,
                                VillageRelation desired, long now) {
         if (!hasOffer(proposer, target, desired)) return false;
-        if (desired == VillageRelation.PEACE && warPeaceLockRemaining(proposer, target, now) > 0L) return false;
+        if (warPeaceLockRemaining(proposer, target, now) > 0L) return false;
         if (desired == VillageRelation.ALLIANCE && (score(proposer, target) < -30
                 || relation(proposer, target) == VillageRelation.WAR)) return false;
         int days = offerDays(proposer, target, desired);
@@ -243,7 +243,7 @@ public final class VillageDiplomacyData extends SavedData {
     public boolean offerOrAccept(ShinobiVillage proposer, ShinobiVillage target,
                                  VillageRelation desired, long now) {
         if (proposer == target || desired == VillageRelation.WAR) return false;
-        if (desired == VillageRelation.PEACE && warPeaceLockRemaining(proposer, target, now) > 0L) return false;
+        if (warPeaceLockRemaining(proposer, target, now) > 0L) return false;
         if (desired == VillageRelation.ALLIANCE && (score(proposer, target) < -30
                 || relation(proposer, target) == VillageRelation.WAR)) return false;
         String key = offerKey(proposer, target, desired);

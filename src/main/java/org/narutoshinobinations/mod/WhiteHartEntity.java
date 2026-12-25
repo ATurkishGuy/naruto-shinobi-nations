@@ -7,9 +7,16 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.horse.Horse;
 import net.minecraft.world.level.Level;
+import software.bernie.geckolib.animatable.GeoEntity;
+import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.core.animation.AnimatableManager;
+import software.bernie.geckolib.core.animation.AnimationController;
+import software.bernie.geckolib.core.animation.RawAnimation;
+import software.bernie.geckolib.util.GeckoLibUtil;
 
 /** A single real horse-like mount rendered and persisted as a magical white hart. */
-public final class WhiteHartEntity extends Horse {
+public final class WhiteHartEntity extends Horse implements GeoEntity {
+    private final AnimatableInstanceCache geoCache = GeckoLibUtil.createInstanceCache(this);
     private static final String OWNER_KEY = "WhiteHartOwner";
     private UUID abilityOwner;
 
@@ -39,4 +46,15 @@ public final class WhiteHartEntity extends Horse {
     @Override public boolean removeWhenFarAway(double distance){return false;}
     @Override public void addAdditionalSaveData(CompoundTag tag){super.addAdditionalSaveData(tag);if(abilityOwner!=null)tag.putUUID(OWNER_KEY,abilityOwner);}
     @Override public void readAdditionalSaveData(CompoundTag tag){super.readAdditionalSaveData(tag);applyMountAttributes();if(tag.hasUUID(OWNER_KEY))abilityOwner=tag.getUUID(OWNER_KEY);}
+
+    @Override
+    public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
+        controllers.add(new AnimationController<>(this, "body", 4, state -> state.setAndContinue(RawAnimation.begin()
+                .thenLoop(getX() == xo && getZ() == zo ? "animation.nation_en_hart.idle" : "animation.nation_en_hart.run"))));
+    }
+
+    @Override
+    public AnimatableInstanceCache getAnimatableInstanceCache() {
+        return geoCache;
+    }
 }

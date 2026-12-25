@@ -78,6 +78,7 @@ public class ChakraHudOverlay {
         GuiGraphics graphics = event.getGuiGraphics();
         senseFlash(minecraft, graphics);
         katsuyuPanel(minecraft, graphics);
+        KarmaLayer.hud(minecraft, graphics, x, y - 17);
 
         graphics.drawString(minecraft.font, ModText.text("hud.chakra", chakra, maxChakra), x, y, 0x55CCFF, true);
         graphics.fill(x, y + 11, x + barWidth, y + 15, 0xFF15304F);

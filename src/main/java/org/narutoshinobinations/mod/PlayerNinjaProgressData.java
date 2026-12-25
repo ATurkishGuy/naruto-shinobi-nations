@@ -218,6 +218,13 @@ public final class PlayerNinjaProgressData {
         data(player).put(BORDER_WARNINGS_KEY, warnings);
     }
 
+    /** The sets given and the duel under way (ArmorMaster). */
+    static CompoundTag armor(ServerPlayer player) {
+        CompoundTag data = data(player);
+        if (!data.contains("Armor")) data.put("Armor", new CompoundTag());
+        return data.getCompound("Armor");
+    }
+
     private static CompoundTag data(ServerPlayer player) {
         CompoundTag persistent = player.getPersistentData();
         if (!persistent.contains(ROOT_KEY)) {

@@ -700,7 +700,7 @@ public class LegendaryMistSwordItem extends SwordItem {
 
     private static void hit(ServerLevel level, LivingEntity wielder, LivingEntity foe, float damage) {
         foe.invulnerableTime = 0;
-        foe.hurt(wielder instanceof Player p ? level.damageSources().playerAttack(p) : level.damageSources().mobAttack(wielder), damage);
+        NinjutsuPower.plain(() -> foe.hurt(wielder instanceof Player p ? level.damageSources().playerAttack(p) : level.damageSources().mobAttack(wielder), damage));
     }
 
     /** Damage on top of the blow itself (the blow has just set the target's hurt cooldown). */

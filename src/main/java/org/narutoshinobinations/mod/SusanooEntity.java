@@ -62,7 +62,7 @@ public final class SusanooEntity extends Entity implements AvatarVisual {
         susanoo.entityData.set(OWNER_ENTITY_ID, owner.getId());
         susanoo.setStage(stage);
         MangekyouType type = PlayerMangekyouData.getType(owner);
-        if (KinshikiForm.kind(owner) == KinshikiForm.INDRA) {
+        if (Karma.kind(owner) == KinshikiForm.INDRA) {
             susanoo.entityData.set(VARIANT, "indra");
         } else if (type != null) {
             susanoo.entityData.set(VARIANT, type.key().split("_")[0]);

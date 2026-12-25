@@ -60,6 +60,7 @@ public final class KinshikiForm {
     }
 
     public static void setKind(ServerPlayer player, int kind) {
+        if (kind != NONE) Karma.close(player);   // the mark is the form now
         if (kind != NONE) player.getPersistentData().putByte(TAG, (byte) kind);
         else player.getPersistentData().remove(TAG);
         player.refreshDimensions();

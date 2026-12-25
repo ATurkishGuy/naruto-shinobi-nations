@@ -49,8 +49,15 @@ public class ClayMountRenderer extends GeoEntityRenderer<ClayMountEntity> {
     @Override
     protected void applyRotations(ClayMountEntity e, PoseStack pose, float ageInTicks, float rotationYaw, float partialTick) {
         pose.mulPose(Axis.YP.rotationDegrees(180.0F - Mth.rotLerp(partialTick, e.yRotO, e.getYRot())));
-        pose.translate(0.0D, 0.6D, 0.0D);   // tip about its middle, not its feet
+        double middle = e.kind().equals(ClayMountEntity.TULPAR) ? 5.7D : e.kind().equals(ClayMountEntity.CLOUD) ? 0.4D : 0.6D;
+        pose.translate(0.0D, middle, 0.0D);   // tip about its middle, not its feet
         pose.mulPose(Axis.XP.rotationDegrees(-Mth.lerp(partialTick, e.xRotO, e.getXRot())));
-        pose.translate(0.0D, -0.6D, 0.0D);
+        pose.translate(0.0D, -middle, 0.0D);
+    }
+
+    @Override
+    public void renderCubesOfBone(PoseStack pose, software.bernie.geckolib.cache.object.GeoBone bone, com.mojang.blaze3d.vertex.VertexConsumer buffer,
+                                  int light, int overlay, float red, float green, float blue, float alpha) {
+        if (!BakedCubes.draw(pose, bone, buffer, light, overlay, red, green, blue, alpha)) super.renderCubesOfBone(pose, bone, buffer, light, overlay, red, green, blue, alpha);
     }
 }

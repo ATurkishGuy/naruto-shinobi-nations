@@ -12,17 +12,13 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
 /**
- * The Ōtsutsuki arts learned like every other clan's jutsu (user, 19 Dec 2026: "the same JP logic as the old jutsu"): the
- * Ōtsutsuki clan scroll unlocks the next art of one's line for Jutsu Points (OTSUTSUKI_PLAN.md 1.3: Awakening 50, Evolution
- * 110 / 190 / 300 after Chūnin, Celestial 420 / 650 after Jōnin; Kaguya's order and chakra from 11.x, Yomotsu's place and
- * 250 chakra now the Dimension Gate's, the seal 50,000 by the user) and hands over its item. An art not
- * unlocked cannot be put on the bar or cast; its skill levels are checked like JutsuType.hasRequirements. No cooldowns.
+ * The Ōtsutsuki arts, chakra and skills. The Karma gives them, at 1, 30, 60 and 100 %, for nothing (user, 24 Dec 2026; before,
+ * the clan scroll sold them for Jutsu Points). An art not given yet cannot be put on the bar or cast; its skill levels are
+ * checked like JutsuType.hasRequirements. No cooldowns.
  * Kinshiki's weapons are gear, not in here.
  */
 public final class OtsutsukiArts {
     public record Art(String action, int chakra, SkillType skill, int points, SkillType skill2, int points2, Supplier<? extends Item> item) {}
-    /** One place on a line's scroll and its JP; no rank needed, like every other clan scroll (user, 19 Dec). */
-    public record Step(String action, int jp) {}
 
     public static final Map<String, Art> ARTS = new LinkedHashMap<>();
     private static void put(String action, int chakra, SkillType s, int p, SkillType s2, int p2, Supplier<? extends Item> item) {
@@ -46,36 +42,19 @@ public final class OtsutsukiArts {
 
     private OtsutsukiArts() {}
 
-    /** Each line's arts in scroll order; the Dimension Gate (an Evolution art) is every line's. */
-    public static List<Step> line(OtsutsukiLineage line) {
+    /** Each line's arts, its form first; the Dimension Gate (an Evolution art) is every line's. */
+    public static List<String> line(OtsutsukiLineage line) {
         if (line == null) return List.of();
-        return switch (line) {
-            case KAGUYA -> List.of(new Step(KinshikiFormItem.KAGUYA_ACTION, 50), new Step(KinshikiFormItem.HAIR_ACTION, 110),
-                    new Step(KinshikiFormItem.PORTAL_ACTION, 190), new Step(KinshikiFormItem.ASH_ACTION, 420),
-                    new Step(KinshikiFormItem.SEAL_ACTION, 650));
-            case KINSHIKI -> List.of(new Step(KinshikiFormItem.KINSHIKI_ACTION, 50), new Step(KinshikiFormItem.PORTAL_ACTION, 110));
-            default -> {   // V3: the form, an art, the gate, three arts
-                List<Step> steps = new ArrayList<>(List.of(new Step(KinshikiFormItem.formAction(line), 50)));
-                int[] jp = {110, 300, 420, 650};
-                for (OtsutsukiTechniques.Art a : OtsutsukiTechniques.Art.values()) if (a.line == line) {
-                    steps.add(new Step(a.action(), jp[steps.size() == 1 ? 0 : steps.size() - 2]));
-                    if (steps.size() == 2) steps.add(new Step(KinshikiFormItem.PORTAL_ACTION, 190));
-                }
-                yield steps;
-            }
-        };
+        List<String> actions = new ArrayList<>(List.of(KinshikiFormItem.formAction(line), KinshikiFormItem.PORTAL_ACTION));
+        if (line == OtsutsukiLineage.KAGUYA) actions.addAll(List.of(KinshikiFormItem.HAIR_ACTION, KinshikiFormItem.ASH_ACTION, KinshikiFormItem.SEAL_ACTION));
+        for (OtsutsukiTechniques.Art a : OtsutsukiTechniques.Art.values()) if (a.line == line) actions.add(a.action());
+        return actions;
     }
 
     /** The line an art or a form belongs to (not the Dimension Gate: it is everyone's). */
     static OtsutsukiLineage lineOf(String action) {
-        for (OtsutsukiLineage line : OtsutsukiLineage.values()) for (Step s : line(line)) if (s.action().equals(action)) return line;
+        for (OtsutsukiLineage line : OtsutsukiLineage.values()) if (line(line).contains(action)) return line;
         throw new IllegalArgumentException(action);
-    }
-
-    /** What the art costs on that line's scroll (0 if not on it). */
-    private static int jp(OtsutsukiLineage line, String action) {
-        for (Step step : line(line)) if (step.action().equals(action)) return step.jp();
-        return 0;
     }
 
     public static int chakra(String action) {
@@ -91,48 +70,40 @@ public final class OtsutsukiArts {
         return PlayerJutsuUnlockData.hasUnlockedKey(player, key(action));
     }
 
-    private static boolean skills(ServerPlayer player, Art art) {
-        return SkillRequirements.require(player, art.skill(), art.points())
-                && (art.skill2() == null || SkillRequirements.require(player, art.skill2(), art.points2()));
+    /** Given by the Karma; false if it was known already. */
+    static boolean learn(ServerPlayer player, String action) {
+        return PlayerJutsuUnlockData.unlockKey(player, key(action));
     }
 
-    /** Putting it on the bar or casting it: unlocked from the clan scroll, and the skills (with the reason shown). */
+    /** Putting it on the bar or casting it: given by the Karma (24 Dec: no Jutsu Points), and the skills (with the reason shown). */
     static boolean ready(ServerPlayer player, String action) {
         if (!unlocked(player, action)) {
-            player.displayClientMessage(ModText.text("message.unlock_from_clan_scroll"), true);
+            OtsutsukiLineage line = OtsutsukiLineage.of(player);
+            player.displayClientMessage(line == null ? ModText.text("message.unlock_from_clan_scroll") : ModText.text("message.karma.locked", Karma.at(line, action)), true);
             return false;
         }
         return skills(player, ARTS.get(action));
     }
 
-    /** The Ōtsutsuki clan scroll (ClanJutsuScrollItem): the line's next art, as the other scrolls do it. */
-    static void scroll(ServerPlayer player) {
-        Step step = null;
-        for (Step s : line(OtsutsukiLineage.of(player))) if (!unlocked(player, s.action())) { step = s; break; }
-        if (step == null) {
-            player.displayClientMessage(ModText.text("message.clan_all_unlocked", ShinobiClan.OUTSUSUKI.displayComponent()), true);
-            return;
-        }
-        Art next = ARTS.get(step.action());
-        if (!skills(player, next)) return;
-        if (!PlayerShinobiData.spendJutsuPoints(player, step.jp())) {
-            player.displayClientMessage(ModText.text("message.jutsu_points_required_have", step.jp(), PlayerShinobiData.getJutsuPoints(player)), true);
-            return;
-        }
-        if (!PlayerJutsuUnlockData.unlockKey(player, key(next.action()))) {
-            PlayerShinobiData.addJutsuPoints(player, step.jp());
-            return;
-        }
-        ItemStack stack = new ItemStack(next.item().get());
-        Component name = stack.getHoverName();
-        if (!player.getInventory().add(stack)) player.drop(stack, false);
-        player.displayClientMessage(ModText.text("message.jutsu_unlocked", name, step.jp()), true);
+    private static boolean skills(ServerPlayer player, Art art) {
+        return SkillRequirements.require(player, art.skill(), art.points())
+                && (art.skill2() == null || SkillRequirements.require(player, art.skill2(), art.points2()));
     }
 
-    /** The scroll's tooltip: the line's arts and what each costs (client side: the line is known, not what is unlocked). */
+    /** The Ōtsutsuki clan scroll teaches nothing any more: it tells how far the Karma is and what comes next. */
+    static void scroll(ServerPlayer player) {
+        OtsutsukiLineage line = OtsutsukiLineage.of(player);
+        String next = line(line).stream().filter(s -> !unlocked(player, s)).min(java.util.Comparator.comparingInt(s -> Karma.at(line, s))).orElse(null);
+        if (next == null) player.displayClientMessage(ModText.text("message.clan_all_unlocked", ShinobiClan.OUTSUSUKI.displayComponent()), true);
+        else player.displayClientMessage(ModText.text("message.karma.next", (int) Karma.percent(player), new ItemStack(ARTS.get(next).item().get()).getHoverName(),
+                Karma.at(line, next)), true);
+    }
+
+    /** The scroll's tooltip: the line's arts and the percent each comes at. */
     public static void scrollTooltip(List<Component> tooltip) {
-        for (Step step : line(OtsutsukiLineage.fromKey(ClientShinobiData.lineageKey())))
-            ScrollTooltipHelper.addCostLine(tooltip, new ItemStack(ARTS.get(step.action()).item().get()).getHoverName(), step.jp());
+        OtsutsukiLineage line = OtsutsukiLineage.fromKey(ClientShinobiData.lineageKey());
+        line(line).stream().sorted(java.util.Comparator.comparingInt(s -> Karma.at(line, s))).forEach(s -> tooltip.add(
+                ModText.text("tooltip.karma.art", Karma.at(line, s), new ItemStack(ARTS.get(s).item().get()).getHoverName()).withStyle(ChatFormatting.LIGHT_PURPLE)));
     }
 
     /** The self-test: every art unlocked, or none (forget = true). */
@@ -143,8 +114,9 @@ public final class OtsutsukiArts {
         if (!forget) for (String k : keys) PlayerJutsuUnlockData.unlockKey(player, k);
     }
 
-    /** /naruto unlock all|everything|jutsus: every art, as if bought from the scroll; returns how many were new. */
+    /** /naruto unlock all|everything|jutsus: every art, with the Karma complete; returns how many were new. */
     public static int unlockAll(ServerPlayer player) {
+        Karma.set(player, 100, true);
         int n = 0;
         for (String action : ARTS.keySet()) if (PlayerJutsuUnlockData.unlockKey(player, key(action))) n++;
         return n;
@@ -153,7 +125,7 @@ public final class OtsutsukiArts {
     /** The items of what this player has unlocked on their own line (the recover command). */
     static List<Item> ownedItems(ServerPlayer player) {
         List<Item> items = new ArrayList<>();
-        for (Step s : line(OtsutsukiLineage.of(player))) if (unlocked(player, s.action())) items.add(ARTS.get(s.action()).item().get());
+        for (String s : line(OtsutsukiLineage.of(player))) if (unlocked(player, s)) items.add(ARTS.get(s).item().get());
         return items;
     }
 
@@ -164,13 +136,13 @@ public final class OtsutsukiArts {
     /** The lines every jutsu item shows: requirements, JP, chakra. */
     public static void tooltip(List<Component> tooltip, String action) {
         Art art = ARTS.get(action);
+        OtsutsukiLineage line = OtsutsukiLineage.fromKey(ClientShinobiData.lineageKey());   // the viewer's own line (client side)
         List<Component> needs = new ArrayList<>();
         needs.add(ModText.text("skill_requirement", art.skill().displayComponent(), art.points()));
         if (art.skill2() != null) needs.add(ModText.text("skill_requirement", art.skill2().displayComponent(), art.points2()));
         needs.add(ModText.text("clan_name", ShinobiClan.OUTSUSUKI.displayComponent()));
         tooltip.add(ModText.text("tooltip.requires.generic", ModText.commaSeparated(needs)).withStyle(ChatFormatting.RED));
-        int jp = jp(OtsutsukiLineage.fromKey(ClientShinobiData.lineageKey()), action);   // the viewer's own line (client side)
-        if (jp > 0) tooltip.add(ModText.text("tooltip.jutsu_points_cost", jp).withStyle(ChatFormatting.YELLOW));
+        if (line(line).contains(action)) tooltip.add(ModText.text("tooltip.karma.at", Karma.at(line, action)).withStyle(ChatFormatting.YELLOW));
         tooltip.add(ModText.text("tooltip.chakra_cost", art.chakra()).withStyle(ChatFormatting.AQUA));
     }
 }

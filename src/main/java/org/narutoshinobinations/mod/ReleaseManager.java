@@ -614,17 +614,26 @@ public final class ReleaseManager {
     // ------------------------------------------------------------------ Jinton: dust
     /** Ōnoki's Detachment of the Primitive World: what the shape closes on becomes dust (a boss takes a very heavy hit). */
     private static boolean dustCube(ServerPlayer p, float edge, int charge, float damage) {
-        LivingEntity seen = KaguyaTechnique.looked(p, 60);
-        Vec3 at = seen != null ? seen.getBoundingBox().getCenter() : aim(p, 60);
-        show(p, "ots_dustcube_white", hand(p).add(0, 0.2, 0), 0.7F, 8);
-        show(p, "ots_dustcube_white", at, edge, charge + 14);
-        sound(p, at, SoundEvents.BEACON_POWER_SELECT, 2.4F, 0.6F);
-        KinshikiCombo.later(p, charge, () -> {
-            sound(p, at, SoundEvents.WARDEN_SONIC_BOOM, 2, 1.4F);
-            show(p, "ots_blast_white", at, edge * 0.8F, 18);
-            var box = new net.minecraft.world.phys.AABB(at, at).inflate(edge / 2);
-            for (LivingEntity e : p.serverLevel().getEntitiesOfClass(LivingEntity.class, box, e -> foe(p, e))) ruin(p, e, damage);
-            crater(p, at, Math.round(edge / 2));
+        Vec3 from = hand(p).add(0, 0.2, 0);
+        show(p, "ots_dustcube_white", from, 0.7F, 12);   // held between the hands first
+        sound(p, from, SoundEvents.BEACON_POWER_SELECT, 1.6F, 1.2F);
+        KinshikiCombo.later(p, 10, () -> {
+            LivingEntity seen = KaguyaTechnique.looked(p, 60);
+            Vec3 to = seen != null ? seen.getBoundingBox().getCenter() : aim(p, 60), start = hand(p).add(0, 0.2, 0);
+            double far = Math.max(1, to.distanceTo(start));
+            Shot shot = new Shot(p, "ots_dustcube_white", start, to.subtract(start).scale(Math.min(1, 2.6 / far)), 1.3F, 0.5, Math.max(1, (int) Math.ceil(far / 2.6)));
+            if (seen != null) shot.home(seen, 0.5);
+            shot.end(at -> {   // there it opens, wall by wall, and closes on everything inside
+                show(p, "ots_dustcube_white", at, edge, charge + 14);
+                sound(p, at, SoundEvents.BEACON_POWER_SELECT, 2.4F, 0.6F);
+                KinshikiCombo.later(p, charge, () -> {
+                    sound(p, at, SoundEvents.WARDEN_SONIC_BOOM, 2, 1.4F);
+                    show(p, "ots_blast_white", at, edge * 0.6F, 14);
+                    var box = new net.minecraft.world.phys.AABB(at, at).inflate(edge / 2);
+                    for (LivingEntity e : p.serverLevel().getEntitiesOfClass(LivingEntity.class, box, e -> foe(p, e))) ruin(p, e, damage);
+                    if (ModCommonConfig.OTSUTSUKI_BLOCK_DAMAGE.get()) AvatarImpactQueue.cube(p.serverLevel(), p, at, Math.round(edge));
+                });
+            });
         });
         return true;
     }
@@ -871,7 +880,7 @@ public final class ReleaseManager {
 
     /** The self-test and GameTests. */
     public static boolean testCast(ServerPlayer p, JutsuType jutsu) {
-        return cast(p, jutsu);
+        return jutsu.requiredKekkeiGenkai() == KekkeiGenkai.HYOTON ? HyotonManager.cast(p, jutsu) : cast(p, jutsu);
     }
 
     static void clearPlayer(ServerPlayer p) {

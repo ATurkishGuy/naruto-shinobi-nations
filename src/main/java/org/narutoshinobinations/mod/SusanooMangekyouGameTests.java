@@ -222,7 +222,7 @@ public final class SusanooMangekyouGameTests {
         h.assertTrue(most > AvatarCombatManager.damage(p, 5, false) * 1.6 && most < SusanooCut.DAMAGE, "Between the finisher and the mountain cut: " + most);
         rightButton(h, p, 1, 3);
         h.runAfterDelay(60, () -> {
-            h.assertTrue(5000 - first.getHealth() == most && 5000 - second.getHealth() == most, "Both on its way, once: " + first.getHealth() + " / " + second.getHealth() + " of " + most);
+            h.assertTrue(Math.abs(5000 - first.getHealth() - most * NinjutsuPower.of(p)) < 0.1F && first.getHealth() == second.getHealth(), "Both on its way, once: " + first.getHealth() + " / " + second.getHealth() + " of " + most);
             h.assertTrue(behind.getHealth() == 5000, "Not behind the wall: " + behind.getHealth());
             h.assertTrue(chakra - PlayerSkillData.getChakra(p) == ShinobiArmorSet.susanooCost(p, SusanooShot.ARROW_COST), "One arrow paid: " + (chakra - PlayerSkillData.getChakra(p)));
             h.assertTrue(level.getBlockStates(new net.minecraft.world.phys.AABB(wall).inflate(12, 14, 0.4)).anyMatch(s -> s.isAir()), "It bursts into the wall");
@@ -262,7 +262,7 @@ public final class SusanooMangekyouGameTests {
         h.runAfterDelay(70, () -> {
             var kamui = level.getServer().getLevel(KamuiDimensions.KAMUI_DIMENSION);
             var gone = kamui.getEntity(near.getUUID());   // null while the chunk there is not ticking
-            h.assertTrue(near.getRemovalReason() == Entity.RemovalReason.CHANGED_DIMENSION && 5000 - near.getHealth() == most, "Cut once and carried off into Kamui: " + near.getRemovalReason() + " " + near.getHealth());
+            h.assertTrue(near.getRemovalReason() == Entity.RemovalReason.CHANGED_DIMENSION && Math.abs(5000 - near.getHealth() - most * NinjutsuPower.of(p)) < 0.1F, "Cut once and carried off into Kamui: " + near.getRemovalReason() + " " + near.getHealth());
             h.assertTrue(!weak.isAlive() && weak.getRemovalReason() != Entity.RemovalReason.CHANGED_DIMENSION, "Behind the wall too; the dead stay here");
             h.assertTrue(level.getBlockStates(new net.minecraft.world.phys.AABB(wall).inflate(5, 13, -0.1)).noneMatch(s -> s.isAir()), "The wall is whole");
             for (BlockPos at : BlockPos.betweenClosed(wall.offset(-6, -14, 0), wall.offset(6, 14, 0))) level.setBlock(at, Blocks.AIR.defaultBlockState(), 2);

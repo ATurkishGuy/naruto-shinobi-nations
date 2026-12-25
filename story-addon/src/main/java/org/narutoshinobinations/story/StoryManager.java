@@ -673,7 +673,8 @@ public final class StoryManager {
     static boolean calm(Entity entity) {
         if (!(entity instanceof NarutoNpcEntity npc) || npc.getServer() == null || npc.getCommanderUuid() != null) return false;
         CompoundTag tag = npc.getPersistentData();
-        if (!tag.getString(NPC).isEmpty() || tag.contains(StoryQuest.HIT) || tag.contains(StoryRomance.FOE)) return false;
+        if (!tag.getString(NPC).isEmpty() || tag.contains(StoryQuest.HIT) || tag.contains(StoryRomance.FOE)
+                || tag.contains("NarutoMissionId") || tag.contains("NsnArmorTrial")) return false;   // sent by a mission or a duel: they do fight
         for (net.minecraft.world.entity.player.Player p : npc.level().players()) {
             if (p instanceof ServerPlayer player && mode(player) == STORY && player.distanceToSqr(npc) < 128 * 128) return true;
         }

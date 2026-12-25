@@ -81,6 +81,9 @@ public final class SlugPath {
             ((NarutoNpcEntity) target).holdTalk(player, 600);
             send(player, target, List.of("sage.tsunade.invite.1|" + player.getGameProfile().getName(), "sage.tsunade.invite.2"), List.of("slug_accept", "slug_later"));
             handled = true;
+        } else if (event.getItemStack().getItem() instanceof SplitItem && target instanceof NarutoNpcEntity ally && send(player, ally)) {
+            player.displayClientMessage(ModText.text("message.sage.katsuyu.sent", ally.getDisplayName()).withStyle(ChatFormatting.AQUA), true);
+            handled = true;   // before their own talk
         } else if (isKatsuyu(target)) {
             handled = talkKatsuyu(player, (SageBeastEntity) target, event.getItemStack());
         } else if (Senjutsu.path(player) == Senjutsu.Path.SLUG && SageTraining.step(player) == HEAL && target instanceof LivingEntity wounded
@@ -278,9 +281,25 @@ public final class SlugPath {
     /** The slugs' sage mode: allies within 8 blocks mend a heart every 3 seconds (Senjutsu.tick, every second). */
     static void auraTick(ServerPlayer player, long now) {
         if (now % 60 != 0) return;
-        for (ServerPlayer ally : player.serverLevel().players()) {
-            if (ally != player && ally.distanceToSqr(player) <= 64 && VillageAffiliation.areProtectedAllies(player.serverLevel(), player, ally)) ally.heal(2.0F);
-        }
+        for (LivingEntity ally : allies(player, 8)) ally.heal(2.0F);
+    }
+
+    /** Players and ninja on this player's side within reach, players first, then the nearest. */
+    static List<LivingEntity> allies(ServerPlayer player, double reach) {
+        List<LivingEntity> found = player.serverLevel().getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(reach),
+                e -> e != player && e.isAlive() && e.distanceToSqr(player) <= reach * reach
+                        && (e instanceof ServerPlayer || e instanceof NarutoNpcEntity npc && !npc.isShadowClone())
+                        && (e instanceof NarutoNpcEntity npc && npc.isOwnedBy(player) || VillageAffiliation.areProtectedAllies(player.serverLevel(), player, e)));
+        found.sort(java.util.Comparator.<LivingEntity>comparingInt(e -> e instanceof ServerPlayer ? 0 : 1).thenComparingDouble(e -> e.distanceToSqr(player)));
+        return found;
+    }
+
+    /** A host by id: a player, or an allied ninja in a loaded place. */
+    static LivingEntity host(MinecraftServer server, UUID id) {
+        ServerPlayer player = server.getPlayerList().getPlayer(id);
+        if (player != null) return player;
+        for (ServerLevel level : server.getAllLevels()) if (level.getEntity(id) instanceof LivingEntity living) return living;
+        return null;
     }
 
     // ---------------------------------------------------------------- Katsuyu's Thousand Pieces (PLAN_SENJUTSU.md 4d)
@@ -341,15 +360,13 @@ public final class SlugPath {
         }
         Senjutsu.setEnergy(caster, Senjutsu.energy(caster) - Senjutsu.MAX_ENERGY / 2F);
         Bond bond = new Bond(caster.getUUID(), alliesMode(caster), now + BOND_TICKS);
-        List<ServerPlayer> hosts = new ArrayList<>();
+        List<LivingEntity> hosts = new ArrayList<>();
         hosts.add(caster);
-        if (bond.allies) {
-            for (ServerPlayer p : caster.serverLevel().players()) {
-                if (p != caster && p.distanceToSqr(caster) <= RANGE * RANGE && VillageAffiliation.areProtectedAllies(caster.serverLevel(), caster, p)) hosts.add(p);
-            }
-        }
-        int total = pieceCount(caster), each = total / hosts.size();
-        for (ServerPlayer h : hosts) bond.pieces.put(h.getUUID(), each);
+        int total = pieceCount(caster);
+        // nobody gets fewer than the three pieces that stop a deadly blow: in a whole village the nearest are chosen
+        if (bond.allies) hosts.addAll(allies(caster, RANGE).stream().limit(total / SAVE_MIN - 1).toList());
+        int each = total / hosts.size();
+        for (LivingEntity h : hosts) bond.pieces.put(h.getUUID(), each);
         bond.pieces.merge(caster.getUUID(), total - each * hosts.size(), Integer::sum);   // what does not divide stays with you
         BONDS.put(caster.getUUID(), bond);
         data(caster).putLong("KatsuyuReady", now + COOLDOWN_TICKS);
@@ -371,7 +388,7 @@ public final class SlugPath {
     }
 
     /** The caster's order: five more pieces to this ally, taken from whoever has the most. */
-    static boolean send(ServerPlayer caster, ServerPlayer ally) {
+    static boolean send(ServerPlayer caster, LivingEntity ally) {
         Bond bond = BONDS.get(caster.getUUID());
         if (bond == null || !bond.allies || !bond.pieces.containsKey(ally.getUUID())) return false;
         int moved = 0;
@@ -409,8 +426,8 @@ public final class SlugPath {
             boolean changed = false;
             for (var e : bond.pieces.entrySet()) {
                 if (e.getValue() <= 0) continue;
-                ServerPlayer host = server.getPlayerList().getPlayer(e.getKey());
-                if (host == null || host.level() != caster.level() || host.distanceToSqr(caster) > LEASH * LEASH) {
+                LivingEntity host = host(server, e.getKey());
+                if (host == null || !host.isAlive() || host.level() != caster.level() || host.distanceToSqr(caster) > LEASH * LEASH) {
                     if (host != caster) {   // too far: the pieces come home
                         bond.pieces.merge(bond.caster, e.getValue(), Integer::sum);
                         e.setValue(0);
@@ -435,7 +452,8 @@ public final class SlugPath {
     /** A host's damage: each piece takes 5% (at most 60%), a lethal blow is stopped by 3+ pieces once, the attacker gets acid. */
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onHurt(LivingHurtEvent event) {
-        if (!(event.getEntity() instanceof ServerPlayer host)) return;
+        LivingEntity host = event.getEntity();
+        if (BONDS.isEmpty() || host.level().isClientSide) return;
         Bond bond = bondOn(host.getUUID());
         if (bond == null) return;
         int pieces = bond.pieces.get(host.getUUID());
@@ -464,17 +482,18 @@ public final class SlugPath {
                 if (!armor.isEmpty() && armor.isDamageableItem()) armor.hurtAndBreak(4, attacker, a -> a.broadcastBreakEvent(slot));
             }
             attacker.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 1));
+            for (Entity p : host.getPassengers()) if (p instanceof SageBeastEntity b) b.triggerAnim("action", "attack");
         }
         if (lost > 0 || pieces == 0) {
-            refreshRiders(host.server, bond);
-            sync(host.server, bond);
+            refreshRiders(host.getServer(), bond);
+            sync(host.getServer(), bond);
         }
     }
 
     /** The seen part: one small Katsuyu riding each host's shoulders, bigger the more pieces sit there. */
     static void refreshRiders(MinecraftServer server, Bond bond) {
         for (var e : bond.pieces.entrySet()) {
-            ServerPlayer host = server.getPlayerList().getPlayer(e.getKey());
+            LivingEntity host = host(server, e.getKey());
             if (host == null) continue;
             SageBeastEntity rider = null;
             for (Entity p : host.getPassengers()) if (p instanceof SageBeastEntity b && b.kind() == SageBeastEntity.Kind.KATSUYU_SMALL) rider = b;
@@ -487,7 +506,7 @@ public final class SlugPath {
                 if (rider == null) continue;
                 rider.moveTo(host.getX(), host.getY() + 1.8, host.getZ());
                 rider.setNoAi(true);
-                rider.summon(host, BOND_TICKS + 40);
+                rider.summon(bond.caster, BOND_TICKS + 40);
                 host.level().addFreshEntity(rider);
                 rider.startRiding(host, true);
                 SageExtras.tellRider(host);   // the one ridden is not told by the game itself
@@ -499,7 +518,7 @@ public final class SlugPath {
     /** Pieces can never hurt their host (the rider is part of the bond). */
     @SubscribeEvent(priority = EventPriority.HIGH)
     public static void riderSafe(net.minecraftforge.event.entity.living.LivingAttackEvent event) {
-        if (event.getEntity() instanceof SageBeastEntity b && b.kind() == SageBeastEntity.Kind.KATSUYU_SMALL && b.getVehicle() instanceof Player) event.setCanceled(true);
+        if (event.getEntity() instanceof SageBeastEntity b && b.kind() == SageBeastEntity.Kind.KATSUYU_SMALL && b.getVehicle() instanceof LivingEntity) event.setCanceled(true);
     }
 
     // ---------------------------------------------------------------- what each one is shown
@@ -530,8 +549,9 @@ public final class SlugPath {
         List<String> names = new ArrayList<>();
         List<Integer> counts = new ArrayList<>();
         for (var e : bond.pieces.entrySet()) {
-            ServerPlayer host = server.getPlayerList().getPlayer(e.getKey());
-            names.add(host == null ? "?" : host.getGameProfile().getName());
+            LivingEntity host = host(server, e.getKey());
+            String name = host == null ? "?" : host instanceof ServerPlayer p ? p.getGameProfile().getName() : host.getDisplayName().getString();
+            names.add(name.length() > 32 ? name.substring(0, 32) : name);
             counts.add(e.getValue());
         }
         for (var e : bond.pieces.entrySet()) {

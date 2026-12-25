@@ -288,7 +288,8 @@ public class PlayerShinobiData {
 
     public static boolean addRandomKekkeiGenkaiForCost(ServerPlayer player) {
         List<KekkeiGenkai> candidates = eligibleMissingKekkeiGenkai(player);
-        if (MangekyouLoss.on(player.level())) candidates.remove(KekkeiGenkai.MANGEKYOU_SHARINGAN);
+        // these eyes are earned, never drawn (user, 24 Dec)
+        candidates.removeAll(List.of(KekkeiGenkai.MANGEKYOU_SHARINGAN, KekkeiGenkai.RINNEGAN));
 
         if (candidates.isEmpty()) {
             player.displayClientMessage(ModText.text("message.no_eligible_kekkei"), true);

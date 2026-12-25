@@ -169,8 +169,8 @@ public final class AmaterasuManager {
         EntityHitResult hit = ProjectileUtil.getEntityHitResult(
                 player.level(), player, eye, end, search,
                 entity -> entity instanceof LivingEntity living
-                        && living.isAlive() && entity != player && !entity.isSpectator(),
-                (float) (range * range)
+                        && living.isAlive() && entity != player && !entity.isSpectator() && player.hasLineOfSight(entity),
+                0.3F   /* how much the target's box grows */
         );
         return hit != null && hit.getEntity() instanceof LivingEntity living ? living : null;
     }

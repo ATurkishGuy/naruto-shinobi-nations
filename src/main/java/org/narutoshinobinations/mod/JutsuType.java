@@ -957,7 +957,7 @@ public enum JutsuType {
     ),
     PALESTINE_OLIVE_LEAF_CUTTING_WIND(
             "palestine_olive_leaf_cutting_wind", "Olive Leaf: Cutting Wind",
-            "Fires three swift olive-chakra leaves; repeated hits slow the same target.", 15,
+            "Fires three swift olive leaves. A leaf that lands takes root: up to seven saplings grow for thirty seconds each, and your roots, mirage and Lotan all use them.", 15,
             null, SkillType.NINJUTSU, 10, true
     ),
     PALESTINE_STONE_TERRACE_FORMATION(
@@ -967,62 +967,62 @@ public enum JutsuType {
     ),
     PALESTINE_OLIVE_ROOT_BINDING(
             "palestine_olive_root_binding", "Olive Root Binding",
-            "Roots a grounded target for four seconds while leaving them able to fight back.", 40,
+            "Roots burst out under a grounded enemy within sixteen blocks of you or of any of your trees, hold it for four seconds and hurt it; it can still fight back.", 40,
             null, SkillType.NINJUTSU, 60, true
     ),
     PALESTINE_DESERT_MIRAGE(
             "palestine_desert_mirage", "Desert Mirage",
-            "Creates three harmless mirages that split opposite, perpendicular-left, and perpendicular-right to the caster's movement.", 55,
+            "Three harmless mirages split off from you. Cast it beside one of your trees while looking at another and you step out of that one.", 55,
             null, SkillType.NINJUTSU, 120, true
     ),
     PALESTINE_GUARDIAN_OLIVE_GROVE(
             "palestine_guardian_olive_grove", "Guardian of the Olive Grove",
-            "Protects allies for twenty seconds and restores 1 plus 3% of each target's maximum health per second.", 85,
+            "A great olive tree shelters you and your allies for twenty seconds: less damage, less knockback, and 1 plus 3% of maximum health back every second. Enemies get nothing from it.", 85,
             null, SkillType.NINJUTSU, 200, true
     ),
     PALESTINE_SEVEN_ARCHED_SANCTUARY(
-            "palestine_seven_arched_sanctuary", "Seven-Arched Sanctuary I",
+            "palestine_seven_arched_sanctuary", "Seven-Arched Sanctuary",
             "Costs 1000 Chakra to form a 700-durability sanctuary, then consumes 10 Chakra per second until its duration or Chakra runs out.", 1000,
             null, SkillType.NINJUTSU, 320, true
     ),
     PALESTINE_OLIVE_COVENANT_HEALING_MESSENGERS(
             "palestine_olive_covenant_healing_messengers", "Olive Covenant: Healing Messengers",
-            "Maintains three olive guardians that send one homing leaf every quarter-second to every allied player within a sixty-block diameter; impact restores 2% maximum health and removes all harmful effects.", 40,
+            "Three olive trees walk with you and heal you; from them small Anka birds fly to every ally within thirty blocks, restoring 2% of maximum health and removing harmful effects. Cast again to end it.", 40,
             null, SkillType.NINJUTSU, 500, true
     ),
     PALESTINE_GRAND_SEVEN_ARCHED_SANCTUARY(
-            "palestine_grand_seven_arched_sanctuary", "Grand Seven-Arched Sanctuary II",
-            "Costs 5000 Chakra to create a 56000-durability sanctuary, then consumes 100 Chakra per second until its duration or Chakra runs out.", 5000,
+            "palestine_grand_seven_arched_sanctuary", "Lotan, the Seven-Headed",
+            "The sea serpent of old Canaan rises: three heads around you and one out of each of your trees, up to seven. Every two seconds each head bites up to three enemies and poisons them. Lasts a minute for 100 Chakra per second; cast again to send it down.", 5000,
             null, SkillType.NINJUTSU, 1000, true
     ),
     PALESTINE_SUPREME_HEALING_SANCTUARY(
-            "palestine_supreme_healing_sanctuary", "Supreme Seven-Arched Healing Sanctuary III",
-            "Creates a sanctuary ten times larger than Sanctuary II with 560000 absorption durability. Its central herald sends a homing leaf every quarter-second to each ally inside; impact heals 5% and removes all harmful effects while consuming 1000 Chakra per second.", 10000,
+            "palestine_supreme_healing_sanctuary", "Supreme Seven-Arched Healing Sanctuary",
+            "The greatest sanctuary, a hundred times as wide as the first, with 560000 durability. The ancient olive tree at its heart sends Anka birds to every ally inside four times a second; each heals 5% and removes harmful effects. Costs 1000 Chakra per second.", 10000,
             null, SkillType.NINJUTSU, 1500, true
     ),
     CHINA_QI_BURST_PALM(
-            "china_qi_burst_palm", "Qi Burst Palm",
-            "Releases a short conical palm-pressure burst whose damage scales with Ninjutsu.", 12,
+            "china_qi_burst_palm", "Golden-Hooped Staff",
+            "The Monkey King's staff grows in your hands from two blocks to thirty while you aim. Cast again, or wait three seconds, and it comes down on everyone under it: the longer, the harder.", 12,
             null, SkillType.NINJUTSU, 10, true
     ),
     CHINA_JADE_MERIDIAN_NEEDLES(
-            "china_jade_meridian_needles", "Jade Meridian Needles",
-            "Fires five straight jade needles that temporarily disrupt Chakra regeneration on repeated hits.", 30,
+            "china_jade_meridian_needles", "Monkey Hair Clones",
+            "You pluck a tuft of hair and blow: five clones of you jump out and fight.", 60,
             null, SkillType.NINJUTSU, 30, true
     ),
     CHINA_EIGHT_DIRECTION_STEP(
-            "china_eight_direction_step", "Eight Direction Step",
-            "Dashes rapidly in the current movement direction while respecting collision.", 40,
+            "china_eight_direction_step", "Cloud Somersault",
+            "Calls the somersault cloud under your feet and flies where you look; sprint is faster. Costs 10 Chakra per second. Cast again or press Shift to jump off, without fall damage.", 40,
             null, SkillType.NINJUTSU, 60, true
     ),
     CHINA_CLOUD_SERPENT_COIL(
-            "china_cloud_serpent_coil", "Cloud Serpent Coil",
-            "Calls a spiraling cloud serpent that pulls enemies inward before lifting them.", 58,
+            "china_cloud_serpent_coil", "Seventy-Two Transformations",
+            "For a minute you are something else. Look at someone to take their shape; hold Shift to be a stone that cannot move but barely takes damage; otherwise you are a fly and can fly. Striking someone or casting again ends it.", 58,
             null, SkillType.NINJUTSU, 120, true
     ),
     CHINA_WHITE_TIGER_ROAR(
             "china_white_tiger_roar", "White Tiger Roar",
-            "Projects a spectral tiger roar whose pressure is strongest along the near center line.", 88,
+            "The White Tiger of the West stands behind you and roars: enemies in front are thrown back, hurt and weakened.", 88,
             null, SkillType.NINJUTSU, 200, true
     ),
     CHINA_AZURE_DRAGON_DESCENT(
@@ -1032,7 +1032,7 @@ public enum JutsuType {
     ),
     CHINA_FOUR_SYMBOLS_FORMATION(
             "china_four_symbols_formation", "Heavenly Art: Four Symbols Formation",
-            "Cycles through four guardian phases and ends in a devastating four-direction shockwave.", 210,
+            "The guardians of the four quarters stand behind you in turn, six seconds each: the tortoise shields, the tiger throws back, the bird burns, the dragon strikes with lightning. Then all four strike at once and your Chakra is spent.", 210,
             null, SkillType.NINJUTSU, 500, true
     ),
     CHINA_CELESTIAL_DRAGON_TRANSFORMATION(
@@ -1041,48 +1041,48 @@ public enum JutsuType {
             null, SkillType.NINJUTSU, 750, true
     ),
     TURK_STEPPE_WIND_FANG(
-            "turk_steppe_wind_fang", "Steppe Wind Fang",
-            "Fires a swift curved wolf-fang slash of pale wind Chakra.", 14,
+            "turk_steppe_wind_fang", "Whistling Arrow",
+            "Mete Khan's whistling arrow: it sings as it flies, and your wolves, your ninja and nearby allies all turn on the one it hits. Half again as strong from Tulpar's back.", 14,
             null, SkillType.NINJUTSU, 10, true
     ),
     TURK_NAZAR_SEAL(
-            "turk_nazar_seal", "Nazar Seal",
-            "Marks and reveals a target for eight seconds, reduces its damage, and draws hostile shinobi NPC focus.", 28,
+            "turk_nazar_seal", "Nazar Bead",
+            "A blue bead hangs over your head for thirty seconds and takes one heavy blow for you, then cracks. An enemy you look at is marked for eight seconds: it strikes weaker and every foe around turns on it.", 28,
             null, SkillType.NINJUTSU, 30, true
     ),
     TURK_TULPAR_STEP(
-            "turk_tulpar_step", "Tulpar Step",
-            "Performs a collision-aware twelve-block aerial dash and briefly prevents fall damage.", 42,
+            "turk_tulpar_step", "Tulpar",
+            "Calls the winged horse of the legends and puts you on its back. It gallops on the ground and flies where you look; sprint is faster. Cast again or press Shift to get off; you take no fall damage.", 42,
             null, SkillType.NINJUTSU, 60, true
     ),
     TURK_SPIRIT_WOLVES_HUNTING_PACK(
-            "turk_spirit_wolves_hunting_pack", "Spirit Wolves: Hunting Pack",
-            "Sends three spectral wolves along separate attack paths; a full pack hit slows the prey.", 58,
+            "turk_spirit_wolves_hunting_pack", "Crescent Tactic",
+            "The steppe army's feigned retreat: you spring back, three wolves run round each side of the enemy, and all six close at once. They go for the one your Whistling Arrow hit first.", 58,
             null, SkillType.NINJUTSU, 120, true
     ),
     TURK_ERGENEKON_IRONBREAKING_CHARGE(
-            "turk_ergenekon_ironbreaking_charge", "Ergenekon: Ironbreaking Charge",
-            "Releases an independent wolf that runs fifty blocks, breaks weak terrain with an increased budget, and strikes every enemy in its path.", 82,
+            "turk_ergenekon_ironbreaking_charge", "Ergenekon",
+            "An iron mountain rises round you: for ten seconds it keeps enemies and their shots out and heals you and your allies. Then it melts and bursts, your blade stays white-hot, and the grey wolf breaks the way out for fifty blocks. Cast again to melt it early.", 82,
             null, SkillType.NINJUTSU, 200, true
     ),
     TURK_HEAVEN_THUNDER_STANDARD(
-            "turk_heaven_thunder_standard", "Heaven Thunder Standard",
-            "Plants a war-standard that empowers movement and periodically strikes enemies with Chakra lightning.", 120,
+            "turk_heaven_thunder_standard", "Nine Standards",
+            "Plants a horsehair war standard: you and your allies are faster around it and lightning strikes your enemies. Every enemy that falls there plants another, up to nine; the ground, the lightning and its time grow with them.", 120,
             null, SkillType.NINJUTSU, 320, true
     ),
     TURK_ASENA_CELESTIAL_WOLF(
             "turk_asena_celestial_wolf", "Forbidden Art: Asena's Celestial Wolf",
-            "Transforms the caster into a four-times-scale celestial wolf; right-click spends 400 Chakra to fire a 3D orb, while shift-right-click closes the form only when this jutsu is selected.", 180,
+            "You become Asena, the white she-wolf with the night sky in her mane. Left-click bites, right-click spends 400 Chakra on an exploding orb; Shift + right-click with this jutsu selected turns you back.", 180,
             null, SkillType.NINJUTSU, 500, true
     ),
     ENGLISH_GREYWIND_MIST_NEEDLES(
-            "english_greywind_mist_needles", "Greywind: Mist Needles",
-            "Fires four rapid mist needles; three hits from the same volley briefly slow the target.", 14,
+            "english_greywind_mist_needles", "Excalibur",
+            "The sword of the king floats at your shoulder for thirty seconds and every blow you strike is stronger, more with each honest one. Strike someone in the back and the oath breaks: it goes back into its stone.", 30,
             null, SkillType.NINJUTSU, 10, true
     ),
     ENGLISH_OAKGUARD_COUNTER(
-            "english_oakguard_counter", "Oakguard Counter",
-            "Raises a four-branch guard for 1.25 seconds, softening and answering the first frontal attack.", 28,
+            "english_oakguard_counter", "The Green Knight's Game",
+            "The Green Knight stands by you for twenty seconds. He bears half of the next heavy blow; three seconds later he appears before the one who struck and gives the whole of it back twice over.", 45,
             null, SkillType.NINJUTSU, 30, true
     ),
     ENGLISH_WHITE_HART_STEP(
@@ -1101,18 +1101,18 @@ public enum JutsuType {
             null, SkillType.NINJUTSU, 200, true
     ),
     ENGLISH_CROWNLESS_KNIGHT_FORMATION(
-            "english_crownless_knight_formation", "Crownless Knight Formation",
-            "Summons three visual guardians; each intercepts one incoming hit with a greatsword counter.", 128,
+            "english_crownless_knight_formation", "The Round Table",
+            "For thirty seconds the Round Table lies under you. Every ally at it, up to twelve, gives all of you 6% more damage, 4% less damage taken and a little healing.", 128,
             null, SkillType.NINJUTSU, 320, true
     ),
     ENGLISH_ANCIENT_ART_AVALON_MIST_CITADEL(
-            "english_ancient_art_avalon_mist_citadel", "Forbidden Art: Morrigan's Venomous Arrowfall",
-            "Leaves the body behind and scouts as a spirit for three seconds, then rains four layers of Poison IV arrows over a twenty-block-wide circle.", 195,
+            "english_ancient_art_avalon_mist_citadel", "Forbidden Art: Morgan le Fay's Arrowfall",
+            "You leave your body and scout as a spirit for three seconds; then Morgan le Fay appears above the spot and rains four layers of Poison IV arrows over a twenty-block-wide circle.", 195,
             null, SkillType.NINJUTSU, 500, true
     ),
     GERMANY_RESONANCE_ART_GROUNDNOTE(
-            "germany_resonance_art_groundnote", "Resonance Art: Groundnote",
-            "Sends a ground-following vibration that punishes sprinting enemies but can be jumped.", 14,
+            "germany_resonance_art_groundnote", "Dragon Blood",
+            "Like Siegfried you bathe in dragon's blood: for twenty seconds you take 40% less damage from everyone. Only your back, where the linden leaf lay, is open: blows from there hurt 30% more.", 35,
             null, SkillType.NINJUTSU, 10, true
     ),
     GERMANY_AMBER_RECALL(
@@ -1121,38 +1121,38 @@ public enum JutsuType {
             null, SkillType.NINJUTSU, 30, true
     ),
     GERMANY_HARMONIC_LATTICE(
-            "germany_harmonic_lattice", "Harmonic Lattice",
-            "Creates a ten-second resonance prison; enemies who enter cannot cross its boundary until it collapses.", 44,
+            "germany_harmonic_lattice", "The Pied Piper",
+            "The Pied Piper of Hamelin walks where you look for ten seconds. Every enemy who hears him forgets the fight and follows; his last note hurts and dazes those beside him.", 44,
             null, SkillType.NINJUTSU, 60, true
     ),
     GERMANY_PHASE_INVERSION(
-            "germany_phase_inversion", "Phase Inversion",
-            "Stores most incoming knockback for 1.6 seconds without reducing damage, then releases the captured momentum.", 58,
+            "germany_phase_inversion", "Tarnkappe",
+            "Siegfried's cloak hides you for ten seconds and whoever hunted you loses you. Your first blow out of it does three times the damage and ends it.", 58,
             null, SkillType.NINJUTSU, 120, true
     ),
     GERMANY_CLOCKHEART_SEQUENCE(
-            "germany_clockheart_sequence", "Clockheart Sequence",
-            "Creates a controllable gravity field that steadily pulls enemies toward its center while still allowing determined escape.", 86,
+            "germany_clockheart_sequence", "Lorelei's Whirlpool",
+            "The Lorelei sings on her rock where you look, and the whirlpool under it pulls enemies in for twelve seconds; a determined one can still get out.", 86,
             null, SkillType.NINJUTSU, 200, true
     ),
     GERMANY_BLACK_FOREST_BELL_ARRAY(
-            "germany_black_forest_bell_array", "Black Forest Bell Array",
-            "Five bells measure aggressive movement and attacks, punishing noisy enemies with damage and Chakra-regeneration suppression.", 126,
+            "germany_black_forest_bell_array", "Black Forest Bells",
+            "Five bells ring around you for fourteen seconds. Each toll hurts enemies beside it; whoever runs, jumps or casts a jutsu in earshot is struck and gets no Chakra back for a while.", 126,
             null, SkillType.NINJUTSU, 320, true
     ),
     GERMANY_GRAND_ART_HARMONIC_FOUNDRY(
-            "germany_grand_art_harmonic_foundry", "Grand Art: Harmonic Foundry",
-            "Surrounds the caster with resonance stars for eighty-four seconds; German clan techniques gain triple damage, range, force and effect strength while active.", 1520,
+            "germany_grand_art_harmonic_foundry", "Grand Art: Wieland's Forge",
+            "Wieland the Smith's forge burns and three Balmung swords circle you for eighty-four seconds: the other German techniques get three times the power and range. Costs 40 Chakra per second.", 1520,
             null, SkillType.NINJUTSU, 500, true
     ),
     RUSSIA_RIMEGLASS_SHARDFALL(
-            "russia_rimeglass_shardfall", "Rimeglass Shardfall",
-            "Telegraphs a seeded six-shard frostglass fall with a strict per-target hit cap.", 15,
+            "russia_rimeglass_shardfall", "Baba Yaga's Hut",
+            "Calls Baba Yaga's hut on chicken legs and puts you on its roof: it runs where you steer and steps over walls two blocks high. Costs 10 Chakra per second. Cast again or press Shift to get off, without fall damage.", 60,
             null, SkillType.NINJUTSU, 10, true
     ),
     RUSSIA_BIRCH_BARK_SECOND_SKIN(
-            "russia_birch_bark_second_skin", "Birch Bark Second Skin",
-            "Converts part of the first serious hit into a small capped Chakra recovery instead of healing health.", 31,
+            "russia_birch_bark_second_skin", "Koschei's Egg",
+            "Koschei the Deathless hides his death in an egg; so do you, for five minutes. Three times you rise beside it with half your health instead of dying. An enemy who breaks the egg ends it.", 400,
             null, SkillType.NINJUTSU, 30, true
     ),
     RUSSIA_DEEP_BELL_INTERVAL(
@@ -1212,12 +1212,12 @@ public enum JutsuType {
     ),
     SPAIN_AZULEJO_ART_FAULT_LINE(
             "spain_azulejo_art_fault_line", "Azulejo Art: Fault Line",
-            "Carves a broad, deep V-shaped earthquake fissure eighteen blocks forward.", 13,
+            "The ground ahead turns to glazed tiles, then breaks open eighteen blocks forward in a deep fissure.", 13,
             null, SkillType.NINJUTSU, 10, true
     ),
     SPAIN_COMPAS_GUARD(
-            "spain_compas_guard", "Compás Guard",
-            "Opens a server-authoritative parry window that softens one direct hit and grants one Tempo.", 27,
+            "spain_compas_guard", "Compás",
+            "Twelve seconds of flamenco. On the loud beats (12, 3, 6, 8, 10) your blows land 40% harder and theirs do 70% less; each beat you catch raises the Tempo, up to five, and your blows with it. Striking off the beat loses it.", 27,
             null, SkillType.NINJUTSU, 30, true
     ),
     SPAIN_LEVANTE_SIDEWIND(
@@ -1227,17 +1227,17 @@ public enum JutsuType {
     ),
     SPAIN_ROSE_WINDOW_REFRACTION(
             "spain_rose_window_refraction", "Rose Window Refraction",
-            "Surrounds the caster with layered blue prism rings that reverse projectiles and lift enemies with reduced force.", 57,
+            "Six blue rose windows turn round you for six seconds: shots are sent back and enemies at the glass are thrown up.", 57,
             null, SkillType.NINJUTSU, 120, true
     ),
     SPAIN_DUENDE_SEQUENCE(
-            "spain_duende_sequence", "Duende Sequence",
-            "Opens a timed three-hit melee sequence whose later steps require successful player attacks.", 84,
+            "spain_duende_sequence", "El Cid's Last Ride",
+            "For a minute, the blow that would kill you puts you on Babieca instead: eight seconds in which nothing can hurt you and you hit half again as hard. Bring down whoever slew you and you live; if not, you fall.", 300,
             null, SkillType.NINJUTSU, 200, true
     ),
     SPAIN_MIRADOR_PRISM(
-            "spain_mirador_prism", "Mirador Prism",
-            "Toggle an allied Chakra focus that increases Chakra regeneration by ten percent while draining three percent of the caster's maximum Chakra each second.", 123,
+            "spain_mirador_prism", "Santa Compaña",
+            "The procession of the dead walks round you with its candles. Enemies the souls touch are hurt, slowed and lose Chakra to you. Costs 20 Chakra per second; cast again to send them home.", 123,
             null, SkillType.NINJUTSU, 320, true
     ),
     SPAIN_MASTER_ART_TWELVE_BEAT_COURT(
@@ -1247,8 +1247,258 @@ public enum JutsuType {
     ),
     SPAIN_AZULEJO_ART_FAULT_LINE_2(
             "spain_azulejo_art_fault_line_2", "Azulejo Art: Fault Line II",
-            "Creates a fault line ten times longer, wider, deeper, stronger and more forceful than Fault Line I.", 130,
+            "A fault ten times as long, wide, deep and strong. Under the first enemy it hits, the Tarasca comes up and snaps three times.", 130,
             null, SkillType.NINJUTSU, 100, true
+    ),
+    EGYPT_NILE_FLOOD(
+            "egypt_nile_flood", "Flood of the Nile",
+            "The Nile rolls thirty-six blocks ahead and carries enemies along; its crocodiles bite them up to five times.", 40,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    EGYPT_SAND_SARCOPHAGUS(
+            "egypt_sand_sarcophagus", "Coffin of the Pharaoh",
+            "A golden coffin shuts on the enemy you look at for five seconds. If it dies inside, its heart counts double on your scales.", 55,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    EGYPT_SPHINX_RIDDLE(
+            "egypt_sphinx_riddle", "Riddle of the Sphinx",
+            "The Sphinx lies behind you for ten seconds. While the eye between her paws glows, every enemy within fourteen blocks that moves is struck.", 80,
+            null, SkillType.NINJUTSU, 80, true
+    ),
+    EGYPT_HEART_WEIGHING(
+            "egypt_heart_weighing", "Weighing of the Heart",
+            "The hearts of everyone you defeat gather on your scales, up to 42. Anubis holds the enemy you look at and drops them all on it: 8 more damage for each heart. The scales are empty afterwards, and refuse you while they are.", 100,
+            null, SkillType.NINJUTSU, 160, true
+    ),
+    EGYPT_SUN_BARQUE(
+            "egypt_sun_barque", "Barque of Ra",
+            "You sail the sky on the sun's own boat. By day its sun shoots at enemies below; by night it sails the underworld, heals you and hides you from those hunting you. Costs 20 Chakra per second. Cast again or press Shift to step off.", 60,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    EGYPT_GREAT_PYRAMID(
+            "egypt_great_pyramid", "Great Pyramid of Giza",
+            "The Great Pyramid falls out of the sky where you look. For fifteen seconds it buries whoever is under it, and its golden capstone shoots small suns at enemies around.", 320,
+            null, SkillType.NINJUTSU, 500, true
+    ),
+    IRAN_ARASH_ARROW(
+            "iran_arash_arrow", "Arrow of Arash",
+            "The arrow that drew Iran's border flies straight for up to 240 blocks through every enemy, one more damage for each block it has flown.", 45,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    IRAN_SHOULDER_SNAKES(
+            "iran_shoulder_snakes", "Snakes of Zahhak",
+            "Two snakes grow from your shoulders. The better they are fed, up to 100, the harder you hit (up to double) and the harder they bite those near you. Blows feed them a little, a kill a lot, time empties them; starving, they bite you. Cast again to send them off, but starving they take a fifth of your health.", 60,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    IRAN_JAMSHID_CUP(
+            "iran_jamshid_cup", "Cup of Jamshid",
+            "The cup that shows the whole world: for twenty seconds every enemy within 64 blocks glows, and the first blow of each of them misses you.", 90,
+            null, SkillType.NINJUTSU, 80, true
+    ),
+    IRAN_SIMURGH_FEATHER(
+            "iran_simurgh_feather", "Feather of the Simurgh",
+            "You burn her feather and the Simurgh comes. For six seconds you and your allies within ten blocks regain 12% of maximum health per second and lose every harmful effect.", 140,
+            null, SkillType.NINJUTSU, 160, true
+    ),
+    IRAN_DAMAVAND_CHAINS(
+            "iran_damavand_chains", "Chains of Damavand",
+            "Mount Damavand rises under the enemy you look at and holds it chained on its summit for eight seconds, as Fereydun chained Zahhak. Then it erupts.", 180,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    IRAN_ROSTAM_SEVEN_LABOURS(
+            "iran_rostam_seven_labours", "Rostam's Seven Labours",
+            "Rostam fights at your side: seven leaps at the nearest enemy, each blow of his ox-headed mace heavier than the last. The seventh shakes the earth.", 320,
+            null, SkillType.NINJUTSU, 500, true
+    ),
+    MEXICO_OBSIDIAN_BLADE(
+            "mexico_obsidian_blade", "Macuahuitl",
+            "The obsidian sword goes twice round you and leaves bleeding wounds. Costs 8% of your health instead of Chakra; like every jutsu of the clan it hits harder the less health you have left, up to double.", 0,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    MEXICO_NOPAL(
+            "mexico_nopal", "Nopal of Tenochtitlan",
+            "The cactus where the city was founded grows where you look for fourteen seconds: its thorns prick enemies within six blocks, its fruit heals you and your allies 3% per second. Costs 6% of your health.", 0,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    MEXICO_JAGUAR_SKIN(
+            "mexico_jaguar_skin", "Skin of the Jaguar",
+            "Half a minute as a jaguar knight: you run and leap far, your own blows hit half again as hard and give you health back; at night all of it is double. Costs 12% of your health. Cast again to end it.", 0,
+            null, SkillType.NINJUTSU, 60, true
+    ),
+    MEXICO_EAGLE_AND_SERPENT(
+            "mexico_eagle_and_serpent", "The Eagle and the Serpent",
+            "The eagle of Tenochtitlan stoops on the enemy you look at, carries it eighteen blocks up and drops it. Costs 12% of your health.", 0,
+            null, SkillType.NINJUTSU, 120, true
+    ),
+    MEXICO_SMOKING_MIRROR(
+            "mexico_smoking_mirror", "Smoking Mirror",
+            "Tezcatlipoca's mirror hangs before you for seven seconds, takes 40% off every blow and remembers all of it. Then, or when you cast again, it breaks and gives the whole to every enemy within twelve blocks. Costs 15% of your health.", 0,
+            null, SkillType.NINJUTSU, 200, true
+    ),
+    MEXICO_QUETZALCOATL(
+            "mexico_quetzalcoatl", "Quetzalcoatl",
+            "The Feathered Serpent coils in the sky where you look; for six seconds his wind draws enemies in and up, then he comes down on them. Costs 20% of your health.", 0,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    MEXICO_FIFTH_SUN(
+            "mexico_fifth_sun", "The Fifth Sun",
+            "The Sun Stone rises behind you and the suns of the world die in turn over twenty-two blocks: jaguars, wind, rain of fire, flood, and last our own in an earthquake. Costs 30% of your health.", 0,
+            null, SkillType.NINJUTSU, 500, true
+    ),
+    GREECE_TWELVE_LABOURS(
+            "greece_twelve_labours", "Twelve Labours of Heracles",
+            "Shows how far you are with the twelve labours: each one done gives half a heart for good and makes the clan's jutsus 4% stronger. For thirty seconds you wear the Nemean lion's skin: 20% less harm, and your own blows hit harder with every labour.", 15,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    GREECE_ICARUS_WINGS(
+            "greece_icarus_wings", "Wings of Icarus",
+            "A minute of free flight. High above the ground under the open sun the wax melts within six seconds, and nothing breaks that fall. Cast again to land safely.", 50,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    GREECE_MEDUSA_GAZE(
+            "greece_medusa_gaze", "Gaze of Medusa",
+            "You hold up Medusa's head for six seconds. Every enemy within sixteen blocks who looks your way turns to stone for five seconds and takes 40% more damage.", 90,
+            null, SkillType.NINJUTSU, 60, true
+    ),
+    GREECE_THREE_HUNDRED(
+            "greece_three_hundred", "The Three Hundred",
+            "A wall of Spartan shields marches before you for fifteen seconds: it takes 70% off every blow from the front and thrusts its spears every second.", 120,
+            null, SkillType.NINJUTSU, 120, true
+    ),
+    GREECE_TROJAN_HORSE(
+            "greece_trojan_horse", "The Trojan Horse",
+            "A gift on wheels rolls to where you look and draws your enemies to it. After five seconds its belly opens and the soldiers inside strike everyone within twelve blocks.", 180,
+            null, SkillType.NINJUTSU, 200, true
+    ),
+    GREECE_LABYRINTH(
+            "greece_labyrinth", "The Labyrinth",
+            "The walls of Knossos rise where you look for twelve seconds. Whoever is inside cannot leave, and the Minotaur hunts them one after another.", 260,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    GREECE_ZEUS_BOLT(
+            "greece_zeus_bolt", "The Bolt of Zeus",
+            "Zeus rides his cloud behind you for eight seconds and throws a bolt a second. The last one falls on every enemy within twenty-four blocks.", 420,
+            null, SkillType.NINJUTSU, 500, true
+    ),
+    KOREA_GOBLIN_CLUB(
+            "korea_goblin_club", "The Goblins' Club",
+            "Every jutsu of this clan first throws four yut sticks; the way they fall decides how strong it is. The dokkaebi's club comes down where you look. On a mo it knocks out a gold ingot. On a do it lands on your own head.", 25,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    KOREA_GOBLIN_HAT(
+            "korea_goblin_hat", "The Goblins' Hat",
+            "You vanish for longer the better your throw, and your first blow out of nowhere hits hard. On a do everyone sees you glow, hat and all.", 45,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    KOREA_SSIREUM(
+            "korea_ssireum", "Ssireum with a Goblin",
+            "A goblin takes the enemy you look at by the belt, holds it, and throws it as high as your throw was good. On a do he throws you.", 80,
+            null, SkillType.NINJUTSU, 80, true
+    ),
+    KOREA_HAETAE(
+            "korea_haetae", "The Haetae",
+            "The guardian of Gyeongbokgung stands beside you, eats every shot and every flame meant for you, and bites harder the more it has eaten. On a do it eats a tenth of your chakra and leaves.", 140,
+            null, SkillType.NINJUTSU, 200, true
+    ),
+    KOREA_GUMIHO(
+            "korea_gumiho", "The Gumiho",
+            "The thousand-year fox sends one fire from each of her nine tails, and each gives you a little life. On a do she takes 15% of yours.", 240,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    KOREA_TURTLE_SHIP(
+            "korea_turtle_ship", "Yi Sun-sin's Turtle Ship",
+            "The turtle ship sails before you over land and sea, fires thirteen salvoes and rams what is left. On a do its first shot goes off under your feet.", 420,
+            null, SkillType.NINJUTSU, 500, true
+    ),
+    IRAQ_ENKIDU(
+            "iraq_enkidu", "Enkidu",
+            "Enkidu comes and stays at your side. Every enemy brought down while he is with you makes him stronger, up to a hundred; the bond is never lost. If he falls you rage for thirty seconds. Cast again: he attacks the enemy you look at; sneaking: he goes home.", 40,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    IRAQ_LAW_TABLET(
+            "iraq_law_tablet", "The Law of Hammurabi",
+            "An eye for an eye: for twelve seconds whoever harms you suffers the same harm.", 60,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    IRAQ_LAMASSU_GATE(
+            "iraq_lamassu_gate", "The Lamassu of Nineveh",
+            "Two winged bulls rise four blocks ahead for twelve seconds. No enemy and no shot passes between them.", 110,
+            null, SkillType.NINJUTSU, 80, true
+    ),
+    IRAQ_BULL_OF_HEAVEN(
+            "iraq_bull_of_heaven", "The Bull of Heaven",
+            "Gugalanna gallops forty blocks ahead, tosses whoever stands in the way and splits the ground three times.", 170,
+            null, SkillType.NINJUTSU, 200, true
+    ),
+    IRAQ_TIAMAT(
+            "iraq_tiamat", "Tiamat",
+            "The dragon of the salt sea rears up behind you for twelve seconds and breathes the sea three times where you look.", 270,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    IRAQ_ZIGGURAT(
+            "iraq_ziggurat", "The Ziggurat of Ur",
+            "The ziggurat rises behind you for twenty seconds. Within ten blocks you and your allies take half damage and heal 3% a second; the star on top burns three enemies at a time, and at the end the earth shakes.", 420,
+            null, SkillType.NINJUTSU, 500, true
+    ),
+    FINLAND_KANTELE(
+            "finland_kantele", "The Kantele",
+            "Four waves of sound from the harp made of a pike's jaw. Its syllable is soi. Every jutsu of the clan is a syllable; three in the right order sing a spell on top: soi-suo-soi puts enemies to sleep.", 20,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    FINLAND_SWAMP_SONG(
+            "finland_swamp_song", "Sung into the Swamp",
+            "The ground where you look becomes a mire for eight seconds: whoever stands in it is drawn in and cannot climb out. Its syllable is suo. Löy-suo-soi sings frost.", 50,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    FINLAND_SAUNA(
+            "finland_sauna", "The Sauna",
+            "Fifteen seconds of steam heal you and your allies and lift every curse. Five seconds in it give sisu: once within a minute, the blow that should kill you does not. Its syllable is löy. Suo-soi-löy heals.", 90,
+            null, SkillType.NINJUTSU, 80, true
+    ),
+    FINLAND_SAMPO(
+            "finland_sampo", "The Sampo",
+            "Ilmarinen's mill grinds bread, iron and gold for half a minute, and beside it you and your allies hit 20% harder. Its syllable is sam. Soi-sam-suo hardens your skin like iron.", 150,
+            null, SkillType.NINJUTSU, 200, true
+    ),
+    FINLAND_FIRE_FOX(
+            "finland_fire_fox", "The Fire Fox",
+            "The fox of the northern lights runs five rings round you, and her tail sweeps every enemy it meets with cold fire. Her syllable is tuli. Tuli-soi-suo sings fire.", 240,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    FINLAND_VAINAMOINEN(
+            "finland_vainamoinen", "Väinämöinen",
+            "The eternal singer sits down behind you and sings all five spells, half as strong again. The last note strikes everyone and leaves a great swamp.", 420,
+            null, SkillType.NINJUTSU, 500, true
+    ),
+    GHANA_ANANSI_WEB(
+            "ghana_anansi_web", "Ananse's Web",
+            "A web on the ground where you look, for two minutes, up to eight at once. Whoever steps in is held and then thrown to your next web within thirty blocks, each blow harder than the last.", 20,
+            null, SkillType.NINJUTSU, 10, true
+    ),
+    GHANA_EIGHT_LIMBS(
+            "ghana_eight_limbs", "Eight Limbs",
+            "Eight spider's limbs grow from your back for fifteen seconds. They strike the four nearest enemies on their own and slow them.", 55,
+            null, SkillType.NINJUTSU, 30, true
+    ),
+    GHANA_TALKING_DRUM(
+            "ghana_talking_drum", "The Talking Drums",
+            "For twelve seconds the drums show every enemy within eighteen blocks and take 25% off their blows, while you and your allies run faster and hit 25% harder.", 90,
+            null, SkillType.NINJUTSU, 80, true
+    ),
+    GHANA_SASABONSAM(
+            "ghana_sasabonsam", "Sasabonsam",
+            "The iron-toothed one of the forest drops out of the tree over the enemy you look at, hooks it, carries it up, bites and lets go.", 150,
+            null, SkillType.NINJUTSU, 200, true
+    ),
+    GHANA_GOLDEN_STOOL(
+            "ghana_golden_stool", "The Golden Stool",
+            "The soul of the Asante comes down from the sky for twenty seconds. None of your own within twelve blocks can die; each life it saves costs it five seconds. No enemy may touch it.", 280,
+            null, SkillType.NINJUTSU, 320, true
+    ),
+    GHANA_BOX_OF_STORIES(
+            "ghana_box_of_stories", "The Box of All Stories",
+            "Ananse opens the box: Onini the python wraps four enemies, Mmoboro's hornets chase them and Osebo the leopard leaps from one to the next.", 420,
+            null, SkillType.NINJUTSU, 500, true
     ),
     NARA_KAGE_MANE(
             "nara_kage_mane", "Shadow Imitation Technique",

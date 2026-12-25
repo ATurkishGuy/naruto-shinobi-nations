@@ -34,7 +34,7 @@ public final class GeneticData {
             case CHINA -> 140;
             case GERMANY -> 130;
             case HYUGA -> 120;
-            case DEIDARA, SPAIN -> 110;
+            case DEIDARA, SPAIN, EGYPT, IRAN, MEXICO, GREECE, KOREA, IRAQ, FINLAND, GHANA -> 110;
             case UCHIHA, ENGLISH -> 100;
             case NARA, LEE -> 90;
             case YAMANAKA -> 80;
@@ -220,6 +220,14 @@ public final class GeneticData {
             case HYUGA -> net.minecraft.world.item.Items.PRISMARINE_CRYSTALS;
             case DEIDARA -> net.minecraft.world.item.Items.CLAY_BALL;
             case SPAIN -> net.minecraft.world.item.Items.RED_DYE;
+            case EGYPT -> net.minecraft.world.item.Items.GOLD_NUGGET;
+            case IRAN -> net.minecraft.world.item.Items.TURTLE_EGG;
+            case MEXICO -> net.minecraft.world.item.Items.CACTUS;
+            case GREECE -> net.minecraft.world.item.Items.FEATHER;
+            case KOREA -> net.minecraft.world.item.Items.BAMBOO;
+            case IRAQ -> net.minecraft.world.item.Items.BRICK;
+            case FINLAND -> net.minecraft.world.item.Items.SPRUCE_SAPLING;
+            case GHANA -> net.minecraft.world.item.Items.COBWEB;
             case UCHIHA -> net.minecraft.world.item.Items.BLAZE_POWDER;
             case ENGLISH -> net.minecraft.world.item.Items.ARROW;
             case NARA -> net.minecraft.world.item.Items.INK_SAC;
@@ -253,6 +261,14 @@ public final class GeneticData {
             case GERMANY -> 0x6B6B6B;
             case RUSSIA -> 0x7FB5E0;
             case SPAIN -> 0xAA151B;
+            case EGYPT -> 0xD9A441;
+            case IRAN -> 0x1E8E8A;
+            case MEXICO -> 0x8E1B1B;
+            case GREECE -> 0x1E5AB0;
+            case KOREA -> 0xD02A36;
+            case IRAQ -> 0x1E46A8;
+            case FINLAND -> 0x1E4E9E;
+            case GHANA -> 0xF0B62E;
             case PALESTINE -> 0x149954;
             case SEWISH_PARODY -> 0x7CC24A;
         };

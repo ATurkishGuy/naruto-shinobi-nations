@@ -10,15 +10,22 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.animal.Wolf;
 import net.minecraft.world.level.Level;
+import software.bernie.geckolib.animatable.GeoEntity;
+import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.core.animation.AnimatableManager;
+import software.bernie.geckolib.core.animation.AnimationController;
+import software.bernie.geckolib.core.animation.RawAnimation;
+import software.bernie.geckolib.util.GeckoLibUtil;
 
 /** Server-authoritative, player-controlled body used by Asena's Celestial Wolf form. */
-public final class AsenaWolfEntity extends Wolf {
+public final class AsenaWolfEntity extends Wolf implements GeoEntity {
     private static final String FORM_OWNER_KEY = "AsenaFormOwner";
     private static final float MOVEMENT_SPEED = 0.46F;
 
     private UUID formOwner;
     private int meleeCooldown;
     private int orbCooldown;
+    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
 
     public AsenaWolfEntity(EntityType<? extends Wolf> type, Level level) {
         super(type, level);
@@ -33,6 +40,18 @@ public final class AsenaWolfEntity extends Wolf {
                 .add(Attributes.MOVEMENT_SPEED, MOVEMENT_SPEED)
                 .add(Attributes.KNOCKBACK_RESISTANCE, 0.85D)
                 .add(Attributes.ATTACK_DAMAGE, 1.0D);
+    }
+
+    @Override
+    public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
+        controllers.add(new AnimationController<>(this, "body", 4, state -> state.setAndContinue(RawAnimation.begin()
+                .thenLoop(getX() == xo && getZ() == zo ? "animation.turk_asena.idle" : "animation.turk_asena.run")))
+                .triggerableAnim("bite", RawAnimation.begin().thenPlay("animation.turk_asena.bite")));
+    }
+
+    @Override
+    public AnimatableInstanceCache getAnimatableInstanceCache() {
+        return cache;
     }
 
     @Override

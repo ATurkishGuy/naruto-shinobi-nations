@@ -43,6 +43,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.UZUMAKI_CLAN_SCROLL.get());
                         output.accept(ModItems.OTSUTSUKI_CLAN_SCROLL.get());
                         // cheapest first, as OtsutsukiArts lists them
+                        output.accept(ModItems.KARMA.get());
                         output.accept(ModItems.KAGUYA_HAIR_BIND.get());
                         output.accept(ModItems.KAGUYA_ASH_BONES.get());
                         output.accept(ModItems.KINSHIKI_FORM.get());
@@ -57,6 +58,14 @@ public class ModCreativeTabs {
                         output.accept(ModItems.GERMANY_CLAN_SCROLL.get());
                         output.accept(ModItems.RUSSIA_CLAN_SCROLL.get());
                         output.accept(ModItems.SPAIN_CLAN_SCROLL.get());
+                        output.accept(ModItems.EGYPT_CLAN_SCROLL.get());
+                        output.accept(ModItems.IRAN_CLAN_SCROLL.get());
+                        output.accept(ModItems.MEXICO_CLAN_SCROLL.get());
+                        output.accept(ModItems.GREECE_CLAN_SCROLL.get());
+                        output.accept(ModItems.KOREA_CLAN_SCROLL.get());
+                        output.accept(ModItems.IRAQ_CLAN_SCROLL.get());
+                        output.accept(ModItems.FINLAND_CLAN_SCROLL.get());
+                        output.accept(ModItems.GHANA_CLAN_SCROLL.get());
                         output.accept(ModItems.NARA_CLAN_SCROLL.get());
                         output.accept(ModItems.ABURAME_CLAN_SCROLL.get());
                         output.accept(ModItems.YAMANAKA_CLAN_SCROLL.get());
@@ -220,6 +229,9 @@ public class ModCreativeTabs {
                     .displayItems((parameters, output) -> {
                         for (ShinobiArmorSet set : ShinobiArmorSet.values()) {
                             for (net.minecraft.world.item.ArmorItem.Type type : ShinobiArmorSet.TYPES) output.accept(set.item(type));
+                        }
+                        for (ShinobiArmorSet set : ShinobiArmorSet.values()) {
+                            if (set.tier() != ShinobiArmorSet.Tier.LEGENDARY) output.accept(ArmorClothItem.of(set, 1));
                         }
                     })
                     .build()

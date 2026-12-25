@@ -96,6 +96,7 @@ public enum OtsutsukiLineage {
     /** Sets the line outright (admin and the self-test); the player must already be Ōtsutsuki. */
     public static void force(ServerPlayer player, OtsutsukiLineage line) {
         PlayerShinobiData.data(player).putString(KEY, line.key);
+        Karma.set(player, 100, true);
         grantByakugan(player);
         ModNetworking.syncSkills(player);
     }
@@ -108,16 +109,23 @@ public enum OtsutsukiLineage {
         CompoundTag data = PlayerShinobiData.data(player);
         boolean has = PlayerShinobiData.getOwnedClans(player).contains(ShinobiClan.OUTSUSUKI);
         if (!has) {
-            if (data.contains(KEY)) data.remove(KEY);
+            if (data.contains(KEY)) {
+                data.remove(KEY);
+                Karma.lose(player);
+            }
             return;
         }
         refundOldJutsu(player);
         refundDraftJutsu(player);
         grantByakugan(player);
         OtsutsukiLineage now = of(player);
-        if (now != null && PLAYABLE.contains(now)) return;   // an old save on a line with no arts yet rolls again, once (List.of rejects null)
+        if (now != null && PLAYABLE.contains(now)) {
+            Karma.old(player);
+            return;
+        }   // an old save on a line with no arts yet rolls again, once (List.of rejects null)
         OtsutsukiLineage line = PLAYABLE.get(player.getRandom().nextInt(PLAYABLE.size()));
         data.putString(KEY, line.key);
+        Karma.begin(player);   // the line comes as its mark first (user, 24 Dec)
         // no "X's line" text: the line just comes, like a random Mangekyō; the clan scroll shows its 金式-style octagon (user, 9 Dec)
         player.level().playSound(null, player.blockPosition(), ModSounds.EYE_ACTIVATION.get(), SoundSource.PLAYERS, 1.0F, 0.8F);
         grantByakugan(player);

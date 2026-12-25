@@ -60,8 +60,8 @@ public class KaguyaAshBones extends Item {
             if (player instanceof ServerPlayer sp) KinshikiFormItem.assign(sp, KinshikiFormItem.ASH_ACTION, stack);
             return InteractionResultHolder.consume(stack);
         }
-        if (player instanceof ServerPlayer sp && !(lineage(sp) && KinshikiForm.kaguya(sp))) {
-            sp.displayClientMessage(ModText.text(lineage(sp) ? "message.kaguya.need_form" : "message.kaguya.not_line").withStyle(ChatFormatting.RED), true);
+        if (player instanceof ServerPlayer sp && !(lineage(sp) && (Karma.kind(sp) == KinshikiForm.KAGUYA))) {
+            sp.displayClientMessage(ModText.text(lineage(sp) ? "message.karma.need_open" : "message.kaguya.not_line", OtsutsukiLineage.KAGUYA.shortName()).withStyle(ChatFormatting.RED), true);
             return InteractionResultHolder.fail(stack);
         }
         if (player instanceof ServerPlayer sp && !OtsutsukiArts.ready(sp, KinshikiFormItem.ASH_ACTION)) return InteractionResultHolder.fail(stack);
@@ -81,7 +81,7 @@ public class KaguyaAshBones extends Item {
 
     @Override
     public void releaseUsing(ItemStack stack, Level level, LivingEntity user, int left) {
-        if (!(user instanceof ServerPlayer player) || !KinshikiForm.kaguya(player)) return;
+        if (!(user instanceof ServerPlayer player) || !(Karma.kind(player) == KinshikiForm.KAGUYA)) return;
         fire(player, getUseDuration(stack) - left >= FAN_HOLD);
     }
 

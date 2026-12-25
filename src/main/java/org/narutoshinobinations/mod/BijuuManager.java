@@ -453,7 +453,7 @@ public final class BijuuManager {
         if (player.level() instanceof ServerLevel level) {
             // Form transitions must remove every old shell owned by this player. A radius
             // lookup could leave a delayed Stage 2/3 shell behind and render it over Stage 1.
-            for (Entity entity : level.getAllEntities()) {
+            for (Entity entity : com.google.common.collect.Lists.newArrayList(level.getAllEntities())) {
                 if (entity instanceof BijuuEntity bijuu && bijuu.isOwnedBy(player)) {
                     bijuu.discard();
                 }

@@ -187,15 +187,21 @@ public class JutsuModelRenderer extends GeoEntityRenderer<JutsuModelEntity> {
             hairLock(e, partialTick, pose, buffers, light);
             if (e.tickCount < 8) return;   // the coils show once the lock has reached them
         }
+        if (closeWorn(e)) return;
         pose.pushPose();
         // a model on someone (the ice wings) is drawn exactly where that one is drawn this frame: no lagging a tick behind
         net.minecraft.world.entity.Entity followed = e.followed();
-        if (followed != null && (e.kind().startsWith("hyoton_") || e.kind().equals("kinshiki_ring") || e.kind().equals("kaguya_hair_wrap") || e.kind().startsWith("ots_"))) {
+        if (followed != null && (e.kind().startsWith("hyoton_") || e.kind().equals("kinshiki_ring") || e.kind().equals("kaguya_hair_wrap") || e.kind().startsWith("ots_") || e.kind().startsWith("turk_") || e.kind().startsWith("nation_"))) {
             pose.translate(followed.getPosition(partialTick).x - e.getPosition(partialTick).x,
                     followed.getPosition(partialTick).y - e.getPosition(partialTick).y,
                     followed.getPosition(partialTick).z - e.getPosition(partialTick).z);
         }
         float scale = e.scale();
+        if (e.kind().equals(JutsuModelEntity.STAFF)) scale = staffWidth(e);
+        else if (e.kind().startsWith("nation_") && !e.lowered()) {   // it swells into being instead of blinking in
+            float in = Math.min(1.0F, (e.tickCount + partialTick) / 7.0F) - 1.0F;
+            scale *= 1.0F + 2.7F * in * in * in + 1.7F * in * in;
+        }
         // his ring sized for a player sat inside the 3.3-block body: grown with him it stands clear behind his shoulders
         if (e.kind().equals("kinshiki_ring") && followed instanceof net.minecraft.world.entity.player.Player fp && org.narutoshinobinations.mod.KinshikiForm.on(fp)) scale *= 1.7F;
         // the mirror a Ctrl+right-click would jump to swells a little and glows
@@ -207,11 +213,30 @@ public class JutsuModelRenderer extends GeoEntityRenderer<JutsuModelEntity> {
         if (e.kind().equals(JutsuModelEntity.CLAY_CLONE)) pose.translate(0.0D, -1.5D, 0.0D);
         else if (e.kind().equals(JutsuModelEntity.CLAY_BIRD) || e.kind().equals(JutsuModelEntity.CLAY_DRAGON) || e.kind().equals(JutsuModelEntity.CLAY_C3))
             pose.translate(0.0D, -0.5D * scale, 0.0D);
-        else if (e.kind().equals("ots_pheasant") || e.kind().equals("ots_serpent") || e.kind().equals("ots_crystaldragon") || e.kind().equals("ots_fist")) pose.translate(0.0D, -0.5D * scale, 0.0D);
+        else if (e.kind().equals("ots_pheasant") || e.kind().equals("ots_serpent") || e.kind().equals("ots_crystaldragon") || e.kind().equals("ots_fist") || e.kind().equals("ots_vacuumfist") || e.kind().equals("turk_ok")) pose.translate(0.0D, -0.5D * scale, 0.0D);
+        else if (e.lowered()) pose.translate(0.0D, -e.middle() * scale, 0.0D);
+        if (e.kind().equals(JutsuModelEntity.STAFF) && followed != null) pose.translate(0.0D, followed.getEyeHeight() - 0.45D, 0.0D);   // held at his chest
+        if ((e.kind().equals("nation_de_amber") || e.kind().equals("nation_gr_medusa") || e.kind().startsWith("nation_kr_yut")) && followed != null) pose.translate(0.0D, followed.getBbHeight() + 0.25D, 0.0D);
+        if (e.kind().startsWith("turk_nazar") && followed != null) pose.translate(0.0D, followed.getBbHeight() + 0.2D, 0.0D);   // over his head
         pose.scale(scale, scale, scale);
-        super.render(e, yaw, partialTick, pose, buffers, LightTexture.FULL_BRIGHT);
+        super.render(e, yaw, partialTick, pose, buffers, solid(e) ? light : LightTexture.FULL_BRIGHT);
         pose.popPose();
         if (e.kind().equals(HyotonManager.MIRROR)) drawCaster(e, partialTick, pose, buffers, light, true);
+    }
+
+    private static float staffWidth(JutsuModelEntity e) {
+        return 0.4F + 0.03F * e.scale();
+    }
+
+    /** What closes round its wearer would fill his own first-person view: he alone does not see it. */
+    private static boolean closeWorn(JutsuModelEntity e) {
+        net.minecraft.client.Minecraft mc = net.minecraft.client.Minecraft.getInstance();
+        return switch (e.kind()) {
+            case "nation_de_dragon_blood", "nation_de_tarnkappe", "nation_cn_stone", "nation_cn_fly", "nation_ru_shell", "nation_es_cid", "nation_mx_jaguar", "nation_mx_mirror",
+                    "nation_gr_lionskin", "nation_kr_hat", "nation_iq_tablet", "nation_fi_kantele" ->
+                    mc.options.getCameraType().isFirstPerson() && e.followed() != null && e.followed() == mc.getCameraEntity();
+            default -> false;
+        };
     }
 
     private static long lastSnowTick = -1;
@@ -312,14 +337,30 @@ public class JutsuModelRenderer extends GeoEntityRenderer<JutsuModelEntity> {
             pose.mulPose(Axis.XP.rotationDegrees(-Mth.lerp(partialTick, e.xRotO, e.getXRot())));
             return;
         }
-        pose.translate(0.0D, 0.5D, 0.0D);   // pitch about the middle, not the feet
+        double middle = e.middle();
+        pose.translate(0.0D, middle, 0.0D);   // pitch about the middle, not the feet
         pose.mulPose(Axis.XP.rotationDegrees(-Mth.lerp(partialTick, e.xRotO, e.getXRot())));
-        pose.translate(0.0D, -0.5D, 0.0D);
+        if (e.kind().equals(JutsuModelEntity.STAFF)) pose.scale(1.0F, 1.0F, e.scale() / staffWidth(e));   // the model is one block long
+        pose.translate(0.0D, -middle, 0.0D);
+    }
+
+    /** Iron, wood and fur take the light of the place; the bead and the molten rock glow. */
+    private static boolean solid(JutsuModelEntity e) {
+        return switch (e.kind()) {
+            case "turk_demir_dag", "turk_tug", "turk_kurt", "turk_ok" -> true;
+            case "nation_de_sound", "nation_de_whirlpool", "nation_de_tarnkappe", "nation_es_rose", "nation_es_soul", "nation_es_levante", "nation_cn_roar",
+                    "nation_cn_azure", "nation_cn_bird", "nation_ps_anka", "nation_en_mist", "nation_en_excalibur", "nation_ru_storm", "nation_ru_snow_veil",
+                    "nation_eg_flood", "nation_eg_sunbolt", "nation_eg_pyramid", "nation_ir_simurgh", "nation_ir_arash", "nation_mx_mirror", "nation_mx_macuahuitl",
+                    "nation_mx_quetzalcoatl", "nation_mx_sunstone", "nation_mx_cactus",
+                    "nation_gr_bolt", "nation_kr_hat", "nation_kr_foxfire", "nation_kr_cannonball", "nation_iq_tiamat", "nation_fi_note", "nation_fi_swamp",
+                    "nation_fi_sauna", "nation_fi_firefox", "nation_gh_web", "nation_gh_stool", "nation_gh_box", "nation_gh_hornets" -> false;
+            default -> e.kind().startsWith("nation_");
+        };
     }
 
     @Override
     public RenderType getRenderType(JutsuModelEntity e, ResourceLocation texture, MultiBufferSource buffers, float partialTick) {
-        return RenderType.entityTranslucentEmissive(texture);
+        return solid(e) ? RenderType.entityCutoutNoCull(texture) : RenderType.entityTranslucentEmissive(texture);
     }
 
     @Override

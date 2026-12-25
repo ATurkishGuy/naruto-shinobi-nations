@@ -5,8 +5,11 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.core.Direction;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.phys.Vec3;
+import org.narutoshinobinations.mod.AsenaWolfEntity;
 import org.narutoshinobinations.mod.BijuuType;
+import org.narutoshinobinations.mod.ClayMountEntity;
 import org.narutoshinobinations.mod.ModClientConfig;
 import org.narutoshinobinations.mod.SusanooEntity;
 import org.narutoshinobinations.mod.client.ClanScreenOverlay;
@@ -44,6 +47,15 @@ public abstract class CameraMixin {
         if (!detached) return;
         Entity avatar=AvatarViewState.avatar(entity);
         if(avatar!=null){narutoShinobiNations$bijuuZoom=AvatarViewState.zoom(avatar);return;}
+        if (entity.getVehicle() instanceof ClayMountEntity mount && (mount.kind().equals(ClayMountEntity.TULPAR) || mount.kind().equals(ClayMountEntity.HUT) || mount.kind().equals(ClayMountEntity.BARQUE))) {
+            narutoShinobiNations$bijuuZoom = 7.0D;
+            return;
+        }
+        if (entity instanceof LivingEntity owner && !entity.level().getEntitiesOfClass(AsenaWolfEntity.class,
+                entity.getBoundingBox().inflate(3), wolf -> wolf.isOwnedBy(owner)).isEmpty()) {   // he is the wolf now
+            narutoShinobiNations$bijuuZoom = 10.0D;
+            return;
+        }
         ClientBijuuData.State bijuu = narutoShinobiNations$findControlledBijuu(entity);
         if (bijuu != null && bijuu.activeStage() == 4) {
             narutoShinobiNations$bijuuZoom = legacyBijuuThirdPersonDistance(bijuu.type());

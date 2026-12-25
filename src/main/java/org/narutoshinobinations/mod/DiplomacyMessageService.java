@@ -41,6 +41,13 @@ public final class DiplomacyMessageService {
     }
 
     public static void notifyPendingOffers(ServerPlayer player) {
+        DiplomacyVillageRef own = DiplomacyVillageRef.forPlayer(player);
+        if (own != null && own.isActiveKage(player)) {
+            for (var offer : DynamicVillageDiplomacyData.get(player.serverLevel()).offersFor(own.key())) {
+                DiplomacyVillageRef from = DiplomacyVillageRef.resolve(player.serverLevel(), offer.from());
+                if (from != null) sendOffer(player, from.key(), from.displayComponent(), offer.desired(), offer.days());
+            }
+        }
         ShinobiVillage target = PlayerNinjaProgressData.village(player);
         if (target == null || !VillageGovernanceData.get(player.serverLevel()).isActiveKage(player)) return;
         for (VillageDiplomacyData.PendingOffer offer : VillageDiplomacyData.get(player.serverLevel()).offersFor(target)) {
@@ -59,13 +66,17 @@ public final class DiplomacyMessageService {
     }
 
     private static void sendOffer(ServerPlayer kage, ShinobiVillage source, VillageRelation desired, int days) {
+        sendOffer(kage, source.key(), source.displayComponent(), desired, days);
+    }
+
+    static void sendOffer(ServerPlayer kage, String sourceKey, Component sourceName, VillageRelation desired, int days) {
         String type = desired == VillageRelation.ALLIANCE ? "alliance" :
                 desired == VillageRelation.NON_AGGRESSION ? "non_aggression" : "peace";
         kage.sendSystemMessage(ModText.text("message.diplomacy.offer_received." + type,
-                source.displayComponent(), days).withStyle(ChatFormatting.GOLD));
-        String acceptCommand = "/nsn_offer_response " + source.key() + ":"
+                sourceName, days).withStyle(ChatFormatting.GOLD));
+        String acceptCommand = "/nsn_offer_response " + sourceKey + ":"
                 + desired.name().toLowerCase(java.util.Locale.ROOT) + ":review_accept";
-        String rejectCommand = "/nsn_offer_response " + source.key() + ":"
+        String rejectCommand = "/nsn_offer_response " + sourceKey + ":"
                 + desired.name().toLowerCase(java.util.Locale.ROOT) + ":review_reject";
         MutableComponent accept = ModText.text("message.diplomacy.accept")
                 .withStyle(style -> style.withColor(ChatFormatting.GREEN).withUnderlined(true)

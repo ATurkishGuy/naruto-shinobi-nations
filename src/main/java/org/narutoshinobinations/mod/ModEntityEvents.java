@@ -19,6 +19,7 @@ public final class ModEntityEvents {
         event.put(ModEntities.WHITE_HART.get(), WhiteHartEntity.createAttributes().build());
         ModEntities.SAGE_BEASTS.forEach((kind, type) -> event.put(type.get(), SageBeastEntity.createAttributes(kind).build()));
         event.put(ModEntities.MOROZ_BEAR.get(), MorozBearEntity.createAttributes().build());
+        event.put(ModEntities.ENKIDU.get(), EnkiduEntity.createAttributes().build());
         event.put(ModEntities.CHINA_CELESTIAL_DRAGON.get(), ChinaCelestialDragonEntity.createAttributes().build());
     }
 }

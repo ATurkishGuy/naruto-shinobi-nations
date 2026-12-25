@@ -77,7 +77,7 @@ public class ShinraTenseiManager {
         AABB search = caster.getBoundingBox().expandTowards(look.scale(range)).inflate(2.0D);
         EntityHitResult result = ProjectileUtil.getEntityHitResult(caster.level(), caster, eye, end, search,
                 entity -> entity instanceof LivingEntity living && living != caster
-                        && living.isAlive() && !living.isSpectator(), (float) (range * range));
+                        && living.isAlive() && !living.isSpectator() && caster.hasLineOfSight(living), 0.3F);
         return result != null && result.getEntity() instanceof LivingEntity living ? living : null;
     }
 

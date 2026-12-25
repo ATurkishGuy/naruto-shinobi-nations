@@ -77,6 +77,14 @@ public final class AdminContentPolicy extends SavedData {
             case GERMANY -> PlayerJutsuUnlockData.GERMANY_CLAN_JUTSUS;
             case RUSSIA -> PlayerJutsuUnlockData.RUSSIA_CLAN_JUTSUS;
             case SPAIN -> PlayerJutsuUnlockData.SPAIN_CLAN_JUTSUS;
+            case EGYPT -> PlayerJutsuUnlockData.EGYPT_CLAN_JUTSUS;
+            case IRAN -> PlayerJutsuUnlockData.IRAN_CLAN_JUTSUS;
+            case MEXICO -> PlayerJutsuUnlockData.MEXICO_CLAN_JUTSUS;
+            case GREECE -> PlayerJutsuUnlockData.GREECE_CLAN_JUTSUS;
+            case KOREA -> PlayerJutsuUnlockData.KOREA_CLAN_JUTSUS;
+            case IRAQ -> PlayerJutsuUnlockData.IRAQ_CLAN_JUTSUS;
+            case FINLAND -> PlayerJutsuUnlockData.FINLAND_CLAN_JUTSUS;
+            case GHANA -> PlayerJutsuUnlockData.GHANA_CLAN_JUTSUS;
             case NARA -> PlayerJutsuUnlockData.NARA_CLAN_JUTSUS;
             case DEIDARA -> PlayerJutsuUnlockData.DEIDARA_CLAN_JUTSUS;
             case ABURAME -> PlayerJutsuUnlockData.ABURAME_CLAN_JUTSUS;

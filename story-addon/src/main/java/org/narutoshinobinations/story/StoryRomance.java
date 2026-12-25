@@ -468,6 +468,7 @@ public final class StoryRomance {
     public static void interact(PlayerInteractEvent.EntityInteract event) {
         if (event.isCanceled() || event.getHand() != InteractionHand.MAIN_HAND || event.getEntity().isShiftKeyDown()) return;
         if (!(event.getTarget() instanceof NarutoNpcEntity npc) || !npc.getPersistentData().getString(StoryManager.NPC).isEmpty()) return;   // a story character: the story talks
+        if (event.getItemStack().getItem() instanceof org.narutoshinobinations.mod.ArmorClothItem && org.narutoshinobinations.mod.ArmorMaster.isMaster(npc)) return;   // cloth in hand: Tenten sews
         Heroine h = of(npc.getVariant());
         if (h == null || npc.isShadowClone() || npc.getPersistentData().getBoolean("NsnStoryFoe") || npc.getTarget() == event.getEntity()) return;
         if (!(event.getEntity() instanceof ServerPlayer player)) {

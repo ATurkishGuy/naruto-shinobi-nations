@@ -42,6 +42,7 @@ public final class MistwoodLongbowItem extends BowItem {
         ClanProjectileEntity arrow = new ClanProjectileEntity(level, player, aim.subtract(start),
                 "mistwood_arrow", 1.55D + charge * 1.65D, damage, 0.45D + charge, null, false);
         level.addFreshEntity(arrow);
+        JutsuModelEntity.on((net.minecraft.server.level.ServerLevel) level, "nation_en_arrow", arrow, 0.6F, 100);
         level.playSound(null, player.blockPosition(), SoundEvents.CROSSBOW_SHOOT, SoundSource.PLAYERS,
                 0.85F + charge * 0.3F, 1.08F - charge * 0.24F);
         stack.hurtAndBreak(1, player, brokenPlayer -> brokenPlayer.broadcastBreakEvent(player.getUsedItemHand()));

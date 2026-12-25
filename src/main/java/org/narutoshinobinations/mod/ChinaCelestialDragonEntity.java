@@ -16,9 +16,16 @@ import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
+import software.bernie.geckolib.animatable.GeoEntity;
+import software.bernie.geckolib.core.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.core.animation.AnimatableManager;
+import software.bernie.geckolib.core.animation.AnimationController;
+import software.bernie.geckolib.core.animation.RawAnimation;
+import software.bernie.geckolib.util.GeckoLibUtil;
 
 /** Server-authoritative visual body for the China clan's celestial dragon form. */
-public final class ChinaCelestialDragonEntity extends PathfinderMob {
+public final class ChinaCelestialDragonEntity extends PathfinderMob implements GeoEntity {
+    private final AnimatableInstanceCache geoCache = GeckoLibUtil.createInstanceCache(this);
     private static final String OWNER_KEY = "CelestialDragonOwner";
     private static final EntityDataAccessor<Optional<UUID>> OWNER = SynchedEntityData.defineId(
             ChinaCelestialDragonEntity.class, EntityDataSerializers.OPTIONAL_UUID);
@@ -105,5 +112,15 @@ public final class ChinaCelestialDragonEntity extends PathfinderMob {
     public void addAdditionalSaveData(CompoundTag tag) {
         super.addAdditionalSaveData(tag);
         entityData.get(OWNER).ifPresent(id -> tag.putUUID(OWNER_KEY, id));
+    }
+
+    @Override
+    public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
+        controllers.add(new AnimationController<>(this, "body", 0, state -> state.setAndContinue(RawAnimation.begin().thenLoop("animation.nation_cn_celestial.active"))));
+    }
+
+    @Override
+    public AnimatableInstanceCache getAnimatableInstanceCache() {
+        return geoCache;
     }
 }

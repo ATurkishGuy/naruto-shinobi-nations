@@ -269,7 +269,7 @@ public final class NuibariNeedleEntity extends Entity {
 
     private void hurt(ServerLevel server, LivingEntity owner, LivingEntity foe, float damage) {
         foe.invulnerableTime = 0;
-        foe.hurt(owner instanceof Player p ? server.damageSources().playerAttack(p) : server.damageSources().mobAttack(owner), damage);
+        NinjutsuPower.plain(() -> foe.hurt(owner instanceof Player p ? server.damageSources().playerAttack(p) : server.damageSources().mobAttack(owner), damage));
     }
 
     private List<LivingEntity> sewnEntities(ServerLevel server) {

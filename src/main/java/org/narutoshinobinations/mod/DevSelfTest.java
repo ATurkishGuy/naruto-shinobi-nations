@@ -56,6 +56,12 @@ public final class DevSelfTest {
         p.clearFire();
     }
 
+    /** Ends every blended-nature jutsu of his before the next is shown. */
+    public static void clearReleases(ServerPlayer p) {
+        ReleaseManager.clearPlayer(p);
+        HyotonManager.clearPlayer(p);
+    }
+
     public static void susanooAway(ServerPlayer p) { SusanooManager.deactivate(p, false); }
 
     /** One tick of the left button held (or let go), with or without the mountain cut. */

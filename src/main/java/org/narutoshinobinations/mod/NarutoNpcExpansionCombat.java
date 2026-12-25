@@ -392,9 +392,19 @@ public final class NarutoNpcExpansionCombat {
 
     private static void castOnoki(ServerLevel level, NarutoNpcEntity caster, LivingEntity target, float power, int technique) {
         if (technique == 0) {
-            particleCube(level, target.position().add(0, 1.0D, 0), WHITE, 3.3D);
-            piercingLine(level, caster, target, WHITE, power * 2.15F, 20.0D, 1.35D);
-            target.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 120, 4));
+            // the same cube the players' Dust Release throws: it opens round the target, and whoever leaves it in time lives
+            Vec3 at = target.getBoundingBox().getCenter();
+            JutsuModelEntity.at(level, "ots_dustcube_white", caster.getEyePosition().add(caster.getLookAngle()), 0.7F, 10);
+            JutsuModelEntity.at(level, "ots_dustcube_white", at, 6, 32);
+            level.playSound(null, target.blockPosition(), SoundEvents.BEACON_POWER_SELECT, SoundSource.HOSTILE, 2.0F, 0.7F);
+            long closes = level.getGameTime() + 22;
+            schedule(level, in -> {
+                if (in.getGameTime() < closes) return caster.isAlive();
+                JutsuModelEntity.at(in, "ots_blast_white", at, 4, 12);
+                in.playSound(null, net.minecraft.core.BlockPos.containing(at), SoundEvents.WARDEN_SONIC_BOOM, SoundSource.HOSTILE, 1.5F, 1.4F);
+                for (LivingEntity e : in.getEntitiesOfClass(LivingEntity.class, new net.minecraft.world.phys.AABB(at, at).inflate(3))) damage(in, caster, e, power * 3.0F);
+                return false;
+            });
         } else if (technique == 1) {
             target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 150, 9));
             target.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 150, 5));
@@ -729,25 +739,6 @@ public final class NarutoNpcExpansionCombat {
                 double py = center.y + y / 6.0D * height;
                 level.sendParticles(particle, px, py, center.z, 1, 0.04D, 0.04D, 0.04D, 0.0D);
             }
-        }
-    }
-
-    private static void particleCube(ServerLevel level, Vec3 center, ParticleOptions particle, double size) {
-        double half = size * 0.5D;
-        for (int edge = 0; edge < 12; edge++) {
-            int axis = edge / 4;
-            int signs = edge % 4;
-            Vec3 start = switch (axis) {
-                case 0 -> center.add(-half, (signs < 2 ? -half : half), (signs % 2 == 0 ? -half : half));
-                case 1 -> center.add((signs < 2 ? -half : half), -half, (signs % 2 == 0 ? -half : half));
-                default -> center.add((signs < 2 ? -half : half), (signs % 2 == 0 ? -half : half), -half);
-            };
-            Vec3 end = switch (axis) {
-                case 0 -> start.add(size, 0, 0);
-                case 1 -> start.add(0, size, 0);
-                default -> start.add(0, 0, size);
-            };
-            particleLine(level, start, end, particle, 10);
         }
     }
 

@@ -50,8 +50,8 @@ public class KaguyaTechnique extends Item {
             if (player instanceof ServerPlayer sp) KinshikiFormItem.assign(sp, KinshikiFormItem.HAIR_ACTION, stack);
             return InteractionResultHolder.consume(stack);
         }
-        if (player instanceof ServerPlayer sp && !(KaguyaAshBones.lineage(sp) && KinshikiForm.kaguya(sp))) {
-            sp.displayClientMessage(ModText.text(KaguyaAshBones.lineage(sp) ? "message.kaguya.need_form" : "message.kaguya.not_line").withStyle(ChatFormatting.RED), true);
+        if (player instanceof ServerPlayer sp && !(KaguyaAshBones.lineage(sp) && (Karma.kind(sp) == KinshikiForm.KAGUYA))) {
+            sp.displayClientMessage(ModText.text(KaguyaAshBones.lineage(sp) ? "message.karma.need_open" : "message.kaguya.not_line", OtsutsukiLineage.KAGUYA.shortName()).withStyle(ChatFormatting.RED), true);
             return InteractionResultHolder.fail(stack);
         }
         if (player instanceof ServerPlayer sp && OtsutsukiArts.ready(sp, KinshikiFormItem.HAIR_ACTION)) hairBind(sp);   // Shift: from the hand
@@ -64,20 +64,20 @@ public class KaguyaTechnique extends Item {
         return false;
     }
 
-    /** The first living one along her look, within range, not behind a wall. */
+    /** The first foe along her look, within range, not behind a wall; an ally in the way is passed over. */
     public static LivingEntity looked(ServerPlayer player, double range) {
         Vec3 eye = player.getEyePosition(), end = eye.add(player.getLookAngle().scale(range));
         var wall = player.level().clip(new ClipContext(eye, end, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, player));
         if (wall.getType() != HitResult.Type.MISS) end = wall.getLocation();
         Vec3 to = end;
         return player.level().getEntitiesOfClass(LivingEntity.class, new AABB(eye, to).inflate(1.5),
-                        e -> e != player && e.isAlive() && !e.isSpectator() && e.getBoundingBox().inflate(0.4).clip(eye, to).isPresent())
+                        e -> OtsutsukiTechniques.foe(player, e) && e.getBoundingBox().inflate(0.4).clip(eye, to).isPresent())
                 .stream().min(java.util.Comparator.comparingDouble(e -> e.distanceToSqr(eye))).orElse(null);
     }
 
     /** Right click held while her hair holds someone: each call draws them a step toward her (stops 2.5 blocks off). */
     public static void pull(ServerPlayer player) {
-        if (!KinshikiForm.kaguya(player)) return;
+        if (!(Karma.kind(player) == KinshikiForm.KAGUYA)) return;
         for (JutsuModelEntity wrap : player.serverLevel().getEntitiesOfClass(JutsuModelEntity.class, player.getBoundingBox().inflate(BREAK),
                 w -> w.kind().equals("kaguya_hair_wrap") && w.tethered() == player)) {
             if (!(wrap.followed() instanceof LivingEntity target) || !target.isAlive()) continue;
@@ -110,7 +110,7 @@ public class KaguyaTechnique extends Item {
         for (int t = reach; t < reach + hold; t += 5) {
             KinshikiCombo.later(player, t, () -> {
                 if (!wrap.isAlive()) return;
-                if (!target.isAlive() || !KinshikiForm.kaguya(player) || target.level() != player.level() || player.distanceTo(target) > BREAK) {
+                if (!target.isAlive() || !(Karma.kind(player) == KinshikiForm.KAGUYA) || target.level() != player.level() || player.distanceTo(target) > BREAK) {
                     wrap.discard();   // pulled free (or she let go)
                     level.playSound(null, target.getX(), target.getY(), target.getZ(), SoundEvents.LEASH_KNOT_BREAK, SoundSource.PLAYERS, 1.2F, 0.8F);
                     player.displayClientMessage(ModText.text("message.kaguya.hair_broke").withStyle(ChatFormatting.GRAY), true);

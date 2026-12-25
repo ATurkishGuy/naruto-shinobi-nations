@@ -712,7 +712,7 @@ public final class ClanJutsuManager {
                 observer.level(), observer, eye, end, search,
                 entity -> entity instanceof ServerPlayer player && player.isAlive()
                         && player != observer && !player.isSpectator(),
-                (float) (range * range));
+                0.3F);
         if (hit != null && hit.getEntity() instanceof ServerPlayer target
                 && observer.hasLineOfSight(target)) return target;
 
@@ -1335,7 +1335,7 @@ public final class ClanJutsuManager {
     public static double chakraCostMultiplier(ServerPlayer player) {
         ModifierState state = MODIFIERS.get(player.getUUID());
         double multiplier = state != null && state.expiresAt() > player.level().getGameTime() ? state.costMultiplier() : 1.0D;
-        return multiplier * HeritageClanJutsuManager.chakraCostMultiplier(player) * GeneticData.castMultiplier(player);
+        return multiplier * GeneticData.castMultiplier(player);
     }
 
     public static boolean isByakuganActive(UUID player) {
@@ -1492,8 +1492,8 @@ public final class ClanJutsuManager {
         AABB box = player.getBoundingBox().expandTowards(look.scale(range)).inflate(2.25D);
         EntityHitResult result = ProjectileUtil.getEntityHitResult(
                 player.level(), player, eye, end, box,
-                entity -> entity instanceof LivingEntity living && living.isAlive() && entity != player && !entity.isSpectator(),
-                (float)(range * range)
+                entity -> entity instanceof LivingEntity living && living.isAlive() && entity != player && !entity.isSpectator() && player.hasLineOfSight(entity),
+                0.3F
         );
 
         if (result != null && result.getEntity() instanceof LivingEntity living) {
@@ -1699,17 +1699,12 @@ public final class ClanJutsuManager {
             case HYUGA -> ModParticles.BLUE_TENKETSU_DOT.get();
             case UCHIHA -> ModParticles.SHARINGAN_TRACE.get();
             case UZUMAKI -> ModParticles.GOLDEN_SEAL_LINE.get();
-            case PALESTINE -> ModParticles.OLIVE_LEAF.get();
-            case CHINA -> ModParticles.JADE_SPARK.get();
             case TURK -> ModParticles.TURK_WIND.get();
-            case ENGLISH -> ModParticles.AVALON_MIST.get();
-            case GERMANY -> ModParticles.RESONANCE_SPARK.get();
-            case RUSSIA -> ModParticles.FROST_MOTE.get();
-            case SPAIN -> ModParticles.MOSAIC_SPARK.get();
+            case PALESTINE, CHINA, ENGLISH, GERMANY, RUSSIA, SPAIN, EGYPT, IRAN, MEXICO, GREECE, KOREA, IRAQ, FINLAND, GHANA -> null;   // models only
             case NARA -> ParticleTypes.SQUID_INK;
             default -> ModParticles.CHAKRA_SPARK.get();
         };
-        particleBurst(player.serverLevel(), particle, player.position().add(0, 1, 0), 18, 0.5D);
+        if (particle != null) particleBurst(player.serverLevel(), particle, player.position().add(0, 1, 0), 18, 0.5D);
 
         boolean ultimate = type.key().contains("nightmare")
                 || type.key().contains("domain")
@@ -1777,7 +1772,7 @@ public final class ClanJutsuManager {
                 || type == JutsuType.UCHIHA_SHARINGAN_3_TOMOE;
     }
 
-    private static ShinobiClan requiredClan(JutsuType type) {
+    static ShinobiClan requiredClan(JutsuType type) {
         if (type.key().startsWith("kurama_")) return ShinobiClan.KURAMA;
         if (type.key().startsWith("hyuuga_")) return ShinobiClan.HYUGA;
         if (type.key().startsWith("uchiha_")) return ShinobiClan.UCHIHA;
@@ -1790,6 +1785,14 @@ public final class ClanJutsuManager {
         if (type.key().startsWith("germany_")) return ShinobiClan.GERMANY;
         if (type.key().startsWith("russia_")) return ShinobiClan.RUSSIA;
         if (type.key().startsWith("spain_")) return ShinobiClan.SPAIN;
+        if (type.key().startsWith("egypt_")) return ShinobiClan.EGYPT;
+        if (type.key().startsWith("iran_")) return ShinobiClan.IRAN;
+        if (type.key().startsWith("mexico_")) return ShinobiClan.MEXICO;
+        if (type.key().startsWith("greece_")) return ShinobiClan.GREECE;
+        if (type.key().startsWith("korea_")) return ShinobiClan.KOREA;
+        if (type.key().startsWith("iraq_")) return ShinobiClan.IRAQ;
+        if (type.key().startsWith("finland_")) return ShinobiClan.FINLAND;
+        if (type.key().startsWith("ghana_")) return ShinobiClan.GHANA;
         if (type.key().startsWith("nara_")) return ShinobiClan.NARA;
         if (type.key().startsWith("aburame_")) return ShinobiClan.ABURAME;
         if (type.key().startsWith("yamanaka_")) return ShinobiClan.YAMANAKA;

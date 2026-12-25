@@ -78,7 +78,11 @@ public final class OtsutsukiTechniques {
         ASURA_WIND(OtsutsukiLineage.ASURA, 300, SkillType.NINJUTSU, 500, null, 0),
         ASURA_BONDS(OtsutsukiLineage.ASURA, 600, SkillType.NINJUTSU, 800, SkillType.TAIJUTSU, 500),
         ASURA_HANDS(OtsutsukiLineage.ASURA, TrueSeveralThousandHandsManager.ACTIVATION_CHAKRA, SkillType.NINJUTSU, 1500, SkillType.TAIJUTSU, 800),
-        ASURA_AVATAR(OtsutsukiLineage.ASURA, 5000, SkillType.TAIJUTSU, 1000, SkillType.NINJUTSU, 1400);
+        ASURA_AVATAR(OtsutsukiLineage.ASURA, 5000, SkillType.TAIJUTSU, 1000, SkillType.NINJUTSU, 1400),
+        KINSHIKI_SPEAR(OtsutsukiLineage.KINSHIKI, 200, SkillType.NINJUTSU, 400, SkillType.TAIJUTSU, 300),
+        KINSHIKI_ARMOURY(OtsutsukiLineage.KINSHIKI, 600, SkillType.NINJUTSU, 700, SkillType.TAIJUTSU, 500),
+        KINSHIKI_REAP(OtsutsukiLineage.KINSHIKI, 1200, SkillType.TAIJUTSU, 1000, SkillType.NINJUTSU, 700),
+        KAGUYA_FISTS(OtsutsukiLineage.KAGUYA, 1000, SkillType.NINJUTSU, 900, SkillType.DOJUTSU, 400);
 
         public final OtsutsukiLineage line;
         public final int chakra, points, points2;
@@ -135,8 +139,8 @@ public final class OtsutsukiTechniques {
     static boolean cast(ServerPlayer p, Art art, boolean ctrl) {
         if (!OtsutsukiArts.ready(p, art.action())) return false;
         if (!KinshikiFormItem.ofLine(p, art.line)) return false;
-        if (KinshikiForm.line(KinshikiForm.kind(p)) != art.line) {
-            say(p, "message.otsutsuki.need_form", art.line);
+        if (KinshikiForm.line(Karma.kind(p)) != art.line) {
+            say(p, "message.karma.need_open", art.line);
             return false;
         }
         return switch (art) {
@@ -172,6 +176,10 @@ public final class OtsutsukiTechniques {
             case ASURA_BONDS -> reuse(p, art, () -> ClanJutsuManager.reuse(p, ctrl ? JutsuType.UZUMAKI_CHAKRA_CHAIN : JutsuType.UZUMAKI_ADAMANTINE_CHAIN_PRISON));
             case ASURA_HANDS -> ctrl && TrueSeveralThousandHandsManager.toggleAttackMode(p) || TrueSeveralThousandHandsManager.cast(p);
             case ASURA_AVATAR -> avatar(p, art);
+            case KINSHIKI_SPEAR -> spear(p, art);
+            case KINSHIKI_ARMOURY -> armoury(p, art);
+            case KINSHIKI_REAP -> ctrl ? sacrifice(p, art) : reap(p, art);
+            case KAGUYA_FISTS -> fists(p, art);
         };
     }
 
@@ -225,7 +233,7 @@ public final class OtsutsukiTechniques {
             return;
         }
         boolean great = great(e);
-        if (great || !ModCommonConfig.KAGUYA_ASH_BONES_KILL.get()) hurt(p, e, damage + (great ? e.getMaxHealth() * 0.08F : 0));
+        if (great || !ModCommonConfig.KAGUYA_ASH_BONES_KILL.get()) hurt(p, e, damage + (great ? e.getMaxHealth() * 0.08F / NinjutsuPower.of(p) : 0));
         else hurt(p, e, Math.max(1000, e.getMaxHealth() * 4));
     }
 
@@ -274,7 +282,7 @@ public final class OtsutsukiTechniques {
     }
 
     static void crater(ServerPlayer p, Vec3 at, int radius) {
-        if (ModCommonConfig.OTSUTSUKI_BLOCK_DAMAGE.get()) AvatarImpactQueue.crater(p.serverLevel(), p, at, radius, ++impactId);
+        if (ModCommonConfig.OTSUTSUKI_BLOCK_DAMAGE.get()) AvatarImpactQueue.crater(p.serverLevel(), p, at, radius, ++impactId, true);
     }
 
     /** What is under the look: someone, a block, or the air at the end of the range. */
@@ -434,8 +442,13 @@ public final class OtsutsukiTechniques {
                 : e instanceof Projectile q ? q.getOwner() : null;
     }
 
+    /** How much there is in a jutsu to drink. */
+    static float power(Entity e) {
+        return e instanceof AbstractJutsuProjectileEntity a ? Math.max(2, a.absorptionDamage()) : e instanceof FireDragonProjectileEntity ? 28 : 6;
+    }
+
     private static void swallow(ServerPlayer p, State s, Entity e) {
-        float power = e instanceof AbstractJutsuProjectileEntity a ? Math.max(2, a.absorptionDamage()) : e instanceof FireDragonProjectileEntity ? 28 : 6;
+        float power = power(e);
         s.absorbed += power;
         PlayerSkillData.restoreChakra(p, Math.round(power * 20));
         JutsuModelEntity.at(p.serverLevel(), "ots_shrink_crimson", e.position(), 1.4F, 12);
@@ -906,7 +919,7 @@ public final class OtsutsukiTechniques {
     /** Hagoromo or Hamura carries the Ten-Tails' six orbs (JuubiOrbManager.active). */
     static boolean sixPaths(ServerPlayer p) {
         State s = STATES.get(p.getUUID());
-        return s != null && s.sixPaths && (KinshikiForm.kind(p) == KinshikiForm.HAGOROMO || KinshikiForm.kind(p) == KinshikiForm.HAMURA);
+        return s != null && s.sixPaths && (Karma.kind(p) == KinshikiForm.HAGOROMO || Karma.kind(p) == KinshikiForm.HAMURA);
     }
 
     private static boolean chibaku(ServerPlayer p, Art art, int level) {
@@ -1046,6 +1059,120 @@ public final class OtsutsukiTechniques {
         return true;
     }
 
+    // ------------------------------------------------------------------ Kinshiki: what a Karma drinks he turns into weapons (KARMA_TASARIM.md)
+    /** Weapons he makes, by model; each lies along its flight. */
+    private static final String[] ARMOURY = {"kinshiki_axe_thrown", "kinshiki_trident_thrown", "kinshiki_odachi_thrown", "kinshiki_kanabo_thrown"};
+
+    /** One made weapon in flight: where it strikes it breaks like glass. */
+    private static Shot weapon(ServerPlayer p, String kind, Vec3 from, Vec3 v, float scale, float damage, double wide) {
+        return new Shot(p, kind, from, v, scale, 0.6 * scale, 50).end(at -> {
+            JutsuModelEntity.at(p.serverLevel(), "kinshiki_shatter", at, scale * 1.3F, 16);
+            sound(p, at, SoundEvents.GLASS_BREAK, 1.6F, 0.6F);
+            blast(p, at, wide, damage, 0.5);
+        });
+    }
+
+    /** The more jutsu the Karma drank, the longer the spear and the heavier the blow. */
+    private static boolean spear(ServerPlayer p, Art art) {
+        if (!pay(p, art)) return false;
+        float drunk = Karma.spend(p);
+        Vec3 from = hand(p);
+        sound(p, from, SoundEvents.TRIDENT_THROW, 1.4F, 0.6F);
+        weapon(p, "kinshiki_trident_thrown", from, aim(p, 70).subtract(from).normalize().scale(2.8), 1.4F + drunk / 150, 100 + drunk, 3 + drunk / 80);
+        return true;
+    }
+
+    private static boolean armoury(ServerPlayer p, Art art) {
+        if (!pay(p, art)) return false;
+        Vec3 ahead = flat(p.getLookAngle()), side = new Vec3(-ahead.z, 0, ahead.x), back = p.position().add(0, 1.4, 0).subtract(ahead.scale(1.6));
+        LivingEntity target = KaguyaTechnique.looked(p, 60);
+        sound(p, back, ModSounds.CHAKRA_ACTIVATION.get(), 1.4F, 0.8F);
+        for (int i = 0; i < 8; i++) {
+            double a = Math.PI * (i + 0.5) / 8;
+            Vec3 spot = back.add(side.scale(Math.cos(a) * 3.6)).add(0, Math.sin(a) * 3.2, 0);
+            String kind = ARMOURY[i % ARMOURY.length];
+            int wait = 12 + i * 3;
+            JutsuModelEntity.facing(p.serverLevel(), kind, spot, spot.subtract(back), 1.2F, wait);
+            KinshikiCombo.later(p, wait, () -> {
+                Vec3 to = target != null && target.isAlive() ? target.getBoundingBox().getCenter() : aim(p, 60);
+                sound(p, spot, SoundEvents.TRIDENT_THROW, 1.2F, 0.8F);
+                weapon(p, kind, spot, to.subtract(spot).normalize().scale(2.4), 1.5F, 60, 2.5).home(target, 0.12);
+            });
+        }
+        return true;
+    }
+
+    /** The axe that felled the God Tree: it grows over his head, then reaps in a wide bow through what he looks at. */
+    private static boolean reap(ServerPlayer p, Art art) {
+        if (!pay(p, art)) return false;
+        JutsuModelEntity axe = JutsuModelEntity.facing(p.serverLevel(), "kinshiki_axe_thrown", p.position().add(0, 3, 0), new Vec3(0, 1, 0), 0.5F, 17);
+        for (int i = 1; i <= 15; i++) {
+            float scale = 0.5F + i * 0.3F;
+            KinshikiCombo.later(p, i, () -> axe.scale(scale));
+        }
+        sound(p, p.position(), ModSounds.CHAKRA_ACTIVATION.get(), 1.8F, 0.5F);
+        KinshikiCombo.later(p, 16, () -> {
+            Vec3 from = p.position().add(0, 3, 0), way = aim(p, 48).subtract(from);
+            double bow = Math.toRadians(40);
+            int ticks = Math.max(8, (int) Math.ceil(way.length() / 1.75));   // the bow is a little longer than the straight way
+            sound(p, from, SoundEvents.PLAYER_ATTACK_SWEEP, 3, 0.4F);
+            new Shot(p, "kinshiki_axe_reap", from, way.normalize().scale(1.9).yRot((float) bow), 5, 5.5, ticks).ghost().pierce()
+                    .tick(s -> {
+                        s.steer(s.v.yRot((float) (-2 * bow / ticks)));
+                        if (s.left % 4 == 0) crater(p, s.at, 3);
+                    })
+                    .hit(e -> {
+                        hurt(p, e, GREAT);
+                        push(e, flat(e.position().subtract(from)).scale(1.4).add(0, 0.5, 0));
+                    })
+                    .end(at -> {
+                        JutsuModelEntity.at(p.serverLevel(), "kinshiki_shatter", at, 6, 18);
+                        sound(p, at, ModSounds.IMPACT.get(), 2.2F, 0.5F);
+                        blast(p, at, 7, 100, 1);
+                        crater(p, at, 6);
+                    });
+        });
+        return true;
+    }
+
+    /** The blast he paid for with his own body against the Kage. */
+    private static boolean sacrifice(ServerPlayer p, Art art) {
+        float price = p.getMaxHealth() * 0.4F;
+        if (p.getHealth() <= price) {
+            p.displayClientMessage(ModText.text("message.karma.too_weak").withStyle(ChatFormatting.RED), true);
+            return false;
+        }
+        if (!pay(p, art)) return false;
+        p.setHealth(p.getHealth() - price);
+        Vec3 at = p.position().add(0, 1, 0);
+        JutsuModelEntity.at(p.serverLevel(), "ots_blast_crimson", at, 28, 24);
+        JutsuModelEntity.at(p.serverLevel(), "kinshiki_shatter", at, 9, 20);
+        sound(p, at, SoundEvents.GENERIC_EXPLODE, 4, 0.5F);
+        blast(p, at, 28, GREAT * 1.8F, 2.4);
+        crater(p, at, 14);
+        return true;
+    }
+
+    // ------------------------------------------------------------------ Kaguya
+    /** Eighty Gods Vacuum Attack: four seconds of giant fists wherever she looks. */
+    private static boolean fists(ServerPlayer p, Art art) {
+        if (!pay(p, art)) return false;
+        for (int i = 0; i < 80; i++) KinshikiCombo.later(p, 2 + i, () -> {
+            double a = p.getRandom().nextDouble() * Math.PI * 2, r = 6 * Math.sqrt(p.getRandom().nextDouble());
+            Vec3 ahead = p.getLookAngle(), side = flat(ahead).yRot((float) Math.PI / 2);
+            Vec3 off = side.scale(Math.cos(a) * r).add(0, Math.sin(a) * r, 0), from = p.getEyePosition().add(ahead.scale(2)).add(off).add(0, 5, 0);
+            Vec3 to = aim(p, 60).add(off.scale(0.8));
+            new Shot(p, "ots_vacuumfist", from, to.subtract(from).normalize().scale(3), 2.6F, 1.4, 24).end(at -> {
+                JutsuModelEntity.at(p.serverLevel(), "ots_ring_white", at, 4, 8);
+                sound(p, at, ModSounds.IMPACT.get(), 1.1F, 0.8F + p.getRandom().nextFloat() * 0.3F);
+                blast(p, at, 4, 24, 0.25);   // eighty of them
+                crater(p, at, 3);
+            });
+        });
+        sound(p, p.position(), ModSounds.CHAKRA_ACTIVATION.get(), 2, 1.3F);
+        return true;
+    }
+
     // ------------------------------------------------------------------ ticks and events
     @SubscribeEvent
     public static void serverTick(TickEvent.ServerTickEvent event) {
@@ -1056,7 +1183,7 @@ public final class OtsutsukiTechniques {
     @SubscribeEvent
     public static void playerTick(TickEvent.PlayerTickEvent event) {
         if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer p)) return;
-        int kind = KinshikiForm.kind(p);
+        int kind = Karma.kind(p);
         if (kind == KinshikiForm.URASHIKI && p.tickCount % 5 == 0) {   // what he can go back to
             var past = state(p).past;
             past.addLast(new Past(p.position(), p.serverLevel(), p.getHealth(), PlayerSkillData.getChakra(p), p.getYRot(), p.getXRot()));
@@ -1068,15 +1195,17 @@ public final class OtsutsukiTechniques {
         }
         State s = state(p);
         // a god's body, in every form of the clan (user, 22 Dec 2026: "aşırı op olsun"): flight, healing, chakra drawn from around
-        if (!s.flight) {
+        boolean god = KinshikiForm.kind(p) != KinshikiForm.NONE;   // not with the Karma alone
+        if (!god) land(p, s);
+        else if (!s.flight) {
             s.flight = true;
             s.oldMayFly = p.getAbilities().mayfly && !p.isCreative() && !p.isSpectator();
         }
-        if (!p.getAbilities().mayfly) {   // also when another system took the flight away
+        if (god && !p.getAbilities().mayfly) {   // also when another system took the flight away
             p.getAbilities().mayfly = true;
             p.onUpdateAbilities();
         }
-        if (p.tickCount % 20 == 0) {
+        if (god && p.tickCount % 20 == 0) {
             p.heal(2);
             PlayerSkillData.restoreChakra(p, PlayerSkillData.getMaxChakra(p) / 100);
         }
@@ -1091,7 +1220,7 @@ public final class OtsutsukiTechniques {
         }
     }
 
-    private static boolean incoming(ServerPlayer p, Entity e) {
+    static boolean incoming(ServerPlayer p, Entity e) {
         Vec3 to = p.getEyePosition().subtract(e.position());
         return to.lengthSqr() < 3 || e.getDeltaMovement().dot(to) > 0;
     }
@@ -1101,14 +1230,14 @@ public final class OtsutsukiTechniques {
         if (event.getSource().getEntity() instanceof ServerPlayer attacker && KinshikiForm.kind(attacker) != KinshikiForm.NONE) event.setAmount(event.getAmount() * FORM_DAMAGE);
         if (!(event.getEntity() instanceof ServerPlayer p) || event.getSource().is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) return;
         State s = STATES.get(p.getUUID());
-        if (s == null || KinshikiForm.kind(p) == KinshikiForm.NONE) return;
+        if (s == null || Karma.kind(p) == KinshikiForm.NONE) return;
         Entity direct = event.getSource().getDirectEntity();
         if (s.absorb > 0 && direct != null && ninjutsu(direct) && shooter(direct) != p) {
             event.setCanceled(true);
             swallow(p, s, direct);
             return;
         }
-        event.setAmount(event.getAmount() * FORM_TAKEN);
+        if (KinshikiForm.kind(p) != KinshikiForm.NONE) event.setAmount(event.getAmount() * FORM_TAKEN);
         if (s.tenseigan) event.setAmount(event.getAmount() * 0.6F);
         else if (s.avatar > 0) event.setAmount(event.getAmount() * 0.5F);
     }
@@ -1116,23 +1245,27 @@ public final class OtsutsukiTechniques {
     /** Urashiki's Rinnegan turns blue by itself before the blow that would kill him (once he has five seconds behind him). */
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void fatal(net.minecraftforge.event.entity.living.LivingDamageEvent event) {
-        if (!(event.getEntity() instanceof ServerPlayer p) || KinshikiForm.kind(p) != KinshikiForm.URASHIKI || event.getAmount() < p.getHealth()
+        if (!(event.getEntity() instanceof ServerPlayer p) || Karma.kind(p) != KinshikiForm.URASHIKI || event.getAmount() < p.getHealth()
                 || event.getSource().is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY) || !OtsutsukiArts.unlocked(p, Art.URASHIKI_REWIND.action())) return;
         State s = STATES.get(p.getUUID());
         if (s != null && s.past.size() >= 21 && rewind(p, Art.URASHIKI_REWIND)) event.setCanceled(true);
+    }
+
+    private static void land(ServerPlayer p, State s) {
+        if (!s.flight) return;
+        s.flight = false;
+        boolean may = s.oldMayFly || p.isCreative() || p.isSpectator();
+        p.getAbilities().mayfly = may;
+        p.getAbilities().flying &= may;
+        p.onUpdateAbilities();
+        p.fallDistance = 0;
     }
 
     private static void clear(ServerPlayer p) {
         State s = STATES.remove(p.getUUID());
         if (s == null) return;
         endTenseigan(p, s);
-        if (s.flight) {
-            boolean may = s.oldMayFly || p.isCreative() || p.isSpectator();
-            p.getAbilities().mayfly = may;
-            p.getAbilities().flying &= may;
-            p.onUpdateAbilities();
-            p.fallDistance = 0;
-        }
+        land(p, s);
         if (s.aura != null) s.aura.discard();
         if (s.avatarModel != null) s.avatarModel.discard();
         if (SusanooManager.isActive(p) && OtsutsukiLineage.of(p) == OtsutsukiLineage.INDRA && !ClanJutsuManager.hasActiveMangekyouOrRinnegan(p)) SusanooManager.deactivate(p, true);

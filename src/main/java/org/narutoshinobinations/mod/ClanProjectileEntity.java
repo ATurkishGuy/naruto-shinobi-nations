@@ -66,10 +66,19 @@ public class ClanProjectileEntity extends AbstractJutsuProjectileEntity {
         return entityData.get(ALTERNATE);
     }
 
+    /** Drawn as a model riding on it, without a trail or an impact of its own (the nation clans). */
+    public static boolean modelled(String variant) {
+        return switch (variant) {
+            case "steppe_wind_fang", "olive_leaf_1", "olive_leaf_2", "olive_leaf_3", "healing_olive_leaf", "supreme_healing_olive_leaf",
+                    "azure_dragon", "mistwood_arrow", "morrigan_poison_arrow", "moroz_needle" -> true;
+            default -> false;
+        };
+    }
+
     @Override
     protected void beforeMove() {
         if (!"shuriken".equals(variant()) && !"black_receiver".equals(variant())
-                && !"spirit_wolf".equals(variant()) && !"azure_dragon".equals(variant())
+                && !"azure_dragon".equals(variant())
                 && !isHealingLeaf()) {
             return;
         }
@@ -83,7 +92,6 @@ public class ClanProjectileEntity extends AbstractJutsuProjectileEntity {
                 Vec3 current = getDeltaMovement().normalize();
                 double tracking = switch (variant()) {
                     case "shuriken" -> 0.1D;
-                    case "spirit_wolf" -> 0.13D;
                     case "azure_dragon" -> 0.035D;
                     case "healing_olive_leaf" -> 0.22D;
                     case "supreme_healing_olive_leaf" -> 0.30D;
@@ -157,8 +165,6 @@ public class ClanProjectileEntity extends AbstractJutsuProjectileEntity {
                 target.removeEffect(effect.getEffect());
             }
         }
-        level.sendParticles(ModParticles.OLIVE_LEAF.get(), target.getX(), target.getY() + target.getBbHeight() * 0.5D,
-                target.getZ(), 24, 0.45D, 0.65D, 0.45D, 0.04D);
         level.playSound(null, target.blockPosition(), SoundEvents.AMETHYST_BLOCK_CHIME,
                 net.minecraft.sounds.SoundSource.PLAYERS, 0.75F, 1.35F);
     }
@@ -188,6 +194,12 @@ public class ClanProjectileEntity extends AbstractJutsuProjectileEntity {
 
     @Override
     protected void emitTrail(ServerLevel level) {
+        if ("asena_celestial_orb".equals(variant())) return;
+        if ("steppe_wind_fang".equals(variant())) {   // Mete Khan's arrow whistles as it flies
+            level.playSound(null, blockPosition(), SoundEvents.NOTE_BLOCK_FLUTE.value(), net.minecraft.sounds.SoundSource.PLAYERS, 1.6F, 1.5F + (tickCount & 3) * 0.12F);
+            return;
+        }
+        if (modelled(variant())) return;
         if ("great_fireball".equals(variant())) {
             ClanJutsuManager.igniteGreatFireballTrail(this);
             level.sendParticles(net.minecraft.core.particles.ParticleTypes.FLAME,
@@ -208,10 +220,7 @@ public class ClanProjectileEntity extends AbstractJutsuProjectileEntity {
             case "olive_leaf_1", "olive_leaf_2", "olive_leaf_3" -> ModParticles.OLIVE_TRAIL.get();
             case "healing_olive_leaf", "supreme_healing_olive_leaf" -> ModParticles.OLIVE_LEAF.get();
             case "jade_needle" -> ModParticles.JADE_SPARK.get();
-            case "spirit_wolf" -> ModParticles.WOLF_MARK.get();
             case "azure_dragon" -> ModParticles.CLAN_LIGHTNING.get();
-            case "asena_celestial_orb" -> ModParticles.WOLF_MARK.get();
-            case "steppe_wind_fang" -> ModParticles.TURK_WIND.get();
             case "greywind_needle_1", "greywind_needle_2", "greywind_needle_3", "greywind_needle_4",
                     "mistwood_arrow", "morrigan_poison_arrow" -> ModParticles.MIST_NEEDLE.get();
             case "frozen_river_echo" -> ModParticles.RIMEGLASS_SHARD.get();
@@ -225,13 +234,13 @@ public class ClanProjectileEntity extends AbstractJutsuProjectileEntity {
 
     @Override
     protected void emitImpact(ServerLevel level) {
+        if (modelled(variant()) || "asena_celestial_orb".equals(variant())) return;
         level.sendParticles(ModParticles.IMPACT_RING.get(), getX(), getY(), getZ(), 16, 0.45D, 0.45D, 0.45D, 0.08D);
     }
 
     @Override
     protected int lifeTicks() {
         return switch (variant()) {
-            case "spirit_wolf" -> 200;
             case "azure_dragon" -> 120;
             case "asena_celestial_orb" -> 100;
             case "healing_olive_leaf" -> 120;

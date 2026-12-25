@@ -35,7 +35,9 @@ public final class AvatarImpactQueue {
      * A bowl (depth R/3) plus a dome above it (R/2) that clears trees and hills, carved column by column from the
      * centre outwards. Positions are generated lazily, so a 48-block crater never builds a list on the server tick.
      */
-    public static void crater(ServerLevel level,ServerPlayer owner,Vec3 center,int radius,long actionId){
+    public static void crater(ServerLevel level,ServerPlayer owner,Vec3 center,int radius,long actionId){crater(level,owner,center,radius,actionId,false);}
+    /** free: the art of an ordinary shinobi, no avatar has to stand behind it. */
+    static void crater(ServerLevel level,ServerPlayer owner,Vec3 center,int radius,long actionId,boolean free){
         if(Objects.equals(LAST_ACTION.get(owner.getUUID()),actionId))return;
         LAST_ACTION.put(owner.getUUID(),actionId);
         radius=Math.max(1,Math.min(48,radius));
@@ -45,12 +47,32 @@ public final class AvatarImpactQueue {
         int depth=Math.max(2,radius/3),dome=radius/2;
         long volume=(long)columns.size()*(depth+dome);
         CRATERS.computeIfAbsent(level,l->new ArrayDeque<>()).add(new Crater(owner,level.getGameTime()+60+volume/1024,
-                BlockPos.containing(center),radius,depth,dome,columns));
+                BlockPos.containing(center),radius,depth,dome,columns,free));
+    }
+    /** The dust release: a true cube, from its middle outwards. */
+    static void cube(ServerLevel level,ServerPlayer owner,Vec3 center,int edge){
+        BlockPos origin=BlockPos.containing(center);int half=edge/2;
+        CRATERS.computeIfAbsent(level,l->new ArrayDeque<>()).add(new Job(owner,level.getGameTime()+100+(long)edge*edge*edge/128,true){
+            int shell=0,i=0;
+            @Override BlockPos next(){
+                while(shell<=half){
+                    int side=shell*2+1;
+                    while(i<side*side*side){
+                        int x=i%side-shell,y=i/side%side-shell,z=i/side/side-shell;
+                        boolean face=Math.abs(x)==shell||Math.abs(y)==shell||Math.abs(z)==shell;
+                        i+=face||shell==0?1:side-1-(x+shell);   // straight to the far face
+                        if(face)return origin.offset(x,y,z);
+                    }
+                    shell++;i=0;
+                }
+                return null;
+            }
+        });
     }
     /** Work whose blocks are worked out as it goes. */
     private static abstract class Job{
-        final ServerPlayer player;final long expires;
-        Job(ServerPlayer player,long expires){this.player=player;this.expires=expires;}
+        final ServerPlayer player;final long expires;final boolean free;
+        Job(ServerPlayer player,long expires,boolean free){this.player=player;this.expires=expires;this.free=free;}
         /** The next position, or null when done. */
         abstract BlockPos next();
         /** Not yet: the slash has not come that far. */
@@ -66,7 +88,7 @@ public final class AvatarImpactQueue {
             columns.putIfAbsent(BlockPos.asLong(x,0,z),new int[]{x,net.minecraft.util.Mth.floor(from.y+way.y*d),z,(int)d});
         }
         long start=level.getGameTime();
-        CRATERS.computeIfAbsent(level,l->new ArrayDeque<>()).add(new Job(owner,start+600){
+        CRATERS.computeIfAbsent(level,l->new ArrayDeque<>()).add(new Job(owner,start+600,false){
             final Iterator<int[]> rest=columns.values().iterator();int[] c=rest.next();int y=SusanooCut.ABOVE;
             @Override boolean waits(long now){return c[3]>(now-start)*SusanooCut.SPEED;}
             @Override BlockPos next(){
@@ -78,8 +100,8 @@ public final class AvatarImpactQueue {
     private static final class Crater extends Job{
         final BlockPos origin;final int radius,depth,dome;final List<int[]> columns;
         int column=-1,y,bottom;
-        Crater(ServerPlayer player,long expires,BlockPos origin,int radius,int depth,int dome,List<int[]> columns){
-            super(player,expires);this.origin=origin;this.radius=radius;this.depth=depth;this.dome=dome;this.columns=columns;
+        Crater(ServerPlayer player,long expires,BlockPos origin,int radius,int depth,int dome,List<int[]> columns,boolean free){
+            super(player,expires,free);this.origin=origin;this.radius=radius;this.depth=depth;this.dome=dome;this.columns=columns;
         }
         /** Next position top-down in the current column, moving outwards; null when done. */
         @Override BlockPos next(){
@@ -120,7 +142,7 @@ public final class AvatarImpactQueue {
         int examined=0,removed=0;long now=level.getGameTime();
         while(!craters.isEmpty()&&examined<CRATER_EXAMINE_PER_TICK&&removed<CRATER_REMOVE_PER_TICK){
             Job c=craters.remove();ServerPlayer p=c.player;
-            if(p.level()!=level||!p.isAlive()||p.isRemoved()||c.expires<level.getGameTime()||!mayBreak(p))continue;
+            if(p.level()!=level||!p.isAlive()||p.isRemoved()||c.expires<level.getGameTime()||!c.free&&!mayBreak(p))continue;
             int slice=Math.min(1024,CRATER_EXAMINE_PER_TICK-examined);BlockPos pos=null;
             if(c.waits(now)){waiting.add(c);continue;}
             while(slice-->0&&removed<CRATER_REMOVE_PER_TICK&&!c.waits(now)&&(pos=c.next())!=null){

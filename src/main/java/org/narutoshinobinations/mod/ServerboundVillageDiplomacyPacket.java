@@ -75,8 +75,7 @@ public record ServerboundVillageDiplomacyPacket(String targetKey, VillageRelatio
                 diplomacy.endAlliance(source, target, now);
                 player.sendSystemMessage(ModText.text("message.diplomacy.alliance_ended", target.displayComponent()));
             }
-        } else if (packet.requested == VillageRelation.PEACE
-                && diplomacy.relation(source, target) == VillageRelation.WAR
+        } else if (diplomacy.relation(source, target) == VillageRelation.WAR   // no treaty of any kind ends a young war
                 && diplomacy.warPeaceLockRemaining(source, target, now) > 0L) {
             long lock = diplomacy.warPeaceLockRemaining(source, target, now);
             player.sendSystemMessage(ModText.text("message.diplomacy.peace_locked", (lock + 23_999L) / 24_000L));
@@ -129,6 +128,7 @@ public record ServerboundVillageDiplomacyPacket(String targetKey, VillageRelatio
                 player.sendSystemMessage(ModText.text("message.diplomacy.already_at_war", target.displayComponent()));
                 return;
             }
+            diplomacy.clearOffers(source.key(), target.key());
             diplomacy.declareWar(source.key(), target.key(), now);
             diplomacy.addScore(source.key(), target.key(), -25);
             notifyDynamicTarget(player, source, target, true);
@@ -144,7 +144,7 @@ public record ServerboundVillageDiplomacyPacket(String targetKey, VillageRelatio
             }
             return;
         }
-        if (packet.requested == VillageRelation.PEACE && current == VillageRelation.WAR
+        if (current == VillageRelation.WAR   // no treaty of any kind ends a young war
                 && diplomacy.relationLockRemaining(source.key(), target.key(), now) > 0L) {
             long lock = diplomacy.relationLockRemaining(source.key(), target.key(), now);
             player.sendSystemMessage(ModText.text("message.diplomacy.peace_locked", (lock + 23_999L) / 24_000L));
@@ -158,6 +158,14 @@ public record ServerboundVillageDiplomacyPacket(String targetKey, VillageRelatio
         if (packet.requested == VillageRelation.NON_AGGRESSION
                 && !ALLOWED_DURATIONS.contains(packet.durationDays)) return;
 
+        java.util.UUID ruler = target.activePlayerKage(player.serverLevel());
+        if (ruler != null && !ruler.equals(player.getUUID())) {   // a player rules there: they are asked
+            diplomacy.createOffer(source.key(), target.key(), packet.requested, packet.durationDays);
+            player.sendSystemMessage(ModText.text("message.diplomacy_offer_sent", target.displayComponent()));
+            ServerPlayer kage = player.getServer().getPlayerList().getPlayer(ruler);
+            if (kage != null) DiplomacyMessageService.sendOffer(kage, source.key(), source.displayComponent(), packet.requested, packet.durationDays);
+            return;
+        }
         int score = diplomacy.score(source.key(), target.key());
         boolean accepted = switch (packet.requested) {
             case PEACE -> score >= -35;

@@ -1,89 +1,107 @@
 package org.narutoshinobinations.mod;
 
-import java.util.ArrayList;
-import java.util.List;
-import net.minecraft.util.RandomSource;
+import java.util.Locale;
+import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 
+/** Eight missions for each rank (user, 24 Dec 2026): name, kind, how many steps, mission/jutsu/skill points. */
 public enum MissionTemplate {
-    GENIN_SUPPLY("genin_supply", NinjaRank.GENIN, Kind.DELIVERY, 20, 1, 1),
-    GENIN_PATROL("genin_patrol", NinjaRank.GENIN, Kind.KILL_HOSTILE, 25, 1, 1),
-    GENIN_ESCORT("genin_escort", NinjaRank.GENIN, Kind.PATROL, 35, 10, 10),
-    GENIN_MESSAGE("genin_message", NinjaRank.GENIN, Kind.PATROL, 22, 2, 2),
+    GENIN_TORA(NinjaRank.GENIN, Kind.CATCH, 3, 30, 25, 25),
+    GENIN_BELL_TEST(NinjaRank.GENIN, Kind.BELLS, 3, 35, 30, 30),
+    GENIN_RAMEN_RUN(NinjaRank.GENIN, Kind.RACE, 2, 25, 20, 20),
+    GENIN_HERBS(NinjaRank.GENIN, Kind.DELIVERY, 8, 20, 15, 15, Items.POPPY),
+    GENIN_TREE_MARKS(NinjaRank.GENIN, Kind.PATROL, 3, 24, 18, 18),
+    GENIN_FIELD_PESTS(NinjaRank.GENIN, Kind.KILL_HOSTILE, 5, 26, 20, 20),
+    GENIN_LOST_CHILD(NinjaRank.GENIN, Kind.RESCUE, 4, 32, 28, 28),
+    GENIN_BRIDGE_BUILDER(NinjaRank.GENIN, Kind.ESCORT, 1, 35, 30, 30),
 
-    CHUNIN_OUTPOST("chunin_outpost", NinjaRank.CHUNIN, Kind.KILL_HOSTILE, 55, 30, 20),
-    CHUNIN_ROGUE_TEAM("chunin_rogue_team", NinjaRank.CHUNIN, Kind.KILL_SHINOBI, 75, 40, 30),
-    CHUNIN_CARGO("chunin_cargo", NinjaRank.CHUNIN, Kind.DELIVERY, 60, 30, 20),
-    CHUNIN_RECON("chunin_recon", NinjaRank.CHUNIN, Kind.PATROL, 65, 35, 25),
+    CHUNIN_GREAT_BRIDGE(NinjaRank.CHUNIN, Kind.DEFEND, 3, 75, 120, 90),
+    CHUNIN_SCROLL_RUN(NinjaRank.CHUNIN, Kind.RACE, 3, 60, 95, 65),
+    CHUNIN_MISSING_NIN(NinjaRank.CHUNIN, Kind.KILL_SHINOBI, 3, 72, 115, 85),
+    CHUNIN_FOREST_OF_DEATH(NinjaRank.CHUNIN, Kind.PATROL, 4, 62, 100, 70),
+    CHUNIN_BLACKSMITH(NinjaRank.CHUNIN, Kind.DELIVERY, 20, 55, 90, 60, Items.IRON_INGOT),
+    CHUNIN_NINJA_HOUND(NinjaRank.CHUNIN, Kind.CATCH, 4, 60, 95, 65),
+    CHUNIN_KIDNAPPED(NinjaRank.CHUNIN, Kind.RESCUE, 4, 70, 110, 80),
+    CHUNIN_CARAVAN(NinjaRank.CHUNIN, Kind.ESCORT, 1, 70, 110, 80),
 
-    JONIN_BORDER_CAMPS("jonin_border_camps", NinjaRank.JONIN, Kind.KILL_SHINOBI, 110, 60, 30),
-    JONIN_HIGH_RISK_ESCORT("jonin_high_risk_escort", NinjaRank.JONIN, Kind.PATROL, 130, 70, 40),
-    JONIN_INTELLIGENCE("jonin_intelligence", NinjaRank.JONIN, Kind.PATROL, 120, 65, 35),
-    JONIN_COUNTER_RAID("jonin_counter_raid", NinjaRank.JONIN, Kind.KILL_SHINOBI, 125, 70, 40),
+    JONIN_MASTER_TEST(NinjaRank.JONIN, Kind.BELLS, 4, 120, 195, 105),
+    JONIN_TUNNEL_RAID(NinjaRank.JONIN, Kind.KILL_HOSTILE, 10, 115, 185, 95),
+    JONIN_HOSTAGE(NinjaRank.JONIN, Kind.RESCUE, 5, 125, 205, 115),
+    JONIN_PRINCESS(NinjaRank.JONIN, Kind.ESCORT, 1, 130, 210, 120),
+    JONIN_HOLD_THE_GATE(NinjaRank.JONIN, Kind.DEFEND, 4, 130, 210, 120),
+    JONIN_SIGNAL_FIRES(NinjaRank.JONIN, Kind.RACE, 4, 118, 190, 100),
+    JONIN_SPY_HUNT(NinjaRank.JONIN, Kind.KILL_SHINOBI, 5, 125, 205, 115),
+    JONIN_SEAL_INK(NinjaRank.JONIN, Kind.DELIVERY, 24, 110, 180, 90, Items.LAPIS_LAZULI),
 
-    ANBU_ROGUE_JONIN("anbu_rogue_jonin", NinjaRank.ANBU, Kind.KILL_SHINOBI, 230, 120, 60),
-    ANBU_PREVENT_ASSASSINATION("anbu_prevent_assassination", NinjaRank.ANBU, Kind.KILL_HOSTILE, 220, 110, 60),
-    ANBU_INFILTRATION("anbu_infiltration", NinjaRank.ANBU, Kind.PATROL, 240, 125, 65),
-    ANBU_BLACK_OPERATION("anbu_black_operation", NinjaRank.ANBU, Kind.KILL_SHINOBI, 250, 130, 70),
+    ANBU_MASKED_TARGET(NinjaRank.ANBU, Kind.KILL_SHINOBI, 7, 240, 375, 200),
+    ANBU_SHADOW_PATROL(NinjaRank.ANBU, Kind.PATROL, 5, 225, 335, 185),
+    ANBU_DEFECTOR(NinjaRank.ANBU, Kind.ESCORT, 1, 245, 380, 205),
+    ANBU_PRISON_BREAK(NinjaRank.ANBU, Kind.RESCUE, 6, 245, 380, 205),
+    ANBU_NIGHT_RAID(NinjaRank.ANBU, Kind.DEFEND, 4, 250, 390, 210),
+    ANBU_SPIRIT_FOX(NinjaRank.ANBU, Kind.CATCH, 5, 220, 330, 180),
+    ANBU_SILENT_RUN(NinjaRank.ANBU, Kind.RACE, 5, 230, 345, 190),
+    ANBU_BEAST_NEST(NinjaRank.ANBU, Kind.KILL_HOSTILE, 12, 235, 360, 195),
 
-    HALF_KAGE_INVASION("half_kage_invasion", NinjaRank.HALF_KAGE, Kind.KILL_SHINOBI, 400, 180, 80),
-    HALF_KAGE_COMMANDER("half_kage_commander", NinjaRank.HALF_KAGE, Kind.KILL_SHINOBI, 450, 200, 90),
-    HALF_KAGE_WAR_OPERATION("half_kage_war_operation", NinjaRank.HALF_KAGE, Kind.KILL_SHINOBI, 475, 220, 100),
-    HALF_KAGE_THREE_POINT_DEFENSE("half_kage_three_point_defense", NinjaRank.HALF_KAGE, Kind.PATROL, 425, 190, 90),
+    HALF_KAGE_WAR_FRONT(NinjaRank.HALF_KAGE, Kind.DEFEND, 5, 475, 660, 300),
+    HALF_KAGE_PEACE_ENVOY(NinjaRank.HALF_KAGE, Kind.ESCORT, 1, 450, 630, 285),
+    HALF_KAGE_LAST_BELL(NinjaRank.HALF_KAGE, Kind.BELLS, 5, 430, 590, 265),
+    HALF_KAGE_ELITE_HUNT(NinjaRank.HALF_KAGE, Kind.KILL_SHINOBI, 10, 460, 645, 290),
+    HALF_KAGE_FALLEN_HEIR(NinjaRank.HALF_KAGE, Kind.RESCUE, 8, 455, 640, 290),
+    HALF_KAGE_FOUR_CORNERS(NinjaRank.HALF_KAGE, Kind.PATROL, 6, 400, 540, 240),
+    HALF_KAGE_WAR_DRUMS(NinjaRank.HALF_KAGE, Kind.KILL_HOSTILE, 16, 440, 610, 275),
+    HALF_KAGE_FLASH_RUN(NinjaRank.HALF_KAGE, Kind.RACE, 6, 420, 570, 255),
 
-    KAGE_VILLAGE_INVASION("kage_village_invasion", NinjaRank.KAGE, Kind.KILL_SHINOBI, 650, 280, 120),
-    KAGE_BIJUU_CRISIS("kage_bijuu_crisis", NinjaRank.KAGE, Kind.KILL_HOSTILE, 700, 320, 140),
-    KAGE_WAR_COUNCIL("kage_war_council", NinjaRank.KAGE, Kind.KILL_SHINOBI, 750, 350, 150),
-    KAGE_DIPLOMATIC_INCIDENT("kage_diplomatic_incident", NinjaRank.KAGE, Kind.PATROL, 600, 260, 110);
+    KAGE_INVASION(NinjaRank.KAGE, Kind.DEFEND, 6, 750, 1050, 450),
+    KAGE_BEAST_TIDE(NinjaRank.KAGE, Kind.KILL_HOSTILE, 20, 700, 960, 420),
+    KAGE_WAR_COUNCIL(NinjaRank.KAGE, Kind.KILL_SHINOBI, 16, 720, 990, 430),
+    KAGE_SUMMIT(NinjaRank.KAGE, Kind.ESCORT, 1, 680, 900, 390),
+    KAGE_CAPTURED_ALLY(NinjaRank.KAGE, Kind.RESCUE, 9, 710, 975, 425),
+    KAGE_TREASURY(NinjaRank.KAGE, Kind.DELIVERY, 16, 600, 780, 330, Items.DIAMOND),
+    KAGE_BORDER_SEALS(NinjaRank.KAGE, Kind.PATROL, 7, 630, 830, 350),
+    KAGE_LAST_MESSAGE(NinjaRank.KAGE, Kind.RACE, 7, 660, 870, 370);
 
-    public enum Kind { DELIVERY, KILL_HOSTILE, KILL_SHINOBI, PATROL }
+    /**
+     * RACE: checkpoints against the clock. CATCH: a runaway animal, caught several times. BELLS: touch the giver before time is up.
+     * RESCUE: beat the guards, then free the captive. ESCORT: walk a client there through an ambush. DEFEND: hold a place, wave after wave.
+     */
+    public enum Kind { DELIVERY, KILL_HOSTILE, KILL_SHINOBI, PATROL, RACE, CATCH, BELLS, RESCUE, ESCORT, DEFEND }
 
-    private final String key;
     private final NinjaRank rank;
     private final Kind kind;
+    private final int goal;
     private final int missionPoints;
     private final int jutsuPoints;
     private final int skillPoints;
+    private final Item item;
 
-    MissionTemplate(String key, NinjaRank rank, Kind kind, int missionPoints, int jutsuPoints, int skillPoints) {
-        this.key = key;
+    MissionTemplate(NinjaRank rank, Kind kind, int goal, int missionPoints, int jutsuPoints, int skillPoints) {
+        this(rank, kind, goal, missionPoints, jutsuPoints, skillPoints, Items.OAK_LOG);
+    }
+
+    MissionTemplate(NinjaRank rank, Kind kind, int goal, int missionPoints, int jutsuPoints, int skillPoints, Item item) {
         this.rank = rank;
         this.kind = kind;
+        this.goal = goal;
         this.missionPoints = missionPoints;
         this.jutsuPoints = jutsuPoints;
         this.skillPoints = skillPoints;
+        this.item = item;
     }
 
-    public String key() { return key; }
+    public String key() { return name().toLowerCase(Locale.ROOT); }
     public NinjaRank rank() { return rank; }
     public Kind kind() { return kind; }
+    public int goal() { return goal; }
     public int missionPoints() { return missionPoints; }
     public int jutsuPoints() { return jutsuPoints; }
     public int skillPoints() { return skillPoints; }
+    public Item deliveryItem() { return item; }
 
-    public int goal(RandomSource random) {
-        return switch (this) {
-            case GENIN_SUPPLY -> 12;
-            case GENIN_PATROL -> 5;
-            case GENIN_ESCORT, GENIN_MESSAGE, CHUNIN_RECON, JONIN_HIGH_RISK_ESCORT,
-                    JONIN_INTELLIGENCE, ANBU_INFILTRATION, HALF_KAGE_THREE_POINT_DEFENSE,
-                    KAGE_DIPLOMATIC_INCIDENT -> 1;
-            case CHUNIN_OUTPOST -> 8;
-            case CHUNIN_ROGUE_TEAM -> 3;
-            case CHUNIN_CARGO -> 20;
-            case JONIN_BORDER_CAMPS -> 5;
-            case JONIN_COUNTER_RAID -> 6;
-            case ANBU_ROGUE_JONIN -> 7;
-            case ANBU_PREVENT_ASSASSINATION -> 12;
-            case ANBU_BLACK_OPERATION -> 8;
-            case HALF_KAGE_INVASION -> 10;
-            case HALF_KAGE_COMMANDER -> 12;
-            case HALF_KAGE_WAR_OPERATION -> 14;
-            case KAGE_VILLAGE_INVASION -> 16;
-            case KAGE_BIJUU_CRISIS -> 20;
-            case KAGE_WAR_COUNCIL -> 18;
-        };
+    /** What to do, for the chat and the offer's tooltip. */
+    public MutableComponent instructions() {
+        String text = "message.mission.instructions." + kind.name().toLowerCase(Locale.ROOT);
+        return kind == Kind.DELIVERY ? ModText.text(text, goal, item.getDescription()) : ModText.text(text, kind == Kind.RESCUE ? goal - 1 : goal);
     }
 
     public int minimumDistance() {
@@ -108,27 +126,8 @@ public enum MissionTemplate {
         };
     }
 
-    public Item deliveryItem() {
-        return switch (this) {
-            case GENIN_SUPPLY -> Items.BREAD;
-            case CHUNIN_CARGO -> Items.IRON_INGOT;
-            default -> Items.OAK_LOG;
-        };
-    }
-
-    public static MissionTemplate select(NinjaRank rank, List<String> recent, RandomSource random) {
-        List<MissionTemplate> pool = new ArrayList<>();
-        for (MissionTemplate template : values()) {
-            if (template.rank == rank && !recent.contains(template.key)) pool.add(template);
-        }
-        if (pool.isEmpty()) {
-            for (MissionTemplate template : values()) if (template.rank == rank) pool.add(template);
-        }
-        return pool.isEmpty() ? null : pool.get(random.nextInt(pool.size()));
-    }
-
     public static MissionTemplate fromKey(String key) {
-        for (MissionTemplate template : values()) if (template.key.equals(key)) return template;
+        for (MissionTemplate template : values()) if (template.key().equals(key)) return template;
         return null;
     }
 }

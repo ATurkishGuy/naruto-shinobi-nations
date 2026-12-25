@@ -10,7 +10,6 @@ import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -54,6 +53,8 @@ public final class RussianMorozutonManager {
             case RUSSIA_SIBERIAN_BEAST -> siberianBeast(caster);
             case RUSSIA_ETERNAL_WINTER -> eternalWinter(caster);
             case RUSSIA_TSAR_MOROZ -> tsarMoroz(caster);
+            case RUSSIA_RIMEGLASS_SHARDFALL -> ChineseClanManager.mount(caster, ClayMountEntity.HUT);
+            case RUSSIA_BIRCH_BARK_SECOND_SKIN -> ClanWork.start(new Koschei(caster));
             default -> false;
         };
     }
@@ -63,23 +64,21 @@ public final class RussianMorozutonManager {
                 caster.getLookAngle(), "moroz_needle", 1.85D, scaledDamage(caster, 2.5F),
                 0.12D, null, false);
         caster.serverLevel().addFreshEntity(needle);
+        JutsuModelEntity.on(caster.serverLevel(), "nation_ru_needle", needle, 0.6F, 100);
         return true;
     }
 
     private static boolean snowVeil(ServerPlayer caster) {
         Vec3 center = groundPoint(caster, 14.0D);
-        RosterJutsuFxEntity visual = RosterJutsuFxEntity.spawnAt(caster.serverLevel(),
-                RosterJutsuFxEntity.RUSSIA_SNOW_VEIL, center, 120);
+        JutsuModelEntity visual = JutsuModelEntity.at(caster.serverLevel(), "nation_ru_snow_veil", center, 1.15F, 125);
         TASKS.add(new SnowVeilTask(caster, center, caster.level().getGameTime() + 120, visual.getUUID()));
         return true;
     }
 
     private static boolean siberianStorm(ServerPlayer caster) {
         Vec3 direction = horizontalLook(caster);
-        RosterJutsuFxEntity visual = RosterJutsuFxEntity.spawnAt(caster.serverLevel(),
-                RosterJutsuFxEntity.RUSSIA_SIBERIAN_STORM,
-                caster.position().add(direction.scale(1.5D)).add(0, 1.4D, 0), 34);
-        visual.setYRot((float)Math.toDegrees(Math.atan2(-direction.x, direction.z)));
+        JutsuModelEntity visual = JutsuModelEntity.facing(caster.serverLevel(), "nation_ru_storm",
+                caster.position().add(direction.scale(1.5D)), direction, 0.55F, 40);
         TASKS.add(new SiberianStormTask(caster, direction, caster.level().getGameTime(), visual.getUUID()));
         return true;
     }
@@ -103,7 +102,7 @@ public final class RussianMorozutonManager {
             bear.moveTo(spawn.x, spawn.y, spawn.z, caster.getYRot(), 0.0F);
             if (!caster.serverLevel().addFreshEntity(bear)) continue;
             TASKS.add(new SiberianBeastTask(caster, spawn, now, bear.getUUID()));
-            frostBurst(caster.serverLevel(), spawn.add(0, 1.3D, 0), 30, 0.85D);
+            frost(caster.serverLevel(), spawn, 0.5F, 20);
             summoned++;
         }
         return summoned > 0;
@@ -119,8 +118,7 @@ public final class RussianMorozutonManager {
             return false;
         });
         Vec3 center = caster.position();
-        RosterJutsuFxEntity visual = RosterJutsuFxEntity.spawnAt(caster.serverLevel(),
-                RosterJutsuFxEntity.RUSSIA_ETERNAL_WINTER, center, 400);
+        JutsuModelEntity visual = JutsuModelEntity.at(caster.serverLevel(), "nation_ru_snow_veil", center, 2.6F, 405);
         TASKS.add(new EternalWinterTask(caster, center, now, now + 400, visual.getUUID()));
         return true;
     }
@@ -128,8 +126,9 @@ public final class RussianMorozutonManager {
     private static boolean tsarMoroz(ServerPlayer caster) {
         long now = caster.level().getGameTime();
         Vec3 center = caster.position();
-        RosterJutsuFxEntity visual = RosterJutsuFxEntity.spawnAt(caster.serverLevel(),
-                RosterJutsuFxEntity.RUSSIA_TSAR_MOROZ, center, 90);
+        Vec3 look = horizontalLook(caster);
+        JutsuModelEntity visual = JutsuModelEntity.facing(caster.serverLevel(), "nation_ru_tsar",
+                ClanWork.onGround(caster.serverLevel(), center.subtract(look.scale(2.2D))), look, 0.5F, 60);
         TASKS.add(new TsarMorozTask(caster, center, now, visual.getUUID()));
         caster.serverLevel().playSound(null, caster.blockPosition(), SoundEvents.POWDER_SNOW_PLACE,
                 SoundSource.PLAYERS, 1.8F, 0.55F);
@@ -138,7 +137,7 @@ public final class RussianMorozutonManager {
 
     public static void onNeedleHit(ServerPlayer owner, LivingEntity target) {
         addFreeze(owner, target, 15);
-        frostBurst(owner.serverLevel(), target.position().add(0, target.getBbHeight() * 0.55D, 0), 16, 0.28D);
+        frost(owner.serverLevel(), target.position(), 0.25F, 12);
     }
 
     /** Remembers the caster's latest valid victim so all summoned bears focus it first. */
@@ -200,12 +199,6 @@ public final class RussianMorozutonManager {
         } else if (freeze == 0) {
             clearSpeed(living);
         }
-        if (living.tickCount % 10 == 0) {
-            ((ServerLevel)living.level()).sendParticles(ModParticles.FROST_MOTE.get(),
-                    living.getX(), living.getY() + living.getBbHeight() * 0.55D, living.getZ(),
-                    Math.max(1, freeze / 20), living.getBbWidth() * 0.35D,
-                    living.getBbHeight() * 0.32D, living.getBbWidth() * 0.35D, 0.005D);
-        }
     }
 
     public static void onLivingJump(LivingEntity living) {
@@ -249,8 +242,8 @@ public final class RussianMorozutonManager {
             int duration = isBoss(target) ? 10 : 40;
             data.putLong(FROZEN_UNTIL, now + duration);
             data.putLong(REFREEZE_UNTIL, now + duration + 100L);
-            RosterJutsuFxEntity.spawnAttached(owner.serverLevel(), RosterJutsuFxEntity.RUSSIA_FROZEN_SHELL,
-                    target, RosterJutsuFxEntity.BODY, duration);
+            JutsuModelEntity.on(owner.serverLevel(), "nation_ru_shell", target,
+                    Math.max(target.getBbHeight() * 1.15F / 4.6F, target.getBbWidth() * 1.3F / 3.75F), duration);
             owner.serverLevel().playSound(null, target.blockPosition(), SoundEvents.GLASS_PLACE,
                     SoundSource.PLAYERS, 1.1F, 0.75F);
         }
@@ -340,7 +333,7 @@ public final class RussianMorozutonManager {
         double power = ninjutsu <= 100 ? ninjutsu / 100.0D
                 : ninjutsu < 200 ? 1.0D + (ninjutsu - 100) / 500.0D
                 : Math.min(3.0D, 1.0D + ninjutsu / 1000.0D);
-        return (float)(baseDamage * power);
+        return (float)(baseDamage * NinjutsuPower.older(player, power));
     }
 
     private static Vec3 horizontalLook(LivingEntity entity) {
@@ -382,19 +375,9 @@ public final class RussianMorozutonManager {
         return hit.getType() == HitResult.Type.MISS || hit.getLocation().distanceToSqr(end) < 1.5D;
     }
 
-    private static void frostBurst(ServerLevel level, Vec3 center, int count, double spread) {
-        level.sendParticles(ModParticles.FROST_MOTE.get(), center.x, center.y, center.z,
-                count, spread, spread, spread, 0.025D);
-        level.sendParticles(ModParticles.RIMEGLASS_SHARD.get(), center.x, center.y, center.z,
-                Math.max(2, count / 4), spread * 0.7D, spread * 0.7D, spread * 0.7D, 0.015D);
-    }
-
-    private static void frostRing(ServerLevel level, Vec3 center, double radius, int count) {
-        for (int i = 0; i < count; i++) {
-            double angle = Mth.TWO_PI * i / count;
-            level.sendParticles(ModParticles.FROST_MOTE.get(), center.x + Math.cos(angle) * radius,
-                    center.y + 0.2D, center.z + Math.sin(angle) * radius, 1, 0.05D, 0.10D, 0.05D, 0.0D);
-        }
+    /** Ice thrown up out of the ground. */
+    private static void frost(ServerLevel level, Vec3 at, float scale, int life) {
+        JutsuModelEntity.at(level, "nation_ru_frost", ClanWork.onGround(level, at), scale, life);
     }
 
     private abstract static class MorozTask {
@@ -442,13 +425,6 @@ public final class RussianMorozutonManager {
             ServerPlayer caster = caster();
             if (!active() || caster == null) return false;
             long now = level.getGameTime();
-            if (now % 5L == 0L) frostRing(level, center, 5.0D, 20);
-            if (now % 3L == 0L) {
-                level.sendParticles(ParticleTypes.SNOWFLAKE, center.x, center.y + 2.1D, center.z,
-                        8, 3.7D, 1.8D, 3.7D, 0.012D);
-                level.sendParticles(ParticleTypes.CLOUD, center.x, center.y + 0.35D, center.z,
-                        3, 3.2D, 0.18D, 3.2D, 0.004D);
-            }
             if (now % 10L == 0L) {
                 for (LivingEntity target : enemies(caster, center.add(0, 2.2D, 0), 5.0D, 2.5D)) {
                     double distance = Math.sqrt(target.position().distanceToSqr(center));
@@ -483,14 +459,7 @@ public final class RussianMorozutonManager {
             double travel = Math.min(12.0D, (now - begun) * 0.42D);
             Vec3 center = start.add(direction.scale(travel)).add(0, 1.8D, 0);
             Entity fx = level.getEntity(visual);
-            if (fx != null) fx.setPos(center.x, center.y, center.z);
-            if (now % 2L == 0L) frostBurst(level, center, 12, 2.0D);
-            if (now % 2L == 0L) {
-                level.sendParticles(ParticleTypes.SNOWFLAKE, center.x, center.y + 0.4D, center.z,
-                        14, 2.8D, 2.1D, 1.7D, 0.055D);
-                level.sendParticles(ParticleTypes.CLOUD, center.x, center.y, center.z,
-                        5, 2.4D, 1.2D, 1.3D, 0.025D);
-            }
+            if (fx != null) fx.setPos(center.x, TurkClanManager.ground(level, center.add(0, -1.8D, 0)), center.z);
             if (now % 4L == 0L) {
                 for (LivingEntity target : enemies(caster, center, 3.0D, 2.3D)) {
                     if (lastHit.getOrDefault(target.getUUID(), 0L) + 7L > now) continue;
@@ -566,7 +535,8 @@ public final class RussianMorozutonManager {
                     addFreeze(caster, victim, 35);
                     victim.setDeltaMovement(victim.getDeltaMovement().add(direction.scale(1.25D)).add(0, 0.32D, 0));
                     victim.hasImpulse = true;
-                    frostBurst(level, victim.position().add(0, 1, 0), 44, 0.9D);
+                    bear.triggerAnim("body", "bite");
+                    frost(level, victim.position(), 0.5F, 16);
                     chargeTicks = 0;
                     nextAttack = now + 45L;
                 }
@@ -575,11 +545,11 @@ public final class RussianMorozutonManager {
                 victim.hurt(caster.damageSources().playerAttack(caster), scaledDamage(caster, 7.0F));
                 addFreeze(caster, victim, 20);
                 victim.knockback(0.55D, -direction.x, -direction.z);
-                frostBurst(level, victim.position().add(0, 1, 0), 24, 0.45D);
+                bear.triggerAnim("body", "bite");
             } else if (distance >= 6.0D && distance <= 14.0D && now >= nextAttack) {
                 if ((now - begun) % 12L == 0L) {
                     chargeTicks = 24;
-                    frostBurst(level, position.add(0, 1.4D, 0), 30, 0.7D);
+                    level.playSound(null, bear.blockPosition(), SoundEvents.POLAR_BEAR_WARNING, SoundSource.PLAYERS, 1.4F, 0.7F);
                 }
             } else {
                 move(bear, direction, 0.24D);
@@ -591,12 +561,10 @@ public final class RussianMorozutonManager {
             Vec3 candidate = position.add(direction.scale(speed));
             position = safeGround(level, candidate);
             bear.moveTo(position.x, position.y, position.z, bear.getYRot(), bear.getXRot());
-            if (level.getGameTime() % 4L == 0L) level.sendParticles(ParticleTypes.SNOWFLAKE,
-                    position.x, position.y + 0.25D, position.z, 4, 0.45D, 0.12D, 0.45D, 0.01D);
         }
 
         @Override void cleanup() {
-            frostBurst(level, position.add(0, 1.3D, 0), 72, 1.35D);
+            frost(level, position, 0.7F, 20);
             level.playSound(null, BlockPos.containing(position), SoundEvents.GLASS_BREAK,
                     SoundSource.PLAYERS, 1.2F, 0.65F);
             discard(bearId);
@@ -607,6 +575,9 @@ public final class RussianMorozutonManager {
         final Vec3 center;
         final long begun;
         final UUID visual;
+
+        final List<JutsuModelEntity> ice = new ArrayList<>();
+        int rings;
 
         EternalWinterTask(ServerPlayer caster, Vec3 center, long begun, long expires, UUID visual) {
             super(caster, expires);
@@ -630,10 +601,12 @@ public final class RussianMorozutonManager {
             if (!active() || caster == null) return false;
             long now = level.getGameTime();
             double radius = radius();
-            if (now % 5L == 0L) frostRing(level, center, radius, Math.max(18, (int)(radius * 3.0D)));
-            if (now % 4L == 0L) level.sendParticles(ParticleTypes.SNOWFLAKE,
-                    center.x, center.y + 3.0D, center.z, Math.max(8, (int)radius),
-                    radius * 0.72D, 2.6D, radius * 0.72D, 0.018D);
+            for (int ring = 1; ring <= 3; ring++) {   // the ice spreads out with the winter
+                if (rings >= ring || radius < ring * 4) continue;
+                rings = ring;
+                for (int i = 0; i < 2 + ring * 4; i++) ice.add(JutsuModelEntity.at(level, "nation_ru_frost",
+                        ClanWork.onGround(level, ClanWork.around(center, ring * 4, i * Math.PI * 2 / (2 + ring * 4) + ring)), 0.45F + 0.1F * ring, (int) (expires - now) + 5));
+            }
             if (now % 10L == 0L) {
                 for (LivingEntity target : enemies(caster, center.add(0, 2, 0), radius, 5.0D)) {
                     addFreeze(caster, target, 5);
@@ -647,7 +620,10 @@ public final class RussianMorozutonManager {
             return true;
         }
 
-        @Override void cleanup() { discard(visual); }
+        @Override void cleanup() {
+            discard(visual);
+            ice.forEach(Entity::discard);
+        }
     }
 
     private static final class TsarMorozTask extends MorozTask {
@@ -670,22 +646,19 @@ public final class RussianMorozutonManager {
             long now = level.getGameTime();
             long age = now - begun;
             if (age < 30L) {
-                if (age % 3L == 0L) frostRing(level, center, 1.5D + age * 0.04D, 24);
-                if (age % 2L == 0L) level.sendParticles(ParticleTypes.SNOWFLAKE,
-                        center.x, center.y + 2.5D, center.z, 18,
-                        2.4D + age * 0.06D, 2.2D, 2.4D + age * 0.06D, 0.02D);
                 return true;
             }
             double radius = Math.min(18.0D, (age - 30L) * 0.75D);
             if (age <= 54L) {
-                frostRing(level, center, radius, Math.max(24, (int)(radius * 4.0D)));
+                if (age == 30L) ClientboundClanVisualPacket.shake(level, center, 40, 14, 1.8F);
+                if (age % 4L == 0L) for (int i = 0, n = Math.min(14, 3 + (int) radius); i < n; i++)
+                    frost(level, ClanWork.around(center, radius, i * Math.PI * 2 / n + age), 0.5F, 26);
                 for (LivingEntity target : enemies(caster, center.add(0, 2, 0), radius + 1.2D, 8.0D)) {
                     double distance = Math.sqrt(target.position().distanceToSqr(center));
                     if (Math.abs(distance - radius) > 1.5D || !touched.add(target.getUUID()) || !clearLine(level, center, target)) continue;
                     target.hurt(caster.damageSources().playerAttack(caster), scaledDamage(caster, 12.0F));
                     addFreeze(caster, target, 100);
                     shatters.put(target.getUUID(), now + (isBoss(target) ? 10L : 38L));
-                    frostBurst(level, target.position().add(0, target.getBbHeight() * 0.5D, 0), 42, 0.8D);
                 }
             }
             Iterator<Map.Entry<UUID, Long>> iterator = shatters.entrySet().iterator();
@@ -695,7 +668,8 @@ public final class RussianMorozutonManager {
                 Entity entity = level.getEntity(entry.getKey());
                 if (entity instanceof LivingEntity target && target.isAlive()) {
                     target.hurt(caster.damageSources().playerAttack(caster), scaledDamage(caster, 7.0F));
-                    frostBurst(level, target.position().add(0, target.getBbHeight() * 0.5D, 0), 64, 1.0D);
+                    frost(level, target.position(), 0.6F, 14);
+                    level.playSound(null, target.blockPosition(), SoundEvents.GLASS_BREAK, SoundSource.PLAYERS, 1.4F, 0.7F);
                     target.getPersistentData().putInt(FREEZE_LEVEL, 0);
                     clearSpeed(target);
                 }
@@ -705,5 +679,57 @@ public final class RussianMorozutonManager {
         }
 
         @Override void cleanup() { discard(visual); }
+    }
+
+    /**
+     * Koschei the Deathless: his death is hidden in an egg beside him for five minutes. Three times he rises next to it instead
+     * of dying; whoever breaks the egg ends it.
+     */
+    static final class Koschei extends ClanWork {
+        private static final int LIFE = 6000;
+        private final JutsuModelEntity egg;
+        private int lives = 3;
+
+        private Koschei(ServerPlayer p) {
+            super(p);
+            egg = show(JutsuModelEntity.facing(level, JutsuModelEntity.EGG, onGround(level, p.position().add(HeritageClanJutsuManager.horizontalLook(p).scale(2))),
+                    HeritageClanJutsuManager.horizontalLook(p).reverse(), 0.4F, LIFE + 5));
+            egg.setIceHealth(150);
+            tell(p, "russia.egg", net.minecraft.ChatFormatting.AQUA, lives);
+        }
+
+        int lives() {
+            return lives;
+        }
+
+        JutsuModelEntity egg() {
+            return egg;
+        }
+
+        @Override
+        boolean tick(ServerPlayer p) {
+            if (egg.isRemoved()) {
+                tell(p, "russia.egg_broken", net.minecraft.ChatFormatting.RED);
+                return false;
+            }
+            return age < LIFE;
+        }
+
+        @Override
+        void died(ServerPlayer p, net.minecraftforge.event.entity.living.LivingDeathEvent event) {
+            if (event.getEntity() != p || p.level() != level || egg.isRemoved()
+                    || event.getSource().is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) return;
+            event.setCanceled(true);
+            p.setHealth(p.getMaxHealth() * 0.5F);
+            p.clearFire();
+            p.fallDistance = 0;
+            frost(level, p.position(), 0.6F, 24);
+            p.teleportTo(egg.getX(), egg.getY(), egg.getZ());
+            p.invulnerableTime = 60;
+            frost(level, egg.position(), 0.6F, 24);
+            sound(level, egg.position(), SoundEvents.TOTEM_USE, 1.2F, 0.6F);
+            tell(p, "russia.egg", net.minecraft.ChatFormatting.AQUA, --lives);
+            if (lives == 0) finish();
+        }
     }
 }

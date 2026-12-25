@@ -320,7 +320,7 @@ public final class TsukuyomiManager {
         EntityHitResult hit = ProjectileUtil.getEntityHitResult(
                 caster.level(), caster, eye, end, box,
                 entity -> entity instanceof LivingEntity && entity != caster && !entity.isSpectator(),
-                (float) (range * range)
+                0.3F
         );
         if (hit != null && hit.getEntity() instanceof LivingEntity living) {
             return living;

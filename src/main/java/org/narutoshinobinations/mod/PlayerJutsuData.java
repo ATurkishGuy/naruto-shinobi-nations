@@ -315,8 +315,6 @@ public class PlayerJutsuData {
             JutsuType stored = JutsuType.fromKey(storedKey);
 
             JutsuType russianReplacement = stored == null ? null : switch (stored) {
-                case RUSSIA_RIMEGLASS_SHARDFALL -> JutsuType.RUSSIA_MOROZ_NEEDLE;
-                case RUSSIA_BIRCH_BARK_SECOND_SKIN -> JutsuType.RUSSIA_SNOW_VEIL;
                 case RUSSIA_DEEP_BELL_INTERVAL -> JutsuType.RUSSIA_SIBERIAN_STORM;
                 case RUSSIA_AURORA_RAIL -> JutsuType.RUSSIA_SIBERIAN_BEAST;
                 case RUSSIA_WHITE_SILENCE -> JutsuType.RUSSIA_ETERNAL_WINTER;

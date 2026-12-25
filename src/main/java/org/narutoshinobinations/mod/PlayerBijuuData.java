@@ -114,6 +114,10 @@ public final class PlayerBijuuData {
         for (BijuuType type : BijuuType.values()) if (owned.contains(type.key(), Tag.TAG_COMPOUND)) count++;
         return count;
     }
+    /** Sealed beasts with a mind and a past of their own: the Ten-Tails has neither and teaches nothing (user, 24 Dec 2026). */
+    static int livingBeasts(ServerPlayer player) {
+        return sealedCount(player) - (has(player, BijuuType.JUUBI) ? 1 : 0);
+    }
     /** Additive chakra regeneration bonus: 10% per normal sealed beast, 150% for Juubi. */
     public static double chakraRegenMultiplier(ServerPlayer player) {
         boolean hasJuubi = has(player, BijuuType.JUUBI);

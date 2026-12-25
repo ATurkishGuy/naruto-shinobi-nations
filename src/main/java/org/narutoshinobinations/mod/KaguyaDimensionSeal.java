@@ -98,8 +98,8 @@ public class KaguyaDimensionSeal extends Item {
             KinshikiFormItem.assign(sp, KinshikiFormItem.SEAL_ACTION, stack);
             return InteractionResultHolder.consume(stack);
         }
-        if (!(KaguyaAshBones.lineage(sp) && KinshikiForm.kaguya(sp))) {
-            sp.displayClientMessage(ModText.text(KaguyaAshBones.lineage(sp) ? "message.kaguya.need_form" : "message.kaguya.not_line").withStyle(ChatFormatting.RED), true);
+        if (!(KaguyaAshBones.lineage(sp) && (Karma.kind(sp) == KinshikiForm.KAGUYA))) {
+            sp.displayClientMessage(ModText.text(KaguyaAshBones.lineage(sp) ? "message.karma.need_open" : "message.kaguya.not_line", OtsutsukiLineage.KAGUYA.shortName()).withStyle(ChatFormatting.RED), true);
             return InteractionResultHolder.fail(stack);
         }
         slot(sp, true);   // Shift + right click: the next dimension

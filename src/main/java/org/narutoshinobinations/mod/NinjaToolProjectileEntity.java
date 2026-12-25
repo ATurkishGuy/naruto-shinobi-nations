@@ -97,7 +97,7 @@ public class NinjaToolProjectileEntity extends ThrowableItemProjectile {
         Entity owner = getOwner();
         if (hit instanceof LivingEntity target) {
             if (owner instanceof ServerPlayer player) {
-                target.hurt(serverLevel.damageSources().playerAttack(player), toolType().damage());
+                NinjutsuPower.plain(() -> target.hurt(serverLevel.damageSources().playerAttack(player), toolType().damage()));
             } else if (owner instanceof Mob mob) {
                 target.hurt(serverLevel.damageSources().mobAttack(mob), toolType().damage());
             } else {
@@ -212,7 +212,7 @@ public class NinjaToolProjectileEntity extends ThrowableItemProjectile {
             double distance = Math.sqrt(target.distanceToSqr(center));
             float damage = (float) Math.max(3.0D, 13.0D - distance * 2.0D);
             if (owner instanceof ServerPlayer player) {
-                target.hurt(level.damageSources().playerAttack(player), damage);
+                NinjutsuPower.plain(() -> target.hurt(level.damageSources().playerAttack(player), damage));
             } else if (owner instanceof Mob mob) {
                 target.hurt(level.damageSources().mobAttack(mob), damage);
             } else {

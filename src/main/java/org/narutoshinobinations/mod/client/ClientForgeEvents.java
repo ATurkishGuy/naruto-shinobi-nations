@@ -85,6 +85,7 @@ public class ClientForgeEvents {
         ClientBijuuData.clear();
         BijuuPlayerVisualRenderer.clear();
         org.narutoshinobinations.mod.KinshikiForm.clearClient();
+        org.narutoshinobinations.mod.Karma.clearClient();
         KinshikiFormRenderer.clear();
         ClientDisguiseData.clear();
         ClientKamuiIntangibilityData.clear();
@@ -537,6 +538,7 @@ public class ClientForgeEvents {
         }
         if (activeAsenaWolf(minecraft, event.getEntity()) != null
                 || activeChinaDragon(minecraft, event.getEntity()) != null
+                || insideModel(minecraft, event.getEntity())
                 || (state != null && !state.controlled()
                     && state.activeStage() >= 2 && state.activeStage() <= 3)
                 ) {
@@ -670,6 +672,12 @@ public class ClientForgeEvents {
         return minecraft.level.getEntitiesOfClass(AsenaWolfEntity.class,
                         player.getBoundingBox().inflate(8.0D), wolf -> wolf.isOwnedBy(player) && wolf.isAlive())
                 .stream().findFirst().orElse(null);
+    }
+
+    /** A stone, a fly or El Cid on his horse: the model alone is seen. */
+    private static boolean insideModel(Minecraft minecraft, net.minecraft.world.entity.player.Player player) {
+        return minecraft.level != null && !minecraft.level.getEntitiesOfClass(org.narutoshinobinations.mod.JutsuModelEntity.class,
+                player.getBoundingBox().inflate(8.0D), model -> model.hidesWearer() && model.followed() == player).isEmpty();
     }
 
     private static ChinaCelestialDragonEntity activeChinaDragon(Minecraft minecraft,

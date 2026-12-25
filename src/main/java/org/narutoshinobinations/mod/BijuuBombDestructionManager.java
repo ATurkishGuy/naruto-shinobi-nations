@@ -139,7 +139,7 @@ public final class BijuuBombDestructionManager {
             if(distance>radius) continue;
             double falloff=Math.max(.1,1-distance/radius);
             boolean hurt=victim instanceof net.minecraft.server.level.ServerPlayer p && SusanooManager.withstandsBomb(p,damage)
-                    ? SusanooManager.takeBomb(p,source,damage,falloff) : victim.hurt(source,(float)(damage*falloff));
+                    ? NinjutsuPower.plain(()->SusanooManager.takeBomb(p,source,damage,falloff)) : NinjutsuPower.plain(()->victim.hurt(source,(float)(damage*falloff)));
             if(!hurt) continue;
             Vec3 away=victim.position().subtract(center);
             if(away.lengthSqr()>.0001) {

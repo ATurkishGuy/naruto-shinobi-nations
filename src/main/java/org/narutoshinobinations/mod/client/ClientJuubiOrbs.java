@@ -24,7 +24,7 @@ public final class ClientJuubiOrbs {
     public static boolean active() {
         var mc=Minecraft.getInstance();
         if(mc.player==null || mc.screen!=null) return false;
-        if((KinshikiForm.kind(mc.player)==KinshikiForm.HAGOROMO || KinshikiForm.kind(mc.player)==KinshikiForm.HAMURA) && snapshot!=null && java.util.Arrays.stream(snapshot.states()).anyMatch(s->s!=-2)) return true;   // his six orbs are out
+        if((org.narutoshinobinations.mod.Karma.kind(mc.player)==KinshikiForm.HAGOROMO || org.narutoshinobinations.mod.Karma.kind(mc.player)==KinshikiForm.HAMURA) && snapshot!=null && java.util.Arrays.stream(snapshot.states()).anyMatch(s->s!=-2)) return true;   // his six orbs are out
         var state=ClientBijuuData.get(mc.player.getId());
         return state!=null && state.type()==BijuuType.JUUBI && state.activeStage()==5 && state.controlled();
     }

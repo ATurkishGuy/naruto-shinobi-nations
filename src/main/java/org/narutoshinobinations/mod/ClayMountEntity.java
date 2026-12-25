@@ -36,6 +36,10 @@ import software.bernie.geckolib.util.GeckoLibUtil;
  */
 public class ClayMountEntity extends Entity implements GeoEntity {
     public static final String OWL = "clay_owl", DRAGON = "clay_dragon";
+    /** Not clay: the Turk clan's winged horse. Gallops on the ground, flies in the air, and is gone when its rider gets off. */
+    public static final String TULPAR = "tulpar";
+    /** Sun Wukong's somersault cloud, Baba Yaga's hut on chicken legs and Ra's barque: conjured mounts too. */
+    public static final String CLOUD = "nation_cn_cloud", HUT = "nation_ru_hut", BARQUE = "nation_eg_sunboat";
     /** How big each is drawn (the models are built at 1/16 block per pixel) and where its back is, in blocks. */
     public static final float OWL_SCALE = 2.2F, DRAGON_SCALE = 3.4F;
     /** The dragon's seats: the steering rider, then three pairs behind him. */
@@ -84,13 +88,18 @@ public class ClayMountEntity extends Entity implements GeoEntity {
         return entity != null && entity.getUUID().equals(maker);
     }
 
+    /** Not clay: gone when its rider gets off, never saved. */
+    public boolean conjured() {
+        return kind().equals(TULPAR) || kind().equals(CLOUD) || kind().equals(HUT) || kind().equals(BARQUE);
+    }
+
     public float modelScale() {
-        return kind().equals(DRAGON) ? DRAGON_SCALE : OWL_SCALE;
+        return kind().equals(CLOUD) || kind().equals(BARQUE) ? 0.55F : kind().equals(HUT) ? 0.55F : kind().equals(TULPAR) ? 0.29F : kind().equals(DRAGON) ? DRAGON_SCALE : OWL_SCALE;
     }
 
     /** The top of its back, where the rider sits (owl: 17 px, dragon: 18 px, times the scale). */
     private double back() {
-        return (kind().equals(DRAGON) ? 18.0D : 17.0D) / 16.0D * modelScale();
+        return (kind().equals(CLOUD) || kind().equals(BARQUE) ? 18.0D : kind().equals(HUT) ? 196.0D : kind().equals(TULPAR) ? 122.0D : kind().equals(DRAGON) ? 18.0D : 17.0D) / 16.0D * modelScale();
     }
 
     public double blastRadius() {
@@ -117,6 +126,10 @@ public class ClayMountEntity extends Entity implements GeoEntity {
 
     @Override
     public EntityDimensions getDimensions(Pose pose) {
+        if (kind().equals(TULPAR)) return EntityDimensions.scalable(1.6F, 2.2F);
+        if (kind().equals(CLOUD)) return EntityDimensions.scalable(1.8F, 0.6F);
+        if (kind().equals(BARQUE)) return EntityDimensions.scalable(2.4F, 1.6F);
+        if (kind().equals(HUT)) return EntityDimensions.scalable(2.4F, 4.0F);
         // the dragon's box reaches up to its back, so those standing on it stand on the box
         return kind().equals(DRAGON) ? EntityDimensions.scalable(5.0F, (float) (18.0D / 16.0D * DRAGON_SCALE)) : EntityDimensions.scalable(2.6F, 1.8F);
     }
@@ -124,7 +137,10 @@ public class ClayMountEntity extends Entity implements GeoEntity {
     @Override
     public void onSyncedDataUpdated(EntityDataAccessor<?> key) {
         super.onSyncedDataUpdated(key);
-        if (KIND.equals(key)) refreshDimensions();
+        if (KIND.equals(key)) {
+            refreshDimensions();
+            setMaxUpStep(kind().equals(HUT) ? 2.1F : kind().equals(TULPAR) ? 1.1F : 0.0F);
+        }
     }
 
     @Override
@@ -134,7 +150,12 @@ public class ClayMountEntity extends Entity implements GeoEntity {
 
     @Override
     public double getPassengersRidingOffset() {
-        return back() - 0.15D;
+        return back() + (kind().equals(CLOUD) || kind().equals(BARQUE) ? 0.35D : -0.15D);
+    }
+
+    @Override
+    public boolean shouldRiderSit() {
+        return !kind().equals(CLOUD) && !kind().equals(BARQUE);   // he stands on the cloud and on the deck
     }
 
     @Override
@@ -145,7 +166,7 @@ public class ClayMountEntity extends Entity implements GeoEntity {
     @Override
     protected void positionRider(Entity passenger, MoveFunction move) {
         Vec3 forward = Vec3.directionFromRotation(0.0F, getYRot()), side = Vec3.directionFromRotation(0.0F, getYRot() - 90.0F);
-        double along = kind().equals(DRAGON) ? 1.4D : -0.3D, across = 0.0D;
+        double along = conjured() ? -0.1D : kind().equals(DRAGON) ? 1.4D : -0.3D, across = 0.0D;
         int seat = getPassengers().indexOf(passenger);
         if (kind().equals(DRAGON) && seat > 0) {   // pairs behind the one who steers
             along = 0.4D - (seat - 1) / 2 * 1.2D;
@@ -172,7 +193,7 @@ public class ClayMountEntity extends Entity implements GeoEntity {
         super.removePassenger(passenger);
         if (!level().isClientSide) {
             DeidaraClanJutsuManager.landed(passenger);
-            if (!isBomb() && !byPlayer) crumble = true;   // an NPC's clay falls apart without him; a player's waits
+            if (!isBomb() && (!byPlayer || conjured())) crumble = true;   // an NPC's clay falls apart without him; a player's waits
         }
     }
 
@@ -189,6 +210,7 @@ public class ClayMountEntity extends Entity implements GeoEntity {
             move(MoverType.SELF, getDeltaMovement());
         }
         carryStanding();
+        if (level().isClientSide && kind().equals(TULPAR) && isVehicle()) hoofbeats();
         if (level() instanceof ServerLevel level) {
             if (isBomb()) {
                 boolean struck = horizontalCollision || verticalCollision || --life <= 0 || !level.getEntitiesOfClass(LivingEntity.class,
@@ -197,7 +219,7 @@ public class ClayMountEntity extends Entity implements GeoEntity {
                     explode(level);
                     discard();
                 }
-            } else if (!byPlayer && (crumble || --life <= 0 || (!isVehicle() && tickCount > 40))) {
+            } else if (conjured() ? crumble || !isVehicle() && tickCount > 40 : !byPlayer && (crumble || --life <= 0 || (!isVehicle() && tickCount > 40))) {
                 discard();
             }
         }
@@ -228,12 +250,32 @@ public class ClayMountEntity extends Entity implements GeoEntity {
     /** A player on its back: forward flies where he looks, back slows it, sprint is faster. */
     private void steer(Player rider) {
         setYRot(rider.getYRot());
-        float speed = kind().equals(DRAGON) ? 0.62F : 0.85F;
+        if (kind().equals(HUT)) {   // it strides over the ground and jumps nowhere
+            Vec3 way = Vec3.directionFromRotation(0.0F, rider.getYRot()).scale(Math.max(-0.4D, rider.zza) * (rider.isSprinting() ? 0.62D : 0.42D))
+                    .add(Vec3.directionFromRotation(0.0F, rider.getYRot() - 90.0F).scale(rider.xxa * 0.2D));
+            Vec3 now = getDeltaMovement();
+            setDeltaMovement(now.x * 0.7D + way.x * 0.3D, onGround() ? -0.08D : Math.max(-1.5D, now.y - 0.08D), now.z * 0.7D + way.z * 0.3D);
+            setXRot(0.0F);
+            return;
+        }
+        float speed = kind().equals(CLOUD) ? 1.25F : kind().equals(TULPAR) ? 1.0F : kind().equals(DRAGON) ? 0.62F : 0.85F;
         if (rider.isSprinting()) speed *= 1.4F;
         Vec3 look = rider.getLookAngle(), side = Vec3.directionFromRotation(0.0F, rider.getYRot() - 90.0F);
         Vec3 wanted = look.scale(Math.max(-0.4D, rider.zza) * speed).add(side.scale(rider.xxa * speed * 0.4D));
         setDeltaMovement(getDeltaMovement().scale(0.85D).add(wanted.scale(0.15D)));
         setXRot(rider.zza > 0 ? Mth.clamp(rider.getXRot() * 0.5F, -30.0F, 30.0F) : 0.0F);
+    }
+
+    /** Tulpar and the others: ground under its hooves (the same answer on every side). */
+    public boolean grounded() {
+        return !level().noCollision(this, getBoundingBox().move(0, -0.35D, 0));
+    }
+
+    private void hoofbeats() {
+        boolean ground = grounded();
+        if (tickCount % (ground ? 6 : 22) != 0 || ground && new Vec3(getX() - xo, 0, getZ() - zo).lengthSqr() < 0.01D) return;
+        level().playLocalSound(getX(), getY(), getZ(), ground ? net.minecraft.sounds.SoundEvents.HORSE_GALLOP : net.minecraft.sounds.SoundEvents.PHANTOM_FLAP,
+                net.minecraft.sounds.SoundSource.PLAYERS, 0.7F, ground ? 1.0F : 0.7F, false);
     }
 
     /** Deidara the NPC on its back: round and above the one he fights, 9 blocks out and 7 up. */
@@ -309,7 +351,7 @@ public class ClayMountEntity extends Entity implements GeoEntity {
 
     @Override
     public boolean shouldBeSaved() {
-        return byPlayer && !isBomb();   // a player's mount waits in the world; an NPC's and a bomb do not
+        return byPlayer && !isBomb() && !conjured();   // a player's mount waits in the world; an NPC's and a bomb do not
     }
 
     @Override
@@ -324,8 +366,8 @@ public class ClayMountEntity extends Entity implements GeoEntity {
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
-        controllers.add(new AnimationController<>(this, "fly", 0,
-                state -> state.setAndContinue(RawAnimation.begin().thenLoop("animation." + kind() + ".fly"))));
+        controllers.add(new AnimationController<>(this, "fly", conjured() ? 5 : 0, state -> state.setAndContinue(RawAnimation.begin().thenLoop(
+                "animation." + kind() + (!conjured() || !kind().equals(HUT) && !grounded() ? ".fly" : new Vec3(getX() - xo, 0, getZ() - zo).lengthSqr() > 0.004D ? ".run" : ".idle")))));
     }
 
     @Override

@@ -9,7 +9,7 @@ import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.network.simple.SimpleChannel;
 
 public class ModNetworking {
-    private static final String PROTOCOL_VERSION = "97";
+    private static final String PROTOCOL_VERSION = "99";
 
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             Objects.requireNonNull(ResourceLocation.tryBuild(NarutoShinobiNationsMod.MOD_ID, "main")),
@@ -699,6 +699,8 @@ public class ModNetworking {
                 .encoder(Senjutsu.Key::encode).decoder(Senjutsu.Key::decode).consumerMainThread(Senjutsu.Key::handle).add();
         CHANNEL.messageBuilder(SageExtras.Look.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(SageExtras.Look::encode).decoder(SageExtras.Look::decode).consumerMainThread(SageExtras.Look::handle).add();
+        CHANNEL.messageBuilder(Karma.Sync.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(Karma.Sync::encode).decoder(Karma.Sync::decode).consumerMainThread(Karma.Sync::handle).add();
         CHANNEL.messageBuilder(SlugPath.Panel.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(SlugPath.Panel::encode).decoder(SlugPath.Panel::decode).consumerMainThread(SlugPath.Panel::handle).add();
         CHANNEL.messageBuilder(Senjutsu.Ping.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
@@ -713,5 +715,9 @@ public class ModNetworking {
                 .encoder(ShinobiHire.Request::encode).decoder(ShinobiHire.Request::decode).consumerMainThread(ShinobiHire.Request::handle).add();
         CHANNEL.messageBuilder(AlchemyMentor.Choice.class, packetId++, NetworkDirection.PLAY_TO_SERVER)
                 .encoder(AlchemyMentor.Choice::encode).decoder(AlchemyMentor.Choice::decode).consumerMainThread(AlchemyMentor.Choice::handle).add();
+        CHANNEL.messageBuilder(ArmorMaster.Shop.class, packetId++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(ArmorMaster.Shop::encode).decoder(ArmorMaster.Shop::decode).consumerMainThread(ArmorMaster.Shop::handle).add();
+        CHANNEL.messageBuilder(ArmorMaster.Order.class, packetId++, NetworkDirection.PLAY_TO_SERVER)
+                .encoder(ArmorMaster.Order::encode).decoder(ArmorMaster.Order::decode).consumerMainThread(ArmorMaster.Order::handle).add();
     }
 }

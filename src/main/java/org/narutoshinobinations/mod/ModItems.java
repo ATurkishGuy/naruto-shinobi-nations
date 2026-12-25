@@ -96,6 +96,8 @@ public class ModItems {
             () -> new FireJutsuItem(new Item.Properties().stacksTo(1), JutsuType.KAGE_BUNSHIN_LEVEL_4)
     );
 
+    public static final RegistryObject<Item> ARMOR_CLOTH = ITEMS.register("armor_cloth", ArmorClothItem::new);
+
     /** Every piece of every shinobi armor set: armor_[set]_[helmet|chest|legs|boots]. */
     public static final java.util.Map<ShinobiArmorSet, java.util.Map<net.minecraft.world.item.ArmorItem.Type, RegistryObject<Item>>> ARMOR =
             new java.util.EnumMap<>(ShinobiArmorSet.class);
@@ -126,7 +128,10 @@ public class ModItems {
             for (OtsutsukiTechniques.Art art : OtsutsukiTechniques.Art.values())
                 if (art.line == KinshikiForm.line(kind)) OTSUTSUKI.put(art.id(), ITEMS.register(art.id(), () -> new OtsutsukiArtItem(art)));
         }
+        for (OtsutsukiTechniques.Art art : OtsutsukiTechniques.Art.values())   // Kinshiki's and Kaguya's
+            OTSUTSUKI.computeIfAbsent(art.id(), id -> ITEMS.register(id, () -> new OtsutsukiArtItem(art)));
     }
+    public static final RegistryObject<Item> KARMA = ITEMS.register("karma", Karma.MarkItem::new);
     public static final RegistryObject<Item> KAGUYA_ASH_BONES = ITEMS.register("kaguya_ash_bones", KaguyaAshBones::new);
     public static final RegistryObject<Item> KAGUYA_DIMENSION_SEAL = ITEMS.register("kaguya_dimension_seal", KaguyaDimensionSeal::new);
     public static final RegistryObject<Item> OTSUTSUKI_PORTAL = ITEMS.register("otsutsuki_portal", OtsutsukiPortal::new);
@@ -314,6 +319,38 @@ public class ModItems {
     public static final RegistryObject<Item> SPAIN_CLAN_SCROLL = ITEMS.register(
             "spain_clan_scroll",
             () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.SPAIN, PlayerJutsuUnlockData.SPAIN_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> EGYPT_CLAN_SCROLL = ITEMS.register(
+            "egypt_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.EGYPT, PlayerJutsuUnlockData.EGYPT_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> IRAN_CLAN_SCROLL = ITEMS.register(
+            "iran_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.IRAN, PlayerJutsuUnlockData.IRAN_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> MEXICO_CLAN_SCROLL = ITEMS.register(
+            "mexico_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.MEXICO, PlayerJutsuUnlockData.MEXICO_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> GREECE_CLAN_SCROLL = ITEMS.register(
+            "greece_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.GREECE, PlayerJutsuUnlockData.GREECE_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> KOREA_CLAN_SCROLL = ITEMS.register(
+            "korea_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.KOREA, PlayerJutsuUnlockData.KOREA_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> IRAQ_CLAN_SCROLL = ITEMS.register(
+            "iraq_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.IRAQ, PlayerJutsuUnlockData.IRAQ_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> FINLAND_CLAN_SCROLL = ITEMS.register(
+            "finland_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.FINLAND, PlayerJutsuUnlockData.FINLAND_CLAN_JUTSUS)
+    );
+    public static final RegistryObject<Item> GHANA_CLAN_SCROLL = ITEMS.register(
+            "ghana_clan_scroll",
+            () -> new ClanJutsuScrollItem(new Item.Properties().stacksTo(1), ShinobiClan.GHANA, PlayerJutsuUnlockData.GHANA_CLAN_JUTSUS)
     );
     public static final RegistryObject<Item> LEE_TAIJUTSU_MANUAL = ITEMS.register(
             "lee_taijutsu_manual",
@@ -761,7 +798,6 @@ public class ModItems {
                     && jutsuType != JutsuType.HYUGA_BYAKUGAN_2
                     && jutsuType != JutsuType.HYUGA_BYAKUGAN_3
                     && jutsuType != JutsuType.UCHIHA_SUSANOO
-                    && jutsuType != JutsuType.SPAIN_DUENDE_SEQUENCE
                     && !jutsuType.key().startsWith("sewish_")) {
                 items.put(jutsuType, ITEMS.register(
                         jutsuType.key() + "_jutsu",
@@ -854,6 +890,14 @@ public class ModItems {
             case GERMANY -> GERMANY_CLAN_SCROLL.get();
             case RUSSIA -> RUSSIA_CLAN_SCROLL.get();
             case SPAIN -> SPAIN_CLAN_SCROLL.get();
+            case EGYPT -> EGYPT_CLAN_SCROLL.get();
+            case IRAN -> IRAN_CLAN_SCROLL.get();
+            case MEXICO -> MEXICO_CLAN_SCROLL.get();
+            case GREECE -> GREECE_CLAN_SCROLL.get();
+            case KOREA -> KOREA_CLAN_SCROLL.get();
+            case IRAQ -> IRAQ_CLAN_SCROLL.get();
+            case FINLAND -> FINLAND_CLAN_SCROLL.get();
+            case GHANA -> GHANA_CLAN_SCROLL.get();
             case NARA -> NARA_CLAN_SCROLL.get();
             case ABURAME -> ABURAME_CLAN_SCROLL.get();
             case YAMANAKA -> YAMANAKA_CLAN_SCROLL.get();

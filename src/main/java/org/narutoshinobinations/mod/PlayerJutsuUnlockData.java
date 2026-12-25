@@ -193,14 +193,17 @@ public class PlayerJutsuUnlockData {
     public static final List<JutsuType> ENGLISH_CLAN_JUTSUS = List.of(
             JutsuType.ENGLISH_GREYWIND_MIST_NEEDLES,
             JutsuType.ENGLISH_WHITE_HART_STEP,
+            JutsuType.ENGLISH_OAKGUARD_COUNTER,
             JutsuType.ENGLISH_AVALON_MIST_VEIL,
             JutsuType.ENGLISH_MISTWOOD_LONGBOW_PIERCING_GALE,
+            JutsuType.ENGLISH_CROWNLESS_KNIGHT_FORMATION,
             JutsuType.ENGLISH_ANCIENT_ART_AVALON_MIST_CITADEL
     );
     public static final List<JutsuType> GERMANY_CLAN_JUTSUS = List.of(
             JutsuType.GERMANY_RESONANCE_ART_GROUNDNOTE,
             JutsuType.GERMANY_AMBER_RECALL,
             JutsuType.GERMANY_HARMONIC_LATTICE,
+            JutsuType.GERMANY_PHASE_INVERSION,
             JutsuType.GERMANY_CLOCKHEART_SEQUENCE,
             JutsuType.GERMANY_BLACK_FOREST_BELL_ARRAY,
             JutsuType.GERMANY_GRAND_ART_HARMONIC_FOUNDRY
@@ -208,9 +211,11 @@ public class PlayerJutsuUnlockData {
     public static final List<JutsuType> RUSSIA_CLAN_JUTSUS = List.of(
             JutsuType.RUSSIA_MOROZ_NEEDLE,
             JutsuType.RUSSIA_SNOW_VEIL,
+            JutsuType.RUSSIA_RIMEGLASS_SHARDFALL,
             JutsuType.RUSSIA_SIBERIAN_STORM,
             JutsuType.RUSSIA_SIBERIAN_BEAST,
             JutsuType.RUSSIA_ETERNAL_WINTER,
+            JutsuType.RUSSIA_BIRCH_BARK_SECOND_SKIN,
             JutsuType.RUSSIA_TSAR_MOROZ
     );
     public static final List<JutsuType> NARA_CLAN_JUTSUS = List.of(
@@ -247,6 +252,72 @@ public class PlayerJutsuUnlockData {
             JutsuType.ABURAME_INSECT_RAM,
             JutsuType.ABURAME_MEDICAL_INSECTS
     );
+    public static final List<JutsuType> EGYPT_CLAN_JUTSUS = List.of(
+            JutsuType.EGYPT_NILE_FLOOD,
+            JutsuType.EGYPT_SAND_SARCOPHAGUS,
+            JutsuType.EGYPT_SPHINX_RIDDLE,
+            JutsuType.EGYPT_HEART_WEIGHING,
+            JutsuType.EGYPT_SUN_BARQUE,
+            JutsuType.EGYPT_GREAT_PYRAMID
+    );
+    public static final List<JutsuType> IRAN_CLAN_JUTSUS = List.of(
+            JutsuType.IRAN_ARASH_ARROW,
+            JutsuType.IRAN_SHOULDER_SNAKES,
+            JutsuType.IRAN_JAMSHID_CUP,
+            JutsuType.IRAN_SIMURGH_FEATHER,
+            JutsuType.IRAN_DAMAVAND_CHAINS,
+            JutsuType.IRAN_ROSTAM_SEVEN_LABOURS
+    );
+    public static final List<JutsuType> MEXICO_CLAN_JUTSUS = List.of(
+            JutsuType.MEXICO_OBSIDIAN_BLADE,
+            JutsuType.MEXICO_NOPAL,
+            JutsuType.MEXICO_JAGUAR_SKIN,
+            JutsuType.MEXICO_EAGLE_AND_SERPENT,
+            JutsuType.MEXICO_SMOKING_MIRROR,
+            JutsuType.MEXICO_QUETZALCOATL,
+            JutsuType.MEXICO_FIFTH_SUN
+    );
+    public static final List<JutsuType> GREECE_CLAN_JUTSUS = List.of(
+            JutsuType.GREECE_TWELVE_LABOURS,
+            JutsuType.GREECE_ICARUS_WINGS,
+            JutsuType.GREECE_MEDUSA_GAZE,
+            JutsuType.GREECE_THREE_HUNDRED,
+            JutsuType.GREECE_TROJAN_HORSE,
+            JutsuType.GREECE_LABYRINTH,
+            JutsuType.GREECE_ZEUS_BOLT
+    );
+    public static final List<JutsuType> KOREA_CLAN_JUTSUS = List.of(
+            JutsuType.KOREA_GOBLIN_CLUB,
+            JutsuType.KOREA_GOBLIN_HAT,
+            JutsuType.KOREA_SSIREUM,
+            JutsuType.KOREA_HAETAE,
+            JutsuType.KOREA_GUMIHO,
+            JutsuType.KOREA_TURTLE_SHIP
+    );
+    public static final List<JutsuType> IRAQ_CLAN_JUTSUS = List.of(
+            JutsuType.IRAQ_ENKIDU,
+            JutsuType.IRAQ_LAW_TABLET,
+            JutsuType.IRAQ_LAMASSU_GATE,
+            JutsuType.IRAQ_BULL_OF_HEAVEN,
+            JutsuType.IRAQ_TIAMAT,
+            JutsuType.IRAQ_ZIGGURAT
+    );
+    public static final List<JutsuType> FINLAND_CLAN_JUTSUS = List.of(
+            JutsuType.FINLAND_KANTELE,
+            JutsuType.FINLAND_SWAMP_SONG,
+            JutsuType.FINLAND_SAUNA,
+            JutsuType.FINLAND_SAMPO,
+            JutsuType.FINLAND_FIRE_FOX,
+            JutsuType.FINLAND_VAINAMOINEN
+    );
+    public static final List<JutsuType> GHANA_CLAN_JUTSUS = List.of(
+            JutsuType.GHANA_ANANSI_WEB,
+            JutsuType.GHANA_EIGHT_LIMBS,
+            JutsuType.GHANA_TALKING_DRUM,
+            JutsuType.GHANA_SASABONSAM,
+            JutsuType.GHANA_GOLDEN_STOOL,
+            JutsuType.GHANA_BOX_OF_STORIES
+    );
     public static final List<JutsuType> SPAIN_CLAN_JUTSUS = List.of(
             JutsuType.SPAIN_AZULEJO_ART_FAULT_LINE,
             JutsuType.SPAIN_COMPAS_GUARD,
@@ -254,6 +325,7 @@ public class PlayerJutsuUnlockData {
             JutsuType.SPAIN_ROSE_WINDOW_REFRACTION,
             JutsuType.SPAIN_MIRADOR_PRISM,
             JutsuType.SPAIN_MASTER_ART_TWELVE_BEAT_COURT,
+            JutsuType.SPAIN_DUENDE_SEQUENCE,
             JutsuType.SPAIN_AZULEJO_ART_FAULT_LINE_2
     );
     public static final List<JutsuType> SEWISH_PARODY_CLAN_JUTSUS = List.of(
@@ -294,8 +366,6 @@ public class PlayerJutsuUnlockData {
     private static final String DATA_VERSION_KEY = "data_version";
     private static final int CURRENT_DATA_VERSION = 3;
     private static final List<JutsuType> LEGACY_RUSSIA_JUTSUS = List.of(
-            JutsuType.RUSSIA_RIMEGLASS_SHARDFALL,
-            JutsuType.RUSSIA_BIRCH_BARK_SECOND_SKIN,
             JutsuType.RUSSIA_DEEP_BELL_INTERVAL,
             JutsuType.RUSSIA_AURORA_RAIL,
             JutsuType.RUSSIA_WHITE_SILENCE,
@@ -618,10 +688,18 @@ public class PlayerJutsuUnlockData {
         putCosts(costs, PALESTINE_CLAN_JUTSUS, 5, 10, 20, 40, 80, 160, 320, 640, 1280);
         putCosts(costs, CHINA_CLAN_JUTSUS, 5, 10, 20, 40, 80, 160, 320, 640);
         putCosts(costs, TURK_CLAN_JUTSUS, 5, 10, 20, 40, 80, 160, 320);
-        putCosts(costs, ENGLISH_CLAN_JUTSUS, 5, 20, 40, 80, 320);
-        putCosts(costs, GERMANY_CLAN_JUTSUS, 5, 10, 20, 80, 160, 320);
-        putCosts(costs, RUSSIA_CLAN_JUTSUS, 5, 20, 60, 160, 320, 640);
-        putCosts(costs, SPAIN_CLAN_JUTSUS, 5, 10, 20, 40, 160, 320, 1000);
+        putCosts(costs, ENGLISH_CLAN_JUTSUS, 5, 20, 30, 40, 80, 160, 320);
+        putCosts(costs, GERMANY_CLAN_JUTSUS, 5, 10, 20, 40, 80, 160, 320);
+        putCosts(costs, RUSSIA_CLAN_JUTSUS, 5, 20, 40, 60, 160, 320, 480, 640);
+        putCosts(costs, SPAIN_CLAN_JUTSUS, 5, 10, 20, 40, 160, 320, 640, 1000);
+        putCosts(costs, EGYPT_CLAN_JUTSUS, 5, 20, 60, 160, 320, 640);
+        putCosts(costs, IRAN_CLAN_JUTSUS, 5, 20, 60, 160, 320, 640);
+        putCosts(costs, MEXICO_CLAN_JUTSUS, 5, 20, 40, 80, 160, 320, 640);
+        putCosts(costs, GREECE_CLAN_JUTSUS, 5, 20, 40, 80, 160, 320, 640);
+        putCosts(costs, KOREA_CLAN_JUTSUS, 5, 20, 60, 160, 320, 640);
+        putCosts(costs, IRAQ_CLAN_JUTSUS, 5, 20, 60, 160, 320, 640);
+        putCosts(costs, FINLAND_CLAN_JUTSUS, 5, 20, 60, 160, 320, 640);
+        putCosts(costs, GHANA_CLAN_JUTSUS, 5, 20, 60, 160, 320, 640);
         putCosts(costs, NARA_CLAN_JUTSUS, 5, 40, 80, 160, 300, 600, 900, 1500);
         putCosts(costs, ABURAME_CLAN_JUTSUS, 5, 40, 120, 160);
         putCosts(costs, YAMANAKA_CLAN_JUTSUS, 5, 40, 600);

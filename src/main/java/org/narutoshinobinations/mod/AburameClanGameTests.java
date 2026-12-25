@@ -13,8 +13,8 @@ public final class AburameClanGameTests {
         h.assertTrue(ShinobiClan.fromKey("aburame_clan")==ShinobiClan.ABURAME
                 &&AdminContentPolicy.clanJutsus(ShinobiClan.ABURAME).equals(java.util.List.of(JutsuType.ABURAME_INSECT_DOME,JutsuType.ABURAME_INSECT_WAVE,JutsuType.ABURAME_INSECT_RAM,JutsuType.ABURAME_MEDICAL_INSECTS))
                 &&ModItems.scrollFor(ShinobiClan.ABURAME)==ModItems.ABURAME_CLAN_SCROLL.get(),"Clan, jutsu and scroll are wired");
-        h.assertTrue(SkillType.BUG_CAPACITY.aburameOnly()&&!SkillType.BUG_CAPACITY.hasMaximum()
-                &&SkillType.BUG_REGEN.maximum()==2000,"Capacity has no limit, regeneration stops at 2000");
+        h.assertTrue(SkillType.BUG_CAPACITY.aburameOnly()&&SkillType.BUG_CAPACITY.maximum()==200_000
+                &&SkillType.BUG_REGEN.maximum()==2000,"Capacity stops at 200,000, regeneration stops at 2000");
         h.assertTrue(Math.abs(AburameClanJutsuManager.regenPerSecond(10000,2000)-3.5*AburameClanJutsuManager.regenPerSecond(10000,0))<1e-9,
                 "2000 regeneration points breed insects 250% faster");
         h.assertTrue(AburameClanJutsuManager.bugsFor(4,true,false)<AburameClanJutsuManager.bugsFor(4,false,false)

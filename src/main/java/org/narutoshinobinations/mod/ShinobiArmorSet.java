@@ -1,7 +1,5 @@
 package org.narutoshinobinations.mod;
 
-import java.util.ArrayList;
-import java.util.Collections;
 import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.List;
@@ -9,7 +7,6 @@ import java.util.Map;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
-import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
@@ -21,8 +18,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.Ingredient;
 
 /**
- * The armor sets of the shinobi world (models and textures: assets-source/armor). No recipes: a piece drops from the
- * character a player kills, or is asked of a shinobi of the player's own village for Ryo.
+ * The armor sets of the shinobi world (models and textures: assets-source/armor). No recipes: how a player comes by
+ * one is in {@link ArmorMaster}.
  */
 public enum ShinobiArmorSet {
     LEAF_GENIN("leaf_genin", Tier.RANK, NinjaRank.GENIN, 96),
@@ -153,9 +150,16 @@ public enum ShinobiArmorSet {
 
     public String key() { return key; }
     public Tier tier() { return tier; }
-    /** The rank a player needs to ask a village shinobi for a piece. */
+    public net.minecraft.network.chat.MutableComponent displayName() {
+        return net.minecraft.network.chat.Component.translatable("armor_set.naruto_shinobi_nations." + key);
+    }
+    public static ShinobiArmorSet fromKey(String key) {
+        for (ShinobiArmorSet set : values()) if (set.key.equals(key)) return set;
+        return null;
+    }
+    /** The rank whose set it is. */
     public NinjaRank rank() { return rank; }
-    /** Ryo for one piece asked of a village shinobi. */
+    /** Ryo for one piece from the armour master. */
     public int piecePrice() { return price / 4; }
     public List<MobEffect> bonusEffects() { return BONUS.getOrDefault(this, List.of()); }
 
@@ -179,55 +183,6 @@ public enum ShinobiArmorSet {
         if (village.equals("AKATSUKI")) return AKATSUKI;
         String rank = variant.rank().ordinal() <= NinjaRank.GENIN.ordinal() ? "GENIN" : variant.rank() == NinjaRank.CHUNIN ? "CHUNIN" : "JONIN";
         return valueOf(village + "_" + rank);
-    }
-
-    /** The piece of this set the player lacks: one they neither hold nor wear first, else any. */
-    ArmorItem.Type pieceFor(Player player) {
-        List<ArmorItem.Type> types = new ArrayList<>(List.of(TYPES));
-        Collections.shuffle(types, new java.util.Random(player.getRandom().nextLong()));
-        for (ArmorItem.Type type : types) {
-            Item item = item(type);
-            boolean has = player.getItemBySlot(type.getSlot()).is(item) || player.getInventory().contains(new ItemStack(item));
-            if (!has) return type;
-        }
-        return types.get(0);
-    }
-
-    /** One piece from a shinobi a player killed with their own hands; never from the player's own village or clones. */
-    static void dropOnDeath(NarutoNpcEntity npc, DamageSource source) {
-        if (!(source.getEntity() instanceof ServerPlayer player) || npc.isShadowClone() || npc.isWorker()) return;
-        ShinobiArmorSet set = forNpc(npc.getVariant());
-        if (set == null) return;
-        ShinobiVillage village = PlayerNinjaProgressData.village(player);
-        if (village != null && village == VillageAffiliation.of(npc.getVariant()) || npc.isOwnedBy(player)) return;
-        double chance = (npc.getVariant().unique() ? 1.0D : 0.25D) * ShinobiWorldSettingsData.get(player.serverLevel()).armorDropPercent() / 100.0D;
-        if (npc.getRandom().nextDouble() >= chance) return;
-        npc.spawnAtLocation(new ItemStack(set.item(set.pieceFor(player))));
-    }
-
-    /** A piece asked of a shinobi of the player's own village: its rank, Ryo, one a game day from each shinobi. */
-    static void request(ServerPlayer player, NarutoNpcEntity npc) {
-        ShinobiArmorSet set = npc.isWorker() || npc.isShadowClone() ? null : forNpc(npc.getVariant());
-        ShinobiVillage village = PlayerNinjaProgressData.village(player);
-        long day = player.level().getDayTime() / 24000L;
-        String reply;
-        if (!ShinobiWorldSettingsData.get(player.serverLevel()).villageArmor() || set == null) reply = "none";
-        else if (village == null || village != VillageAffiliation.of(npc.getVariant())) reply = "not_village";
-        else if (PlayerNinjaProgressData.rank(player).ordinal() < set.rank.ordinal()) reply = "rank";
-        else if (npc.armorDay() == day) reply = "tomorrow";
-        else if (!NarutoNpcEntity.payRyo(player, set.piecePrice())) reply = "ryo";
-        else {
-            ItemStack stack = new ItemStack(set.item(set.pieceFor(player)));
-            npc.setArmorDay(day);
-            player.sendSystemMessage(ModText.text("message.armor.request.ok", stack.getHoverName(), set.piecePrice()));
-            player.getInventory().placeItemBackInInventory(stack);
-            return;
-        }
-        player.sendSystemMessage(switch (reply) {
-            case "rank" -> ModText.text("message.armor.request.rank", ModText.text("rank." + set.rank.key()));
-            case "ryo" -> ModText.text("message.armor.request.ryo", set.piecePrice());
-            default -> ModText.text("message.armor.request." + reply);
-        });
     }
 
     /** Sets with a gift of their own, told in the tooltip (tooltip.armor.special.[key]). */

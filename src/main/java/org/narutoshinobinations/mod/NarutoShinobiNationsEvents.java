@@ -72,7 +72,7 @@ public class NarutoShinobiNationsEvents {
                                 context.getSource().getPlayerOrException()))));
 
         event.getDispatcher().register(Commands.literal("nsn_offer_response")
-                .then(Commands.argument("payload", StringArgumentType.word())
+                .then(Commands.argument("payload", StringArgumentType.greedyString())
                         .executes(context -> ServerboundDiplomacyOfferResponsePacket.reviewFromChat(
                                 context.getSource().getPlayerOrException(),
                                 StringArgumentType.getString(context, "payload")))));
@@ -654,6 +654,7 @@ public class NarutoShinobiNationsEvents {
         }
         giveIfMissing(player, ModItems.KAMUI_DIMENSION.get());
         changes += OtsutsukiArts.unlockAll(player);   // the Ōtsutsuki arts are kept apart from JutsuType
+        giveIfMissing(player, ModItems.KARMA.get());
         for (OtsutsukiArts.Art art : OtsutsukiArts.ARTS.values()) giveIfMissing(player, art.item().get());
         return changes;
     }
@@ -806,8 +807,7 @@ public class NarutoShinobiNationsEvents {
                 recovered += giveIfMissing(player, ModItems.EIGHT_GATES_DECREASE.get());
             } else if (!jutsuType.isEyeAbility() && !jutsuType.isEightGatesUnlock()
                     && jutsuType != JutsuType.CHAKRA_TEST
-                    && jutsuType != JutsuType.UCHIHA_SUSANOO
-                    && jutsuType != JutsuType.SPAIN_DUENDE_SEQUENCE) {
+                    && jutsuType != JutsuType.UCHIHA_SUSANOO) {
                 // A few retired/legacy unlock ids deliberately have no item form.  They must
                 // never prevent the rest of a player's current jutsu items from being restored.
                 try {
@@ -818,6 +818,7 @@ public class NarutoShinobiNationsEvents {
             }
         }
 
+        if (Karma.percent(player) >= 0) recovered += giveIfMissing(player, ModItems.KARMA.get());
         for (Item item : OtsutsukiArts.ownedItems(player)) recovered += giveIfMissing(player, item);   // kept apart from JutsuType
 
         // Bijuu seals are player-owned transformation jutsu items, not entries in
@@ -888,6 +889,7 @@ public class NarutoShinobiNationsEvents {
             IzanagiManager.tick(player);
             TsukuyomiManager.tickPlayer(player);
             PlayerMissionData.tick(player);
+            ArmorMaster.tick(player);
             KamuiJutsuManager.tick(player);
             SusanooManager.tick(player);
             TransformationMovementManager.tick(player);
@@ -1060,7 +1062,8 @@ public class NarutoShinobiNationsEvents {
 
         Entity responsible = VillageAffiliation.responsibleEntity(
                 event.getSource().getDirectEntity(), event.getSource().getEntity());
-        if (responsible instanceof ServerPlayer player) {
+        if (responsible instanceof ServerPlayer player && player != event.getEntity()) {
+            boolean playerRewarded = false;
             PlayerMissionData.onKill(player, event.getEntity());
             if (event.getEntity() instanceof NarutoNpcEntity npc
                     && OpenEternalItem.canDropFrom(npc.getVariant())) {
@@ -1096,18 +1099,42 @@ public class NarutoShinobiNationsEvents {
             } else if (event.getEntity() instanceof ServerPlayer defeated && isMissionPointEnemy(player, defeated)) {
                 int missionReward = missionPointReward(PlayerNinjaProgressData.rank(defeated));
                 if (PlayerNinjaProgressData.claimKillReward(player, "player:" + defeated.getUUID(), 12000L)) {
+                    playerRewarded = true;
                     PlayerNinjaProgressData.addMissionPoints(player, missionReward);
                 }
             }
-            PlayerSkillData.addAvailablePointsWithoutSync(player, 1);
-            PlayerShinobiData.addJutsuPointsWithoutSync(player, 1);
+            int points = killPoints(player, event.getEntity(), playerRewarded);
+            PlayerSkillData.addAvailablePointsWithoutSync(player, points);
+            PlayerShinobiData.addJutsuPointsWithoutSync(player, points);
             ModNetworking.syncSkills(player);
             player.displayClientMessage(ModText.text(
                     "message.kill_points",
+                    points,
                     PlayerSkillData.getAvailablePoints(player),
                     PlayerShinobiData.getJutsuPoints(player)
             ), true);
         }
+    }
+
+    /** JP and SP for a kill, by the strength of the fallen (user, 24 Dec 2026), plus one for each beast sealed inside. */
+    static int killPoints(ServerPlayer killer, net.minecraft.world.entity.LivingEntity fallen, boolean playerRewarded) {
+        int base = fallen instanceof WoodCloneEntity || fallen instanceof NarutoNpcEntity clone && clone.isShadowClone() ? 1
+                : fallen instanceof BijuuEntity || fallen.getType().is(KaguyaAshBones.BOSSES) ? 100
+                : fallen instanceof NarutoNpcEntity npc ? rankPoints(VillageGovernanceData.get(killer.serverLevel()).effectiveNpcRank(npc.getVariant()))
+                : fallen instanceof ServerPlayer defeated ? playerRewarded ? rankPoints(PlayerNinjaProgressData.rank(defeated)) : 1
+                : fallen instanceof net.minecraft.world.entity.monster.Enemy ? 2 : 1;
+        return base + PlayerBijuuData.livingBeasts(killer);
+    }
+
+    static int rankPoints(NinjaRank rank) {
+        return switch (rank) {
+            case ACADEMY_STUDENT, GENIN -> 3;
+            case CHUNIN -> 8;
+            case JONIN -> 15;
+            case ANBU -> 25;
+            case HALF_KAGE -> 45;
+            case KAGE -> 75;
+        };
     }
 
     @SubscribeEvent
@@ -1141,6 +1168,10 @@ public class NarutoShinobiNationsEvents {
         if (event.getEntity() instanceof ServerPlayer defender) {
             event.setAmount(event.getAmount() * LegacySkillJutsuManager.incomingDamageMultiplier(defender));
         }
+
+        // before the taijutsu bonus below: only the jutsu itself grows
+        if (event.getSource().getEntity() instanceof ServerPlayer caster && NinjutsuPower.jutsu(event.getSource()))
+            event.setAmount(event.getAmount() * NinjutsuPower.of(caster));
 
         if (event.getSource().getEntity() instanceof ServerPlayer attacker
                 && event.getSource().getDirectEntity() == attacker
@@ -1427,7 +1458,10 @@ public class NarutoShinobiNationsEvents {
             // Clan scrolls come from the origin roll and the recover command, never from logging in.
             giveOnceOnLogin(player, ModItems.MEDICAL_JUTSU_SCROLL.get());
             PlayerSkillData.applyDerivedStats(player);
-            player.setHealth(player.getMaxHealth());
+            // the game cut the saved health to 20 before the bonus hearts were back: the true one is put back, once
+            var saved = player.getPersistentData();
+            if (saved.getFloat("NsnHealth") > 0) player.setHealth(Math.min(player.getMaxHealth(), saved.getFloat("NsnHealth")));
+            saved.remove("NsnHealth");
             PlayerMangekyouData.syncBlindness(player);
             PlayerSkillData.sync(player);
             PlayerJutsuData.sync(player);
@@ -1439,6 +1473,7 @@ public class NarutoShinobiNationsEvents {
     @SubscribeEvent
     public static void onPlayerLoggedOut(PlayerEvent.PlayerLoggedOutEvent event) {
         if (event.getEntity() instanceof ServerPlayer player) {
+            player.getPersistentData().putFloat("NsnHealth", player.getHealth());
             BijuuBondDialogueManager.clear(player);
             BijuuLocatorMissionManager.onLogout(player);
             KamuiJutsuManager.deactivate(player, false);
@@ -1500,7 +1535,10 @@ public class NarutoShinobiNationsEvents {
             PlayerBijuuData.copy(oldPlayer, newPlayer);
             BijuuLocatorMissionManager.copy(oldPlayer, newPlayer);
             PlayerDisguiseData.clear(newPlayer);
-            newPlayer.setHealth(newPlayer.getMaxHealth());
+            for (String key : new String[]{"NsnCurse", "NsnOrders"}) if (oldPlayer.getPersistentData().contains(key))
+                newPlayer.getPersistentData().put(key, oldPlayer.getPersistentData().getCompound(key).copy());
+            if (newPlayer.getPersistentData().contains("NsnCurse")) CurseMark.data(newPlayer).putInt("Level", 0);   // the mark stays, asleep
+            newPlayer.setHealth(event.isWasDeath() ? newPlayer.getMaxHealth() : Math.min(newPlayer.getMaxHealth(), oldPlayer.getHealth()));
         }
     }
 

@@ -28,14 +28,87 @@ public final class OtsutsukiGameTests {
         OtsutsukiLineage first = OtsutsukiLineage.of(p);
         OtsutsukiLineage.ensure(p);
         h.assertTrue(OtsutsukiLineage.of(p) == first && PlayerShinobiData.getJutsuPoints(p) == 540, "Rolled and refunded once only");
-        PlayerShinobiData.setJutsuPoints(p, 100);
-        for (SkillType s : new SkillType[] {SkillType.TAIJUTSU, SkillType.NINJUTSU, SkillType.DOJUTSU}) PlayerSkillData.setLevel(p, s, 1000);
-        OtsutsukiArts.scroll(p);   // the scroll's first gift: that line's form
-        var form = net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(new net.minecraft.resources.ResourceLocation(KinshikiFormItem.formAction(OtsutsukiLineage.of(p))));
-        h.assertTrue(p.getInventory().contains(new net.minecraft.world.item.ItemStack(form)) && PlayerShinobiData.getJutsuPoints(p) == 50,
-                "The scroll gives the line's form for 50 JP");
+        h.assertTrue(Karma.percent(p) == 0, "A new line starts with an empty Karma: " + Karma.percent(p));
         PlayerShinobiData.setClan(p, ShinobiClan.NAMIKAZE);
-        h.assertTrue(OtsutsukiLineage.of(p) == null, "Another clan clears the line");
+        h.assertTrue(OtsutsukiLineage.of(p) == null && Karma.percent(p) < 0, "Another clan clears the line and its Karma");
+        h.succeed();
+    }
+
+    /** The Karma's ladder: free arts at their percent, each once; open it lends strength and lets the arts out; death takes ten, not from a finished one. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 100)
+    public static void karmaGrowsGivesArtsAndLosesTenAtDeath(GameTestHelper h) {
+        var p = new FakePlayer(h.getLevel(), new GameProfile(UUID.randomUUID(), "KarmaBearer"));
+        var at = h.absoluteVec(new net.minecraft.world.phys.Vec3(1.5, 2, 1.5));
+        p.moveTo(at.x, at.y, at.z, 0, 0);
+        PlayerShinobiData.setClan(p, ShinobiClan.OUTSUSUKI);
+        for (SkillType s : new SkillType[] {SkillType.TAIJUTSU, SkillType.NINJUTSU, SkillType.DOJUTSU, SkillType.FUINJUTSU}) PlayerSkillData.setLevel(p, s, 2000);
+        PlayerShinobiData.data(p).putString("NsnOtsutsukiLineage", "urashiki");
+        PlayerShinobiData.setJutsuPoints(p, 0);
+        PlayerSkillData.restoreChakra(p, 1000000);
+        Karma.grant(p);
+        java.util.function.Predicate<OtsutsukiTechniques.Art> has = a -> OtsutsukiArts.unlocked(p, a.action());
+        String form = KinshikiFormItem.formAction(OtsutsukiLineage.URASHIKI);
+        h.assertTrue(p.getInventory().contains(new net.minecraft.world.item.ItemStack(ModItems.KARMA.get())) && !has.test(OtsutsukiTechniques.Art.URASHIKI_HOOK), "The seal comes alone");
+        h.assertTrue(Karma.toggle(p) && Karma.open(p) && Karma.percent(p) == 1 && has.test(OtsutsukiTechniques.Art.URASHIKI_HOOK), "The first opening is the first step: " + Karma.percent(p));
+        h.assertTrue(Karma.kind(p) == KinshikiForm.URASHIKI && KinshikiForm.kind(p) == KinshikiForm.NONE, "An open Karma speaks for its line, without the form");
+        Karma.set(p, 60, false);
+        h.assertTrue(has.test(OtsutsukiTechniques.Art.URASHIKI_GYOKKO) && has.test(OtsutsukiTechniques.Art.URASHIKI_REWIND) && !has.test(OtsutsukiTechniques.Art.URASHIKI_RYUGU)
+                && !OtsutsukiArts.unlocked(p, form), "At 60 % three arts, neither the last nor the form");
+        int full = PlayerSkillData.getChakra(p);
+        h.assertTrue(OtsutsukiTechniques.testCast(p, OtsutsukiTechniques.Art.URASHIKI_GYOKKO, false) && PlayerSkillData.getChakra(p) < full, "The arts come out of an open Karma");
+        var foe = h.spawn(net.minecraft.world.entity.EntityType.ZOMBIE, new net.minecraft.core.BlockPos(1, 2, 1));
+        var blow = new net.minecraftforge.event.entity.living.LivingHurtEvent(foe, h.getLevel().damageSources().playerAttack(p), 10);
+        Karma.hurt(blow);
+        h.assertTrue(Math.abs(blow.getAmount() - 20) < 0.01 && Karma.percent(p) > 60, "A blow is doubled at 60 % and feeds the mark: " + blow.getAmount() + " " + Karma.percent(p));
+        var taken = new net.minecraftforge.event.entity.living.LivingHurtEvent(p, h.getLevel().damageSources().mobAttack(foe), 10);
+        Karma.hurt(taken);
+        h.assertTrue(Math.abs(taken.getAmount() - 6) < 0.01, "And one taken is weaker: " + taken.getAmount());
+        Karma.set(p, 60, false);
+        Karma.death(new net.minecraftforge.event.entity.living.LivingDeathEvent(p, h.getLevel().damageSources().mobAttack(foe)));
+        h.assertTrue(Karma.percent(p) == 50 && !Karma.open(p) && has.test(OtsutsukiTechniques.Art.URASHIKI_REWIND), "Death takes ten points and no art: " + Karma.percent(p));
+        h.assertTrue(!OtsutsukiTechniques.testCast(p, OtsutsukiTechniques.Art.URASHIKI_GYOKKO, false), "A closed Karma casts nothing");
+        Karma.set(p, 100, false);
+        Karma.death(new net.minecraftforge.event.entity.living.LivingDeathEvent(p, h.getLevel().damageSources().mobAttack(foe)));
+        h.assertTrue(Karma.percent(p) == 100 && OtsutsukiArts.unlocked(p, form) && has.test(OtsutsukiTechniques.Art.URASHIKI_RYUGU), "Complete: the form, the last art, nothing to lose");
+        h.assertTrue(PlayerShinobiData.getJutsuPoints(p) == 0, "Nothing is paid for");
+        foe.discard();
+        h.succeed();
+    }
+
+    /** Out of chakra below 60 % the mark closes; from 60 % on, the one inside wakes for ten seconds and strikes twice as hard. An old save counts as complete. */
+    @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 100)
+    public static void karmaWakesWithoutChakraAndOldOtsutsukiAreComplete(GameTestHelper h) {
+        var p = new FakePlayer(h.getLevel(), new GameProfile(UUID.randomUUID(), "KarmaAwake"));
+        var at = h.absoluteVec(new net.minecraft.world.phys.Vec3(1.5, 2, 1.5));
+        p.moveTo(at.x, at.y, at.z, 0, 0);
+        PlayerShinobiData.setClan(p, ShinobiClan.OUTSUSUKI);
+        java.util.function.IntConsumer ticks = n -> {
+            for (int i = 0; i < n; i++) {
+                p.tickCount++;
+                Karma.tick(new net.minecraftforge.event.TickEvent.PlayerTickEvent(net.minecraftforge.event.TickEvent.Phase.END, p));
+            }
+        };
+        for (int percent : new int[] {40, 70}) {
+            Karma.set(p, percent, false);
+            p.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH).setBaseValue(240);   // a big body loses 7 a second
+            p.setHealth(20);
+            PlayerSkillData.restoreChakra(p, 1000000);
+            h.assertTrue(Karma.toggle(p), "Opens at " + percent);
+            PlayerSkillData.consumeChakra(p, PlayerSkillData.getChakra(p));
+            if (percent >= 60) PlayerSkillData.restoreChakra(p, PlayerSkillData.getMaxChakra(p) / 100);   // what comes back on its own in a tick or two
+            ticks.accept(20);
+            h.assertTrue(Karma.open(p) == percent >= 60, "Without chakra at " + percent + ": open " + Karma.open(p));
+        }
+        var foe = h.spawn(net.minecraft.world.entity.EntityType.ZOMBIE, new net.minecraft.core.BlockPos(1, 2, 1));
+        var blow = new net.minecraftforge.event.entity.living.LivingHurtEvent(foe, h.getLevel().damageSources().playerAttack(p), 10);
+        Karma.hurt(blow);
+        h.assertTrue(Math.abs(blow.getAmount() - 40) < 0.01, "Awake he strikes twice as hard: " + blow.getAmount());
+        foe.discard();
+        ticks.accept(200);
+        h.assertTrue(!Karma.open(p) && Karma.percent(p) >= 71 && p.isAlive(), "Ten seconds, then it sleeps, a point stronger: " + Karma.percent(p));
+        PlayerShinobiData.data(p).remove("NsnKarma");   // a save from before the Karma
+        OtsutsukiLineage.ensure(p);
+        h.assertTrue(Karma.percent(p) == 100, "An old Ōtsutsuki stays one");
         h.succeed();
     }
 
@@ -72,12 +145,12 @@ public final class OtsutsukiGameTests {
         h.succeed();
     }
 
-    /** Every line learns form, art, gate, three arts for 50/110/190/300/420/650; each art casts in the form only and pays its chakra. */
+    /** Every line has form, gate and four arts at 100, 30 and 1/30/60/100 %; each art casts in the form only and pays its chakra. */
     @GameTest(templateNamespace = "forge", template = "empty", timeoutTicks = 200, batch = "otsutsuki_arts")   // alone: blasts of 32 blocks reach the neighbours
     public static void everyArtCastsInItsFormOnly(GameTestHelper h) {
         for (OtsutsukiLineage line : OtsutsukiLineage.PLAYABLE) {
             if (line == OtsutsukiLineage.KINSHIKI || line == OtsutsukiLineage.KAGUYA) continue;
-            h.assertTrue(OtsutsukiArts.line(line).stream().map(OtsutsukiArts.Step::jp).toList().equals(java.util.List.of(50, 110, 190, 300, 420, 650)), "The ladder of " + line);
+            h.assertTrue(OtsutsukiArts.line(line).stream().map(a -> Karma.at(line, a)).toList().equals(java.util.List.of(100, 30, 1, 30, 60, 100)), "The ladder of " + line);
         }
         for (OtsutsukiTechniques.Art art : OtsutsukiTechniques.Art.values()) for (boolean ctrl : new boolean[] {false, true}) {
             var p = new FakePlayer(h.getLevel(), new GameProfile(UUID.randomUUID(), "Art" + art.ordinal()));
@@ -90,7 +163,7 @@ public final class OtsutsukiGameTests {
             PlayerSkillData.restoreChakra(p, 1000000);
             int full = PlayerSkillData.getChakra(p);
             h.assertTrue(!OtsutsukiTechniques.testCast(p, art, ctrl) && PlayerSkillData.getChakra(p) == full, art + " does nothing out of the form");
-            for (int kind = KinshikiForm.MOMOSHIKI; kind <= KinshikiForm.ASURA; kind++) if (KinshikiForm.line(kind) == art.line) p.getPersistentData().putByte("NsnKinshikiForm", (byte) kind);
+            for (int kind = KinshikiForm.KINSHIKI; kind <= KinshikiForm.ASURA; kind++) if (KinshikiForm.line(kind) == art.line) p.getPersistentData().putByte("NsnKinshikiForm", (byte) kind);
             boolean targeted = switch (art) {   // nobody is looked at here, nothing marked, no past
                 case MOMOSHIKI_CAGE, ASURA_BONDS, URASHIKI_REWIND, TONERI_PUPPET -> true;
                 case HAGOROMO_SHINRA -> ctrl;

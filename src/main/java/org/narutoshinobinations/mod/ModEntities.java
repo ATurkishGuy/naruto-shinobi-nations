@@ -212,6 +212,14 @@ public class ModEntities {
                     .build(NarutoShinobiNationsMod.MOD_ID + ":moroz_bear")
     );
 
+    public static final RegistryObject<EntityType<EnkiduEntity>> ENKIDU = ENTITY_TYPES.register(
+            "enkidu",
+            () -> EntityType.Builder.<EnkiduEntity>of(EnkiduEntity::new, MobCategory.CREATURE)
+                    .sized(0.8F, 2.1F)
+                    .clientTrackingRange(10)
+                    .build(NarutoShinobiNationsMod.MOD_ID + ":enkidu")
+    );
+
     public static final RegistryObject<EntityType<ChinaCelestialDragonEntity>> CHINA_CELESTIAL_DRAGON = ENTITY_TYPES.register(
             "china_celestial_dragon",
             () -> EntityType.Builder.<ChinaCelestialDragonEntity>of(ChinaCelestialDragonEntity::new, MobCategory.MISC)
@@ -395,7 +403,7 @@ public class ModEntities {
                     .build(NarutoShinobiNationsMod.MOD_ID + ":nara_shadow"));
     public static final RegistryObject<EntityType<JutsuModelEntity>> JUTSU_MODEL = ENTITY_TYPES.register("jutsu_model",
             () -> EntityType.Builder.<JutsuModelEntity>of(JutsuModelEntity::new, MobCategory.MISC).sized(0.5F, 0.5F)
-                    .clientTrackingRange(8).updateInterval(1).noSave().build(NarutoShinobiNationsMod.MOD_ID + ":jutsu_model"));
+                    .clientTrackingRange(128).updateInterval(1).noSave().build(NarutoShinobiNationsMod.MOD_ID + ":jutsu_model"));   // the great sanctuary's arches stand far off
     /** Deidara's clay owl and C2 dragon: real mounts (ClayMountEntity). */
     public static final RegistryObject<EntityType<ClayMountEntity>> CLAY_MOUNT = ENTITY_TYPES.register("clay_mount",
             () -> EntityType.Builder.<ClayMountEntity>of(ClayMountEntity::new, MobCategory.MISC).sized(2.6F, 1.8F)

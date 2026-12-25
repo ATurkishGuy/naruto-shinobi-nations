@@ -95,7 +95,7 @@ public final class AmenotejikaraManager {
                         || entity.isPickable()
                         || entity instanceof Projectile
                         || entity instanceof AbstractJutsuProjectileEntity),
-                (float) (RANGE * RANGE)
+                0.3F
         );
         if (hit != null) {
             return hit.getEntity();

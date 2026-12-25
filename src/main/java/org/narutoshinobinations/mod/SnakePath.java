@@ -342,7 +342,10 @@ public final class SnakePath {
 
     @SubscribeEvent
     public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
-        if (event.phase == TickEvent.Phase.END && event.player instanceof ServerPlayer player && data(player).contains("BlindUntil")) tickBlind(player);
+        if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer player)) return;
+        if (data(player).contains("BlindUntil")) tickBlind(player);
+        // another item in the hand, or death: the clump is let go, it never hangs in the air
+        if (HELD.containsKey(player.getUUID()) && !(player.isUsingItem() && player.getUseItem().getItem() instanceof EarthRipItem)) fling(player);
     }
 
     /** Who Ryuchi's guard snakes bite: anyone who never learned the snakes' way (not in creative or spectator mode). */
@@ -464,8 +467,8 @@ public final class SnakePath {
             FallingBlockEntity chunk = FallingBlockEntity.fall(level, pos, state);   // also lifts the block out of the world
             if (!tear) level.setBlock(pos, state, 3);   // nsnSageTerrain off: the ground is copied, never torn
             chunk.setNoGravity(true);
-            chunk.dropItem = true;
-            chunk.setHurtsEntities(2.5F, 30);
+            chunk.dropItem = tear;
+            if (!tear) chunk.disableDrop();   // a copy never becomes a second block
             held.add(chunk);
             for (Direction d : Direction.values()) queue.add(pos.relative(d));
         }
@@ -499,11 +502,55 @@ public final class SnakePath {
         }
     }
 
+    /** A flung clump: whom it has struck already (each foe once), and till when it is watched. */
+    private record Flight(ServerPlayer owner, List<FallingBlockEntity> chunks, java.util.Set<UUID> struck, long until) {}
+
+    private static final List<Flight> FLYING = new ArrayList<>();
+
+    /** What a flung clump does to a foe, by stage. */
+    static float ripDamage(int stage) {
+        return stage >= Senjutsu.SIX_PATHS ? 40 : stage >= Senjutsu.PERFECT ? 26 : 14;
+    }
+
+    @SubscribeEvent
+    public static void onServerTick(TickEvent.ServerTickEvent event) {
+        if (event.phase == TickEvent.Phase.END) FLYING.removeIf(f -> !fly(f));
+    }
+
+    private static boolean fly(Flight f) {
+        boolean any = false;
+        for (FallingBlockEntity chunk : f.chunks) {
+            if (!chunk.isAlive() || chunk.level().getGameTime() > f.until) continue;
+            any = true;
+            for (LivingEntity e : chunk.level().getEntitiesOfClass(LivingEntity.class, chunk.getBoundingBox().expandTowards(chunk.getDeltaMovement()).inflate(0.4),
+                    e -> OtsutsukiTechniques.foe(f.owner, e) && !f.struck.contains(e.getUUID()))) {
+                f.struck.add(e.getUUID());
+                Vec3 push = chunk.getDeltaMovement().scale(0.5);
+                e.hurt(e.damageSources().indirectMagic(null, f.owner), ripDamage(Senjutsu.stage(f.owner)));
+                e.push(push.x, 0.25, push.z);
+                e.hurtMarked = true;
+            }
+        }
+        return any;
+    }
+
+    @SubscribeEvent
+    public static void onLogout(net.minecraftforge.event.entity.player.PlayerEvent.PlayerLoggedOutEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) fling(player);
+    }
+
+    @SubscribeEvent
+    public static void onStop(net.minecraftforge.event.server.ServerStoppedEvent event) {
+        HELD.clear();
+        FLYING.clear();
+    }
+
     /** Lets the clump fly where the player looks; it strikes whatever it hits and falls where it lands. */
     static void fling(ServerPlayer player) {
         List<FallingBlockEntity> held = HELD.remove(player.getUUID());
         if (held == null) return;
         Vec3 look = player.getLookAngle();
+        FLYING.add(new Flight(player, held, new java.util.HashSet<>(), player.level().getGameTime() + 100));
         for (FallingBlockEntity chunk : held) {
             if (!chunk.isAlive()) continue;
             chunk.setNoGravity(false);
