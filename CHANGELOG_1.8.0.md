@@ -1,7 +1,7 @@
 # Naruto: Shinobi Nations 1.8.0 — changes since 1.7.0
 
 > **Network protocol 99.** 1.8.0 cannot join a 1.7.0 server or host 1.7.0 players: update the server and every player together.
-> The story add-on needs its new version too: **Naruto Shinobi Nations Story 1.2.1**. Do not mix it with an older one.
+> The story add-on **1.2.0** can still be used with it. In story mode, enemies of missions and armour duels do not attack first, and Tenten may start a story scene instead of opening her armour shop.
 
 ## Fifteen nations, each fighting out of its own myths
 Every nation clan has its own rule that no other clan has, its own 3D models, and its great jutsu is called out in the nation's own words. None of them uses particles any more.
